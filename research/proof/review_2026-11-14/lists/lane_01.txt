@@ -1,0 +1,10 @@
+Lane 01 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/proof-search/human.md : whole file, lines 1-193
+docs/ideas-from-the-session.md : whole file, lines 1-168
+docs/handover.md : whole file, lines 1-1004
+.claude/skills/fields-explorer/SKILL.md : whole file, lines 1-96
+.claude/skills/theory-tree/SKILL.md : whole file, lines 1-282
+README.md : whole file, lines 1-709
+research/proof/fields.md : whole file, lines 1-767
+research/proof/fields_closed_forms.md : whole file, lines 1-105

@@ -1,0 +1,11 @@
+Lane 27 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/novel/j2-upper-bound.md : whole file, lines 1-1504
+docs/novel/jk-family.md : whole file, lines 1-404
+docs/novel/jk-growth-discriminator.md : whole file, lines 1-493
+docs/novel/kleene-generator.md : whole file, lines 1-386
+docs/novel/layered-erdos-rankin.md : whole file, lines 1-453
+docs/novel/legal-word-length-mechanism.md : whole file, lines 1-93
+docs/novel/literal-cap.md : whole file, lines 1-166
+docs/novel/matrix-formulation.md : whole file, lines 1-375
+docs/novel/merge-law-h2-test.md : whole file, lines 1-205

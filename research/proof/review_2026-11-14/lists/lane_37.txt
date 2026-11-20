@@ -1,0 +1,4 @@
+Lane 37 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/proof-search/formalist.md : whole file, lines 1-3949
+docs/proof-search/harvester.md : lines 1-927 only (the file has 3150 lines; the rest belongs to another lane)

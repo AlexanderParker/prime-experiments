@@ -1,0 +1,9 @@
+Lane 09 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/fold_mechanic.md : whole file, lines 1-620
+research/proof/frontier_collapse.md : whole file, lines 1-686
+research/proof/frontier_floor_1e7.md : whole file, lines 1-244
+research/proof/fusion_lemma.md : whole file, lines 1-581
+research/proof/gear5_lock.md : whole file, lines 1-545
+research/proof/gear_count.md : whole file, lines 1-568
+research/proof/glue_covering.md : whole file, lines 1-580

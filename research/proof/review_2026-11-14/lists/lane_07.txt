@@ -1,0 +1,9 @@
+Lane 07 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/core_leftover.md : whole file, lines 1-488
+research/proof/cov_spectrum.md : whole file, lines 1-505
+research/proof/cover_number.md : whole file, lines 1-892
+research/proof/deletion_profile.md : whole file, lines 1-421
+research/proof/derived_machine_2026-09-24.md : whole file, lines 1-642
+research/proof/distortion_method.md : whole file, lines 1-634
+research/proof/ends_or_middles.md : whole file, lines 1-481

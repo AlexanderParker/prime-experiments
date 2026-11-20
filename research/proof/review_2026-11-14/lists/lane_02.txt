@@ -1,0 +1,9 @@
+Lane 02 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/fields_construction.md : whole file, lines 1-797
+research/proof/fields_sample_run.md : whole file, lines 1-132
+research/proof/field_proof_draft.md : whole file, lines 1-598
+research/proof/field_to_range_2026-09-25.md : whole file, lines 1-696
+research/proof/walk_fields.md : whole file, lines 1-213
+research/proof/window_fields.md : whole file, lines 1-181
+research/proof/objects_ledger.md : lines 1-569 only (the file has 815 lines; the rest belongs to another lane)

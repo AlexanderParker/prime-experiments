@@ -1,0 +1,4 @@
+Lane 46 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/proof-search/archive/mechanic-full-r1-19.md : whole file, lines 1-1916
+docs/proof-search/archive/mechanic-full-r20-24.md : whole file, lines 1-1720

@@ -1,0 +1,7 @@
+Lane 08 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/engine_laws_m37.md : whole file, lines 1-651
+research/proof/exhaust_1.md : whole file, lines 1-704
+research/proof/failure_anatomy.md : whole file, lines 1-482
+research/proof/first_realisation.md : whole file, lines 1-700
+research/proof/flank_walk.md : whole file, lines 1-632

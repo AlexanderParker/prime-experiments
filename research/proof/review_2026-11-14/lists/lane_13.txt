@@ -1,0 +1,10 @@
+Lane 13 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/mirror_runs_2026-09-25.md : whole file, lines 1-365
+research/proof/monotone_functional.md : whole file, lines 1-980
+research/proof/neighbour_profile.md : whole file, lines 1-464
+research/proof/next_gap_closed_form.md : whole file, lines 1-79
+research/proof/nth_prime_closed_form.md : whole file, lines 1-131
+research/proof/opening_alignment.md : whole file, lines 1-486
+research/proof/order_law_37_41.md : whole file, lines 1-356
+research/proof/order_law_beyond_41.md : whole file, lines 1-875

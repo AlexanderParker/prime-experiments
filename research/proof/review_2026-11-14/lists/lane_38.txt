@@ -1,0 +1,5 @@
+Lane 38 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/proof-search/harvester.md : lines 928-3150 only (the file has 3150 lines; the rest belongs to another lane)
+docs/proof-search/killer-spec.md : whole file, lines 1-142
+docs/proof-search/lateral.md : lines 1-863 only (the file has 3007 lines; the rest belongs to another lane)

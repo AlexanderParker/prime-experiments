@@ -1,0 +1,5 @@
+Lane 44 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/proof-search/archive/formalist-full-r1-19.md : whole file, lines 1-1368
+docs/proof-search/archive/formalist-full-r20-24.md : whole file, lines 1-2189
+docs/proof-search/archive/harvester-full-r1-19.md : whole file, lines 1-1381

@@ -1,0 +1,17 @@
+Lane 29 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/novel/product-measure-frontier.md : whole file, lines 1-628
+docs/novel/qualifying-dictionary-rung.md : whole file, lines 1-286
+docs/novel/reachability-landscape.md : whole file, lines 1-154
+docs/novel/recursion-consistency-composition.md : whole file, lines 1-236
+docs/novel/renewal-ladder.md : whole file, lines 1-142
+docs/novel/restricted-covering-certificates.md : whole file, lines 1-710
+docs/novel/saturation-theorem.md : whole file, lines 1-132
+docs/novel/scanfree-certificate.md : whole file, lines 1-208
+docs/novel/spectrum-bound-on-L.md : whole file, lines 1-153
+docs/novel/spectrum-depth-certificate.md : whole file, lines 1-268
+docs/novel/suppression-law.md : whole file, lines 1-305
+docs/novel/survivor-generator.md : whole file, lines 1-243
+docs/novel/tooth-counterfactual-percentile.md : whole file, lines 1-482
+docs/novel/tooth-sharing-pinning.md : whole file, lines 1-207
+docs/novel/twin-percentile.md : whole file, lines 1-257

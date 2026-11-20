@@ -1,0 +1,8 @@
+Lane 14 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/origin_mechanic.md : whole file, lines 1-590
+research/proof/pad_cap.md : whole file, lines 1-848
+research/proof/pair_statement.md : whole file, lines 1-274
+research/proof/period_scale.md : whole file, lines 1-721
+research/proof/phase_zero.md : whole file, lines 1-580
+research/proof/pinned_arithmetic.md : whole file, lines 1-823

@@ -1,0 +1,7 @@
+Lane 16 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/range_generality_ledger.md : lines 982-1440 only (the file has 1440 lines; the rest belongs to another lane)
+research/proof/range_kernel2_2026-09-25.md : whole file, lines 1-448
+research/proof/range_kernel_2026-09-25.md : whole file, lines 1-412
+research/proof/range_line_map.md : whole file, lines 1-801
+research/proof/range_proof.md : lines 1-297 only (the file has 822 lines; the rest belongs to another lane)

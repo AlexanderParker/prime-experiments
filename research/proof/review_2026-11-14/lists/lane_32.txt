@@ -1,0 +1,5 @@
+Lane 32 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/alignment/harvest_shared.md : lines 947-1539 only (the file has 1539 lines; the rest belongs to another lane)
+research/harvest/r1/jacobsthal_check.md : whole file, lines 1-210
+docs/proof-search/agents-shared.md : lines 1-3056 only (the file has 8557 lines; the rest belongs to another lane)

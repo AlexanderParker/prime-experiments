@@ -132,3 +132,8 @@ research/data/
 # Research result outputs stay local; the documents carry the numbers
 research/**/results/
 research/harvest/**/results/
+
+# review 2026-11-14: per-letter splits are generated and over 1 MB; rebuild with tools/split_by_letter.py
+research/proof/review_2026-11-14/by_letter/
+# clean room: third-party reference files stay local
+clean/reference/

@@ -1,0 +1,10 @@
+Lane 23 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/valve_existence.md : whole file, lines 1-539
+research/proof/valves_reconcile.md : whole file, lines 1-75
+research/proof/valves_review.md : whole file, lines 1-852
+research/proof/valves_scratch.md : whole file, lines 1-369
+research/proof/walk_network.md : whole file, lines 1-132
+research/proof/walk_parts.md : whole file, lines 1-262
+research/proof/walk_path.md : whole file, lines 1-592
+research/proof/walk_transforms.md : whole file, lines 1-571

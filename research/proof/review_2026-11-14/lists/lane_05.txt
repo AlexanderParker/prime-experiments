@@ -1,0 +1,12 @@
+Lane 05 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/proofs/23-stack-and-exhaust.md : whole file, lines 1-369
+docs/proofs/README.md : whole file, lines 1-80
+proofs/README.md : whole file, lines 1-56
+rust3/README.md : whole file, lines 1-82
+research/proof/anchor_cycles.md : whole file, lines 1-414
+research/proof/anchor_runs_zero.md : whole file, lines 1-365
+research/proof/anchor_window.md : whole file, lines 1-434
+research/proof/anchors_walk.md : whole file, lines 1-76
+research/proof/arc_multiset.md : whole file, lines 1-687
+research/proof/availability_gate.md : whole file, lines 1-553

@@ -1,0 +1,9 @@
+Lane 06 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/base_and_step.md : whole file, lines 1-605
+research/proof/block_moment.md : whole file, lines 1-708
+research/proof/branching_identity.md : whole file, lines 1-760
+research/proof/chain_from_teeth.md : whole file, lines 1-351
+research/proof/chain_statement.md : whole file, lines 1-312
+research/proof/collision_laws.md : whole file, lines 1-615
+research/proof/compatibility_chain.md : whole file, lines 1-483

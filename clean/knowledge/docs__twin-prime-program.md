@@ -1,0 +1,454 @@
+# docs/twin-prime-program.md
+
+## Objects
+
+- The blocked-slot rule (the next-prime algorithm): "one running bucket per trial divisor, holding that divisor's next blocked gap, advanced only when the gap under test passes it. No window, no cycling bound, nothing looked at ahead of the starting number." (L10-12).
+- Twin version: "blocks two residues per divisor ... r_q = -n mod q (kills n + g); s_q = -(n + 2) mod q (kills n + g + 2)" (L81-87).
+- B(n, y) and F(n, y): "`B(n, y) = { g >= 0 : some prime q <= y has g = -n mod q or g = -(n+2) mod q }`; `F(n, y)` = the complement, the *survivor* slots." (L97-98).
+- Root block and redundant block: "**`k >= q`.** A *root* block: `q` is the least prime factor of `m`"; "**`k < q`.** ... The block is *redundant*" (L118-120).
+- Validity range: "the pattern seeded by the primes up to `y` is exact throughout `(y, y^2]`" (L125).
+- Canonical configuration: "every prime blocking residues `0` and `-2` - not the worst case over all configurations" (L147-149).
+- Blocking ledger: "Assign each dead candidate pair to `kappa = min(lpf(m), lpf(m+2))` - the prime whose root block killed it first." (L161-162).
+- Rules A_q, B_q: "`A_q`: `q | m` - kills the left member; `B_q`: `q | m + 2` - kills the right member" (L215-216). Root-active against inert (L230-235).
+- Capacity: "`2 sum 1/q` over the root-active `q >= 5`" (L262).
+- Laws L1 to L11 (L320-369) and dual laws S1 to S10 (L395-406).
+- The tree of admissible classes and its limit: "the infinite paths of the tree are therefore *profinite* integers rather than integers" (L419-420).
+- The diagonal: "a twin pair is admissible up to level `sqrt(m+2)` and then blocked at level `m` by itself" (L432-433).
+- Invariant reach: the level z to which a window provably contains an admissible candidate (L473-499).
+- S(y): "S(y) = product over odd primes q <= y of (q - 2)" (L518).
+- Halved coordinates: "the half-gap `h = g / 2`"; "each odd prime blocks exactly **one** residue `d_q(n)`" (L531-538); "next twin = avoid one blocked *pair of adjacent points* mod each odd prime" (L550).
+- S(L, y) and F(L, y): "S(L, y) = { h : h mod q is not in [0, L) for every odd prime q <= y }"; "Write `F(L, y)` for that largest gap." (L567-570).
+- The window hypothesis: "a survivor inside `(y, y^2]` for arbitrarily large `y`" (L601).
+- The three regimes: next prime (`prod (q - 1) > 0`), consecutive primes `c(c-1)` (0 survivors at q = 2), twins `c^2 - 1` (`prod (q - 2) > 0`) (L54-58).
+- The factorial witness: "`y !` survives every divisor up to `y`" (L60-61).
+- J2: "Unhalved worst-case gap `J2(y) = 2 F(2, y)`" (L652).
+- The covering search: "A gap of size `G` is a run of `G - 1` consecutive blocked positions, and each odd prime blocks one pair of adjacent residues with its offset chosen once, so `F(2, y) = 1 +` the longest coverable run." (L675-677).
+- Translation symmetry: "`t` can be chosen to put the divisor 3 at offset 0" (L702-704). Reflection symmetry: "the involution `R(o) = (L - 2 - o) - s (mod q)` where `s = (L - 2) mod 3`", broken "by pre-assigning the divisor 5 and keeping only offsets with `o5 <= R(o5)`" (L722-724).
+- The resisting-L signature: "the value turned out to be exactly the `L` whose negative check resisted longest" (L716-717).
+- A_y(X) and E_q(X): "`A_y(X)` be the number of adjacent survivor pairs of `S(1, y)` in `[1, X]`" (L825); "A_q(X) = A_prev(X) * (1 - 2/q) + E_q(X)" (L832).
+- The three forms of the obstruction: gap form, counting form, growth form (L895-909). "`A(y) = k y^2 d(y)` with `d(y) = (1/3) prod (1 - 2/q)`" (L906).
+- Lockstep: "running the window and the divisor set forward together the way the algorithm does" (L967-968); the gain side is "the window's leading edge `(y^2, y'^2]`" (L987).
+- The notebook version: "`calculate_next_known_prime` in `notebooks/test11.ipynb` cycles each divisor's blocked slots only as far as `ceil(sqrt(p))`" (L945-946).
+- Centred coordinates: "A twin pair is `(c - 1, c + 1)` for even `c` ... The two blocked residues are `+1` and `-1` **for every divisor**." (L1002-1010).
+- C(y): "C(y) = { c : c != +1 and c != -1 (mod q) for every prime q <= y }; C(3) contains C(5) contains C(7) contains ..." (L1015-1016).
+- The diagonal: "`c` is in `C(sqrt(c+1))` exactly when `(c-1, c+1)` is a twin pair, so the target says the diagonal `c -> C(sqrt(c+1))` is hit infinitely often." (L1021-1022).
+- Roughness form: "`(c-1, c+1)` is a twin pair iff `c^2 - 1` has no prime factor at or below `sqrt(c + 1)`" (L1037-1038).
+- Polynomial view: "the same blocked-slot rule, same cursors, applied to a quadratic instead of a linear sequence, where the number of cursors per divisor is the degree of the polynomial and the cursor offsets are its roots mod `q`" (L1044-1047).
+- The c(c-1) filter: "Run the same rule on `f(c) = c(c-1)` ... the survivors are only `c = 3`, because modulo 2 the two roots `0` and `1` cover everything." (L1051-1053).
+- Density model: "`N * (1/2) * prod (1 - 2/q)` over odd `q <= y`, `N = y^2`" (L1066).
+- First survivor above y, "with the divisor set growing alongside `y`" (L1085-1087).
+- The q = 3 pinning and the k-system: "Substituting `c = 6k` ... 6k = +-1 (mod q) <=> k = +- 6^{-1} (mod q)" (L1115-1119).
+- Order form: "`(c-1, c+1)` is a twin pair iff, for every prime `q <= sqrt(c+1)`, either `q | c` or `ord_q(c) >= 3`." (L1136-1137); "The excluded set `{+1, -1}` is precisely the unique order-2 subgroup of `(Z/q)^*`" (L1139-1140).
+- The split at z: "u = sum of 1/q over primes z < q <= y" and inclusion-exclusion depth K (L1163-1174).
+- Self-reference: "the divisor set `q <= y` is itself the output of the same algorithm, generated by the same rule that defines the survivors" (L1199-1200).
+- `F(2, y)` (1205, 1313): the longest coverable run; "the offsets achieving the longest coverable run" are printed by `maxgap.exe Y 1 witness` (1313).
+- Offset-0 lower-bound construction (1221-1224): "Pin every prime up to some `z` at offset 0, so it blocks positions `0` and `1` mod `q`; the positions still uncovered in `[0, L)` are exactly the survivors of `S(2, z)` ... Then spend one prime from `(z, y]` on each remaining position."
+- Two-scale bound quantities (1257-1258): `delta(z) = prod (1 - 2/q) over 3 <= q <= z`, `u = sum 1/q over z < q <= y`.
+- Self-referential recursion (1290): `F(2,y) <= 1 + [2 (pi(y) - pi(z)) + 1] / (1 / F(2,z) - 2u)`, "valid when u < 1 / (2 F(2,z))".
+- Extremal covering witness, canonically normalised (1320-1326): "3 at offset 0, 5 in its canonical half"; listed for y = 23 and y = 29 as (prime, offset) pairs.
+- Two candidate fitted laws (1340-1341): `F ~ 1.564 y ln y` and `F ~ 0.1805 y^2`, fitted "on the exact points y >= 17".
+- Ratios `F2/F1` and `F2/F1^2` (1355-1362): twin max gap against "the ordinary max gap `F(1,y)`".
+- Constructed witnesses (1373-1374): "`centreSurvivor_factorial` puts a survivor at `y !`, and the alternative construction '`m = 1` modulo every prime up to `z`, and `m = 2` mod 3' lands at the primorial."
+- General even gap `h = 2d` (1399-1402): "From an odd base the two blocked residues in halved coordinates are `{o, o - d}` - separated by `d` rather than adjacent"; "When `q` divides `d` the pair collapses to one residue."
+- Minimal admissible diameters `w(k)` (1449-1454): "computed from our own admissibility rule (the offsets must not cover every residue class modulo any prime)".
+- Conditional density of `m+2` given `m` survives (1480-1486): `prod over 3 <= q <= y of (1 - 1/(q-1))`.
+- `omega_y(m)` (1520-1522): "count cursor landings instead of collapsing them to a flag, giving `omega_y(m)`, the number of distinct primes up to `y` dividing `m`."
+- Descent `c -> (c -+ 1)/q` (1566-1569) and least-witness partition (1571-1573).
+- The diagonal (1591-1592): "the diagonal `m -> (m mod P(sqrt(m)))` lands in the survivor set of `P(sqrt(m))` infinitely often."
+- Turn of a sub-machine (1611-1612): "For a sub-machine `S` of gears with period `P_S = prod S`, one *turn* of `S` is `P_S` steps of the pair index `k`."
+- Cycle slip (1614-1616): "`|P_S - P_T|`, how far one cycle falls behind another in a single turn, realigning at `P_S P_T`. This is the quantity in `2 s 3 = 1`, `2 s 5 = 3`, `2*3 s 5*7 = 29`".
+- Machine slip (1617-1618): "`P_S mod q`, how far gear `q`'s tooth advances *measured inside S's frame* between consecutive turns of `S`."
+- Frame note on "two teeth" (1623-1626): "in `n`-space a gear blocks **once per rotation**, and of every six rotations exactly two land on a twin member. Read 'two teeth' as 'two threatening rotations in every six' throughout."
+- Lower tooth `u_q` (1649-1652): "`q = 5 mod 6 => q = 6 u_q - 1`, so index `u_q` is the pair `(q, q + 2)`; `q = 1 mod 6 => q = 6 u_q + 1`, so index `u_q` is the pair `(q - 2, q)`"; `u_q = 6^{-1} mod q` (1942).
+- Validity window (1667-1668): "`6K + 1 <= y^2`, so no member below `6K + 1` can have a prime factor above `y` without being prime".
+- `T(x)` (1670-1671): "the number of twin pairs with lower member at most `x`".
+- Square-root tower (1676-1678): "`T(y^2) = survivors(y, (y^2 - 1)/6) + T(y)`, which unrolls along the square-root tower `y, y^2, y^4, ...` into a finite exact sum".
+- Feedback loop (1681-1685): "The machine that resolves the band `(y, y^2]` is built out of the primes up to `y`, and the twin pairs among those gears are exactly the indices it self-blocks."
+- Odometer bank (1710-1712): "the machine is a bank of odometer wheels of circumference `q`, all turning at the same rate, each carrying two teeth at `+/- 6^{-1}` and a shield mark at `0`."
+- Tooth budget over `6q` (1722-1728): slot 0 SHIELD (1), slots 1 and 5 KILL (2), slots 2, 3, 4 MISS (3).
+- Roles of gear q at twin slot k (1739-1744): killer `k = +/- 6^{-1} mod q`; shield `k = 0 mod q`; miss "everything else"; class counts 2, 1, q - 3.
+- Short arc and long arc (1751-1753): "a short arc of length `2u - 1` and a long arc of length `q - 2u - 1`, and the short arc is centred exactly on the shield".
+- `F_k` (1767-1768): "the maximum gap in `k`-space (the tabulated halved-coordinate `F` is exactly `3 F_k`...)".
+- Capacity (1765-1767): "capacity is the sum over gears of the most that gear can kill in a window of `L`."
+- Group / remainder overlap bound (1799-1803): `f(L) = maxgroupkills(group, L) + sum over remainder of maxkills(q, L)`.
+- Constructor (1855-1859, 1863-1876): combines the smallest gears by the turn law "working from *surviving* turns rather than struck ones", walks the open phases, classifies each remaining gear as shield / short arc / long arc; "the first candidate every gear leaves open is the next twin".
+- Per-gear bite distance (1938-1940): `d = min( (u_q - k0) mod q , (-u_q - k0) mod q )`.
+- Bulk gear generation (1958-1960): "a known gear places a cursor and advances it, whatever is never blocked is a gear, storing only the `1` and `5` slots of the 6-cycle".
+- Forcing channel (2017-2020): "gear `q` cannot bite whenever `q | 6k + c` for any `c` not congruent to `+/-1 mod q`".
+- Self-certifying family (2022-2026): positions where forced openings cover every gear; `c = 0 only: k = 1, 2, 3, 5`; `c in {0, +/-2, +/-3}: k = 1, 2, 3, 5, 7, 10, 12, 17, 18, 33`.
+- Forcing budget, demand and supply (2034-2050).
+- `N(S)` (2061-2063): "the least `J > 0` open for every gear in `S`, so `N(full)` is the step count to the next twin."
+- Same-residue family `k1 + m P` (2094-2098).
+- Exposure frame (2132-2135): "every gear is a schedule of open intervals, and a twin is a point covered by an open interval of every gear at once. Nothing here counts kills."
+- Exposure schedule (2139-2142, 2153-2154): long arc `q - 2 u_q - 1` "about 2q/3", short arc `2 u_q - 1` "about q/3, centred on the shield"; "From slot `k` the gear stays exposed for `d_q = min((u_q - k) mod q, (-u_q - k) mod q)` more steps, then shuts for exactly one step, then reopens on the far arc."
+- Constraining gear (2160-2161): "A gear can only matter over the next `W` steps if its current opening *ends* inside the window, `d_q <= W`."
+- The sweep (2176-2179): "The sweep asks each group where its next joint exposure is at or after the candidate, takes the furthest answer, and repeats until all agree."
+- Exposure-ending event with cofactor (2211-2213): "gear `q`'s opening ends at slot `k` because `6k +/- 1 = q j`. That indexes the events by pairs `(q, j)` and splits them by whether `j >= q`."
+- Root event and redundant block (2217-2227): redundant = "a gear closing a slot from above its own square root, where a smaller factor was already responsible".
+- Fragile slot (2234-2235): a slot with exactly one exposure-ending, "a single gear is all that closes them".
+- Streaming exposure generator (2248-2250): "each gear holds one cursor per tooth at its next shut, advances by its own period, and every slot never shut is a twin."
+- Rotation index (2272-2279): "Rotation `j` puts the block at `n = jq`, in slot `jq mod 6`"; `j = +/-1 mod 6` threatens, `j = 0 mod 6` shields, otherwise harmless.
+- Maximal exposed runs of a gear set over its full period (2304).
+- Rotation-frame schedule (2355-2358): `j0 = (6m - 1) // q`; next threatening rotation "least j >= j0 with jq = +/-1 mod 6"; slot threatened `(jq + 1)/6 if jq = 5 mod 6, else (jq - 1)/6`.
+- (factor, cofactor) pairs (2379-2381): "Gear `q` threatening on rotation `j` means the blocked number is exactly `q j`."
+- Offset (2397-2401): "`e_q = 6m mod q` - the distance from its last block to the midpoint `6m`"; exposed at both members when `e_q not in {1, q - 1}`; shields when `e_q = 0`.
+- Crossed threat (2408-2415): `X_crossed = 1 + q ((-2 q^{-1}) mod q')`; four threat positions `m = 6^{-1} X mod q q'` for `X` in `{+1, -1, X_crossed, -X_crossed}`.
+- Square roots of unity (2420-2426): `{ X : X = +/-1 mod q for every q in S } = { X : X^2 = 1 mod P }`.
+- gcd form (2433, 2438): `gcd(36 m^2 - 1, prod S) = 1`; `gcd(36 m^2 - 1, primorial(sqrt(6m + 1))) = 1`.
+- Order form (2476-2479): threatens `ord_q(6m) <= 2`; exposed `ord_q(6m) >= 3, or q | m`.
+- Two units two apart (2487-2489).
+- CRT minimisation (2496-2501): "minimise CRT(v) above a given bound, subject to v_q not in {0, -2} for every gear q <= y".
+- Consecutive-unit gap (2509-2510): "Forbidding one residue per coordinate instead of two gives the gaps between consecutive units mod `P`, which is Jacobsthal's function."
+- Validator and constructor (2521-2525): the gcd condition "decides membership, it does not produce members".
+- Three restriction mechanisms (2527-2580): order restriction `N = a^n`; congruence restriction `N = x^2 + 2`; cyclotomic restriction `q | Phi_k(x)`.
+- Tables A, B, C (2607-2648): each window and the slot it attacks; pairwise coincidence; run count.
+- Candidate localisation rule (2652-2653): "the first exposed slot is the smallest positive integer that is neither `u_q` nor `q - u_q` for any gear."
+- n-wise lattice (2688-2690): "a set of `n` gears has `2^n - 1` sub-machines and the alignment structure lives in all of them."
+- Exposed NUMBERS and exposed SLOTS (2694-2695): "single members surviving: count 2 prod (q - 1) per period 6P"; "both members surviving: count prod (q - 2) per period P".
+- Threat-multiplicity generating polynomial (2718): `p(x) = prod over q in S of (q - 2 + 2x)`.
+- Single-member polynomial (2748): `prod (q - 1 + x)`.
+- Phase (2771-2777): `ph(m) = (m mod q) over the gears q`; "the phase walks the diagonal of the product of cyclic groups."
+- Small-gear floor (2781-2783): "the least exposed offset is a lower bound on the step count".
+- f-vector (2797-2798): "the step count is the **mex of the f-vector**, where `f_q` is gear `q`'s distance to its next threat, and `f_q` is determined by `6m mod q`."
+- Hyperbolic block (2803-2809): "where `c = floor(6m/q)` is constant - that is, `q` in `(6m/(c+1), 6m/c]` - the phase is **linear in the gear**: `6m mod q = 6m - c q`"; block length `6m/(c(c+1))`.
+- Cofactor coordinates (2852-2859): "cofactor `j` threatens slots `m = +/- 6^{-1} mod j`"; "each cofactor fires **at most once** in a window, since `j > 6W`, and a cofactor only fires at all when its quotient is a gear."
+- Threat-count signal (2921-2924): "a *sum* of per-gear indicators, so it is supported on the rationals `k/q`; gear `q`'s indicator of `{+/- u_q}` transforms to `(2/q) cos(2 pi k u_q / q)`".
+- Exposure signal (2926): "a *product*, `E(m) = prod_q e_q(m mod q)`".
+- Factorised transform (2929-2932): `Ehat(k) = prod_q ehat_q(k t_q mod q)`, `t_q = (P/q)^{-1} mod q`; `ehat_q(0) = (q - 2)/q`; `ehat_q(c != 0) = -(2/q) cos(2 pi c u_q / q)`.
+- Beat order (2945-2947): "A frequency where only one gear has a nonzero component is that gear's fundamental; where several do, it is a combination tone, and its amplitude is the *product* of the participating factors".
+- Order-at-most-1 reconstruction (2971-2973): `E_1(m) = sum_q w_q e_q(m) + const, w_q = prod over other gears of (q' - 2)/q'`.
+- Full-spectrum pipeline (3006-3007): "take all gears up to `ceil(sqrt(6 m0))`, evaluate the exposure signal from its full spectrum, and stop at the first slot where it equals 1."
+- L1 norm of the spectrum (3023-3026): `||Ehat||_1 = prod over q of [ (q-2)/q + (2/q) sum over c != 0 of |cos(2 pi c u_q / q)| ]`.
+- Per-gear efficiency, total incidences, coverage multiplicity of an extremal covering (3099-3100, 3119-3123): "how much of the run each divisor actually covers against the most it could".
+- Covering-vector count (3145-3154): "coverings are offset vectors, of which there are only `P = prod q`"; "N(L) counts offset vectors covering a run of length L and d = prod (1 - 2/q)".
+
+## Laws, each with its status
+
+- Kernel names: `exists_gapOK` "search provably terminates" (L56); `consecutive_primes_subset_two` "provably finite" (L57); `exists_centreSurvivor` "survivors provably exist; reaching one inside the window is the open hypothesis" (L58); `centreSurvivor_factorial` (L60); `twins_infinite_iff_survivor_in_window` (L145, L603).
+- "**Computed exactly**: `F(2,y)` for the twelve values `y = 5 .. 43`, by two independent methods below `y = 31`. `F(2,47) >= 354`." (L25-26).
+- Algorithm port "checked against direct division on all 17,983 primes below 200,000 - exact" (L12-13).
+- Twin version: "Verified exact against direct division on 180 values of n from `10^3` to `10^8` and spot-checked to `10^13`, and the cursor form checked against direct division on a further 348 bases - 0 mismatches anywhere" (L90-93).
+- "**Lemma 1 (no false positives).**" (L100-104) and "**Lemma 2 (no false negatives).**" (L106-108). Status: proved in line; machine-checked per L49. "Checked directly for all `y` from 5 to 71: the survivor set inside `(y, y^2 - 2]` equals the twin starts in that range, with no exceptions." (L111-112).
+- "each prime's first root block is its own square" (L124). Status: argued (L116-122).
+- Seeding table (L130-135): y = 7, 13, 23, 43; cycle 210, 30030, 2.2e8, 1.3e16; twins in range 4, 9, 21, 50; first twin above y at 4, 4, 6, 16.
+- Ledger over (1000, 10^6], 999,000 slots, 8,134 surviving pairs: q = 3, 5, 7, 11 take shares 0.6667, 0.4000, 0.2857, 0.1818 of the survivors before them, equal to 2/q (L162-171). "the recursion `A_q = A_prev (1 - 2/q)` is not an approximation; it is observed to the digit" (L174-175). Status: measured.
+- Ratio of survivors to the product model, N = 10^6: "1.000 at `z = 3, 7, 13, 31`, then 1.002 at 61 and 127, 0.962 at 251, 0.900 at 509, 0.941 at 997" (L179-180).
+- Onset: "The cutoff where the ratio first leaves 1% is `q = 71, 173, 191` for `N = 10^5, 10^6, 10^7`, giving `log q / log N = 0.370, 0.373, 0.326`" (L182-183). Status: measured.
+- Pricing: "hence `theta > e^(-1/2) = 0.607`, i.e. `u < 3.30`" (L198).
+- "**No combination of blocking rules, of any size, can eliminate every twin candidate.**" (L226-227). Status: by class count `prod (q - 2) >= 1`.
+- "**Rules external to the divisor set cannot root-block inside `W`.**" (L237-241). Status: argued.
+- Rule capacity: "For 75 values of `y` between 6 and 88 there is a `T <= y^2` where the candidates outnumber the maximum possible kills, so a twin pair must exist in `(y, T]` - proved by counting rules ... The largest is `y = 88`, with window `(88, 115]`: 5 candidates against at most 4 kills." (L250-253). Successful y: "6 to 64, then 67 to 70, 73 to 76, 79 to 82, 85 to 88" (L257-258).
+- Capacity table: 0.686 (root-active up to 7), 0.868 (11), 1.021 (13), 1.244 (19), 1.331 (23) (L264-270).
+- At y = 1000: T = 10^4, 10^5, 10^6 give candidates 1,500 / 16,500 / 166,500 against max kills 2,908 / 39,243 / 454,461 (L291-295). Capacity "about `2 ln ln m`": "1.94 at `y = 10^2`, 3.30 at `10^4`, 4.11 at `10^6`" (L307).
+- L1 Sole mechanism (L320-322); L2 Unique root (L324-327); L3 Square threshold (L329-331); L4 External impotence (L333-336); L5 Residue-class scale invariance (L338-341); L6 Class-count floor (L343-347); L7 Independence (L349-352); L8 Pair coupling (L354-357); L9 Periodicity (L359-362); L10 Monotone refinement (L364-366); L11 No last prime (L368-369). Status: "Each is stated with its proof and its verdict" (L317-318).
+- S1 to S10, survivor corollaries (L397-406), e.g. "**S6** admissible classes always exist, and consecutive admissible positions are at most `F(2,y)` apart"; "**S5** survivors are whole classes: one survivor implies an infinite progression of them, spaced exactly `P(y)`".
+- "**Every integer is eventually blocked by itself.**" (L418).
+- Per level: classes multiply by y' - 2 and the window by (y'/y)^2: 5 against 1.960 (5 -> 7), 9 against 2.469, 11 against 1.397, 17 against 1.249, 21 against 1.465 (L439-445).
+- Pigeonhole: "holds only for `y = 2` and `y = 3`; by `y = 31` the modulus exceeds the box 2 x 10^8-fold" (L450-451).
+- Corrected reach: "window contains a candidate admissible to level z whenever |W| >= F(2,z)" (L481); "every window tested from `y = 18` upward contains a candidate admissible against all fourteen primes up to 43, sitting only 9 to 41 above `y`" (L493-494).
+- "S(y) ... never zero, strictly increasing (`S(10) = 15`, `S(30) ~ 2.1e8`, `S(100) ~ 4.4e34`)" (L518-522).
+- Halved identities: "The two blocked residues are **adjacent**." (L547); "verified in `research/halved_coordinates.py` (4,035 primes for the prime form, 2,504 bases for the twin form, exact agreement)" (L554-556).
+- "S(2, y) = S(1, y) intersect (S(1, y) + 1)" (L577).
+- "**Reduction.** If `2 * F(2, y) < y^2 - y - 2` for infinitely many `y`, the target holds." (L597-598); "equivalent to the conjecture (`twins_infinite_iff_survivor_in_window`, machine-checked)" (L602-603).
+- "`F(2,y) / y^2` for the exact points from `y = 17` to 43 lies between 0.153 and 0.208, with no trend" (L620-625).
+- F(1,y) and F(2,y), exact over the full period, y = 5..29 (L641-650): F(1) = 3, 5, 7, 11, 13, 17, 20, 23; F(2) = 6, 15, 21, 33, 54, 75, 102, 129; F(2)/F(1) = 2.00, 3.00, 3.00, 3.00, 4.15, 4.41, 5.10, 5.61; headroom 6, 10, 66, 88, 162, 190, 300, 552.
+- J2 table y = 3..31 (L655-666): J2/y^2 from 0.667 down to 0.307 (y=29), 0.362 (y=31); survivors per period 1, 3, 15, 135, 1485, 22275, 378675, 7952175, 214708725, 6441970875.
+- "The `y = 31` row is exact: the full period of 100,280,245,065 positions was scanned in three resumable slices ... giving `F(2,31) = 174`" (L668-669).
+- Covering search "validated against the period scans for `y = 5, 7, 11, 13, 17, 19, 23`" (L679).
+- "choosing an offset for every prime `q <= y` *is* choosing a residue class mod `P(y)`, by CRT, so the search space and the period are the same object (6.47e9 either way at `y = 29`)" (L682-684).
+- `maxgap.rs` "reproduces `F(2,13) = 33`, `F(2,23) = 102` and `F(2,29) = 129` in seconds ... so the whole table below `y = 31` now has two independent exact confirmations" (L693-696).
+- Table y = 29..43 (L708-714): F(2,y) = 129, 174, 264, 273, 309; 2F = 258, 348, 528, 546, 618 against y^2-y-2 = 810, 928, 1330, 1638, 1804; "search only" from y = 37.
+- Reflection break: "All eleven values from `y = 5` to 41 were recomputed from `L = 1` with the break in place and every one matched" (L726-727).
+- Fit: "Over the twelve exact points `y = 5 .. 43` the log-log slope is 1.801"; windows give 1.779, 1.867, 1.771 (L735-744). "The exponent is unresolved at roughly 1.8 plus or minus 0.1." (L750-751).
+- "the `y ln^2 y` model predicts a local slope of `1 + 2 / ln y`, about 1.54 near `y = 40`, and every window here sits well above that"; "The normalised band `F / (y ln^2 y)` spans 0.332 to 0.566" (L753-756).
+- Margins `2F / (y^2 - y - 2)`: "0.405 at `y = 23`, 0.319 at 29, 0.375 at 31, 0.397 at 37, 0.333 at 41, 0.343 at 43, and 0.328 at 47 on the provisional value" (L758-760).
+- "`F(2,47) >= 354`: runs to 353 are coverable and the `L = 354` check does not finish in 560 seconds." (L762-763).
+- Actual twin gap over 10,000 consecutive bases: max 629, 1,091, 2,009, 2,177 and mean 117, 229, 436, 489 at n = 10^6, 10^8, 10^10, 10^12 (L799-804).
+- "`sum 2/q ~ 2 log log y > 1`, so counting alone never rules out a total cover of a short window" (L808-809).
+- "`A_3(X) ~ X/3` with an error of at most 1" (L828).
+- "**Claim.** ... over one full period of `P * q` the pairs of `S` are distributed exactly uniformly across the residues mod `q`, so `E_q = 0` exactly. *Proof.* `q` does not divide `P`, so by CRT the residue of `h` mod `q` is independent of `h mod P`." (L866-873). Status: proved; machine-checked per L21 of the same document.
+- Measured E_q (L879-882): X = 10^6, 167 divisors, max |E_q| 69.9, relative 0.00251, final count / product model 1.0392; X = 10^8, 1,228 divisors, 786.9, 0.00044, 0.9790. "Signs are mixed (65 of 167 negative at `10^6`, 527 of 1,228 at `10^8`)" (L886-887).
+- Growth form: "balancing gain against loss gives `k = 1` identically" (L907). Leak: "The trivial bound overshoots by exactly `1/d(y)`, a factor of order `log^2 y`." (L913-914).
+- Notebook defect: "The first failure is `p = 113`: `sqrt(113)` is about 10.6, the real gap is 14, and slot 12 - blocked by 5, since `113 + 12 = 125` - is never marked, so the rule returns 125 as the next prime." (L947-949); the early exit makes "the returned gap always 2. Starting from `p = 7` that appends 9" (L954-955). `_extend_known_primes` "generates all 9,592 primes below `10^5` correctly" (L959-961).
+- Lockstep: "**Claim.** At most one surviving pair is destroyed." with proof (L974-978). Status: proved; "lockstep `O(1)` loss per divisor" is in the machine-checked list (L21). "Measured for every consecutive divisor pair up to `y = 499`: the number killed is 1 in the steps where `y'` or `y' - 2` was itself a surviving member, and 0 otherwise. Never more." (L980-982).
+- Gain side: "over the 429 divisor steps up to `y = 3000`: total survivors entering the leading edge = 53,831, and the number of steps with zero gain = **0**." (L990-992). Status: measured, 0 exceptions.
+- Centred membership: "Verified on all 99,998 even midpoints below `200,000`: membership in `C(floor(sqrt(c+1)))` and twinhood agree with no exceptions." (L1024-1025).
+- "`C(y)` is invariant under `c -> -c`, since the blocked set `{+1, -1}` is." (L1029-1030).
+- Roughness form "Checked to `c = 20,000` with no exceptions." (L1042); it is "the *single*-residue algorithm - the one already proved total in `proofs/BlockedSlots.lean` - run on the sequence `c^2 - 1`" (L1040-1041).
+- Filter: "The survivor count per period is `prod (q - r_q)` where `r_q` is the number of roots mod `q`, and for `c(c-1)` the factor at `q = 2` is zero." (L1053-1055).
+- Survivors in (y, y^2] against the density model (L1068-1074): y = 100, 300, 1,000, 3,000, 10,000; survivors 197, 1,097, 8,134, 53,785, 440,107; ratio 1.029, 0.971, 0.940, 0.925, 0.899.
+- First survivor (L1089-1094): y = 5, 11, 13, 3163 give 12, 18, 18, 3168. "The worst ratio over `5 <= y <= 3163` is 0.48, attained at the *smallest* `y` ... the first survivor sits at most **169** above `y` across the whole range" (L1096-1099). Status: measured.
+- "every midpoint is divisible by 6 (`six_dvd_succ_of_survivor`, machine-checked)" (L1114-1115).
+- The k-system: "verified for all `q <= 60`; every blocked set is `{u, -u}` with `u = 6^{-1}`" (L1124).
+- "Modulo 5 the allowed residues are `{0, 2, 3}`, and `2 * 3 = 6 = 1`, which is blocked." (L1148-1149).
+- Mirror: "`P - t` survives if and only if `t` itself survives" (L1154-1155).
+- Split table (L1176-1182): y = 10^3 .. 10^7; z ~ 2 ln y = 13, 18, 23, 27, 32; 2u = 1.708, 2.160, 2.413, 2.777, 2.952; depth K needed 5, 7, 8, 9, 9; z needed for 2u < 1 = 61, 251, 1049, 4273, 17477 (y^0.60 to y^0.61).
+- Counting inequality (1208-1216): `L <= sum over 3 <= q <= y of 2 ceil(L/q) <= 2L (sum 1/q) + 2 pi(y)`; "`sum 1/q` over `3 <= q <= y` exceeds `1/2` already at `y = 11`". Status: stated argument, no kernel name.
+- Lower bound (1227): `F(2, y) >= max { L : |S(2, z) cap [0, L)| <= pi(y) - pi(z) }`. Status: "provable by finite check" (1240); table for y = 29, 31, 37, 41, 43 with bounds 53, 59, 74, 83, 107 against actual 129, 174, 264, 273, 309 (1232-1238).
+- Two-scale bound (1257): `L * delta(z) * (1 - 2u) <= 2 pi(y)`. Status: "It is not valid" (1276); table y = 29..47, ratio bound/actual 2.34 down to 1.55-1.70 (1263-1270).
+- "Every divisor is used" (1316-1318). Status: observed at y = 17, 19, 23, 29.
+- Claim 14b (1377-1380): "If `q` is prime and no member of the progression `a, a + M, a + 2M, ...` is divisible by `q`, then `q | M`." Status: proof given in text; "stated but not machine-checked" (1393).
+Status: computed at y = 23 for d = 1..6.
+- Dilation (1427-1429): "The `d = 1` and `d = 2` patterns are images of one another under the dilation `m -> 2m` modulo the odd primorial, which preserves counts but not order". Status: stated.
+- `w(k)` table, k = 2..12 (1452-1454). Status: computed, "all matching the known values".
+- 8-tuple check (1464-1467): over `(43, 1849]` prime density 0.1489, "666 such `m`, the best at `m = 1601` carrying 7 primes among the 8 offsets". Status: "Verified directly".
+- Conditioning ratio (1483-1490): `ratio = 2 prod (1 - 1/(q-1)^2) = 2 C_2 = 1.3203`; measured 1.3303, 1.3257, 1.3354 at N = 10^5, 10^6, 10^7.
+- Multiplicity (1524-1530): "Over `(1000, 10^6]` the slots with `omega_y(m) = 0` are *identical* to the primes - 78,330 each, exact match."
+- `lambda` not residue-determined (1534-1541): three example pairs (5, 35), (7, 49), (11, 77), same residue mod 6, opposite lambda.
+- Framework statement (1547-1551): "Any rule that reads only residues modulo the primes up to `y` ... cannot access the parity of the number of prime factors." Status: called "a theorem about the framework"; no kernel name.
+- Crux equivalence (1586-1589): "membership of `m` in the survivor set of `P(y)` is *equivalent* to `(m, m+2)` being a twin pair (Lemmas 1 and 2). The survivor set of `P(y)` has exactly `prod (q - 2)` classes per period".
+- Machine slip visits every residue (1620-1621): "Because `gcd(P_S, q) = 1`, gear `q`'s tooth visits all `q` residues in exactly `q` turns of `S`, each once."
+- Turn law (1630-1638): gear `q` strikes exactly the two turns `t = (u_q - k0) P_S^{-1}` and `t = (-u_q - k0) P_S^{-1} (mod q)`. Status: "Verified against brute force over all sub-machines of up to three gears drawn from `5 .. 29`, all their open classes: zero mismatches."
+- Set algebra (1640-1645): `open(A union B) = CRT(open(A), open(B))` "verified identical as sets, with `|open(5,7)| * |open(11,13)| = 15 * 99 = 1485 = |open(5,7,11,13)|`".
+- Self-blocking law (1647-1657): "Zero failures over all gears to 2000. Every gear strikes its own pair."
+- Tooth sharing (1659-1663): "If `(p, p + 2)` are both gears then `u_p = u_{p+2}`". Status: "Verified for all nine twin gear pairs below 120."
+- Window identity (1673): `survivors(y, K) = T(6K + 1) - T(y) whenever 6K + 1 <= y^2`. Status: "Verified exactly at `y = 11, 17, 29, 53, 101, 211, 503, 1009`" (1675); tower "Checked to agree with `T(x)` computed directly at `x = 10^4` and `x = 10^6`" (1679).
+- Prune soundness (1692-1695): "the level-`i` ancestor of a final `k` is `k mod P_i <= k`". Status: argument.
+- 6-cycle walk (1716-1720): "every gear and every combination of gears walks the 6-cycle at speed exactly +/-1". Status: argument ("the units mod 6 are closed under multiplication").
+- Tooth budget (1722-1730): 1 shield, 2 kill, 3 miss per `6q`. Status: "Identical for every gear, verified."
+- Shield law (1746-1747): "gear q shields twin slot k exactly when q divides k". Status: "Zero failures over gears to 200 and slots to 500."
+- Tooth distance (1755-1757): `2 u_q = (q + 1)/3 for q = 5 mod 6, (q - 1)/3 for q = 1 mod 6`. Status: "zero failures to 20000".
+- One-kill lemma (1759-1761): "In any window of `L` consecutive twin slots with `L <= 2u_q`, gear `q` kills at most one slot. So every gear `q >= 3L - 1` kills at most one." Status: "Verified by brute force at `L = 5, 10, 20, 40` over all gears to 400: maximum kills is 1 in every case."
+- `F = 3 F_k` (1767-1768). Status: "confirmed at every `y` checked".
+- `sum 2/q` values (1781-1784): 2/5, 24/35, 334/385, 5112/5005 = 1.0214 "crosses here".
+- Pairwise overlap (1792): "gears `q, q'` both kill precisely 4 residues mod `q q'`".
+- Overlap certificate (1805-1807): "any single `L` with `f(L) < L` certifies `F_k <= L`".
+- Overlap table (1813-1819): y 5-19 bound equals F_k (2, 5, 7, 11, 18, 25); y = 23: 34 vs 50; y = 29: 43 vs 135; y = 31: 58 vs 1043; y = 37, 41, 43 (88, 91, 103): none.
+- Biting condition (1828-1835): `2 * sum over excluded gears of 1/q < prod over group of (1 - 2/q)`; group 5..19 density 0.23424; 2*tail 0.22044 at y = 31, 0.27449 at y = 37.
+- Constructor verification (1886-1896): "the first 300 constructed twin slots are identical to truth, and in a window past `k = 10^6` the constructor lands on every twin with none skipped"; five sample jumps from 10^6 to 10^12.
+- Phase density (1900-1908): one candidate in 2.33 for (5, 7), 3.37 for (5, 7, 11, 13), 4.27 for (5, 7, 11, 13, 17, 19).
+- Inverse identity (1963-1965): "for `q = 5 mod 6` the inverse **is** `tooth(q)`; ... for `q = 1 mod 6` it is `q - tooth(q)`".
+- Bulk gear list (1960-1961): "Verified identical to the trial-division gear list up to 200000."
+- Measured jumps (1972-1978): jump 8 at 10^9, 87 at 10^12, 73 at 10^14, 398 at 10^15, 248 at 10^16; "Every pair independently confirmed prime by trial division."
+- Biting gears (2004-2009): at W = 128, 221 of 7606, 299 of 179643, 343 of 1536272, 399 of 13417995.
+- Self-certifying family (2025-2028): 4 positions for c = 0, 10 positions for c in {0, +/-2, +/-3}; "every one a genuine twin ... and nothing further to `k = 300000`."
+- Forcing budget numbers (2034-2050): demand 4 at k = 33, 361 at 10^6, 7606 at 10^9; supply "measured at roughly 1.3 per channel: 4 factors at `k = 33`, 6 at `k = 100`, 12 at `k = 10^5` across nine channels"; "The deficit becomes permanent at `k = 50`"; one channel protects "at most `log_5 (6k + c)` gears - 14 at `k = 10^9` against 7606 demanded".
+- Step count table at `k0 = 10^12 + 1` (2072-2077): N = 1 (gears to 20, 50, 100), 2 (200), 19 (500 to 10^5), 86 (full, 2449489).
+- Bounded-depth claim (2094-2098): "every `k1 + m P` has the *same residue at every gear at most z*, for every `m`, while not all of them are twin slots." Status: "Verified by explicit construction" for z = 13, 29, 97, 199, 997 (2102-2108).
+- Arc law (2139-2156): "every gear is exposed for two thirds of its cycle in one run and one third in the other, at every scale". Status: "exact at every scale, since `2 u_q = (q +/- 1)/3`"; table for gears 101, 1009, 100003, 1000003.
+- Constraint concentration at `k0 = 10^12 + 1`, 179643 gears (2163-2167): W = 16: 60 constrain; W = 128: 299; W = 512: 940. Status: measured.
+- Sweep (2181-2189): J found 7, 14, 132, 86, 22 in 2, 4, 29, 16, 6 sweep rounds. Status: "Verified against independent primality, with eight groups of period at most 2 million".
+- Root law (2217-2221): "For a slot in the validity window, every exposure-ending has cofactor at least the gear: `j = m/q >= y^2/y = y >= q`". Status: derived in one line; measured "over a window of 1024 slots at `k0 = 10^12 + 1` with 179643 gears: **4327 events, 4327 root, 0 redundant.**"
+- Fragile slots (2234-2240): "9 slots have zero exposure-endings and are twins, and **55 slots have exactly one**"; closing gears "from 5 up to 353057". Status: measured, one window.
+- Streaming generator (2252-2260): 1523 twins in span 10^5 at 10^9; 9104 in 10^6 at 10^12; 6882 at 10^14; 5232 at 10^16. "Spot-checked against independent primality at every scale."
+- Rotation law (2272-2292): "**Four rotations in every six are harmless to twins.**" Threats spaced `4q` then `2q` in n; "Verified gear by gear" for 5, 7, 11, 29 with runs 2, 1; 4, 1; 6, 3; 18, 9.
+- Alignment law (2307-2318): "The longest exposed run of a gear set equals the long arc of its *smallest* gear, `q_min - 2 u_min - 1`, no matter how many other gears are added." Status: "Zero failures over 103 gear sets, including sets of five and six gears"; reason given by CRT (2318-2322).
+- 2324: "The shortest run is always 1 - every gear set has isolated exposed slots." Status: stated.
+- Corollary (2330-2332): "the pattern of all gears up to `y` always contains two consecutive exposed slots".
+- Rotation-frame schedule against tooth form (2360-2362): "over all gears to 5000 at five different slots including `10^12 + 1`: **3335 comparisons, zero disagreements.**"
+- Rotation index is cofactor (2379-2388): harmless cofactors `j = 0, 2, 3, 4 mod 6`; root law re-derived.
+- Common tick (2403): "as `m` advances by one, **every** `e_q` advances by exactly 6."
+- Crossed-threat formula (2412-2416): "Verified against direct computation for all 28 pairs of gears up to 29: zero failures."
+- Square roots of unity (2425-2427): "**the slots threatened by every gear at once are the square roots of unity modulo the period, scaled by `6^{-1}`**. Verified for sets of one to four gears: the count is `2^n`".
+- gcd law (2433-2440): `m is exposed by every gear in S <=> gcd(36 m^2 - 1, prod S) = 1`, "verified over 11996 checks across five gear sets with zero disagreements"; `m is a twin slot <=> gcd(36 m^2 - 1, primorial(sqrt(6m + 1))) = 1`, "verified for `m = 1 .. 3999` against direct primality, zero mismatches."
+- Shield law derived (2448-2450): "`gcd(36 m^2 - 1, m) = 1` identically, since `36 m^2 - 1 = -1 mod m`."
+- Order form (2478-2483): "Verified over 8985 checks with zero disagreements"; subgroup `(Z/2)^n` "confirmed for sets up to four gears".
+- Units two apart (2489-2492): "Verified at `y = 5, 7, 11, 13, 17, 19, 23, 29`: the count of difference-2 unit pairs below `y^2` equals the twin count below `y^2` exactly - 2, 4, 7, 9, 15, 17, 21, 28."
+- Largest consecutive-unit gap (2510-2511): 6, 10, 14, 22, 26, 34 for y = 5, 7, 11, 13, 17, 19. Measured.
+- Order restriction (2531-2546): gears that can threaten `N = a^n` "at most `2 n log_2 a`"; table (a = 2, n = 13, 17, 19: 0 gears can threaten; a = 3, n = 11: 2 of 79; a = 10, n = 6: 5 of 166); "**The family yields exactly one twin, `(3, 5)`.**" Status: argument from "the cyclotomic factorisation".
+- Congruence restriction (2554-2562): "every odd prime factor of `N - 1` is `1 mod 4` and every prime factor of `N + 1` is `1 mod 3`"; "Verified with zero violations over all factorisations for `x = 2 .. 399`"; "of 25995 gears below 300000 only 6512 are excluded, a **constant 1.33x** reduction."
+- Cyclotomic restriction (2566-2568): "`q | Phi_k(x)` forces `q = 1 mod k` for `q` not dividing `k`, verified for `k = 5, 7, 8, 9, 12, 15`".
+- Table A (2615-2617): "**u_q = k <=> q is 6k - 1 or 6k + 1**"; "verified for every gear to 60."
+- Table B (2623-2626): "the number of slots threatened by both is **exactly 4**"; first coincidences `(5,7) -> 1`, `(11,13) -> 2`, `(17,19) -> 3`, `(5,23) -> 4`.
+- Table C (2630-2643): distinct threat slots `2q + 2r - 4`; adjacent threat slots "**exactly 8**"; `runs = 2(q + r - 6)`, "zero failures over all 66 pairs of gears to 45"; family "verified over 67 gear sets with zero failures": exposed slots `prod (q - 2)`; 2 consecutive exposed `prod (q - 4)`; exposed runs `prod (q - 2) - prod (q - 4)`; k consecutive exposed `prod (q - 2k), valid while q >= 6(k - 1)`.
+- 2645-2648: "`(7, 11)` has 10 triple-alignments, not `prod (q - 6) = 5`"; "any set containing 5 caps at length 2".
+- Exposed-number count (2694-2699): "checked by direct enumeration for `(5), (5,7), (7,11), (5,7,11)` and agrees."
+- 2701-2706: "fraction of exposed numbers belonging to an exposed slot = prod (q - 2)/(q - 1)", values 0.750 down to 0.395 for gears up to 5..37.
+- 2708: "Every sub-machine has `P mod 6` equal to 1 or 5".
+- Generating polynomial (2713-2725): slots threatened by precisely the gears of T number `2^{|T|} prod_{q not in T} (q - 2)`; "Verified over 30 gear sets of sizes 1 to 5 with zero mismatches"; examples (5, 7): [15, 16, 4]; (5, 7, 11): [135, 174, 68, 8]; (5, 7, 11, 13): [1485, 2184, 1096, 224, 16].
+- Evaluations (2732-2740): `p(1) = P`; `p(0) = prod (q - 2)`; `p(1 - k) = prod (q - 2k)`; `p(0) - p(-1)` number of exposed runs. "Verified with zero failures." Validity: "`(7, 11, 13)` has `p(-2) = 35` but 70 triple-alignments ... `(11, 13, 17)` gives `p(-2) = 385 =` the true count."
+- Phase diagonal (2775-2777): "By CRT that diagonal covers the whole product exactly once per period".
+- Floor at `m = 10^12 + 1` (2785-2795): floor 1 from (5,7,11,13) "against a true step of **86**"; 24 proposed candidates each killed by a gear outside the sub-machine.
+- Hyperbola blocks (2811-2821): "block length = 6m/(c(c+1)) < 6m/(6m) = 1"; "Measured at `m = 10^12 + 1` over all 179643 gears: **179643 distinct values of c, maximum gears sharing a block = 1, blocks containing two or more gears = 0.**"
+- Cofactor blocks (2863-2870): `c = q` when `q j <= 6m`, `q - 1` when `q j > 6m`; "Measured over 438 cases: `q - c` is 0 in 288 and 1 in 150, never anything else."
+- Phase slope (2876-2887): "Within a block the phase difference between consecutive cofactors is exactly `c`"; four table rows.
+- Duality (2893-2898): "gear 5 has 2 x 10^11 cofactors in its block, gear 10007 has 59910, gear 1000003 has 6, and gear 2449487 has exactly 1 - with `sqrt(6m) = 2449489`."
+- Spectrum factorisation (2929-2935). Status: "Verified against the FFT for gears `(5,7,11,13)`: maximum deviation **1.1e-16 across all 5005 frequencies**, imaginary part 8e-18."
+- Twist (2937-2941): the CRT component of a frequency is `k t_q mod q`, not `k mod q`; the first version "happened to agree at `k = 0, 143, 1001`, which is exactly where the twist is trivial."
+- Beat table for (5,7,11,13) (2949-2957): order 0: 1 frequency, energy share 0.2967; order 1: 32, 0.4364; order 2: 364, 0.2190; order 3: 1728, 0.0448; order 4: 2880, 0.0032. Measured.
+- Low-order truncation (2968-2969): "Keeping only beat order at most 1 - 33 of 5005 frequencies - and reconstructing, the largest 1485 values sit on exactly the 1485 exposed slots. Precision 1.0000."
+- `E_1` identity (2971-2976): "verified to 5e-16, with weights `0.4945, 0.4154, 0.3626, 0.3506` for gears `5, 7, 11, 13`. Every exposed slot receives the identical value `0.733067`".
+- Pipeline (3010-3018): spectral J equals cursor J at m0 = 50, 100, 200, 400 (2, 3, 5, 25); "exact to 1.9e-15 over the slots tested".
+- L1 norm (3028-3039): "Per-gear factors measured: 1.494, 1.713, 1.914, 1.969, 2.040, 2.064, 2.100, 2.136 for gears 5 to 29 - about **2.06 per gear**, approaching `1 + 4/pi`"; L1 norm 9.6, 40.6, 182, 846, 4014 for gears up to 13, 19, 29, 37, 43; "at `m = 10^12`, with `n = 179643`, the L1 norm is around `10^56000`."
+- Inclusion-exclusion identity (3045-3048): `E = prod (1 - I_q) = sum over T of (-1)^{|T|} prod_{q in T} I_q`; "exact evaluation costs `2^n` terms".
+- Room table (3080-3095): ratio `F_k / (y^2/6)` listed as 0.480, 0.347, 0.374, 0.386, 0.307, 0.362, 0.386, 0.325, 0.334 for y = 5..43; text: "The ratio sits between 0.31 and 0.61 with no upward trend, and `F_k = 0.055 y^2` fits the data well - it predicts 102 at `y = 43` against the true 103." Status: measured on exact values.
+- Efficiency table (3102-3111): y = 19: L = 74, efficiency all 1.000, incidences 146; y = 23: 101, 0.800-1.000, 204; y = 29: 128, 0.833-1.000, 266; y = 31: 173, 0.833-1.000, 370. "Every divisor is needed at every `y` - none is redundant".
+- Multiplicity (3119-3123): "1.973 against 1.911, 2.020 against 1.998, 2.078 against 2.067, 2.139 against 2.131"; at y = 31 distribution `{1: 56, 2: 63, 3: 37, 4: 10, 5: 5, 6: 2}`.
+- Counting form (3128-3130): `L * mult = total incidences <= sum_q 2 ceil(L/q)`, so `L <= 2 pi(y) / (mult - 2 sum_{q <= y} 1/q)`.
+
+## Regularities whose mechanism is open
+
+- "the first twin above `y` sitting 2 to 16 above it, never near `y^2`" (L141-142). mechanism: open.
+- Product model exact to z = 31, then "fluctuating by a few percent - not decaying" (L179-180); onset "is a fixed power of the window", about N^(1/3) (L182-185). mechanism: open for the exponent.
+- "the observed constant is about 0.17" for F(2,y)/y^2, "with no trend" (L620-627).
+- Candidates admissible to level 43 sit "only 9 to 41 above `y`" in every window tested from y = 18 (L493-494).
+- Zero-gain steps: none in 429 divisor steps to y = 3000 (L990-992). "What is missing is any reason it must stay that way." (L994).
+- "At `y = 37`, 41 and 43 the value turned out to be exactly the `L` whose negative check resisted longest, so that signature is a reliable guess" (L716-717). mechanism: open.
+- The margins "wander without trend" between 0.319 and 0.405 (L758-760).
+- F(2)/F(1) is exactly 3.00 at y = 7, 11, 13 and then climbs (table L644-650). Visible in the table; not remarked on in this stretch.
+- E_q: "The relative error per divisor falls as the window grows, roughly like `1/sqrt(X)` in these two data points"; signs mixed "so the errors partly cancel rather than accumulate" (L884-888). mechanism: open inside the window.
+- "step sizes as irregular as 9 then 36" (L780).
+- "`J2/(y ln^2 y)` sits flat near 0.8" (L792), from the older fit text; L753-755 says the y ln^2 y model "is not well supported".
+- "the first survivor sits at most **169** above `y` across the whole range, never out near `y^2`: survivors crowd the lower edge of the window" (L1099-1100). mechanism: open: "nothing certifies their presence from inside the window" (L1103).
+- "The ratio drifts down slowly and shows no sign of collapsing." (L1076): 1.029 down to 0.899 between y = 100 and 10,000. mechanism: open.
+- 1316-1318: "At `y = 17, 19, 23, 29` the extremal covering leaves no prime idle - it exhausts all divisors up to `y`." mechanism: open beyond "the maximum gap is set by exact resource exhaustion".
+- 1330-1331: "the irregular step sizes in `F` itself (9, then 36, then 45 between consecutive divisors)". mechanism: open.
+- 1359-1364: `F2/F1` = 3.00, 3.00, 4.15, 4.41, 5.10, 5.61 for y = 11..29, "climbs steadily with no ceiling in sight - plausibly like `log y`"; `F2/F1^2` between 0.24 and 0.43.
+- 1420-1429: gaps d = 1, 2, 4 have "identical densities and maximum gaps 102, 93, 105" at y = 23; the dilation is given for d = 1 vs d = 2 only; the max-gap table for d = 3 (16, 28, 39, 57, 65) and d = 4 (27, 39, 57, 99, 105) has mechanism: open.
+- 1772-1773: the capacity bound is exactly `F_k` at y = 5 and y = 7. mechanism: open for the equality.
+- 2038-2040: prime-factor supply "measured at roughly 1.3 per channel".
+- 2082-2083: at `k0 = 10^12 + 1`, "83 steps are killed by gears at most 1229"; 2 steps killed only by large gears (150697 and 62273).
+- 2183-2191: sweep rounds 2, 4, 29, 16, 6 against 7, 14, 132, 86, 22 steps, "roughly a quarter to a fifth as many jumps as there are steps". mechanism: open for the ratio.
+- 2234-2236: in a 1024-slot window, 55 slots have exactly one exposure-ending and 9 have none. mechanism: open for the count.
+- 2262: "Consecutive-slot gaps in that range run from 1 to 1030."
+- 2324: "The shortest run is always 1 - every gear set has isolated exposed slots." Stated without reason.
+- 2510-2511: largest consecutive-unit gap 6, 10, 14, 22, 26, 34: "No closed form is known for that either".
+- 2654-2655: the mex rule "matches ... at every `y` from 5 to 37" before failing at y = 41; the document gives the reason for the failure (2668-2671) but not for the agreement up to 37.
+- 3028-3029: per-gear L1 factor "about **2.06 per gear**, approaching `1 + 4/pi`". No derivation of the limit is given.
+- 3092-3095: "`F_k = 0.055 y^2` fits the data well - it predicts 102 at `y = 43` against the true 103"; ratio "with no upward trend". mechanism: open.
+- 3104-3111: per-gear efficiency "0.83 to 1.00, mostly exactly 1.00"; at y = 19 "all 1.000"; "Every divisor is needed at every `y`". mechanism: open.
+- 3119-3121: "Average coverage multiplicity in the extremal run matches `2 sum_{q <= y} 1/q` almost exactly". Stated as "what perfect efficiency forces"; the efficiency itself has mechanism: open.
+- 3132-3134: "Measured overlap in the extremal configurations is about 1 per position, so `mult ~ 2` - exactly the value perfect efficiency gives, and never more."
+
+## Construction arguments
+
+- No false positives or negatives: "Neither number has a prime factor `<= y`: such a factor `q` would give `g = -n mod q` or `g = -(n+2) mod q`, putting `g` in `B(n, y)`." (L102-103). Complete (Lemmas 1 and 2).
+- Why the validity range is y^2: "any new prime in that range contributes nothing until its square, which lies beyond it" (L125-126). Complete.
+- Square against exponential: "Each round the validity *squares* while the cycle length *exponentiates*. The mismatch is structural." (L138-139). This is the stated reason later arguments stop.
+- External rules: "`k >= 2` forces `k < y`, so `k` carries a prime factor at most `y` and `m` was already blocked" (L238-239). Complete.
+- Rule capacity: "Since only root-active rules can kill, count them against the candidates." (L245).
+"There is no configuration with a large window and a small rule set, because the window's lower edge is `y` and every prime up to `sqrt(y)` is automatically root-active in it." (L302-303).
+- The tree: "every node has at least one child, because `q - 2 >= 1` at every level" (L413-414).
+- The diagonal: "Every new prime makes the needle rarer faster than it makes the box bigger, and the net factor grows." (L447).
+- Reach: "admissible positions recur with maximum spacing `F(2,z)`" so a window of length at least F(2,z) contains a candidate admissible to level z (L477-482).
+- Survivors always exist: "Modulo 2 the two blocked residues coincide (both twin members are odd), so 1 class in 2 survives; modulo each odd `q` they are distinct, so `q - 2` classes survive." (L512-514).
+- Halved coordinates: "The divisor 2 drops out of the system completely and each odd prime blocks exactly **one** residue" (L537-538); "That single change - a blocked point widened to a blocked interval of length `L = 2` - is the entire difference" (L552-553); "every realisable state is the CRT image of one integer" (L562-563). Complete as identities.
+- The reduction: "The survivors have largest gap `2 * F(2, y)` in unhalved coordinates, so the window `(y, y^2 - 2]` contains a survivor as soon as 2 * F(2, y) < y^2 - y - 2" (L588-592).
+- Gaps as coverable runs (L675-677). Complete.
+- Translation symmetry: "Shifting every offset by the same `t` maps coverings to coverings of a translated run ... so `t` can be chosen to put the divisor 3 at offset 0." (L702-704). Complete.
+- Reflection symmetry: "Reversing the run maps `q`'s blocked pair `{o, o+1}` to `{L-2-o, L-1-o}`, another adjacent pair, so coverability is reversal invariant." (L720-722); "Pre-assigning is what makes this sound: every configuration has an offset for 5 whether or not the search would have used it" (L724-726). Complete.
+- Where a proof must bite: "the blocked residues are not free parameters" (L810).
+- Sequential single-prime removal: "Adding the next divisor `q` destroys a pair `(h, h+1)` only when `q | h` or `q | h + 1`" (L828-829); "If the error terms `E_q(X)` are controlled the induction closes immediately" (L835). Continued by section 8's proof (L870-873).
+- Growth form: "the bookkeeping is self-sustaining, with `A(y) ~ y^2 / log^2 y`. The only leak is the error term in 'the new prime removes `2/q` of them'." (L907-909).
+- Lockstep: "Write that member as `y' * r`. It is at most `y^2`, so `r <= y^2 / y' < y`. Every `r > 1` therefore has a prime factor `<= y`, which would have killed the pair already. So `r = 1` and the dead member is `y'` itself" (L975-978).
+- Notebook early exit: "For an odd `p` the divisor 2 blocks only odd slots, so the flag is set on the very first divisor and the loop breaks before any odd divisor is used" (L952-954). Complete.
+- Centring removes the state: "The two blocked residues are `+1` and `-1` **for every divisor**. They do not depend on the base, the position, or anything else. So the state disappears: what was a family of translated patterns is now a single fixed nested family" (L1010-1012).
+- One number's roughness: "`c != +-1 (mod q)` for all `q <= y` says exactly that no prime `q <= y` divides `c^2 - 1`." (L1034-1035). Complete as a restatement.
+- The filter: "modulo 2 the two roots `0` and `1` cover everything ... So any argument that would prove the twin case must break when that product is zero." (L1053-1058). Complete as a test.
+"the system in `k` has exactly the same shape" (L1122).
+- Avoid a subgroup: "the twin pattern is 'avoid a fixed 2-element subgroup in every coordinate'" (L1140-1141).
+- Mirror: "for `c = P - t` with `P` the primorial, `c = -t (mod q)` for every `q <= y`, so `c` is blocked exactly when `t = -+1 (mod q)`" (L1153-1154).
+- Split at z: "Below `z` the accounting is exact, but only while a full period fits inside the window: `P(z) <= y^2`, i.e. `z <= about 2 log y` ... Above `z` the removals have to be bounded, and the union bound costs `2u`" (L1163-1166).
+- Survivors against twins: "Survivors coincide with twins only above the divisor bound, which is exactly the `y < m` hypothesis in Lemma 2." (L1107-1109). Complete.
+- 1208-1216: a covered run of length L, "each odd prime `q <= y` contributes at most `2 ceil(L/q)` positions".
+- 1221-1228: lower bound by pinning primes at offset 0 and spending one large prime per remaining position.
+- 1285-1305: "a run of length `L` contains at least `L / F(2,z) - 1` survivors."
+- 1382-1391: "a congruence condition can only guarantee that `q` misses a number by carrying `q` in its modulus, and guaranteeing survivorship against every prime up to `z` forces a modulus divisible by `prod (q <= z) q`".
+- 1480-1482: "Given that `m` survives, `q` leaves `m` in `q - 1` classes, exactly one of which forces `q | m + 2`."
+- 1508-1515: "No accounting built from the blocking rule can supply it, because the rule is blind to that distinction by construction: it records only whether a slot is hit, never how many times." Stops there ("the honest terminus of the mechanics analysis").
+- 1543-1551: "`omega` over the small primes is periodic mod `P(y)` and fully visible to the algorithm; `Omega` over *all* prime factors is not periodic modulo anything, because it depends on the large factors the rule never examines. Twins need the second."
+- 1566-1569: descent under "finitely many twins": every large c has a witness q with `q^2 <= c + 1`, `c = -+1 (mod q)`.
+- 1594-1598: "the modulus `P(sqrt(m))` grows like `e^sqrt(m)` while `m` itself grows polynomially - the diagonal only ever sees the first `m` positions of a period of length `e^sqrt(m)`." Stops there (the crux).
+- 1620-1621 and 1630-1638: because `gcd(P_S, q) = 1`, the tooth visits every residue once in q turns; "`q - 2` of every `q` turns survive ... it is why no class can ever be closed out - every gear is at least 5, and `q - 2 >= 3 > 0`." Runs to completion for a finite gear set;
+- 1654-1657: "Every gear strikes its own pair. The strike is correct arithmetic, since `q` does divide a member, but it removes a genuine twin whenever that pair is a twin pair".
+- 1659-1663: tooth sharing. "Twin gears spend an overlap early, where the window can see it."
+- 1681-1685: "**Each level's output becomes structure inside the machine at the next level.**"
+- 1716-1720 and 1730-1731: every gear walks the 6-cycle at speed +/-1; "A gear wastes half its teeth, spends one protecting a twin, and only two do work. That is the `q - 2` survivor count, derived from the walk."
+- 1733-1735: "`q = 1 mod 6` sits in slot 1 itself, so its *first* tooth, at `n = q`, kills slot 1 ... Every gear's first tooth kills its own pair."
+- 1759-1761: one-kill lemma from the tooth distance `2u_q`.
+- 1790-1793: "The single quantity the capacity count throws away is overlap: it charges every gear its full capacity as if no two gears ever killed the same slot."
+- 1826-1847: overlap bound bites only when the excluded tail sum is below the group's survivor density.
+- 1878-1882: the phase walk "is only legitimate once all of them are at or below the certifying bound, that is `6k + 1 >= max(S)^2`. Below that the small gears would self-block slots they have no authority over".
+- 1910-1921: "**The combined sub-machine filters out precisely the candidates that were cheapest to reject.**"
+- 1947-1952: "The jump must dodge two arithmetic progressions per gear, so solving for the first legal jump over all gears at once is the CRT of the whole gear set, whose period is the primorial. The distance for one gear is free; the distance for the whole set is the problem itself."
+- 1994-1997: "**a closed form proved correct once needs no per-instance certification**, so the `pi(sqrt(6k))` gear scan is a cost of brute computation, not an obstruction to the goal."
+- 2017-2020: "gear `q` cannot bite whenever `q | 6k + c` for any `c` not congruent to `+/-1 mod q`, because then `6k +/- 1 = -c +/- 1`, neither zero."
+- 2094-2098 and 2117-2122: every `k1 + m P` has the same residue at every gear at most z; "The validity window of section 2 is therefore forced rather than an artefact of the method: the gear set must reach `sqrt(6k)`."
+- 2169-2172: "a large gear's open run is about `2q/3`, vastly longer than any window of interest, so it can only constrain when we happen to sit within `W` of one of its two teeth."
+- 2176-2178: "Because a single gear's shut phase is one step long, one gear never advances a candidate by more than one. Combined sub-machines do: a group has long shut runs".
+- 2202-2206: "If two slots agree at every gear up to `z`, they agree on *every exposure quantity* too ... since all of those are functions of `k mod q`."
+- 2217-2227: "every exposure-ending has cofactor at least the gear ... the redundant-block category ... simply cannot arise inside the validity window. Every gear meeting the window is meeting ground it is the smallest factor of." Followed at 2229-2230 by "this is not a statement about overlap."
+- 2242-2244: "The fragile slots closed by a *large* gear are precisely what defeats bounded-depth navigation ... to a gear set stopping below 150697, slot +19 is indistinguishable from slot +86."
+- 2272-2292: "In `n`-space a gear blocks **once per rotation** ... over six rotations the block visits all six slots once"; "'two per `q` twin slots' comes from the two threatening rotations, not from two blocks."
+- 2318-2322: "by CRT every relative phase of the other gears occurs somewhere in the period, so there is a position at which none of their threats falls inside the smallest gear's long arc, leaving it fully exposed. Adding gears cannot shorten the longest run because it cannot remove that position."
+- 2379-2388: "rotation arithmetic is cofactor arithmetic ... which is why only a third of a gear's blocks are ever relevant, and why exactly two of every six are dangerous"; "inside the validity window the cofactor of any threat satisfies `j = n/q >= y^2/y = y >= q`".
+- 2403-2404: "All gears tick at the same rate; only the modulus differs, and the danger zone is the two states either side of zero."
+- 2448-2450: "if `q | m` then `q` cannot divide `36 m^2 - 1`: **shields and threats are automatically disjoint**".
+- 2454-2456: single quadratic form;
+- 2496-2505: units mod P as CRT vectors with two forbidden residues per coordinate;
+- 2531-2550: order restriction: "`q | N^2 - 1 = a^{2n} - 1` requires `ord_q(a) | 2n`".
+- 2554-2562: congruence restriction;
+- 2566-2580: cyclotomic restriction;
+- 2630-2635: run count from threat slots minus adjacencies.
+- 2645-2648: "for `q = 7` the two threats are only `2u = 2` apart so the forbidden residues collide. Runs of length 3 therefore require every gear at least 11, and any set containing 5 caps at length 2".
+- 2668-2671 and 2681-2684: "The rule only carries each gear's first two threats and ignores the periodic repeats, so it under-blocks"; "any rule built from a bounded number of threats per gear must under-block, since each gear threatens with full periodicity."
+- 2703-2705: "a gear removes members at rate `(q-1)/q` but removes slots at rate `(q-2)/q`, so slots thin faster than members by exactly that product".
+- 2713-2716: "each threatening gear contributes 2 residues and each non-threatening gear contributes `q - 2`".
+- 2751-2753: "a gear blocks once per rotation, and of six rotations exactly two threaten a twin. The 6-cycle is what converts one polynomial into the other".
+- 2761-2764: "`p(x)` is invariant under any relabelling of the residues ... The step count depends on phase, and the generating polynomial has none."
+- 2781-2783: "the remaining gears can only remove candidates, never add them."
+- 2811-2817: "gears satisfy `q <= sqrt(6m)`, which forces `c >= sqrt(6m)`, and then block length ... < 1 ... Every gear sits alone in its block, so the linear relation never connects two gears."
+- 2885-2889: "the linear relation the cofactor side makes available **is** that gear's arithmetic progression of multiples, restated. It relates cofactors sharing a gear; it never relates two different gears."
+- 2900-2902: "below `sqrt(6m)` a gear owns many cofactors and no two gears share a block; above it, cofactors are crowded into blocks but their quotients are no longer gears."
+- 2926-2929: "The exposure signal is a *product* ... so by CRT its transform factorises".
+- 2945-2947: a combination tone's "amplitude is the *product* of the participating factors, hence exponentially small in the number of gears taking part."
+- 2960-2963: "A single low-amplitude combination tone landing on a slot is a gear blocking a prime; discarding it loses the answer outright."
+- 2976-2980: "Every exposed slot receives the identical value `0.733067` because all its bits are set, and every threatened slot receives less ... computing it at one slot costs one evaluation per gear."
+- 3022-3023: "`E(m)` is 0 or 1, so a truncated spectrum still decides it exactly provided the discarded tail is bounded by less than 1/2."
+- 3056-3060: "The exposure signal is a **product** of `n` per-gear factors; the spectrum is that product **expanded**. Expanding a product of `n` factors into its Fourier series produces `2^n` terms, and the gears are the factored form."
+- 3113-3117: "Section 18d's bound charges each gear its maximum coverage ... The witnesses say otherwise: the coverage is almost perfectly efficient, so the capacity bound is close to achievable and its failure is not slack."
+- 3127-3135: the bound "needs `mult` to exceed `2 sum 1/q ~ 2 log log y`".
+- 3145-3149: "The constructor finds a twin in the window unless the whole window is threatened; that means a covering exists; and coverings are offset vectors, of which there are only `P = prod q`. If the number of covering vectors is provably below 1 there are none, and the failure is impossible. The count is an integer, so nothing probabilistic enters."
+- 3161-3165: "adjacent positions are the only positively-correlated pairs, and their per-gear factor at `q = 3` is `1 - 3/3 = 0` exactly - gear 3 blocks `{o, o+1}` of three residues, so of any two adjacent positions at least one is always blocked by it. The 6-cycle annihilates the one term that would break the count."
+---
+
+## The owner's words
+
+No statement is attributed to the human by name in lines 1-636. The following are stated as starting points or as arguments under test, source not named:
+No statement is attributed to the human by name in lines 637-997. Section 10 reports two features of the notebook version of the algorithm (`notebooks/test11.ipynb`):
+none (no statement of the human is quoted or attributed in lines 998-1202)
+The stretch is written in the document's own voice and does not attribute sentences to the owner. Items that appear as a quoted idea or instruction-like framing:
+
+## Open leads
+
+- "The sharper object is the canonical configuration - every prime blocking residues `0` and `-2` - not the worst case over all configurations." (L147-149). Section 4 (L587-635) still states the target as a bound on F(2,y), the worst case.
+- "Only primes in `(y^(2/3), y]` misbehave." (L185). Used for the pricing in 1c (L200-201); no study of those primes follows in this stretch.
+- "What remains is a lower bound for a **dimension-2 sieve at depth `u = 3.3`**" (L202-203).
+- "**S3** ... near the bottom of the window the admissibility pattern is periodic mod `P(sqrt y)`, far shorter than `P(y)`" (L399). Not used after it is stated.
+- "The question is whether each level's class set has a representative inside that level's window." (L433-434). Left as the question.
+- "The reach is provable only where `F(2,z)` is known, which computation caps at `z = 43`." (L501-502).
+- "the 4.83 figure should be read as approximate until checked against a source" (L508). No check recorded.
+- "`F(2,47) >= 354`" (L26). docs/covering-bound-route.md L829-831 records F(2,47) = 354 as completed; this line is not updated.
+- "the twin conjecture says its gap sequence hits the value 1 infinitely often" (L582-583), the self-correlation form. Stated; not developed in this stretch.
+- "What is missing is any reason it must stay that way." (L994), about every divisor step supplying at least one new survivor. Not picked up within lines 637-997.
+- "Progress requires cancellation among the larger divisors' removals rather than a bound on each one. Section 8 proves the cancellation is total over a period; the open problem is accessing it inside a window of width `y^2`." (L921-924).
+- "**Reflection pairing.** ... ask whether a single prime can kill both members of a mirror pair disproportionately often. If not, the trivial bound halves and ... the argument becomes about the mirror orbit structure" (L929-933). Not tested in this stretch; the State of play lists "reflection symmetry ... shown inert | 13a" (L42).
+- "**Window-and-divisor lockstep.** ... If the bias has a fixed sign, the growth form closes." (L934-937). Picked up by section 11 (loss at most 1 per step, gain measured); the sign of the bias is not stated.
+- Section 7 step 3: "Extend the `F(2, y)` table to `y = 31, 37` to pin the growth model." (L859). Done (L708-714); the growth model is then called "unresolved" (L750).
+- "going further needs a better algorithm than pruned depth-first search" (L771-772). No algorithm proposed here.
+- "The `y = 41` negative check does not finish ... so 273 is likely the value there too." (L731-733), while the table lists 273 at y = 41 without qualification (L713) and L716 speaks of "y = 37, 41 and 43" values. Not reconciled in the text.
+- "Any proof must use the fact that the blocked residues are not free parameters: by 3(a) they are one integer seen through CRT, and by 3(b) the second blocked residue is always the first shifted by exactly 1." (L809-812). Stated as a requirement.
+- Two fit paragraphs stand side by side: L735-760 (twelve points, "unresolved") and L783-794 (eight points, "The reduction needs the exponent below 2 asymptotically", "the honest model"); section 4 (L613-618) says the exponent is not decisive.
+That is where the remaining effort should go." (L1198-1201). The State of play (L42) lists "self-reference" among routes "each shown inert", citing section 15a, which lies beyond line 1202 and was not read by this lane.
+- "no argument yet certifies the ratio stays `Θ(1)`, or even stays above `1 / y^2`, from inside the window" (L1080-1081).
+- "It is only that nothing certifies their presence from inside the window." (L1102-1103).
+- The first survivor "at most **169** above `y`" (L1099): measured for y <= 3163; not carried further in lines 998-1202 (docs/class-tree.md L62-63 cites it as "an empirical input").
+- The polynomial view ("the number of cursors per divisor is the degree of the polynomial", L1046) is used for the c(c-1) filter only.
+- 1393-1395: Claim 14b "stated but not machine-checked. It wants `ZMod q` as a field; an attempt in raw `Nat.mod` arithmetic did not go through and was removed". Nothing later in the lines read picks this up.
+- 1364: `F2/F1` "plausibly like `log y`" - not tested further in the lines read.
+- 1790-1793: "the next mechanical target is a forced-overlap count rather than a capacity count." Picked up by section 19 (1797) and closed there.
+- 1849-1851: "any future route has to get the overlap information for a tail of gears reaching to `y (1 - C / log y)` without paying for their joint period." Not picked up.
+- 2053-2057: "Any route to a closed form has to supply a forcing mechanism that is not divisibility by a product, or divisibility whose cost is not the product itself." Not picked up as such.
+- 2124-2128: "What survives is any rule that consumes the gear set all the way to `sqrt(6k)` ... or a rule expressed directly in `k` rather than in gear state. ... any candidate navigation must be shown to depend on gears arbitrarily close to `sqrt(6k)`".
+- 1997: "What a closed form needs is a family whose openings are *forced by construction*." Followed within section 22 (forcing channels) and closed at 2030-2057.
+- 2192-2194: "the fix is a queue keyed on when each gear next shuts, which costs one `d_q` per gear to build." The streaming generator of 25c (2248-2250) is a cursor form; a queue-keyed sweep is not reported in the lines read.
+- 2206-2207: "The open question in exposure language is: **which gears have an opening that ends inside the window**, and those are precisely the gears dividing one of the `2W` window numbers."
+- 2330-2332: quadruplet corollary ("the admissible pattern structurally supports prime quadruplets at every level") - not followed.
+- 2504-2505 and 2516-2517: "Any closed form must solve this minimisation." "It has to come from the structure of that minimisation."
+- 2594-2596: "A constructor therefore needs a factor-restriction mechanism that is neither order-type nor congruence-type. None is known to this programme, and identifying one - or showing the two types are exhaustive - is the concrete open problem the gcd formulation leaves behind."
+- 2683-2684: "A localisation rule has to consume every gear's whole progression".
+- 2830-2831: "a closed form needs the f-vector's joint structure".
+- 2837-2840: "Any phase-based rule must relate gears by something other than the divisor hyperbola - which is the sharpest statement of the remaining problem this programme has".
+- 2989-2992: "it locates where an analytic attack would have to work ... the entire difficulty is the sum over nonzero `k`." Not followed.
+- 3064-3067: "the spectrum is usable for statements about the whole signal - its density, its correlations, its interval counts as a series". Not followed.
+- 3127: "Any bound of the form `L <= something` from counting requires a lower bound on *forced* overlap."

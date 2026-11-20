@@ -1,0 +1,8 @@
+Lane 48 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/refiled_by_object.md : whole file, lines 1-936
+research/proof/turn_ledger.md : whole file, lines 1-1315
+docs/proof-search/attempts-map.md : whole file, lines 1-510
+docs/review-2026-08-17.md : whole file, lines 1-217
+docs/synthesis-2026-08-18.md : whole file, lines 1-54
+docs/status.md : whole file, lines 1-230

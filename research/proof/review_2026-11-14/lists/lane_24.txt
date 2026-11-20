@@ -1,0 +1,13 @@
+Lane 24 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/band-attribution.md : whole file, lines 1-54
+docs/chain-conditions.md : whole file, lines 1-112
+docs/class-tree.md : whole file, lines 1-260
+docs/covering-bound-route.md : whole file, lines 1-1537
+docs/forbidden-configurations.md : whole file, lines 1-555
+docs/gap-without-lattice.md : whole file, lines 1-85
+docs/gear-at-infinity.md : whole file, lines 1-111
+docs/gear-recursion.md : whole file, lines 1-415
+docs/pair-anatomy.md : whole file, lines 1-143
+docs/state-walk.md : whole file, lines 1-62
+docs/twin-prime-program.md : lines 1-1202 only (the file has 3169 lines; the rest belongs to another lane)

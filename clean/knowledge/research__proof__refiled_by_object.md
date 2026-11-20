@@ -1,0 +1,311 @@
+# research/proof/refiled_by_object.md
+
+## Objects
+
+- a1. THE MOTOR (L6-10): "the bottom machine `{5..q}` on its own. Columns `k = (6k-1, 6k+1)`, the anchor 2, 3, 5 folded into the 6-fold ruler, gear `g` (prime `5 <= g <= q`) striking `k = +-6^{-1} (mod g)`, gear 5 the first turning gear."
+- a2. THE WHEELS (L11-13): "the top machine on its own: the primes in `(q, Z]` on the RAW LINE, each striking its multiples, its twin object the pair `(n, n+2)`, its own anchor the wheel of its smallest gears. Written in its own coordinate, never in the bottom's."
+- a3. THE CLUTCH (L14-16): "the interaction: every column classified by (bottom state, top state); both open = twin; bottom-open/top-closed = a candidate killed by a top prime; bottom-closed/top-open; both closed."
+- a4. Period, openings, record, spectrum (L8-10): "Period `P = prod g`, openings per period `N = prod (g-2)`, record `F(M)` the longest opening-free stretch, spectrum the multiset of gap sizes."
+- a5. Window / section / stretch (L21-22): "window = the certified range `(y, y^2]`; section = the window's new part; stretch = a sliding run."
+- a6. Status vocabulary (L24-28): KERNEL = "a Lean theorem in `proofs/` named in docs/proofs"; PROOF = "a written proof in docs/proofs or a branch document"; EXACT = "full periods, phase reduction, SAT/LP/ILP or CRT certificates, with the count"; MEASURED = "holds, mechanism: open or no completeness"; TARGET = "wanted, never proved".
+- a7. Column and fold (L38-39): "Column `k` is the pair `(6k-1, 6k+1)`; the anchor 2, 3, 5 is one object (cycle 30) folded into the ruler, and 5 is the first gear that turns."
+- a8. Tooth rule / teeth / arcs / shield (L42-44): "Gear `q` strikes `k` iff `k = +-6^{-1} (mod q)`: two teeth, two arcs, alternating spacings `2u` and `q - 2u`; the shield".
+- a9. Separation `d_g` (L49-50): "`3 d_g = 1 (mod g)`, i.e. `d_g = 3^{-1} (mod g)`; equivalently, in the coordinate `n = 6k` every gear's teeth sit at `+-1`."
+- a10. Arc `a_g` (L57): "`3 a_g = g -+ 1`, so two gears share an arc iff they are a twin prime pair".
+- a11. The effective machine (L62-63): "For every column with `6k - 1 > q`: blocked under `{5..q}` iff blocked under `{5..floor(sqrt(6k+1))}`."
+- a12. The mirror and always-open columns (L72-73): "Column 0 and the antipode are always open; the mirror `k -> -k`; the symmetry group of the opening set is exactly `Z/2`."
+- a13. `d_0` (L91, L780): the pair `(d_0, d_0)` at column 0; "`d_0` is the column of the first twin pair above the top gear" (L780).
+- a14. Frontier `R_min`, `R_max` (L95, L317): "`R_max = P - R_min - L + 1`"; position-length frontier `R_min(L)`.
+- a15. All-teeth column (L105): "a column struck by every gear".
+- a16. Dominoes (L101-102): "with gear 5 in the machine the openings are isolated points and dominoes, `prod (q-4)` dominoes."
+- a18. The letters (L127-128): "An added gear's kill spacings lie in the two letter values `{2u', q' - 2u'}` with exact `q'` padding, strictly alternating, minimum `2u'`."
+- a19. `Q*_J`, `L(M)`, `J_max`, `A_kill`, legal word, chain (L132-134): "`Q*_J > -inf` iff `L(M) >= J - 2`, so `J_max = L + 2` and `A_kill = L + 1`; chain iff legal word".
+- a20. `L_bare`, `PSORD`, set `S`, `L_pad` (L138-142): "`L_bare(M) <= PSORD(q' mod 210) <= 5`"; "28-class set `S = {PSORD <= 2}`".
+- a21. `capC`, literal chain, exposed members (L144-146).
+- a22. The corridor `E_35` (L154-157): "`E_35` (15 residues); endpoint and adjacency laws (294 forbidden pairs); tier A carriers".
+- a23. Phase saturation / `A_relax` (L161-165): "A gap word with exposed offsets `X` cannot occur at all if some gear has no admissible phase".
+- a24. Exposure cap `EXPCAP` (L178-179).
+- a25. `F_2(M)` and the pair / chain statements (L192-197): "`F(M+q') = max(F_2(M), max_{J>=3} Q*_J(M; q'))`"; "the PAIR statement (`J = 2`) and the CHAIN statement (`J >= 3`)".
+- a26. `Rest(a)` / the frontier (L206-207): "`Rest(a)` is the most a gap of size `a` gains by fusion."
+- a27. Top slack `s(F_old)` (L212-213): "`s(F_old) = q' - Rest(F_old)`"; `N(F_old)`, `n1(F_old)`.
+- a28. Fusion rate / junction / interior piece (L217-219).
+- a29. Availability gate, `hasM(a)`, letter floor `a_L` (L222-224, L214): "the gate is ONE ROW of the level-2 dictionary"; "the letter floor `a_L = q'/3`".
+- a30. Short-letter row, pinned letter `r(a_L)` (L227-230): "The row `(a, a_L)` of the adjacent-pair dictionary"; "`F(M) <= a_L + r(a_L) <= F(M) + 3`".
+- a31. Sole striker / record saturation / `n1(F)` (L235-237).
+- a32. 2-run, free gear, excess `E(v)` (L240-242): "the excess `E(v) > 0` is exactly 'no free gear'".
+- a33. The gear-5 lock (L248-249): "Every maximal blocked stretch of every machine, at every length ... has gear 5 at its coverage-maximal phase."
+- a34. The slot rule (L254-255).
+- a35. Record set, minimum blocking set (L264-267).
+- a36. Flanks, left/right tiling, `b_g^+`, `b_g^-`, `L^+`, `L^-` (L284-288, L295-296).
+- a37. Three gear bands at a flank (L291-293).
+- a38. `n_J`, `C_r`, `W`, `Z`, merge order (L300-303, L307).
+- a39. The ladder (L311-312): "Certified `F` ladder 2, 5, 7, 11, 18, 25, 34, 43, 58; then `F(37) = 88` and `F(41) = 91`".
+- a40. Spectrum recursion objects `m_M(v)`, `c_{q'}(v)`, `Merge(v)`, `A(v)`, coupled/uncoupled size (L337-339).
+- a41. Phase hole vs span hole (L343).
+- a42. Half-column, `Leg(v)`, fibre, halving descent, home column (L358-362): "`Leg(v) = {g : g | 3v - 1 or 3v + 1}`"; "exactly three distances have half-column `c`, namely `2c`, `4c - 1`, `4c + 1`".
+- a43. `N(v)` and the glue (L367-371): "re-phasing the right flank by CRT under any two-colouring makes the glued middle column an opening".
+- a45. Shadow columns, recolouring move (L383-387): "exactly two single-sided columns (`x_1 - v`, `x_2 + v`)".
+- a46. Tooth-counterfactual family (L404-405, L425-426): "27,570 counterfactual machines across five steps"; "exhaustive tooth-counterfactual distribution".
+- a47. `A(K)`, the adversary with a free gear set (L437-438).
+- a48. Collision deficit `c(g, h; L)`, shared-arc law, arc floor, head collision, block bound (L445-450).
+- a50. The top machine on the raw line (L470-472): "gears = primes in `(q, Q]`, each striking its multiples; its twin object is a pair `(n, n+2)`, so in pair coordinates each gear has teeth at `0` and `-2 (mod g)`, separation 2."
+- a51. The wheel anchor (L472-474): "the wheel of its smallest gears `q' q'' q'''` with `(q'-2)(q''-2)(q'''-2)` twin slots per turn; the pair `(-1, +1)` straddling every wheel multiple is open for every gear (its column 0); the reflection `n -> -n - 2` is its mirror".
+- a52. Placement, home column, prefix (L521-523): "A top gear is PLACED at its home column `h(g) = round(g/6)`; all placements lie in the prefix `[1, ceil(Z/6)]`"; "a placement is a strike but not a kill".
+- a53. Double occupancy (L527-528): "a column carrying two top gears".
+- a54. The zones (L535-539): "REPEATING gears `g <= sqrt(6K)` turn past their own square inside the range and have exclusive kills; NON-REPEATING gears `sqrt(6K) < g <= 6K/q'` kill bottom-open columns only at members `g m` with `m < g`; SILENT gears `g > 6K/q'` strike only their own home column."
+- a55. Arena and cut (L467-468): "the choice of arena `[0, P)` and the cut `Z = isqrt(6P+1)`".
+- a56. The four cells (L580-581).
+- a57. The twisted copies (L597-602): "the opening set of a TWISTED bottom machine with teeth `{0, -+2 g^{-1}}` at every bottom gear."
+- a59. Survivor curve `S(z)` (L611).
+- a60. Layer `(y^2, y'^2)` and ledger line (L663-664).
+- a61. The square gate (L668-669): "The deepest layer of the walk from `q^2` that hops is the top gear itself IFF `q^2 - 2` is prime".
+- a62. The walk from `q^2` (L675-678): "The walk starts ON a tooth of the top gear (`6 k_0 = q^2 - 1`...)"; walk length `L`, next strike `d = 2c mod q`.
+- a64. Islands / the island witness (L695-696): "some island of `[1, d)` is open (`d = 2u_q`, the top gear's next tooth)".
+- a65. `Bar(g)`, the reachability landscape (L705-708).
+- a66. The cover number `K(d)` (L715).
+- a67. The square phase vector (L730): "Real vectors `q^2 mod g`".
+- a68. The in-window take curve, `t = ln g / ln Q'` (L739-740).
+- a69. Structured families (L754-760).
+- a70. Pareto staircase (L767-768).
+- a71. Window junctions (L773-775).
+- a72. Level-free transfer rule, birth column (L785-790).
+- a73. Holders / zero-drop gears (L797-800).
+- a74. `F_W`, `L*` (L806-809): "`L*` (the longest blocked run STARTING in the window)".
+- a76. Three objects sharing the word "record" (L904-906).
+
+## Laws, each with its status
+
+- b1. M1 column and fold (L38-40) - KERNEL (definitional), docs/proofs/02.
+- b2. M2 tooth rule (L42-47) - KERNEL `TwoTeeth.kill_spacing`, `kill_period`, `teeth_letters`, `AnchorChain.neighbour_of_hit`, `Polignac.twin_product_slot`, `twin_split_class_iff`, `own_slot_pin_gap_two`; "Re-verified 493,101,490 checks".
+- b3. M3 separation one rational (L49-52) - EXACT, 1,200 of 1,200 cells.
+- b4. M4 period and opening count (L54-55) - PROOF (by CRT).
+- b5. M5 arcs; twin gears share one; `pi(q) - 2 - pi_2(q)` distinct arcs (L57-60) - PROOF.
+- b6. M6 theorem (E) (L62-65) - PROOF (one line); exception set "7 of 7 count matches".
+- b7. M7 a gear exposes nothing below its own square (L67-68) - KERNEL `Gear.R_eq_zero_of_below_sq`, `Layer.slot_cap`.
+- b8. M8 column 0 and antipode open; mirror; group `Z/2` (L72-74) - KERNEL `Mirror.mirror_gear`, `antipode_open`, `self_mirror_unique`.
+- b9. M9 parity of counts (L76-79) - KERNEL `Mirror.even_card_involution`, `window_count_even`, `adjacent_equal_even`, `none_of_at_most_one`.
+- b10. M10 mirror lever worth one unit; full affine group `(Z/2)^m` (L81-83) - PROOF.
+- b11. M11 mirror fixed-point-free on word-legal family (L85-89) - PROOF, gated m11..m23, 185 assertions.
+- b12. M12 `F_2 >= 2 d_0` (L91-93) - THEOREM (deletion ladder plus mirror).
+- b13. M13 frontier mirror `R_max = P - R_min - L + 1` (L95-96) - EXACT, 88 of 88.
+- b14. M14 alignment law (L100-103) - PROOF (full CRT proof, written; check on 103 gear sets).
+- b15. M15 all-teeth column blocked run exactly 1 (L105-108) - PROOF (one line).
+- b16. M16 record not anchored at alignment points (L110-112) - MEASURED.
+- b17. M17 adding a gear: hit law, chain law, merge law, grammar T1-T5 (L116-122) - KERNEL `AnchorChain.copy_phase`, `phase_bijective`, `chain_law`, `hop_zero`; `MergeLaw.interior_gap_mod`, `newgap_le_step`; `TwoTeeth.kills_gap_ge`, `fuel_span_cap`; `WordLegal.legal_iff_noRepeat`, `killable_iff`.
+- b18. M18 deletion spacing `>= q - 1`, tight (L124-125) - PROOF.
+- b19. M19 the letters (L127-130) - KERNEL (T1-T5, `TwoTeeth.lean`, `MergeLaw.lean`).
+- b20. M20 word reduction, same-tooth lemma (L132-136) - KERNEL `WordLegal.chain_iff_word`, `qstar_iff_word`, `jmax`, `akill`, `same_tooth`, `same_tooth_window`, `literal_even_span`.
+- b21. M21 bare-word cap `L_bare <= PSORD <= 5` (L138-142) - KERNEL `BareAlt.no_bare_run_ge`, `bareAlt_inadmissible_iff`, `S_card`, `psord_le_five`, `psord_ne_four`.
+- b22. M22 literal cap `<= 6`, Polignac cap `<= 12` (L144-148) - KERNEL `LiteralCap.literal_chain_le_six`, `cap_six_classes_sharp`, `LiteralCapTable.*`, `PolignacCap.capOf_le_twelve`.
+- b23. M23 `L(M) <= 2 floor((F(M+q') - 2)/q') + 1` (L150-152) - PROOF (written).
+- b24. M24 the corridor laws (L154-159) - "Partly KERNEL" `Corridor.exposed_iff_mem`, `forbidden_pairs_count`, `prime_adjacent_run_le`, `TierA.*`.
+- b25. M25 phase saturation; per-step ceiling 6, 2, 2, 2, 5, 3, 3, 4; `A_relax(M) <= 5` (L161-165) - EXACT.
+- b26. M26 peel bound, triple inequality, middle-sum lemma (L167-171) - PROOF (written; "the recorded per-`J` flank envelope's conditional step is flagged").
+- b27. M27 legal-word length mechanism (L173-176) - MEASURED.
+- b28. M28 exposure cap (L178-181) - THEOREM + EXACT m11..m53.
+- b29. M29 record law / phase reduction; `F(17) = 18` (L185-190) - KERNEL `AnchorRecord17.surv_shift`, `record_max`, `F17_eq_18`, `AnchorChain.hop_iter`, `hop_zero`, `hop_one`.
+- b30. M30 attainment identity (L192-197) - "Partly KERNEL ... the identity itself written".
+- b31. M31 deletion ladder `F_{r+1}(M) <= F(M + r new gears)` (L199-200) - PROOF (written CRT proof).
+- b32. M32 saturation: `F(M) < 2u_q` gives `F(M+q) = F_2(M)` (L202-204) - PROOF.
+- b33. M33 the frontier `F(M + q') = max_a (a + Rest(a))` (L206-210) - EXACT, 8 rungs, 0 exceptions.
+- b34. M34 the top law (L212-215) - EXACT, 8 of 8.
+- b35. M35 fusion-rate identity (4, 3 or 2 copies) (L217-220) - PROOF, 137 cells.
+- b36. M36 availability gate; `a_hasM <= F_2(M) - a_L` (L222-225) - PROOF + EXACT, 137 cells (68 of 68).
+- b38. M38 record saturation (L235-238) - EXACT, exhaustive, 68 record occurrences of eight machines.
+- b39. M39 spare-gear lemma (L240-243) - PROOF, 0 counterexamples in 13,616 runs; 133 of 133.
+- b40. M40 L4 (L245-246) - PROOF.
+- b41. M41 gear-5 lock (L248-252) - PROOF (five cases); exhaustive to `L = 2000`; gated at 62 records and 1.7 million window stretches at 295 rungs.
+- b42. M42 slot rule (L254-256) - EXACT at all eight full periods to m31.
+- b43. M43 allocation law at records (L258-262) - EXACT, 340 of 348 gear-cells over 62 records.
+- b44. M44 record set pinned (L264-269) - EXACT.
+- b45. M45 records made at the ends of ordinary lower gaps (L271-276) - EXACT.
+- b46. M46 junction theorem (L278-282) - PROOF.
+- b47. M47 L6 made exact (L284-289) - PROOF; 0 exceptions in 10.3 million pairs; 0 violations in 2.39 million pairs.
+- b48. M48 three gear bands (L291-293) - EXACT (100.00% on 2.28 million cells; middle band `0.796 +- 0.004`).
+- b49. M49 flanks coupled by the anchor (L295-298) - EXACT, 0 exceptions in 8.8 million openings.
+- b50. M50 branching identity (L300-305) - PROOF.
+- b51. M51 mean merge order exactly `q'/(q' - 2)` (L307-309) - PROOF + EXACT (8 real rungs, 21 of 21 family members).
+- b52. M52 the ladder past the scan wall, `F(37) = 88`, `F(41) = 91` (L311-315) - EXACT (instrument).
+- b53. M53 position-length frontier (L317-321) - PROOF + EXACT; 0 exceptions in 113 period cells and 8,375 window cells; theorem (E) gives `c = 1.25`.
+- b54. M54 certified rungs: increment law at six literal steps; `F(37) <= 95` (L323-329) - KERNEL `Increment.increment_law_literal_steps`, `IncCert23/29/31.F_le`, `CaseCert37.F_le`; "false at 31->37 as a general law".
+- b55. M55 budget inequality (L331-333) - TARGET, "never a law".
+- b56. M56 spectrum recursion (L337-341) - EXACT, 137 of 137 cells; 137/137, 55/55.
+- b57. M57 every spectrum hole is a phase hole (L343-344) - EXACT, 7 of 7.
+- b58. M58 record isolation by 3 (L346-348) - EXACT.
+- b59. M59 uncoupled sizes classified (L350-356) - PROOF + EXACT, 5,505 of 5,505 cells; graded form 10 of 10.
+- b60. M60 half-column map, fibre theorem, fixed-point theorem (L358-365) - PROOF; 1,228 gears; 400 of 400; 2,000 columns, 0 exceptions; 11 of 11.
+- b61. M61 `N(v) <= F_2(M)` for `v >= 6` (L367-372) - "PROOF of mechanism (the GLUE LEMMA...)"; exceptionless on full periods to m31 (6.4 billion gaps).
+- b62. M62 top of the spectrum pinned to `F_2` (L374-377) - EXACT.
+- b63. M63 J-run outer law `g_1 + g_J <= F_2` (L379-381) - EXACT, 0 exceptions in 3,278,972 runs.
+- b64. M64 shadow and move lemmas (L383-387) - PROOF (178 of 178 failures min miss 1).
+- b65. M65 adjacency repulsion / suppression law (L389-394) - MEASURED.
+- b66. M66 corridor resonance, golden spectral gap (L396-400) - MEASURED / PROOF.
+- b67. M67 teeth-free record law (L404-407) - EXACT, all 27,570 counterfactual machines.
+- b68. M68 teeth-free rest (L409-413) - PROOF.
+- b69. M69 real-teeth list (L415-423) - MEASURED / EXACT.
+- b70. M70 where the real machine sits in its family (L425-430) - EXACT / COMPUTED.
+- b71. M71 twin gears help the record (L432-435) - EXACT (5,383 sets, no exception).
+- b72. M72 `A(K)` values `K = 1..12`; lemma proved for `K <= 10` (L437-443) - "KERNEL-free certificates".
+- b73. M73 collision laws (L445-451) - PROOF + certificates (248,334 real and 67,400 random instances).
+- b74. M74 gluability atypical (L453-457) - MEASURED. Wheels:
+- b75. W1 construction rule (L470-479) - "RULE, not yet worked".
+- b76. W2 mirror about the origin (L481-484) - EXACT, 0 mismatches over 2,853,543 columns each side.
+- b77. W3 column 0 open in the top machine (L486-488) - EXACT, 5 machines, 0 exceptions.
+- b78. W4 not periodic, not uniform (L490-495) - EXACT.
+- b79. W5 in-range density exceeds independent-gear product by 6-9% (L497-502) - EXACT.
+- b80. W6 fair share `|kills - 2P/g| < 1` (L504-508) - EXACT, 0 exceptions (2,338 gears).
+- b81. W7 open runs short (L510-513) - EXACT.
+- b82. W8 closed-run records 7, 24, 30, 58, 104 (L515-519) - EXACT.
+- b83. W9 placement geometry (L521-525) - EXACT (2,338 placements, 0 exceptions).
+- b84. W10 double occupancy = twin pairs in `(q, Z]`; `window => placement => survivor` (L527-533) - PROOF.
+- b85. W11 the zones (L535-542) - "Named, not yet formalised".
+- b86. W12 redundancy lemma (L544-548) - "Named" (one line). Clutch:
+- b87. C1 the route (L561-565) - KERNEL `BlockedSlots.twins_infinite_iff_survivor_in_window`, `survivor_iff_twin`, `survivor_in_window_of_gap_bound`, `Horizon.exists_prime_factor_lt`.
+- b88. C2 window is the zero-interaction region (L567-573) - PROOF + EXACT, 5 machines, 0 exceptions.
+- b89. C3 twins = both-open + home-only (L575-578) - EXACT, 0 mismatches over 38,889,216 columns.
+- b90. C4 the four cells; coupling 1.0197 .. 0.8300 (L580-587) - EXACT.
+- b91. C5 runs inside the cells (L589-593) - EXACT.
+- b92. C6 twisted copies (L597-603) - EXACT, 4,676 copies, 17,035,903 cofactors, 0 mismatches.
+- b94. C8 survivor curve (L611-616) - EXACT.
+- b95. C9 placement residue law (L618-625) - PROOF (one line) + EXACT, 25 pairs, 0 exceptions.
+- b96. C10 home column never struck by a bottom gear on the gear's own side (L627-630) - EXACT, 0 violations in 15,549 checks.
+- b97. C11 origin law (L632-638) - EXACT.
+- b98. C12 twin-free record a joint object (L640-644) - EXACT.
+- b99. C13 nothing at the period scale gives the window (L646-649) - EXACT.
+- b100. C14 `E = 2D + Q` (L651-656) - EXACT.
+- b102. C16 layer law (L663-666) - KERNEL `Layer.layer_novelty`, `minFac_lt_or_eq`, `eq_mul_prime_of_minFac_eq`, `slot_cap`, `Gear.mem_partners`.
+- b103. C17 square gate (L668-673) - EXACT, 0 exceptions in 667 walks (153 open, 514 shut); droppable set exact at 165 rungs.
+- b104. C18 walk from `q^2`, top gear's single strike (L675-684) - EXACT, 667 and 2,260 walks; `L < d` above 53 "one exception, `q = 53`"; 0 of 337,011.
+- b105. C19 near-twins at most three per rung (L686-693) - MEASURED, exhaustively listed (666 rungs: 502/146/15/3).
+- b106. C20 island witness (L695-703) - EXACT, 0 exceptions in 17,748 primes and 52,574 integers to 200,000.
+- b107. C21 reachability landscape, doubling law (L705-713) - PROOF + EXACT.
+- b108. C22 cover number `K(d)` (L715-721) - PROOF + EXACT (23 arcs, ILP-certified; 324 million residues, 0 exceptions).
+- b109. C23 real separation does not drive `K`; mean pairwise overlap `4m/(gh)` (L723-728) - EXACT (72 checks, 0 exceptions).
+- b110. C24 square phase vector irrelevant (L730-735) - EXACT.
+- b111. C25 in-window take is one curve (L739-745) - EXACT (105,919 gear-rows).
+- b112. C26 anchor's rigidity (L747-752) - PROOF + EXACT, 400,000 gear-rows.
+- b113. C27 structured-families identity (L754-763) - PROOF + EXACT (661 sections, 130,644 twins).
+- b114. C28 window statement reduces to `d_0 <= W` (L765-771) - PROOF + EXACT (2,038 of 2,038 rungs).
+- b115. C29 at most two junctions (L773-778) - EXACT, 0 mismatches at 152 rungs.
+- b116. C30 `d_0` (L780-783) - EXACT (to 33,317).
+- b117. C31 self-feeding, level-free transfer rule (L785-792) - EXACT (832,915 checks, 0 mismatches).
+- b118. C32 window stretch vs period record; nested-decreasing holder law (L794-804) - EXACT (one-line proof for the holder law).
+- b119. C33 `F_W` is the largest twin gap in `(q, q'^2)` (L806-810) - EXACT.
+- b122. C36 what the sorted faces leave (L845-849) - no status word; cites the_wall.md 3, 5a, 5d, 5e.
+
+## Regularities whose mechanism is open
+
+- c1. M13 (L95): "`R_max = P - R_min - L + 1`, 88 of 88."
+- c2. M21 (L141-142): "`L_pad` is untouched and grows (0,0,0,1,1,1,2,2,2,2,3,3 at m11..m53)."
+- c3. M27 (L173-176): `L_g(M)` "predicted to within one unit by an independent-letter model ... while the COUNT of legal windows collapses at the top. MEASURED".
+- c4. M33 (L206-208): frontier identity "EXACT, 8 rungs, 0 exceptions"; "The record is made at an interior `a / F_old = 0.58-0.70` at the top three rungs."
+- c5. M37 (L231-232): pinned letter upper half "survives 9 of 9 with slack 3, 1, 3, 0, 2, 1, 3, 14."
+- c6. M38 (L235-237): "At every one of 68 record occurrences of eight machines, every gear of `M` is the sole striker of a column INSIDE the record gap itself".
+- c7. M43 (L258-260): allocation law "340 of 348 gear-cells over all 62 records; the gears below maximum are middle ones."
+- c8. M44 (L264-267): "`F(M minus g) < F(M)` for every `g` at m7..m23"; "from m23 the record is ONE residue class mod the period up to mirror".
+- c9. M45 (L274-275): "Junctions are closed by exactly three gears taking 3 + 2 + 2. The switch is sharp at rung 19 -> 23".
+- c10. M48 (L292): "the middle band strikes at `0.796 +- 0.004`, constant over `q = 59..997`".
+- c11. M49 (L295-298): flank coupling by the anchor, "0 exceptions in 8.8 million openings ... Not by L6."
+- c12. M53 (L317-320): "`R_min(L) >= 3.25 L` for every `L >= d_0`, 0 exceptions"; the proved constant is 1.25 ("theorem (E) delivers `c = 1.25` unconditionally").
+- c13. M57 (L343): "Every spectrum hole is a phase hole, never a span hole (7 of 7)."
+- c14. M58 (L346-348): record "isolated by 3 in the gap spectrum at m29 and m31".
+- c15. M59 (L354-355): "an uncoupled size is depleted by a factor 12 to 128 against its coupled neighbours (10 of 10)".
+- c16. M60 (L364-365): "every record letter lands on the new gear's home column, 11 of 11."
+- c17. M62 (L375): "`D_top = F_2 - max` is 0 at six machines and 3 at m31."
+- c18. M63 (L379-381): `g_1 + g_J <= F_2` with every middle `>= 6`, "0 exceptions in 3,278,972 runs".
+- c19. M65 (L389-392): suppression "`n1` below the rarity null at 34 of 35 top-band cells. MEASURED".
+- c20. M66 (L396-398): "big gaps recur at slot separations 35, 70, 105 with left endpoints pinned to `{10, 12, 18} mod 35`" MEASURED.
+- c21. M70 (L425-427): "`F` at the 17th-26th percentile ... strengthens with depth: m23 `F` 11.9%, `F_2` 3.1%".
+- c22. M71 (L432-434): de-twinning lowers the record at every rung; "mean `F` at fixed gear count is monotone INCREASING in the number of duplicated arcs (5,383 sets, no exception)".
+- c23. M72 (L438-440): "`A(K) < (p_{K+1}^2 - 1)/6` holds at every `K <= 12` with margin 2.7-3.8 and `A/W` flat (0.26-0.37)".
+- c24. M74 (L453-456): "the real teeth glue at 62.5% against a pooled 9.4%, the 99.6th percentile ... not explained by the count of letter gears".
+- c25. W6 (L504-505): "`|kills - 2P/g| < 1` at every gear and every `q`".
+- c26. W7 (L510-512): open-run spectrum "geometric decay by about 7.5 per step".
+- c27. C4 (L582-584): both-open coupling "1.0197, 0.9455, 0.8659, 0.8451, 0.8300 ... negative and strengthening; the other three cells are within 5% of independence".
+- c28. C5 (L591-593): both-closed cell "falls short at `q = 23` (29 against 33): from `q = 23` the top machine leaves an opening inside the bottom machine's record stretch."
+- c29. C7 (L606-607): "the true growth is `2^m`, not `3^m`".
+- c30. C8 (L613-615): "the position of the minimum is a function of `s` alone across machines whose periods differ by a factor 23"; `c` flat at 1.21-1.39.
+- c31. C12 (L640-643): twin-free record "1.85, 2.41, 3.26, 3.10, 3.66 times the SUM of the two machines' own longest closed runs".
+- c32. C17 (L668-669): square gate "0 exceptions in 667 walks (153 open, 514 shut)".
+- c33. C18 (L677-681): "`L` stays below `d` at every `q` above 53 (one exception, `q = 53` ...)"; top gear "INERT on its own walk ... 0 exceptions"; "0 of 337,011".
+- c34. C19 (L688-690): near-twins "0 spots at 502 rungs, 1 at 146, 2 at 15, 3 at 3, never more"; "at every rung `q >= 300` there is a new twin between any two consecutive kills of gear `q`." MEASURED.
+- c35. C20 (L695-701): island witness "0 exceptions in 17,748 primes and 52,574 integers to 200,000"; "one class `i = 12 (mod 35)` suffices from `q = 5477`"; "free island sits inside `[1, 0.152 d)` for every prime above 20,000 and its absolute offset never exceeds 2,392".
+- c36. C22 (L716): "`K (ln d)^3/d = 6.15 +- 0.20`".
+- c37. C28 (L765-768): "From `q = 1427` on, the longest blocked run of the whole prefix `[1, W]` IS the initial run from column 1 (2,038 of 2,038 rungs, 0 exceptions)"; "`(d_0 - 1)/(q/6)` in `[0.97, 1.35]`, median 1.005".
+- c38. C29 (L773-778): window has at most two junctions, "0 mismatches at 152 rungs".
+- c39. C30 (L780-781): "`d_0 <= q'`, inside the window by a factor 10-58".
+- c40. C31 (L790-791): "at `j = +-1`, `i = 0` the admissible gears are exactly `{7, 17, 31}`".
+- c41. C32 (L800-803): "gear 5 holds every window record at 164 of 165 rungs. The top gear NEVER removes a survivor from the window's longest stretch (0 of 160), that stretch is a two-piece fusion at every rung, and a fusion of four or more by one gear occurs nowhere in any window".
+- c42. C33 (L808-810): "`L*` ... is 24 columns from `q = 23` to 43 and 27 from 47, while `F - 1` climbs 33 to 144."
+- c43. C34 (L821, L824-825): "`B(X) = 11.4 (ln X)^2/X`, flat to 6% over a 64-fold range"; open-island count "SUB-POISSON, variance over mean in `[0.76, 0.81]` at all 42 exactly computed `q`" (document says "with an exact mechanism" but does not state it).
+- c44. M34 (L213): top slack values "4, 9, 10, 10, 12, 18, 24, 29" (the identity is EXACT 8 of 8; mechanism given only as "the letter floor `a_L = q'/3` against neighbour shortness", L214-215).
+
+## Construction arguments
+
+- g1. M5, L57-59: because `3 a_g = g -+ 1`, twin gears share an arc, so `{5..q}` "carries only `pi(q) - 2 - pi_2(q)` distinct arcs and must buy both members of every twin pair." PROOF; no stop stated.
+- g2. M6, L62-65: theorem (E): a column above `q` is blocked under `{5..q}` iff blocked under `{5..floor(sqrt(6k+1))}`; exception set "exactly the twin gear pairs striking their own home columns". Stop: used in C28 (L770) "by theorem (E) the top machine is irrelevant inside the window".
+- g3. M7, L67: "A gear exposes nothing below its own square." KERNEL.
+- g4. M8-M10, L72-83: column 0 and antipode always open by the mirror; "The mirror lever is worth exactly one unit ... only `c = +-1 (mod P)` preserves adjacency; there is no mod-4 version." Stop: L83.
+- g5. M9, L76-77: every gap length `>= 2` occurs an even number of times, "so the record never occurs exactly once".
+- g6. M11, L85-89: the self-mirror depth-`J` window is never word-legal for `J >= 3`; stop: "`J = 2` is the only depth needing a hypothesis, and there it is exactly `d_0 != F`."
+- g7. M12 / C30, L91-93, L781-782: the mirror at column 0 gives `(d_0, d_0)`, "hence `F_2 >= 2 d_0`"; stop: "This is the obstruction" (L92-93) and "the mirror forces `F_2 >= 2 d_0` and nothing more, the slack growing to 8x at m53" (L781-782).
+- g8. M14, L100-102: longest run of consecutive openings equals the long arc of the smallest gear; "with gear 5 in the machine the openings are isolated points and dominoes".
+- g9. M15-M16, L105-112: the blocked run through an all-teeth column "is always exactly 1 - both neighbours are open, since `6(k +- 1) = +-1 +- 6 (mod g)` vanishes only if `g | 4` or `g | 8`"; stop: M16 "The record is not anchored at the alignment points ...
+- g11. M21, L138-142: bare alternation capped by `PSORD(q' mod 210) <= 5`; stop: "`L_pad` is untouched and grows".
+- g12. M23, L150-152: from attainment and T3, "`L` is `O(F/q')`, not `O(1)`".
+- g13. M24, L154-159: corridor laws; stop: "Constrains where, never how big (face B1)."
+- g14. M25, L161-165: "A gap word with exposed offsets `X` cannot occur at all if some gear has no admissible phase; since the union has at most `2|X|` elements the whole content sits at gears 5, 7, 11".
+- g15. M28, L178-180: "Exposure at word length `m` is decided by the gears `<= 2m + 2` alone"; stop: "`EXPCAP - L` is unbounded along the ladder".
+- g16. M30, L192-197: "a legal word is always struck in full somewhere, and every new gap is a merged run with legal middles"; stop: "both are open."
+- g17. M32, L202-204: if `F(M) < 2u_q` then `F(M+q) = F_2(M)` exactly; stop: "Closed, but in a regime disjoint from every rung."
+- g19. M35, L217-219: an old gap is fused in exactly 4, 3 or 2 of the `q'` copies: "junction availability never collapses, only piece size does."
+- g20. M39, L240-242: spare-gear lemma: a free gear gives `F(M) >= a + v`; "the excess `E(v) > 0` is exactly 'no free gear'".
+- g21. M40, L245-246: "Every gear is a sole striker in any above-record stretch, teeth-free, in both worlds".
+- g23. M44, L264-269: minimum blocking set of the period record is the whole machine; stop: "Pinning says WHERE the record is, not that an opening is forced into the window."
+- g24. M46, L278-282: "The junction condition is a congruence mod `q'` and the old machine is periodic mod `P` with `gcd(P, q') = 1`, so ... a junction is an ORDINARY opening and the maximum flank sum at junctions IS `F_2(M)`"; stop: "(closes weak point W5: the flank brick is the pair statement)".
+- g25. M47, L284-287: left tiling is the negated right tiling; "forcing exactly two things - a gear acts on both flanks only if `a_g <= S - 2`, and a gear that misses a stretch has `g - a_g >= S + 2`."
+- g26. M61, L369-371: glue lemma: "re-phasing the right flank by CRT under any two-colouring makes the glued middle column an opening, so the glued object is an adjacent PAIR, bounded by `F_2` and never by `F`".
+- g27. M64, L383-387: "recolouring a gear translates its strikes by `v`, so a strike survives iff `v = 0` or `+-d_g (mod g)` - padded gears move free and never cover the shadow, letter gears keep one tooth, all others lose everything."
+- g29. W9, L524-525: "no column ever carries three top gears ... since a prime triple `g, g+2, g+4` above 3 is impossible".
+- g30. W11, L535-540: zones; "So the effective top machine on a range is exactly `{q'..sqrt(6K)}`, a gear machine of the same construction with NO anchor." Stop: "Named, not yet formalised".
+- g31. W12, L544-546: "A non-repeating gear's kill of a bottom-open column coincides with a smaller top gear's, because the smallest prime factor of the cofactor `m` is itself a top gear below `g` striking the same column." Stop: named, to be formalised.
+- g32. C2, L567-572: "A proper strike of a top gear on a bottom-open column has member `g m` with `m` `q`-rough and `m > 1`, hence the member exceeds `q q' > q^2`, so the top machine cannot kill anything in the window." Stop: "The window is the ONLY region of the period where one machine decides alone, and it is 2.4e-6 of the period at `q = 23`."
+- g33. C5, L589-590: "Both cells that need the bottom machine open have longest run exactly 2 at every `q` - gear 5 alone forces it."
+- g34. C9-C10, L618-630: home column takes each non-tooth class twice and each tooth class once;
+- g35. C11, L632-638: both machines open and mirror-symmetric at column 0; inside the placement prefix "every top gear sits on its own home column", so the longest both-open stretch starts at column 0. Stop: C13 L648-649 "What saves the window is only that it sits in the first 2.4e-6 of the period."
+- g36. C18, L675-681: the walk starts on a tooth of the top gear and "the top gear strikes the whole walk exactly once, at its first column"; "The top gear is INERT on its own walk". Stop: `L < d` is measured (one exception `q = 53`), and listed under E1-E4 (L843) "`L < d` and the arc witness are twins within `q/3` of `q^2`".
+- g38. C21, L705-711: "no gear reaches every offset (gear 5 reaches only offsets 1, 3, 4 mod 5)"; doubling law "a gear strikes an offset for exactly `2 chi_g(i)` residue classes of `q`, never an odd number". Stop: face A3 (L834) "the margin through islands equals the unrestricted one".
+- g40. C26, L747-751: the anchor's openings sorted modulo any higher gear miss fair share by fewer than 30; stop: "The rigidity is EXHAUSTED at the first gear above the anchor: after it the survivors are the lower machine's pattern, not the anchor's."
+- g41. C27, L757-763: "a rule written in the lower machine's residues cancels its own saving ...
+- g42. C28, L765-771: "the window statement is `R_min(W) > 1`, i.e. exactly `d_0 <= W`: all of `[q/6, W]` is provably removed from suspicion"; stop: "The location is the bottom."
+- g43. C32, L799-800: nested-decreasing holder law: "for a fixed stretch the set of gears holding it up can only shrink as the machine grows, one-line proof".
+- g44. C17, L670-673: "the only provably droppable gear set in the window is the square gate `g^2 > 6 top + 1`, exact at all 165 rungs but explaining 11 of 143 zero drops"; "every gear makes an exclusive kill in the window at `Q = 997`, so no proper subset of gears determines the window's openings".
+- g45. C6, L597-602: a top gear strikes a bottom-open column iff cofactor and partner are `q`-rough; "the top machine's action on the bottom machine's openings is a union of `2(pi(Z) - pi(q))` coherent twisted copies of the bottom machine". No stop stated.
+---
+
+## The owner's words
+
+- d1. L3-4: "The owner has split the problem into three objects (theory_tree.md, node R4, THE ANALOGY and the CONSTRUCTION RULE / REFINEMENT of 2026-09-06)" - motor, wheels, clutch (L6-16).
+- d2. L470-479, W1 "THE CONSTRUCTION RULE (owner, 2026-09-06)": "The top machine is written on the RAW LINE: gears = primes in `(q, Q]`, each striking its multiples; its twin object is a pair `(n, n+2)` ... Its own anchor is the wheel of its smallest gears ... Whether a set of its lowest gears structures left/right slots as 2, 3, 5 do is to be asked of the wheel in its own residues."
+- d3. L463-464: "the owner's construction rule says why: until now the wheels were inferred only from the motor's behaviour."
+- d4. L535, W11 "THE ZONES (owner, made exact by the manager)": repeating / non-repeating / silent gears; "the effective top machine on a range is exactly `{q'..sqrt(6K)}`, a gear machine of the same construction with NO anchor."
+- d5. L624-625 and L892-896 (B.3): the placement residue law was "Filed as a wheels fact in the owner's opening list"; the document re-files it as clutch C9 because "its content is residues modulo BOTTOM gears".
+- d6. L885-890 (B.2): the walk from `q^2` was "Named in the owner's opening list as a CLUTCH fact"; the document re-files the path as MOTOR and "Only the landing being a TWIN is clutch".
+- d7. L881-882 (B.1): pinned_arithmetic.md's flag quoted: "the owner's raw-line view of the top machine, met from the bottom's side"; the one-third separation re-filed as "the WHEELS' separation 2 seen through the bottom's 6-fold" (L878-879).
+
+## Open leads
+
+- f1. L141-142 (M21): "`L_pad` is untouched and grows".
+- f2. L170 (M26): "the recorded per-`J` flank envelope's conditional step is flagged".
+- f3. L196-197 (M30): "the PAIR statement (`J = 2`) and the CHAIN statement (`J >= 3`); both are open."
+- f4. L92-93 (M12): "This is the obstruction: the pair statement at column 0 reads `2 d_0 <= F + q'`."
+- f5. L331-333 (M55): budget inequality "is the TARGET ... certified rung by rung ... never a law"; "Open, and said so".
+- f6. L231-232 (M37): pinned letter upper half "survives 9 of 9" - no proof stated.
+- f7. L438-441 (M72): "the open lemma `A(K) < (p_{K+1}^2 - 1)/6`" - "PROVED for `K <= 10`" only; `A(K)` by reasoning for `K <= 6` only.
+- f8. L453-457 (M74): gluability exception "not explained by the count of letter gears ... This is face C's only exception."
+- f9. L476-478 (W1): "Whether a set of its lowest gears structures left/right slots as 2, 3, 5 do is to be asked of the wheel in its own residues. RULE, not yet worked".
+- f10. L475-476 (W1): "its interaction laws for pairs and `n`-tuples carry the chain and merge laws with letters `{2, g-2}`" - stated in the rule, no result filed.
+- f11. L540 (W11): the zones "Named, not yet formalised".
+- f12. L546-547 (W12): redundancy lemma "Named as one of the two first things to formalise when the line opens".
+- f13. L463 (section 2 head): "Little is on the record" for the wheels.
+- f14. L762-763 (C27): "only a rule whose definition involves the gears ABOVE could."

@@ -1,0 +1,5 @@
+Lane 31 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/alignment/harvest_archive.md : lines 2832-3687 only (the file has 3687 lines; the rest belongs to another lane)
+research/alignment/harvest_lanes.md : whole file, lines 1-1542
+research/alignment/harvest_shared.md : lines 1-946 only (the file has 1539 lines; the rest belongs to another lane)

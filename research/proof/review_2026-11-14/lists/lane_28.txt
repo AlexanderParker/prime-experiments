@@ -1,0 +1,16 @@
+Lane 28 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/novel/merge-law.md : whole file, lines 1-214
+docs/novel/mirror-parity-laws.md : whole file, lines 1-726
+docs/novel/moment-degree-ceiling.md : whole file, lines 1-304
+docs/novel/nilpotent-invariants.md : whole file, lines 1-232
+docs/novel/nontensor-sector.md : whole file, lines 1-211
+docs/novel/old-machine-spectrum.md : whole file, lines 1-491
+docs/novel/paired-hlb-cycles.md : whole file, lines 1-354
+docs/novel/paired-holt-recursion.md : whole file, lines 1-187
+docs/novel/paired-jacobsthal-values.md : whole file, lines 1-539
+docs/novel/per-j-window-analogues.md : whole file, lines 1-282
+docs/novel/phase-saturation-arity.md : whole file, lines 1-194
+docs/novel/pole-phase-law.md : whole file, lines 1-173
+docs/novel/polignac-cap.md : whole file, lines 1-164
+docs/novel/potential-arity-ladder.md : whole file, lines 1-252

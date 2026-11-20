@@ -1,0 +1,5 @@
+Lane 43 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/proof-search/archive/agents-shared-full-r20-24.md : lines 3865-4100 only (the file has 4100 lines; the rest belongs to another lane)
+docs/proof-search/archive/constructor-full-r1-19.md : whole file, lines 1-2111
+docs/proof-search/archive/constructor-full-r20-24.md : whole file, lines 1-1563

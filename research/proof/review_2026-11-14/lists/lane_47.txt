@@ -1,0 +1,8 @@
+Lane 47 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/the_wall.md : whole file, lines 1-789
+research/proof/dead_branches_reopened.md : whole file, lines 1-621
+research/proof/dead_branches_reopened_2.md : whole file, lines 1-218
+research/proof/dead_branches_reopened_3.md : whole file, lines 1-410
+research/proof/dead_branches_reopened_4.md : whole file, lines 1-447
+research/proof/tree_review.md : whole file, lines 1-591

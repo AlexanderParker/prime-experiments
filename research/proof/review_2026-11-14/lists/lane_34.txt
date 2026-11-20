@@ -1,0 +1,4 @@
+Lane 34 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/proof-search/agents-shared.md : lines 7160-8557 only (the file has 8557 lines; the rest belongs to another lane)
+docs/proof-search/alignment-rules-index.md : lines 1-1937 only (the file has 2384 lines; the rest belongs to another lane)

@@ -1,0 +1,322 @@
+# docs/novel/README.md
+
+## Objects
+
+- The register itself (3-5): "Anything the search produces that MIGHT be new to mathematics gets its own document here. 'Potentially novel' is the bar".
+"NOVEL* = novel as far as searched" (38).
+- Merge law (40): "F(M+q') from the old machine's gap word alone".
+- Literal chains (46): "literal chains <= 6 members forever, function of q' mod 210".
+- gcd classes / corridor (48): "12 of 24 gcd classes forbidden, dichotomy".
+- Paired Jacobsthal function h_2 / j_2 (57, 112): "exact h_2 values"; "the paired Jacobsthal function j_2".
+- Extension-deficit ladder (59-62): "over complete winner sets: 9, 18, 36, and then ZERO at 23->29".
+- Per-difference family F_d and fixed-twin ladder F(2,37..53) (66-67).
+- Twin percentile (75): "twins at 13.3rd percentile of own family".
+- Depth-sum (80): "sum_j W_j(g) = prod_q c_q(g), closed-form sum rule over all window depths".
+- Machine DFT and golden mode (89-90): "spectral gap phi/3 machine-independent (gear 5's golden mode); T3 law 3u = (q+1)/2".
+- Paired Holt recursion (92-94): "n_g(M+q') = sum coef(w) n_w(M), coef position-free".
+- Renewal ladder (97-98): "nested closed-form CRT upper bounds on joint qualifying-gap counts mod primorials (exposure bound -> exact)".
+- Matrix formulation (102-105): "F = nilpotency of BS = (x)S - (x)(ES); merge = lift-tensor-delete"; "charpoly(C_5) = (x-3)(x^2-x-1)^2".
+- j_2 upper-bound ladder (112-125): rungs "1, 3E quasi-poly, 2E exp-19, 2E' 17, 2E'' 15, 2G 8.04162, 2G-inf floor 7.93727, 2 at 4.266 by citation".
+- "Cover only the z-ROUGH numbers" restatement (188-190): "one log thinner than ordinary - the structural separation".
+- Layered Erdos-Rankin construction (214-216): "the Erdos-Rankin construction run k times, one layer per available residue class, giving the k-class Jacobsthal function j_k".
+- j_k family (246-252): "max over admissible k-tuples E of the largest gap between consecutive n with all n+E_i coprime to m"; covering restatement "j_k(P(z)) - 1 is the longest interval coverable by choosing at each prime p <= z a set S_p of classes with |S_p| <= min(k, p-1)".
+- c_q(g) and the pinch (279-281): "c_q(g) = q - nu_q({0,2,6g,6g+2})"; "pinch theorem N2 - sum N3 <= n_g <= N2"; n_g "the twin-slot gap population" (296).
+- Non-tensor sector (299-300): "the part of the machine that does NOT factor over gears, measured as Schmidt rank across gear cuts".
+- Farey-Chebyshev spectrum (309-311): "spec(BS + (BS)^T) = union over gaps g of {2cos(pi j/(g+1))}".
+- Corridor-phase chain (326-329): spectrum "is the image of the e-th roots of unity ... under the Moebius map mu(w) = rho w/(1 - (1-rho)w)".
+- Phase-vector reordering (335-336): "openings sorted by phase vector have exactly 2n distinct gaps (n gears)".
+- Tooth counterfactual family (344-345): "keeping the gears and the survivor count and moving only the teeth (+-v_q over all (q-1)/2 half-widths)".
+- Increment-law margin (352-353): "s_min - (F(M+q') - F_2(M))".
+- Record law (370): "max(F_2, max_J Q*_J) = F(M+q')".
+- Peel bound (381-382): "the PEEL BOUND on the FLANKS (min flank > s_min)".
+- L(M) (386): "the depth cap, = A_kill - 1"; bare alternation "(a,b,a)"; self-mirror 2-window "(d_0, d_0)".
+- Walk transform (388-390): "the distance-to-next-opening function W has What(m)(1 - e(m/P)) = -e(m/P) Ghat(m) at every nonzero frequency, where Ghat is the GAP-WEIGHTED opening transform".
+- L_g(M) (411-412): "the length L_g(M) of the longest realised legal word (= A_kill - 1)".
+- Seeding backlog (421-436): "COMPLETE 2026-08-23 (all 10 written up and checked; kept for provenance)"; the ten seed lines restate merge-law, literal-cap, corridor-law, polignac-cap, suppression-law ("F_j - qualmax_j ~ lambda*(j-2)*ln(1/p_1)", 427), paired-jacobsthal-values, twin-percentile, tooth-sharing-pinning, deletion-spacing, saturation-theorem.
+- Exact spectra by CRT+SAT (437-438): "exact gap/hole/window spectra of unscannable machines by CRT+SAT".
+- Corridor resonance (440-441): "extreme gaps phase-locked mod 35: barely damped wave, peaks at slot separations 35/70/105, stable pinned classes {7,12,17,18}".
+- Pole phase (442-444): "126 deg = the pole phase 90 + 180k/p of the one-sided lattice (arg(omega/(1-omega)))".
+- Mirror-degeneracy count (451): "P - prod(q+1)/2".
+- Kill spacings of an added gear (459-460): "lie in the two letter values {2u', q'-2u'} (+ exact q' padding), strictly alternating".
+- Covering LP dual certificate, threshold W*, pair visibility (466-469): "scan-free F(M) upper bounds by LP duality over the exact phase-covering IP"; "q_a q_b > 4W kills a pair outright".
+- Requirement (D) (469-471): the step statement "F(19) <= 37 = F(17) + 19"; elsewhere "F + q'" as the budget (629).
+- Marginal consistency (487-488); integrality gap B(y)/F(y) (517).
+- Composed row from the Costello-Watts recursion (524-526): "sum_q S_q - sum_ij n_ij >= W, with n_ij the exact pair minimum over the lower gears' phases".
+- Product-measure margin (547-550): "E_u[f] = W*Pi(y) - Delta(y,W), where Pi(y) = prod_{5<=q<=y}(1-2/q) is the machine's OWN survival density"; STAR-k (558-559): "holding gear 5's phase explicit".
+- Kleene generator (562-566): "F(M+q') = L^T (x) K* (x) R exactly, where K is the max-plus matrix of qualifying-and-T3-alternating successor steps and K* its Kleene star"; history ladder A_m (569-570): "state = the last m-1 gap VALUES, edge = a REALISED m-tuple".
+- Q*_J (582-583, 631-635): "Q*_J is definitionally layer J-2 of K*"; word-legal criterion: "the middle gaps must form a legal KILL WORD (each in V = {0,+s,-s} mod q', induced letter word of prefix-sum range <= 1)".
+- Blocked walk N = BS (591-592): "PERMUTATION-similar to the direct sum over the machine's GAPS of nilpotent Jordan blocks (one J_g per gap)".
+- Potential certificate (605-606): "F(M) <= 1 + osc(h) for any potential with h(k) >= h(k-1)+1 at every blocked slot".
+- Lap-phase transfer (619-623): "a window of the machine r gears ahead is a window of THIS machine plus r free CRT phases"; descending ladder of bands (652-654).
+- Survivor generator (670-673): "ONE extra transition: a skip of weight d_i + d_{i+1} through the unique SURVIVING opening".
+- Mirror (685): "the opening set's exact symmetry k -> -k"; self-mirror window; antipodal slots "(P+-1)/2" (701); d_0 (715).
+- Cell matrix (744-747): "M[i][s] indexed by (start exposed phase, exposed-step count mod p-2)".
+- Scan-free dictionary (769-773): "a gap tuple is realised iff a set-cover CSP over the gears is feasible ('the prefix-sum points open, every interior point covered')".
+- Qualifying dictionary D_j (785-789): "the stratified family D_j of realised qualifying j-windows"; K "the longest qualifying run".
+- Phase saturation (807-809): "a gap word with exposed offsets X cannot occur at all if some gear q has no admissible phase, i.e. if (X mod q) u ((X - s_q) mod q) = Z_q with s_q = -2*6^{-1} mod q"; A_kill; padded alternation "(s, q'+(q'-s), s)" (824).
+- A_relax(M) and N(M) (829-831, 839-840): "the order at which the pure alternation stops being realised"; "N(M), the smallest m at which A_m is acyclic, which must break PADDED cycles too".
+- Case split and windowed statement (847-851, 861-863): "holding the k smallest gears' phases makes case w the same vehicle on [0,W) minus what they block"; "prescribing open positions decides ADJACENT-GAP-PAIR realisability"; increment width "W_inc = F_2(M) + s_min(q')" (876).
+- Delta_J (888): "Delta_J = Q*_J - F_2"; J_max(M); middle-sum lemma; peel bound.
+- Spectrum-depth certificate (907): "F(M+q') <= max_{2<=J<=J_max} F_J(M)".
+- L(M) (933): "the longest REALISED legal letter word"; par-trading residual (949-951): "eps(v) = Phi(u) - Phi(v) - x, the failure of the flank envelope to pay for one added letter".
+- Realised gap m-tuple dictionary (961-962): "D_m(M) subset D_m(M+q') for every q' > 2(m+1)".
+- Inflation onset (971-974): "the dictionary transfer M -> q' is exact below a sharp span and over-generates above it, and that span is min span of D_4(q'') \ D_4(q') with q'' the NEXT prime".
+- X_5(M) and Y_5 (983-986): "X_5(M) = 9 with the SAME witness (1,2,3,2,1) at every machine"; "Y_5 (the same minimum with the saturated walks removed)".
+- Walk screen (991-993): "screen the transfer's walk, not its emission".
+- Models (A) and (B) and the ratios R_k, f_k (1009-1019): "the two live growth readings of h_2 differ by (log z)^(k-1)"; reduced lattice "j_k = D(m+1) with D = prod_{p<=k+1} p" (1005).
+- Anchor-2,3,5 layer laws (1042-1057): chain law (L1), neighbour-of-hit (L2), phase-reduction record law (L3) with F_bc, and D_g (L4).
+- Counter ladder (1063-1066): "A_m (abstract T3-legal words, closed form) >= S_m (the exposure half: words whose prefix-sum set has a slot with all points open ...) >= S_m^(2) >= S_m^(4) >= D_m (the cover half: realised words; D_m > 0 iff L(M) >= m)"; "EXPCAP(M) = max{m : S_m > 0}" (1067-1068).
+- Bare letters and PSORD (1078-1083): "a, b the two BARE letters (the smallest positive values in the two nonzero legal classes, a + b = q', 3a = q' -+ 1)"; "PSORD(c) is the longest bare alternation (max over the two phases, counted in letters) admissible at {5,7}"; L_bare, L_pad; requirement (B) "L_pad bounded" (1091-1093).
+- Walk from q^2 (1117-1118): "the walk from q^2 under {5..q} STARTS ON A TOOTH of the top gear (6 k_0 = q^2 - 1 = -1 mod q)"; the square gate (1120-1122): "the deepest layer of the walk is the top gear itself IFF q^2 - 2 is prime"; level-free transfer rule (1124-1127).
+- Orders of interaction of the path (1132-1151): order 0 "the anchor", order 1 "one gear", order 2; the quadratic-residue bar; the square phase vector; sole-striker tooth; depth profile "dip-plateau-spike (2.42 / 3.27 / 3.77)".
+- Island witness (1161-1162): "for every prime 1489..19997 an offset in {5,10,12,17} mod 35 below the top gear's next tooth is struck by no gear"; cover number K(d).
+- Junction theorem (1163): "junctions of M+q' are ordinary openings of M, the max flank sum at junctions is F_2(M)".
+- Wheels and exhaust (1167-1168): "The wheels are the top machine (the primes in `(q, q#]` on the raw line, teeth at 0 and -2, dominoes {x, x+2}); the exhaust is every tier above them."
+- Law register (1168-1171): "W1-W85 and X1-X8, in research/proof/law_register.md";
+- Real-teeth record (1190-1191): "The correct name for `F_top` is the **real-teeth record**, not the paired Jacobsthal function".
+- Domino (1193-1194): "every strike has a partner exactly 2 away, so a gear's struck set is a disjoint union of dominoes {x, x+2}".
+- Gap census N_d, signature, r(d) (1220-1227): "r(d) = the parity covering number".
+- Run spectrum and all-struck count (1239-1244): "A(L) = prod(g-2-L)"; "the all-struck count C"; "T(j,k,e) a path convolution".
+- Mex form (1255-1256): "the next open pair after x is x + mex of the 2m residues {(-x) mod g, (-x-2) mod g}".
+- Mirror and shield in the wheels (1272): "the mirror n -> -n - 2 with the shield n = -1 its unique fixed point"; origin clump (1274).
+- Core / tail and domino cost (1284-1287): "F_top = max{L : min over core phases of the domino cost D(U) <= t}".
+- Striker-parity bit (1301-1302): "the XOR of the gears' masks, a Liouville-type bit restricted to G".
+- Anchor rescaling (1311-1314): "F(G+{2}) = 2F_2(G)+1, F(G+{3}) = 3F_3(G)+2, and F(G+{2,3}) = 6 F_col(G) + 5".
+- Smooth zone (1329-1330): "for n <= Q - 2 the pair n is open iff n and n+2 are both q-smooth".
+- Quiet-zone families (1348-1351): "the zone's open pairs are the DISJOINT UNION, over q-smooth pairs (s, s') with gcd(s,s') | 2, of the linear twin-prime problems s'P' - sP = 2 in primes above Q".
+- Range record as first hit (1370-1371): "F_range(N) = max{d : W/c(d) <= N} - 1".
+- Exhaust stack (1382-1386): tiers, "cut_k = tier k's period = tier k+2's lower edge", "HOME STRIKE or an ECHO".
+- The owner's vocabulary (1408-1411): ENGINE, MANIFOLD, VALVES, EXHAUST (quoted under d).
+- Loaded record rule (1416-1419): "[0, L) is coverable iff min over core phase vectors of D(U) <= t(L), D the domino cost (sum of ceil(run/2) over the step-2 runs of the uncovered set per parity class), core = gears <= L + 1, t = the tail count".
+- Moments M_k(d) (1445); cover polynomial and C_t(d) (1456-1458): "C_t(d) the number of covers of [1, d-1] by t pieces (dominoes {p-2, p} plus the end singletons)".
+- Half turn (1475-1478): "multiplying by 2^{-1} mod W_core conjugates teeth {0,-2} to {0,-1}".
+
+## Laws, each with its status
+
+- merge-law (40-42): "PROVED(paper)+SCRIPT-VERIFIED - PARTIAL OVERLAP".
+- deletion-spacing (43-44): "merge deletions >= q-1 apart, tight - PROVED - PARTIAL OVERLAP".
+- saturation-theorem (45): "q-1 > F(M) implies F(M+q) = F2(M) - PROVED - NOVEL*".
+- literal-cap (46-47): "KERNEL-CHECKED in full since r20 (per-class cap table + census, LiteralCapTable.lean) - NOVEL*".
+- corridor-law (48-49): "KERNEL-CHECKED - NOVEL*".
+- polignac-cap (50-51): "capOf_le_twelve, all 8 gcd classes, empty axiom footprint - KERNEL-CHECKED".
+- suppression-law (52-53): "joint qualifying-gap deficits x26/x6.7/x1400 + rate law - MEASURED".
+- tooth-sharing-pinning (54-56): "twin gear pair pins 4 CRT kill classes closed-form - PROVED".
+- twin-percentile (75-79): "COMPUTED - NOVEL*"; "rank 385/2880, and the 31-class F_max/lambda spread 2.88..7.52 - reproduce exactly".
+- golden-spectral-gap (89-91): "PROVED+SCRIPT-VERIFIED - not yet checked".
+- paired-holt-recursion (92-96): "SCRIPT-VERIFIED (4 rungs exact) - PARTIAL OVERLAP".
+- renewal-ladder (97-101): "PROVED(validity)+SCRIPT-VERIFIED(values) - not yet checked (round 20)".
+- matrix-formulation (102-111): "SCRIPT-VERIFIED (research/matrix_machine.py) - checked 2026-08-24 per piece".
+- j2-upper-bound (112-187): "PROVED(paper)+SCRIPT-VERIFIED (exact rationals) - NOVEL*". Stated rungs: "j_2(p_n#) < 3^(n+1) log^2 p_n" (114); Theorem 2E "j_2(p_n#) <= 1.0963e10 p_n^19 (log p_n)^10 + 1 for every p_n >= 285" (135); Theorem 3E "j_2(p_n#) < p_n^(9.30 log log p_n) for all n >= 3, asymptotic constant exactly 2 lambda_* = 7.1822" (145-146); Theorems 2E'/2E'' "exponent 19 -> 17 FREE (N_pre = 1) and -> 15 at constant cost 135, with 15 PROVED THE FLOOR of FI 7.7 at kappa = 2" (169-170); Theorem 2G "j_2(p_n#) <= C p_n^8.04162 (8.04 log p_n + 1)(log p_n)^2 + 1 with log10 C = 57.5 at p_0 = 151, floor 7.93727" (179-180); "the UPPER-TAIL NESTED one is valid - 168,400 configurations, zero violations" (142-143); HR and ODC "PROVED TO BE ONE EQUATION ... SCRIPT-VERIFIED (research/j2_odc6.py)" (182-185).
+- j2-lower-ladder (188-213): "THEOREM (P1): h_2(P(z)) >= (1.349+o(1)) z log z"; "PROVED(paper)+SCRIPT-VERIFIED (research/j2_lower2.py) - NOVEL*"; certificates "independently sieve-verified at z = 13..10^5 (as run they track ~0.7 z log^2 z)"; round 26: "(P1) is the first PROVED bound with a constant, not the first appearance of the order."
+- jk-family (246-272): "PROVED(paper) + SCRIPT-VERIFIED (research/jk_family.py, research/j2_odcpages.py, both ALL GREEN) - NOVEL*"; "j_3(P(3)) = 6, j_3(P(5)) = 24, j_3(P(7)) = 78 - is a first evaluation"; "beta_k = 1 + 2(e^(1/2k) - 1)^-1 in (4k-1, 4k+1)"; "CONJECTURE j_k(P(x)) = x (log x)^(2k-1+o(1))".
+- paired-hlb-cycles (279-297): "PROVED(paper) +SCRIPT-VERIFIED, local-factor identity KERNEL-CHECKED - PARTIAL OVERLAP"; "word-level census transfer verified exact (6714 + 10489 words, two rungs)"; "EFFECTIVE Polignac in the paired sieve, y_0(g) = exp(Theta(sqrt g)) explicit (gap g provably occurs in M_y for every y >= y_0(g), no scan)".
+- nontensor-sector (299-308): Schmidt rank "EXACTLY 2 at depth 1 (theorem, every cut every machine); <= 2n+1 across the merge cut (theorem ...)"; "TR_low = 6, 17, 54, 161, 326 at machines 11-23"; "PROVED(depth 1, merge cut, 2^n bound) + SCRIPT-VERIFIED ... - not yet checked (round 22)".
+- farey-chebyshev-spectrum (309-325): "PROVED + SCRIPT-VERIFIED (research/nontensor_spec.py) - not yet checked (round 22)"; "<r~> = 0.703, ABOVE GUE"; round 26: "the multiplicity of 2cos(pi a/b) is Sigma(b) = #{gaps = -1 mod b}, INDEPENDENT of a"; true level counts "21/41/113/183/363/549/981/1813/2467 at m11..m41".
+- corridor-eigenvalue-closed-form (326-333): "PROVED(model) + SCRIPT-VERIFIED(machine) - not yet checked (round 22)"; "Matches every measured lambda_2 (m11-23, mod 35 and 385) to 1-2% in modulus and < 1.8 deg in argument".
+- two-n-gap-reordering (335-342): "PROVED + SCRIPT-VERIFIED (r27 ...) - KNOWN IN MECHANISM / PARTIAL OVERLAP, checked 2026-08-29".
+- walk-transform-pole-identity (388-409): "PROVED (identities) + SCRIPT-VERIFIED to 5e-16 at m11..m19 - CHECKED 2026-09-03"; "sum_m |Shat|/P = prod_q S_q/q with S_q = (q-2) + sum_k |2cos(2 pi k/q)| is INDEPENDENT OF THE TEETH".
+- legal-word-length-mechanism (411-419): "MEASURED - not yet checked"; model against real "3.7/3, 4.0/3, 4.0/2 at m29/31/37 against the naive 8/9/10".
+- corridor-resonance (440-441): "MEASURED - not yet checked".
+- pole-phase-law (442-447): "MEASURED+PROVED(identities) - not yet checked (round 21)"; "the DIFFERENCED histogram's transform is real (+-0.4 deg, m19-37)"; "golden constraint phi^2(N0+N1) = N2+N4+2 phi N3".
+- eigenvalue-statistics (448-458): "SCRIPT-VERIFIED on closed-form spectra - not yet checked (round 21)"; "<r~> = 0.3862 at 1.3e8 exact levels, KS->Poisson 0.002"; round 27: "the degeneracy count is now a THEOREM at every machine".
+- two-teeth-kill-spacing (459-465): "KERNEL-CHECKED(T1-T5, proofs/TwoTeeth.lean + MergeLaw.lean, r21 formalist)+MEASURED(M1) - not yet checked (round 21)"; "fuel <= 1 + 3*span/(q'-1) closed form".
+- covering-lp-certificates (466-485): "W* = 8/21/31/37 at machines 11/13/17/19"; "F(19) <= 37 = F(17) + 19 PROVES THE (D) STEP 17->19 exactly from 37 rationals with no period scan"; round 23 "KERNEL-CHECKED (proofs/CoveringCert.lean, `F19_le_37` / `D_17_19_lp`, standard three axioms)"; round 27 "`CaseCert23.D_19_23_case` and `CaseCert31.D_29_31_case`, hypothesis-free"; otherwise "SCRIPT-VERIFIED ... PARTIAL OVERLAP".
+- consistency-over-degree (487-502): "SCRIPT-VERIFIED exact both ways (research/lp_degree_range.py)"; "the CONSISTENT degree-2 LP is infeasible with an exact certificate (660/37 < 664/37, 106 integers over one denominator)"; "the vehicle proves four consecutive rungs 7->11, 11->13, 13->17, 17->19".
+- moment-degree-ceiling (503-523): "SCRIPT-VERIFIED exact"; "Sharp ceilings degree 1 -> machine 13, degree 2 -> 29 ..., degree 3 -> >= 151; required degree ~ 2*S1(y) ~ 4 log log y"; integrality gap "measured 2.29, 1.82, 1.56, 1.48, 1.41, 1.47, 1.28, 1.08, 1.42 at 7->11 .. 37->41".
+"(6 of 6 pre-registered judgments recorded, one split)".
+- product-measure-frontier (547-561): "Proved identity: ... A(y) = 1 - 2*S1 + 4*sum_{i<j} pi_i/(q_i q_j) equals Pi(y) EXACTLY"; "W_u = 10/48/83/135/211/362/558 at y = 29/31/37/41/43/47/53"; "SCRIPT-VERIFIED exact, no float anywhere ...
+- kleene-generator (562-590): "SCRIPT-VERIFIED (exact, full period, steps 11->13 .. 29->31 ...) - not yet checked (rounds 22-23)"; "A_m is nilpotent exactly when m > A_relax(M)"; round 26: "max_J Q*_J = F(M+q') is exactly this document's identity and is a THEOREM"; "VERIFIED EXACTLY AT EIGHT STEPS 11->13 .. 37->41 with no depth cap and no span cap ... attaining depth J* = k_win + 1 every time."
+- nilpotent-invariants (591-604): "PROVED + SCRIPT-VERIFIED exact integers (... machines 11-19) - not yet checked (round 23)"; "||N^n||_op = 1 for n<F then 0"; "w(N) = cos(pi/(F+1)) EXACTLY"; "r_eps = eps^(1/F)".
+- potential-arity-ladder (605-618): "PROVED (T1,T2) + SCRIPT-VERIFIED LP ladder"; "arity 2 gives 1.11x, 1.63x, 2.06x the true F at m11/13/17"; "Open threshold sigma >= r/2".
+- old-machine-spectrum (619-656): "PROVED (elementary) + SCRIPT-VERIFIED (anchors exact; the two repairs seeded at budget-1 and span-capped at 200, stated) - not yet checked (rounds 23, 25)"; "(B) asserted at all 32 (M,j) pairs with both sides known, and it PINS F_2(41) = 103"; "max_J Q*_J = 88 = F(37) at 31->37 and 58 = F(31) at 29->31"; round 27: "max_J Q*_J(53; legal for 59) <= 203 < 204 = F(53) + 59, so (D) HOLDS AT 53 -> 59, and 161 <= F(59) <= 178".
+- survivor-generator (670-684): "PROVED + SCRIPT-VERIFIED (j = 2)"; "F_2 = 16, 25, 31, 39, 55, 68 against the independent pair census"; round 26 "KERNEL-PROVED SOUND AT 11 -> 13 ... (proofs/Gen11Sound.lean, generator_sound)".
+- mirror-parity-laws (685-742): "PROVED (elementary) + SCRIPT-VERIFIED m11..m29"; round 26 kernel: "proofs/Mirror.lean, mirror_gear, antipode_open, self_mirror_unique, footprint [propext, Quot.sound]"; round 27 kernel: "`Mirror.even_card_involution`, `window_count_even`, `adjacent_equal_even`, `none_of_at_most_one`"; round 29: "The self-mirror depth-J window is NEVER word-legal for J >= 3"; "Gated at m11..m23, J = 2..7, 185 assertions"; round 30: "gated on all 24 exact record windows on file (150 assertions ...)".
+- gear-cell-decomposition (744-768): "PROVED (elementary) + SCRIPT-VERIFIED m11..m31"; "2(N_1-N_4) = N_2-N_3"; "THEOREM: (N_2+N_3) - 2N_0 = 2 (mod 4) at every machine".
+- scanfree-certificate (769-784): "SCRIPT-VERIFIED (finite, exact)"; "the scan-free D_4(23) is SET-EQUAL to Mechanic's full-period census (15,696 tuples)"; "certifies the NEW rung 31->37 (95 <= 95, 3,399 queries)"; "measured decay of incr/q' from 0.385 to 0.0145".
+- qualifying-dictionary-rung (785-806): "KERNEL-CHECKED (given the census) + SCRIPT-VERIFIED full period, four-gated at both machines"; "(proofs/Machine31.lean, D_29_31, one named census hypothesis; the six dictionary checks have an EMPTY axiom footprint)"; "Q_j(31;12) = 68,85,90,91,90,88".
+- phase-saturation-arity (807-827): "SCRIPT-VERIFIED (finite, exact)"; ceilings "6, 2, 2, 2, 5, 3, 3, 4 at 31->37 .. 61->67, ATTAINED at 47->53 where A_kill = 5"; round 27: "A_kill(53->59) MEASURED = 4 EXACTLY"; "A_kill - ceiling is now -2,+1,+1,+1,0,+1 at 31->37..53->59".
+- uniform-order-bound (828-845): "A_relax(M) ... is <= 5 AT EVERY MACHINE, by phase saturation at gears 5 and 7 alone"; "<= 4 except on the six classes q' = 37, 53, 83, 127, 157, 173 (mod 210)"; "SCRIPT-VERIFIED (finite, exact) (research/uniform_order.py) - not yet checked (round 27)".
+- restricted-covering-certificates (846-883): "SCRIPT-VERIFIED (finite, exact rationals ...)"; "IT CERTIFIES EVERY (D) RUNG THE PROJECT HAS ... HYPOTHESIS-FREE from the list of primes alone"; "F(19) <= 25, F(23) <= 34, F(29) <= 43 all certified at k = 2"; "F_2(19) <= 31 and F_2(23) <= 39"; "zero unsound cells in 277"; round 27: "the NINTH RUNG 41->43 finished (all 385 cases at k = 3, 18,649,193 exact ops ...)"; kernel "`CaseCert23.D_19_23_case` (19->23) and `CaseCert31.D_29_31_case` (29->31, 35 case modules), no census hypothesis anywhere".
+- even-j-mechanism (930-960): "PROVED (two theorems) + SCRIPT-VERIFIED (21 of 22 recorded Q*_J cells reproduced, 0 mismatches) - CHECKED 2026-09-03"; "Q*_J > -inf iff L(M) >= J-2 ... so J_max = L+2 and A_kill = L+1"; "THE SAME-TOOTH LEMMA (proved, 38/38)"; "L(43) = 2 and L(47) = 4"; "Phi(37) + 37 = F_3(31) exactly"; "MEASURED: |eps| <= s_min at 14 of 14 LITERAL cells and 10 of 16 PADDED cells (all six failures carry the letter q'), and max |eps| = 4 along the maximising chains, against s_min 4..14".
+- dictionary-monotonicity-onset (961-999): "(a) PROVED + SCRIPT-VERIFIED, (b) MEASURED 6/6 - CHECKED 2026-09-03"; (a) "Checked at all six exact pairs 13->17 ... 31->37 ... and at output arities 2,3,4,5,6,7"; "THE HYPOTHESIS IS SHARP"; (b) "onset ladder 13, 15, 17, 25, 31, 41, 53, 68 at 11->13 ... 37->41"; "the refined form is 20 of 20 and the simple form 12 of 20"; "onset/Y_5 = 1.389, 1.409, 1.367, 1.395".
+- jk-growth-discriminator (1000-1041): "SCRIPT-VERIFIED (values) + MEASURED (statistics)"; "j_3(P(z)) = 180, 306, 612, 972 at z = 11, 13, 17, 19"; "j_4 = 30, 150, 420, 1230 and j_5 = 180, 930, 2070, 5490"; round 29 "j_3(P(23)) = 1398, j_4(P(17)) = 2340, j_4(P(19)) = 3810"; "the answer is 1398 EXACTLY TO THE UNIT (R_3 flat to 0.13% where (B) needs +13.4%)"; "e_k/(k-1) = 0.61, 0.37, 0.48, 0.43".
+- anchor-235-layer-laws (1042-1061): (L1) "KERNEL-CHECKED for every g (AnchorChain.chain_law, no_two_up/down)"; (L2) "KERNEL-CHECKED (neighbour_of_hit)"; (L3) "copy_phase + phase_bijective, KERNEL-CHECKED"; "F_bc = 4,6,10,17,24,33,42 (corpus 5..43) at {5..7}..{5..29} and 58, 88, 91 at 31/37/41 SCRIPT-VERIFIED exact, and at machine 17 KERNEL-CHECKED at both ends (AnchorRecord17.record_max, phase_is_machine, F17_eq_18 ...)"; (L4) "D_g = A_kill(M -> g), 7 for 7 (Mechanic C49), so D_g = L(M) + 1 - SCRIPT-VERIFIED; D_g bounded OPEN".
+- cover-half-counter-ladder (1062-1076): "THEOREM: exposure at length m is decided by the gears <= 2m+2 alone"; "MEASURED, exact, m11..m53: EXPCAP(M) = ... 1,1,1,4,2,3,5,18,13,10,5,21 against L = 1,1,1,2,1,3,3,2,2,2,4,3";
+- bare-word-uniform-cap (1077-1100): "L_bare(M) <= PSORD(q' mod 210) <= 5 for every machine"; "PSORD takes the values 1 (24 classes), 2 (4), 3 (14), 5 (6 ...); PSORD = 4 is EMPTY"; "PROVED (the cap) + KERNEL-CHECKED (S, PSORD <= 5) + SCRIPT-VERIFIED (the tables)"; kernel "proofs/BareAlternation.lean ... S_card, psord_le_five, psord_ne_four by decide"; "L_pad = 0,0,0,1,1,1,2,2,2,2,3,3 at m11..m53".
+- spectrum-bound-on-L (1101-1116): "L(M) <= 2T + 1 - p, and unconditionally L(M) <= 2 F(M+q')/q' + 1"; "(D) whenever 8 F <= q'^2 - (F_2 - F + 12) q' + 16 - true at 8 of 13 corpus steps"; "Gated at all 165,584 rows of the tooth-counterfactual family, 0 violations - PROVED (paper) + SCRIPT-VERIFIED".
+- walk-tooth-frame (1117-1130): "PROVED (elementary) + SCRIPT-VERIFIED"; top gear "strikes the whole walk exactly once, at the first column - one exception in 667 walks (q = 53)"; square gate "ZERO exceptions in 667 walks (153 open, 514 shut)"; landing pair "0 failures at 667 landings"; transfer rule "832,915 checks, 0 mismatches, and the j = +-1, i = 0 set is exactly {7, 17, 31}".
+- walk-path-transforms (1132-1159): "PROVED (elementary) + SCRIPT-VERIFIED"; "NEVER on 11|13 (0 of 2,260)"; gear 5 "exactly 2/5 of the path (0.4025 of 88,677 columns)"; order 1 "0 disagreements in 493,101,490 checks"; "EXACTLY the gears g = +-1 mod 8 at i = 0 (0 of 3,212 first-column strikers outside that class)"; "(iv) ONE TOOTH PER RUN ...: 2 exceptions in 2,260, q = 53 forward and q = 31 backward".
+- walk-path-parts (1160): "EXACT to q = 19,997"; "L never 1 mod 5, 15-class law mod 35, top gear inert beyond offset 0".
+- reachability-landscape (1161): "EXACT".
+- flank-walk (1163): "EXACT"; "the window has at most two junctions (columns of q' and q'^2)".
+- wheels-domino-form (1193-1201): W3, W4, W54 "KERNEL-CHECKED, no hypothesis (`partner`, `strikes_iff_domino`, `open_of_open_add_four`, `no_start_gap`)".
+- wheels-record-parity (1202-1219): "W17 the parity law F_top = 2m - (m mod 2) for gears above 2m+1"; "W44 the triple record F_3 = 3m EXACTLY"; "KERNEL-CHECKED as equalities (`parity_law`, `triple_law`, both `IsGreatest`) + MEASURED (W29 11 of 11, W71 7 boundary pairs, W30 exhaustive over 8,855 sets, 0 exceptions)".
+- wheels-gap-census (1220-1238): W22-W26, W85 "PROOF (CRT + inclusion-exclusion; not in the kernel) + MEASURED (15 wheels every gap length and the full 6.7e9 period of an eight-gear wheel to d = 16, 0 mismatches; W25 rests on the OPEN vanishing M_k(d) = 0 for k < r(d), open item O-W1)".
+- wheels-run-spectrum-duality (1239-1254): W11, W45, W46, W50 "PROOF + MEASURED (12 wheels every L; all five C-identities 10 wheels; T brute-forced to j = 12; spectral minima 3.3e-07 to 3.1e-05, never 0)".
+- wheels-mex-walk (1255-1269): W39, W66, W43, W73, W47/W74 "KERNEL-CHECKED as `IsLeast` (`mex_form`, `triple_mex_form`) + MEASURED (1.4M positions nine wheels; 94,774 positions 18 wheels for W66; 890,501 certified column walks; 391,048 hop positions, 0 exceptions throughout)".
+- wheels-symmetry-and-census-parity (1270-1283): W8/W70, W7, W35, W67, W6 "KERNEL (W7, W8) + PROOF + MEASURED (23 wheels; brute force over all W^2 affine maps at seven wheels)".
+- wheels-core-tail (1284-1300): W16, W31, W62, W61, W63, W18, W33 "PROOF (W16 exact by CRT, validated against the full-period scan 15 of 15; W62 proof sketch being closed in top_machine_7.md, 0 mismatches on 13 known records and 89 sets decided) + MEASURED".
+- wheels-xor-parity-bit (1301-1310): W52 "MEASURED, 10 of 10 wheels, both parities of m"; W51 "#even - #odd = prod(g-4) ... KNOWN".
+- wheels-anchor-rescaling (1311-1328): W72 "PROOF (mechanism) + MEASURED, 30 of 30 exact, records from 5 to 107"; "6 F(M) against the REAL twin-candidate max cyclic gap at p_n# ..., **7 of 7 exact** at n = 3..9 - 12, 30, 42, 66, 108, 150, 204".
+- wheels-smooth-zone (1329-1347): W55-W58, W64 "KERNEL (W55 = `smooth_zone`) + PROOF + MEASURED (36 machines, 0 exceptions; ratio truth/bound exactly 1.000 at 17 of 36)";
+- wheels-quiet-zone-families (1348-1369): W79-W84 "PROOF + MEASURED (1,510 families at q = 5, Q = 10^4, 0 forbidden gcds among 5.4 million pairs; 11.5 million walk positions, 0 mismatches; 48 machines for W82, 0 exceptions)".
+- wheels-range-record-first-hit (1370-1381): W32 "MEASURED, within one unit at 19 of 21 checkpoints over three eight-gear machines, N = 10^4..10^10"; "the wheel record IS reached, at 0.005% to 10.9% of the period".
+- exhaust-stack (1382-1401): X5, X6, X1-X4, cut recursion "KERNEL-CHECKED, 48 declarations, zero sorries, no native_decide (proofs/MachineStack.lean) - **KNOWN**".
+- manifold-loaded-record-rule (1416-1437): W88 "KERNEL (`loaded_record_rule`, both directions; `ends_join_iff`;
+- manifold-parity-law-derived (1438-1444): W90, W91 "KERNEL + PROOF" (`parity_law_of_rule`).
+- manifold-moment-vanishing (1445-1455): "W92 M_k(d) = 0 for k < r(d) PROVED"; "W93 r(d) = D(d-1)"; "W95 ... M_{r(d)}(d) = (-1)^r r! C_r(d)"; "PROOF, d = 2..26 exact"; "Closes O-W1 and W25's hypothesis: the degree law is a theorem".
+- manifold-cover-polynomial (1456-1474): W96-W100 "PROOF, every coefficient d = 2..26 and 27 universal (d, G) cases, 0 mismatches"; "C_r(d) = d/4 - 1, 1, (d+6)/4, ((d+1)/4)^2 by d mod 4"; record multiplicity "18, 96, 24, 24, 480, 6480, 1440, 720 at d = 6..13, 8 of 8".
+- manifold-half-turn (1475-1487): W101 "PROOF (CRT) + MEASURED 19,896 phase vectors, 0 mismatches".
+- exhaust-first-pass (1488-1509): X12 "KERNEL `cutMono_of_five_le`, so `stack_open_iff_twin` is unconditional at q >= 5"; X19 "36.9% .. 86.6% over five decades at q = 5 - MEASURED"; X20 "F = max(F_smooth, F_quiet) at 9 of 9"; X24 "twin counts of (Q, 2Q] identical at q = 5 and 7".
+
+## Regularities whose mechanism is open
+
+- 52-53: suppression-law deficits "x26/x6.7/x1400 + rate law - MEASURED". mechanism: open in the index line.
+- 59-62: extension-deficit ladder "9, 18, 36, and then ZERO at 23->29". The residues are said to be what "the cap law predicts"; the zero itself has mechanism: open here.
+- 75: "twins at 13.3rd percentile of own family - COMPUTED".
+- 193: P1 certificates "as run they track ~0.7 z log^2 z".
+- 303-304: "TR_low = 6, 17, 54, 161, 326 at machines 11-23 ... the tensor rank grows ~ sqrt(P)".
+- 330-333: corridor closed form matches "to 1-2% in modulus"; "the residual IS the anti-correlation".
+- 352-357: increment-law margin favourable at "67-82%"; "at the TWO LARGEST machines the effect STRENGTHENS WITH DEPTH".
+- 386: "P(L>=3 | not admissible) = 0.0000 at every step"; one failure in 14,616.
+- 394-396: "Parseval puts 0.77/0.74/0.71/0.69 of the walk's energy in the closed-form part at m11..m19, DECREASING."
+- 411-419: legal-word length within one unit of the independent-letter model; the count "collapses at the top (4 vs 279 at m29, 216 vs 1,610 then 0 vs 2.5 at m31, 27 vs 10,500 at length 2 on m37)".
+- 440-441: corridor resonance "peaks at slot separations 35/70/105, stable pinned classes {7,12,17,18} - MEASURED" (a closed form for the corridor eigenvalue is given at 326-333; the pinned classes are not derived there).
+- 474-475: the LP optimum "is supported on a SINGLE distinguished gear (all 37 weights on rows (i,5)), is a PALINDROME, and signs by 17 in 12489."
+- 485 and 883: "every cut row is the base cut at all 75 certified cases"; "`n_ab = 0` for 96.4% of the gear-index-1 columns".
+- 516-519: integrality gap "never above 1.48 after the first step, dipping to 1.08 at 31->37".
+- 530-531: composition "keeps the FLAT gap (1.000/1.273/1.278/1.320, W* = 7/14/23/33)".
+- 588: "attaining depth J* = k_win + 1 every time" (eight steps).
+- 630-631: the two failures of the word-free criterion are "confined to depths 6-7".
+- 795-798: "FIRST NON-MONOTONE qualifying spectrum, Q_j(31;12) = 68,85,90,91,90,88"; "K ... did not grow from 29 to 31."
+- 824-826: "at every step whose ceiling is 2 or 3 the answer is ceiling+1 and the lifting word is padded."
+- 888-893: "Delta_J = Q*_J - F_2 lies in [-3,+4] uniformly in BOTH M and J at m11..m41 (against s_min growing linearly), Delta_5 = 0 exactly at both machines where J = 5 is non-empty"; three failing rows "all at machine 31, all containing the padded letter 37".
+- 946-948: "at no other machine m11..m29 does the F_3 maximiser have a legal middle (gated)."
+- 952-954: "|eps| <= s_min at 14 of 14 LITERAL cells ... max |eps| = 4 along the maximising chains, against s_min 4..14".
+- 974-980: inflation-onset law, "MEASURED 6/6", refined form "20 of 20"; "Mechanism half-explained and quantified" (983); "onset/Y_5 = 1.389, 1.409, 1.367, 1.395 at the four largest machines, a band of width 0.042".
+- 1014-1030: "R_1 is FLAT to 4% over eighteen values"; "e_k/(k-1) = 0.61, 0.37, 0.48, 0.43, so the truth on the computed range looks like z(log z)^(k + 0.45(k-1)), strictly between the two models AND AT THE SAME PLACE AT EVERY k."
+- 1056-1057: "D_g = A_kill(M -> g), 7 for 7".
+- 1067-1069: "EXPCAP - L is unbounded along the ladder (16, 11, 8, 18 at m37, m41, m43, m53)".
+- 1084-1085: "PSORD = 4 is EMPTY" (kernel-checked by decide; reason: open stated).
+- 1096-1097: "L_pad = 0,0,0,1,1,1,2,2,2,2,3,3 at m11..m53 and GROWS".
+- 1114: "F/q'^2 = 0.038..0.052 throughout."
+- 1120-1121: the top gear strikes the walk once, "one exception in 667 walks (q = 53)".
+- 1127-1128: "the j = +-1, i = 0 set is exactly {7, 17, 31}".
+- 1147-1149: one tooth per run, "2 exceptions in 2,260, q = 53 forward and q = 31 backward".
+- 1157: "LOWEST-ORDER UNEXPLAINED FEATURE: the length L itself" (the document's own words).
+- 1160: "L never 1 mod 5, 15-class law mod 35".
+- 1161-1162: the island witness: "for every prime 1489..19997"; "every integer coprime to 30 above 2849"; "0 exceptions in 17,748 primes to 200,000, one class 12 mod 35 suffices from 5477, free island within 0.152 d and absolute offset <= 2,392".
+- 1163: "three gear bands with the middle band striking at a constant 0.796".
+- 1205-1211: W29 the collision law, "MEASURED (W29 11 of 11 ...)".
+- 1301-1304: W52, "MEASURED, 10 of 10 wheels"; reason offered ("a record block struck exactly once at every cell always exists") is not marked proved; "W52 is not independent of W29 and they stand or fall together" (1308).
+- 1333: "ratio truth/bound exactly 1.000 at 17 of 36".
+- 1371-1379: W32 "within one unit at 19 of 21 checkpoints"; "it cannot be a theorem in general ..., so THE EXACTNESS IS THE FINDING".
+- 1432-1434: W102 "exact on every set with core density rho ... below 0.376, never above 0.7".
+- 1494 and 1497: X19 share "36.9% .. 86.6%"; X20 "at 9 of 9".
+
+## Construction arguments
+
+- 138-140: the ODC hypothesis holds "for LITERALLY our density, because sifting n and N-n is the same two-classes-per-prime problem".
+- 148-150: "the covering-capacity count explains why the paired problem is quadratic and the ordinary one near-linear".
+- 188-190: "the paired covering restated as 'cover only the z-ROUGH numbers' (one log thinner than ordinary - the structural separation)".
+- 290-291: "the pinch is full-period; primality lives in a share exp(-(1+o(1))y) of it, so nothing transfers to primes".
+- 300-306: Schmidt rank "<= 2n+1 across the merge cut (theorem, and the structural reason the merge law is old-machine-only); but at window depth it SATURATES the cut ... The growth lives entirely in the NILPOTENT direction, which has no spectrum - so no fixed-arity rule can exist".
+- 340-342: "re-choosing every gear's teeth leaves the count at 2n while F moves by a factor 1.8".
+- 360-362: "most of what it needs is the NEW GEAR'S TOOTH (pinning v_q' = round(q'/6) drops violations to 0-6.5%)".
+- 370-373: the record law "survives moving the teeth exactly where (D) and the increment law do not, which localises the arithmetic to the SIZE of Q*_J and not to the identity that computes F(M+q')".
+- 386: "the teeth enter through the mod-{5,7} ADMISSIBILITY of the bare alternation (a,b,a)".
+- 388-391: "the walk has no Fourier content of its own, only a Dirichlet pole times one hard object".
+- 396-399: "S_q ... is INDEPENDENT OF THE TEETH, so the L1 character bound is identical at all 30/180/1440 counterfactual tooth vectors while F spreads 1.83x/2.50x/2.29x".
+- 454-457: "real cyclotomic fields of coprime conductor are linearly disjoint, so a product identity forces every per-gear ratio into Q and hence equality - so NO accidental exact collision exists anywhere".
+- 459-461: "an added gear's kill spacings lie in the two letter values {2u', q'-2u'} (+ exact q' padding), strictly alternating, min 2u' -> fuel <= 1 + 3*span/(q'-1)".
+- 480-481: "their dilation lemma makes the twin machine SELF-SIMILAR under 'restrict to a pair modulus'".
+- 495-497: "a degree-l cut constrains one position and per-position completability already contains all of them (Frechet included); consistency is a statement ACROSS BLOCKS that no moment inequality can see."
+- 504-510: "the uniform product measure's degree-<=l moments extend to a distribution with no empty atom, so every degree-l cut is satisfied at every width."
+- 520-522: "the uniform product measure is a global distribution, hence feasible for the consistent hierarchy too: consistency buys WIDTH, not MACHINES."
+- 550-555: "every blocker but the lowest is a blocker above the lowest";
+- 562-565: "the merge law's increment IS a longest path, so (D) becomes ONE arity-free dual certificate".
+- 591-596: N is a direct sum of Jordan blocks, one per gap, so every unitary invariant "is a function of the gap histogram alone: no operator invariant can bound F non-circularly".
+- 607-611: T1 and T2 as quoted under (e).
+- 619-623: "a window of the machine r gears ahead is a window of THIS machine plus r free CRT phases ... (r new gears buy r rungs of the F_j ladder, one designated kill each)."
+- 632-637: "the merge law needs the J-1 interiors deleted by ONE phase of q', i.e. the middle gaps must form a legal KILL WORD ...;
+- 685-692: "the opening set's exact symmetry k -> -k pins the PARITY ... any adjacent pair with g_1 = g_2 ... occurs an EVEN number of times, so a counting argument capping such configurations at ONE proves there are NONE."
+- 696-702: "(Z/2)^m ... only c = +-1 mod P preserves adjacency, so the lever is worth EXACTLY one unit"; "the antipodal slots (P+-1)/2 are openings at every machine by the tooth law, so g_1* = 1 ALWAYS and W_1(g) is EVEN for EVERY g >= 2 unconditionally".
+- 727-733: "at ODD J its central middle is the antipodal gap, of length 1, and 1 is a legal letter only if 3 = +-1 mod q' (impossible, since 2u' = 3^{-1}); at EVEN J >= 4 its two CENTRAL middles are both d_0, so T3 forbids two equal nonzero classes and 0 < d_0 < q' forbids both being padded. Hence the mirror is FIXED-POINT-FREE on that family".
+- 759-761: "since the antipodal gap has length 1 always, W_1(1) is the only odd histogram entry, so N_1^(p) is odd and alpha_1(p) is odd for EVERY gear p, and the pole phase is unattainable everywhere".
+- 769-773: "a gap tuple is realised iff a set-cover CSP over the gears is feasible ..., so the realised-tuple dictionary ... [is] computable from the LIST OF PRIMES ALONE, with no period anywhere."
+- 786-789: "the merge law consumes only F_2 and the QUALIFYING spectrum Q_j, whose windows all have interiors above the next gear's tooth floor ... and it TERMINATES at j = K+2".
+- 807-811: phase saturation: "Since that union has at most 2|X| elements the whole content sits at gears 5, 7, 11".
+- 829-832: A_relax <= 5 "by phase saturation at gears 5 and 7 alone, hence by a function of q' mod 210 with no machine in it".
+- 848-851: "holding the k smallest gears' phases makes case w the same vehicle on [0,W) minus what they block, and a certificate in every case certifies the rung".
+- 885-888: "a literal J-window's middles sum to >= floor((J-2)/2)q', so the flank envelope must collapse at rate q' per two levels of J"; "for J even a literal legal window is NEVER a palindrome; for J odd the class word is forced palindromic".
+- 907-909: "(D) at a step follows from the OLD machine's spectrum over a FINITE depth range".
+- 936-937: "the middle span is 0 mod q' exactly when the number of non-padded middles is even, so a literal even-J chain starts and ends on the SAME tooth."
+- 950-952: "Delta_J = Delta_{J-1} - eps, so 'Delta_J = O(1) uniformly in J' splits into 'eps = O(1) per letter' and 'L(M) bounded'." Stops there (both measured).
+- 962-965: "a new gear destroys openings and merges gaps, yet every old configuration survives, because the pattern forbids at most 2(m+1) < q' phases and CRT supplies a lap with an admissible one."
+- 983-985: "X_5(M) = 9 with the SAME witness (1,2,3,2,1) at every machine, phase-saturated at gear 5, which explains the unscreened onset (9 at every step) exactly".
+- 1044-1049: "two slots lie in a common two-class set {r, r+d} iff their difference is 0 or +-d mod g"; "the neighbour of a hit is never a hit for every g >= 5, from 6u = 1 alone (d = 3^{-1} is never +-1)".
+- 1050-1053: "the g copies of the lower period realise every deletion phase exactly once ..., so the next record is max over phases of gap-before + run-span + gap-after over two-class runs on ONE lower period".
+- 1066-1067: "THEOREM: exposure at length m is decided by the gears <= 2m+2 alone."
+- 1078-1083: "a bare legal word is forced by T3 to be one of the two alternations abab.. / baba.., and a realised word's prefix-sum offsets must fit inside the exposed sets of EVERY gear of M - in particular gears 5 and 7. Hence L_bare(M) <= PSORD(q' mod 210) <= 5 for every machine".
+- 1102-1108: "every legal letter is >= a or >= b in its nonzero class and >= q' if padded, T3 makes the nonzero classes strictly alternate, and a + b = q' exactly - so a realised legal word of m letters, p of them padded, has span >= (p + floor((m-p)/2)) q'. R68's attainment theorem (proved) caps that span by F(M+q') - 2. Hence ... L(M) <= 2 F(M+q')/q' + 1".
+- 1117-1120: "the walk from q^2 under {5..q} STARTS ON A TOOTH of the top gear (6 k_0 = q^2 - 1 = -1 mod q), so the top gear's next strike is d = 2c mod q columns on ... and it strikes the whole walk exactly once, at the first column".
+- 1133-1138: "q^2 = 1 or 19 mod 30, so the walk STARTS ON THE 29|31 SLOT when q = +-1, +-11 mod 30 and on 17|19 when q = +-7, +-13 mod 30, NEVER on 11|13 ...; hence gear 5 never strikes the first column, ALWAYS strikes offset 1 (so L >= 2 at every q > 5), and its whole contribution is fixed in advance".
+- 1138-1147: "gear g strikes OFFSET i iff i = (2-q^2)6^-1 or -q^2 6^-1 mod g ... whence (i) THE QUADRATIC-RESIDUE BAR - g can reach offset i only if 2-6i or -6i is a nonzero QR mod g ... (ii) THE SQUARE PHASE VECTOR - the phase vector of the walk is a square in every coordinate, one part in 2^pi(q) of the phase space".
+- 1163: "junctions of M+q' are ordinary openings of M ...; the window has at most two junctions (columns of q' and q'^2) with flanks d_0 and the walk from q'^2".
+- 1178-1185: "`j_2` ... quantifies OVER the even difference `D = b - a` of the paired progression, which by CRT is two ARBITRARY residue classes per prime ... The project's `F(M)` is the single instance `D = 2` ... `F(M) - 1 <= A072753` is a theorem, `D = 2` being one competitor in the maximum."
+- 1193-1195: "every strike has a partner exactly 2 away, so a gear's struck set is a disjoint union of dominoes {x, x+2}"; "n, n+4 open implies n+2 open".
+- 1202-1208: "the record is decided by the PARITY OF THE GEAR COUNT and by nothing else - not by the gears' sizes"; "no three traces pairwise intersect, so the cover is a perfect tiling at even m and wastes exactly one unit at odd m"; "a solid triomino tiles, a gapped domino cannot: the defect is a property of the tooth SEPARATION, not the tooth count".
+- 1221-1223: "the counts of gap 3 and gap 5 are EQUAL in every wheel whose gears exceed 7 and unequal exactly when 7 is a gear, because both share the signature prod(g-4) - 2prod(g-5) + prod(g-6) and only gear 7 collapses a class".
+- 1255-1257: mex form, "exact whenever every gear exceeds 2m".
+- 1302-1304: "a record block struck exactly once at every cell always exists - so the parity bit, which HAS a product formula, bounds the record, which does not, and the bound is tight".
+- 1311-1314: "adding a gear that leaves exactly one slot rescales the record exactly".
+- 1343-1347: "ours is confined to [1, Q] where the answer is Diophantine and not probabilistic".
+- 1351-1352: "raising q adds families and changes none; family (1,1) contributes pi_2(Q^2) - pi_2(Q) at every q".
+- 1362-1366: "an upper bound needs an open pair from ANY ONE of W79's families, i.e. a FINITE DISJUNCTION of binary prime problems".
+- 1377-1379: "it cannot be a theorem in general (W/c(d) is a mean spacing and long gaps are not evenly spread)".
+- 1382-1386: "a gear never spans its own tier, and spans the tier below only by equalling its period - impossible - so ROOM APPEARS EXACTLY TWO FLOORS UP AND NOT BEFORE"; "on (C, C^2] every strike of a gear above the cut is a HOME STRIKE or an ECHO, no primality used, so a pair the lower tiers leave open IS a twin prime".
+- 1419-1421 and 1427-1431: "a gear joins the two ends of the window iff g <= L + 1, and those are the only parity-crossing pieces"; "the boundary is g > L + 1 not g > L - moving one gear across it breaks the rule at 605 of 6,659 sets, a fact with no one-class analogue because a point has no parity".
+- 1440-1442: "the +2 at odd m being one parity bit (the single core gear's ends-joining piece leaves two runs of m-1, even, cost m-1 = t)".
+- 1445-1450: "the alternating sum over the Boolean cube is the top multilinear coefficient of f^k, which needs k pieces covering [1, d-1]"; "a minimum cover has one covering subfamily, so every minimum cover carries the sign (-1)^r".
+- 1475-1479: "the even cells become [0, ceil(L/2)) and the odd cells [H, H + floor(L/2)) with H = (W_core + 1)/2, half a turn".
+- 1490-1491: "the exact cause of the degeneracy at q = 2, 3 (the primes below q must multiply to at least 4)".
+---
+
+## The owner's words
+
+No sentence is quoted from the owner in these lines. References to the human:
+- 273-278: unit1-submission-memo "One page for the human ... the AI-assistance disclosure question flagged as the human's decision. THE SUBMISSION DECISION IS THE HUMAN'S; the memo does not recommend."
+No sentence is quoted from the human in these lines. Items attributed to "the manager" (a role, not identified as the human in this file):
+- 1408-1411: "Vocabulary from here on is the owner's: ENGINE (the primes up to q), MANIFOLD (the primes in (q, q#] on the raw line, teeth 0 and -2 - what the entries above call the wheels / the top machine), VALVES (the engine acting inside the manifold's open set), EXHAUST (every tier above)."
+- No other sentence is attributed to the owner in these lines. Role references: "brief item (a)" (1039); "hypothesis (B) as posed" (1107).
+
+## Open leads
+
+- 86-88: depth-sum kernel glue: "only the Finset re-indexing to pairCount13 remains".
+- 143-144: upper-tail nested truncation: "so the only piece left is an explicit main-term estimate for it".
+6 true-with-room); falsification target: one exact h_2 beyond p_n = 73 (models differ 2.6-3.6x by z = 151-251)". P2 and P3 are picked up (203-210); P4 and the falsification target are not picked up in lines 1-420.
+- 260: "CONJECTURE j_k(P(x)) = x (log x)^(2k-1+o(1))."
+- 273-278: the submission decision.
+- 332-333: corridor residual "is pre-registered for m29" - outcome not given in this entry.
+- 357-359: "the full 142,560-member family did not complete" - picked up at 386 ("the FULL 142,560-row 19->23 family for the first time").
+- 402-404: the character form "NAMES the irreducible object" - not followed in the entry.
+- 446: pole phase "pin-vs-drift open, decidable at m41/43". The crossing result at 751-757 uses m37; no m41/43 value is given.
+- 614-615: "Open threshold sigma >= r/2 (sign condition named as the gap)".
+- 670-671: "proved though not yet script-checked, every F_j(M+q')".
+- 711: "instantiating it at a machine (mirror-equivariance of the window family through the opening enumeration) is NOT built and is named as the next step."
+- 805-806: "The rung is still hypothesis-explicit; the hypothesis is now finite."
+- 826-827: "Named next construct: the same pigeonhole applied to the PADDED alternation family".
+- 879-880: "Not reached: 41->43 at W_inc = 117, where the pre-test passes but the cut loop does not converge".
+- 924-929: rung ten "is a METHOD rung, not a logically independent bound on F(47). The independent version is priced exactly: 38,072 CRT decisions at machine 43 ... only ~25% decided per instance at a 300,000-node budget". Not run in the lines read.
+- 951-952: "'Delta_J = O(1) uniformly in J' splits into 'eps = O(1) per letter' and 'L(M) bounded'." Both halves measured only.
+- Picked up later in the same file: the 11->13 miss by one (471, closed at 494); the Q*_max conjecture (642-644, theorem at 581-586); the even-count formalisation (704-705, done at 711);
+- 1036-1040: "which makes j_3(P(29)) purchasable (~17 core-hours)"; "z = 37 is the next purchasable rung (~15 h at 16 cores), z = 41 is 51 days". No purchase is reported.
+- 1091-1097: "requirement (B) is now exactly 'L_pad bounded'"; L_pad measured growing; 1107-1108 says (B) "is not needed".
+- 1157: "LOWEST-ORDER UNEXPLAINED FEATURE: the length L itself".
+- 1299-1300: "**THE HIGHEST-LEVERAGE ITEM IN THE WHEELS**: W31/W62 are the only laws that apply with small gears present, i.e. in the actual window regime". The W88 entry (1416-1422) states the loaded record rule as a kernel-checked iff; its use in the window regime is then limited at 1432-1437 and 1479.
+- 1366-1367: "the disjunction IS THE PLACE TO PUSH." Not pushed in the remaining lines (1505-1507 only restates the correction).
+- 1378-1379: W32 "THE EXACTNESS IS THE FINDING and it is the thing to try to break."
+- 1391-1392: Holt arXiv:2603.25915 "read it before writing this up".
+- 1399-1401: "docs/proofs/23 should say so".
+- 1485-1486: "their paired algorithm sits in an ancillary file not read, so whether they halve is unknown".
+- Picked up inside the file: "W25 rests on the OPEN vanishing M_k(d) = 0 for k < r(d), open item O-W1" (1229-1230) is closed at 1445-1455; "W62 proof sketch being closed in top_machine_7.md" (1289-1290) is followed by W88 (1416-1422).

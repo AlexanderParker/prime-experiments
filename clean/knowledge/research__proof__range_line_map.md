@@ -1,0 +1,367 @@
+# research/proof/range_line_map.md
+
+## Objects
+
+- a1. q#. L28: "the product of all primes up to q."
+- a2. Gear. L29: "a prime. The gears laid over the copies are the primes above 5 ... The primes 2, 3 and 5 form machine 5, which lays out the copies."
+- a3. Machine q. L30: "the primes up to q, taken together."
+- a4. Period. L31: "the length after which a machine's pattern of divisibility repeats. Machine q has period q#."
+- a5. Column. L32: "column n is the pair (6n − 1, 6n + 1)."
+- a6. Lap. L33: "one period of machine 5, which is 5 columns. Lap j holds the columns n = 5j + e, where e = 0..4 is the offset. Machine 5 leaves offsets 0, 2 and 3 open."
+- a7. Copy. L34: "copy j is the pair (30j − 1, 30j + 1) ... It is a copy of machine 5's known opening (−1, 1), carried to the multiple 30j."
+- a8. Legs. L35: "The lower (minus) leg is 30j − 1 and the upper (plus) leg is 30j + 1."
+- a9. Strike, a_g. L36: "gear g strikes copy j when g divides one of its legs ... j ≡ ±a_g (mod g), with a_g = 30⁻¹ mod g."
+- a10. Acting. L37: "gear g acts on copy j when g² ≤ 30j + 1. Write a struck leg as g·h. Then acting is exactly h ≥ g: the gear is the smaller factor of the leg it divides".
+- a11. Revealed. L38: "copy j is revealed when no acting gear strikes it. For j ≥ 1 this holds exactly when both legs are prime ... Copy 0 is the one exception".
+- a12. Range of machine q. L39: "the copies j with 30j − 1 > q and 30j + 1 ≤ q#."
+- a13. Window of machine q. L40: "the copies of the range with 30j + 1 < q'², where q' is the next prime after q."
+- a14. Range statement, RANGE, Lean form. L44-46: "some copy of machine q's range is revealed"; "RANGE: the range statement at every prime q ≥ 7."; Lean form "also admits twin pairs off the copies."
+- a15. Survivor class. L61: "a class of copies mod q#/30 that no gear from 7 to q strikes."
+Section 2 terms:
+- a16. Service, σ(y). L72-73: "a revealed copy with legs (p, p + 2) serves machine q when q < p and p + 2 ≤ q#."; "σ(y): the least prime whose primorial is ≥ y."
+- a17. Chain, T. L77-81: "chain(S) holds when: S is infinite, p_0 + 2 ≤ 210, and p_{k+1} + 2 ≤ p_k# for every k."; "T is the set of all revealed copies."
+- a18. Shelf. L84: "shelf(g) is the copies [j_g, j_{g'}), with j_g = ⌈(g² − 1)/30⌉ and g' the next gear."
+- a19. Region, head copy. L85: "the copies [J_g, j_{g'}), with J_g = ⌈(g² + 1)/30⌉ ... In case 1 it is shelf(g) minus the head copy j_g, whose upper leg is g²."
+- a20. Position. L86: "position n of gear g is copy J_g + n − 1. Position 1 is the missed copy c_g".
+- a21. Gear form. L90: "the gear set contains two gears differing by 2 whose midpoint is divisible by 30, the lower above q and the upper at most q#".
+- a22. Cases. L95-96: "Case 1: g ≡ ±1, ±11 (mod 30). Set (A, B) = (28, 30). Case 19: g ≡ ±7, ±13 (mod 30). Set (A, B) = (10, 12)."
+- a23. Missed copy c_g. L97: "the lowest copy at or above g² that g does not strike. It is copy J_g = ⌈(g² + 1)/30⌉, with legs g² + A and g² + B."
+- a24. Revealed gear, G, S_1. L98: "a gear g whose c_g is revealed. G is the set of revealed gears. S_1 is the set of revealed missed copies."
+- a25. Hand-off. L99: "the hand-off g_i → g_{i+1} holds when g_{i+1}² + B ≤ (g_i² + A)#."
+- a26. P and X(g). L104-106: "Put P = (g² + A_g)#."; "X(g) = isqrt(P − 41)."
+- a27. Slack. L111: "p_i = g_i² + A_i ... u_i = p_i + 2 ... Δ_i = θ(p_i) − ln(u_{i+1}), with θ(x) = ln(x#)."; L112: "g_{i+2} ≤ p_{i+1} (a strong hand-off)".
+- a28. S_{≤N}, S_stretch. L116: "The record uses S_{≤N} without defining it. On the map's reading it is the revealed copies at positions ≤ N of their gear. S_stretch is the revealed copies in stretches".
+- a29. SQ. L118: "the square family: the copies c_m = copy ⌈(m² + 1)/30⌉ for integers m, not only primes. SQ_unit takes the units m and SQ_all takes all m."
+- a30. Converse terms. L124-129: Rev; x⁺; "m_r (the anchor at r): the largest m in S_1 with m + 2 ≤ r#"; "tail(r): the members of Rev in (m_r, r# − 2]"; "An anchor value m is live when tail(r) is non-empty for some r with m_r = m"; "v(m): the largest member of Rev below m⁺"; "Copy M dominates copy R when M serves every machine that R serves."
+- a31. N and t_r(S). L138, L143: "Let N be the union of all tail(r)."; "t_r(S) = the largest s in S with s + 2 ≤ r#."
+Section 3 terms:
+- a32. Least cofactor k0. L218: "k0 = min(u, 30 − u), with u = g⁻¹ mod 30. So k0 is 1, 7, 11 or 13."
+- a33. Struck copies of one gear. L225: "j = m·g ± j0, with j0 = (g·k0 − ε)/30 and ε = +1 if r < 15, −1 otherwise."
+- a34. t_g, σ_p. L226: "t_g = 15⁻¹ mod g"; "σ_p = min(t_p, p − t_p)".
+- a35. Shadowed strike. L216: "every strike that does not act is shadowed. The least prime factor of that leg acts on the same copy."
+- a36. Joint classes, w. L236: "four joint classes: 30j ≡ ±1 (same leg ...) and 30j ≡ ±w (split ...), with d·w ≡ p + q (mod pq)."
+- a37. Least split copy and c. L238: "both gears act iff c > d, where d·h_p = c·q ± 2."
+- a38. F_g. L241: "First-strike copy: F_g = min{j ≥ 1 : g | 30j ± 1} = min(a_g, g − a_g). The record writes it J_g".
+- a39. Type-C twins. L244-246: "(p ≡ 29 mod 30): exactly two joint copies below about q² are not acted on by both gears. j* = (p + 1)/30 ..."
+- a40. Kill, r-th lower neighbour. L252: "Gear h kills c_g when h < g and h strikes c_g. The r-th lower neighbour of g is the r-th gear below g."
+- a41. K(d), K\*(d). L253-254: "The killer set K(d) lies in [7, (d² + 30)/2]."; "K*(d), the members of K(d) with h + d prime".
+- a42. F30, F10. L257: "Equality holds exactly on the families F30 and F10."
+- a43. S(D), H(w). L270-271: "a finite set S(D), whose members are < (D² + 58)²/4."; "A prime above H(w) divides a leg of at most one gear in any set of gears of width w."
+- a44. Row, E_h. L283, L285: "A row is a gear h, considered as a possible striker of the missed copies c_g of larger gears g."; "E_h, the unit roots of x² ≡ −A or −B."
+- a45. Inert row. L294: "a row is inert for a case when it can never strike c_g for any prime g > h of that case."
+- a47. x_g and silent run p1. L307-308: "x_g = −1 in case 1 and x_g = −2·5⁻¹ in case 19"; "p1 is the length of the run of missed copies headed by c_g."
+- a48. K_n. L312: "Copy J_g + n − 1 has legs g² + 2K_n and g² + 2K_n + 2, with K_n = 15n − 1 (case 1) or 15n − 10 (case 19)."
+- a49. Escape class, Esc(X). L322: "a level-X escape class is a class of gears g mod 30·∏_{7≤h≤X} h, of one case, such that no row h ≤ X strikes c_g for the gears g > X in the class."
+- a50. Dormancy set D_h. L333: "the unit residues of g mod h whose centred value ρ (|ρ| < h/2) has ρ² < h − B, or has ρ even and ρ² < 2h − B'."
+- a51. Live row, λ(g). L334: "row h is live on g when 7 ≤ h < g, e_h > 0, and g mod h is not in D_h. λ(g) is the largest live row."
+- a52. d0, h\*. L336: "let d0(g) be the least even d ≥ 2 with (d + 1)² ≥ 2g + 1 − B', and let h* be the largest non-inert prime ≤ g − d0."
+- a53. Capped set. L343: "Cap(P) is the set of gears g > P with λ(g) ≤ P."
+- a54. κ. L345: "For a kill of c_g by h = g − d, the cofactor is κ = (d² + A')/h".
+- a55. Doomed. L351: "an escape class C at level P is doomed when no escaping descendant at any level P' ≥ P meets Cap(P')."
+- a56. Shelf formulas. L365, L367: "j_g = ⌈(g² − 1)/30⌉ = (g² − 1 + 12χ(g))/30, with χ(g) = [g² ≡ 19 mod 30]."; "N(g) = (G(2g + G) + 12(χ(g') − χ(g)))/30, with G = g' − g."
+- a57. Silent gear, off. L369: "gear g is silent when it strikes no copy of its own shelf. This happens iff (g, g + off/2 − 1] contains a prime, with off = 0, 6, 0, 10, 6, 0, 20, 0".
+- a58. Protected length, stretch, cell. L384-386: "L = j_{g'} − J_g"; "l = min(p1, L), the silent run of g cut at L."; "cell n of gear g is copy J_g + n − 1".
+- a59. Comb. L393: "A striker's teeth on a stretch form a comb with gaps alternating m_h and h − m_h, where m_h = min(t_h, h − t_h) ≥ (h − 1)/15."
+- a60. Covered stretch. L398: "a stretch is covered when every cell is struck by a striker below g."
+- a61. Survivor set S_q, P(j). L408, L411: "S_q = {j : gcd(900j² − 1, q#/30) = 1}"; "P(j), the least prime factor of (30j − 1)(30j + 1)."
+- a62. Lower set; raw and live copies. L415: "the lower set is the primes that lay out the copies (2, 3 and 5 in the original machine) ... c.xxvi calls these the raw and the live copies."
+- a63. Rung. L416: "a rung y is a lower set of the primes up to y."
+- a64. M(j), c(j, e). L419: "M(j) is the product of the gears acting on copy j, and c(j, e) = j + e·5⁻¹ mod M(j)."
+- a65. Exposure. L421: "An exposure (j, e) is a column n = 5j + e at offset 2 or 3 with both 6n − 1 and 6n + 1 prime."
+- a66. r(j, e), k\*. L423-424: "r = r(j, e) be the least copy of the class c(j, e) mod M(j)"; "k* is the least k with 6kM mod y# a nonzero open offset of the rung y."
+- a67. Forced pair, sh(j'). L426: "A pair of copies (j, j') is forced when j'² ≡ j² modulo the product of the gears 7..max(q, sh(j')). Here sh(j') is the top gear acting on j'."
+- a68. F and the machine orbit. L431: "F = {x : 25x² ≡ n² mod M_X}, with n = 5j + e, X = sh(j) and M_X the product of the gears 7..X ... The machine orbit is one of these orbits".
+- a69. Derived machine. L438-440: "the columns are the integers x with x² ≡ 1 or 19 (mod 30). Column x carries copy J(x) = (x² + c)/30"; "A striker is a prime h ≥ 7 read on the columns."
+- a70. N(D), τ, n_T(h). L445-449: "N(D) is the ordered-pair count on units"; "τ = x² ≡ ε − c"; "n_T(h) = 1 + χ_{−T}(h)".
+- a71. Der_int, O, D, f_C, P^k. L456, L461, L465: "Der_int(M)(h) is the least copy c of M with 30c − 1 > h². O is the original machine and D the derived machine."; "f_C(h) = min{c ∈ C : 30c − 1 > h²}"; "P^k = (J^k)*O".
+- a72. Total blame assignment. L491: "a map sending each copy of the range to a gear that strikes it and acts on it."
+- a73. U and T. L493, L499: "U be the untruncated machine: the same gears and classes, with acting dropped."; "T, 'a composite has a prime factor at or below its square root'".
+- a74. Variant machines. L503: "base 210 (M210), base 2310 (M2310) and a skewed base (SKEW)."
+- a76. G_i, ALL-KILLED. L746: "(g_i, G_i] is the interval in which E12's restatement of the hand-off equivalence places the next revealed gear after g_i"; "ALL-KILLED(W) is the record's term ... its defining text is not on disk."
+- a77. D_sq. L735: "D_sq is the covered-run length in the table of derived D10."
+Terms the map flags as undefined in its sources: "binding machine" (L180), "tightest ratio" (L181), "maximum ratio" (L194), S_{≤N} (L116), G_i in closed form (L746).
+
+## Laws, each with its status
+
+- b1. L50: "LEAN `range_implies_unbounded`: if `RangeStatement q` holds at every prime q ≥ 7, then for every N there is a prime p > N with p + 2 prime."
+- b2. L52: "LEAN `small_cases`: the range statement holds at every q in [7, 23]. The witness is p = 29".
+- b3. L57-59: "Fixed cut, PROVED [c.xxvi]: 'for every q, some copy of the range is struck by no gear of [7, √(q#)]' is exactly the window statement at the cut X = isqrt(q#)." Enumerated at q = 13, 17, 19 "(149, 1507 and 18991 survivors): zero non-twins, zero below the floor, zero twins above the floor missed."
+- b4. L60-63: One period: "Survivor class 0 has no copy in the range. Each of the ∏(g − 2) − 1 nonzero survivor classes has exactly one copy in the range. Checked exactly at q = 7..23".
+- b5. L64: MEASURED: first twin copy above q is copy 1 for q ≤ 23, copy 2 for 29..53, copy 5 for 59..89; "For every prime q in [7, 3000] it lies below q², inside the window."
+Section 2:
+- b6. L74-76: "Service interval, PROVED [derived C2]: a copy with legs (p, p + 2) serves exactly the primes q in [σ(p + 2), p)."; LEAN `twin_serves`, `serves_interval_of_le`.
+- b7. L81: "RANGE ⇔ chain(T), PROVED [derived C2]."
+- b8. L82: "Upward-closed, PROVED [derived C3]: a set containing a chain is a chain."
+- b9. L83-89: "Region form, PROVED [derived C6]": regions tile every j ≥ 2 except case-1 heads; "Every revealed j ≥ 2 lies in the region of its top acting gear"; "chain(revealed copies in regions) ⇔ RANGE."
+- b10. L94: Cases, LEAN `sq_mod30_cases`.
+- b11. L100-103: "Hand-off equivalence, PROVED [two-paths A1.14]"; "This target implies RANGE and infinitely many revealed c_g."
+- b12. L104-109: "One hand-off, four forms, PROVED [derived C1]": "g'² + B' ≤ P ⇔ g'² ≤ P − 41 ⇔ J_{g'} < P/30 ⇔ σ(g'² + B') ≤ g² + A_g."; "X(7) = 43,849,291,330"; "X is non-decreasing along the gears."; "X increases strictly from g to the next gear iff a prime lies in (g² + A, g'² + A']. This is PROVED when g is revealed, and MEASURED for g'² + A' ≤ 3·10⁸."; "chain(G) ⇔ G meets (g, X(g)] for every g in G".
+- b13. L110-113: "Slack step, PROVED": "Δ_0 = ln(59#/151) = 43.9908"; "If g_{i+2} ≤ p_{i+1} (a strong hand-off), then Δ_{i+1} > Δ_i."
+- b14. L114-119: "Forward arrows, PROVED ... Only these directions are proved": "chain(S_1) = chain(G) ⇒ chain(S_{≤N}) and chain(S_stretch) ⇒ chain(revealed copies in regions) ⇔ RANGE."; "chain(S_1) ⇒ chain(SQ_unit) ⇒ chain(SQ_all) ⇒ RANGE."; "The gears acting on c_m are exactly the primes 7..m, for every m ≥ 0 except m = 6 and m = 10 (PROVED)."
+- b15. L132: Domination criterion, PROVED; "Checked on 21,918 pairs with 0 mismatches."
+- b16. L133-137: Direction lemma, PROVED; MEASURED failures at regions 709, 3109, 14929.
+- b17. L138-139: Non-dominated set, PROVED: "RANGE ⟺ chain(S_1 ∪ N)."
+- b18. L140-142: Two-copy cover law, PROVED.
+- b19. L143-146: Crossing form, "PROVED for sets of primes ≥ 29"; crossing pairs for r = 7..43.
+- b20. L147-163: "RANGE forces the S_1 hand-off at every anchor that is not live, PROVED." Anchor table r = 7..43.
+- b21. L164-166: Converse-failure form, PROVED.
+- b22. L167-169: Witnesses at a live anchor, PARTIAL.
+- b23. L173-197: Measured coverage: revealed copies in the range at q = 7..23 (4, 19, 152, 1517, 19017, 298408); witnesses by q; "For j ≤ 10⁷: |T| = 388,397, and chain(T) holds"; chains T − S_1, T − stretch, T − SQ, T − (S_1 ∪ stretch ∪ SQ) hold for j ≤ 10⁷ (L182-184); "All 327 hand-offs below 200,000 hold"; "Gear 198437 alone serves every prime q in [31, 39,377,242,978]"; below 10⁷ "6,548 revealed gears and 6,547 hand-offs; all hold and all are strong. Maximum gap 14,160"; near X(7) and X(13). Section 3.1, a single gear on copies:
+- b24. L205: Strike class, LEAN.
+- b25. L206-208: "Squaring law, PROVED [c.xxvi]: g strikes j iff j² ≡ a_g² (mod g). 0 failures for gears 7..5000, every residue."
+- b26. L209-213: Leg rule, LEAN (`copy_pair_iff`); consequences "two consecutive copies share a striker only if it is 7, and copies two apart only if it is 29 or 31. No single gear covers a stretch of length 3 or more."
+- b27. L214: "Acting is cofactor order, PROVED ...: g² ≤ 30j + 1 iff the cofactor h ≥ g. 42,529 strike incidences with 0 failures."
+- b28. L215: "Revealed means both legs prime, PROVED".
+- b29. L216: Shadowing, PROVED.
+- b30. L217-220: First-strike law, PROVED; "Every gear strikes below its own square except 7 and 11."
+- b31. L221: "Below-square strike count, Stands [shelves A4]: ... 2⌊g/30⌋ + c(r) ... Checked for all gears ≤ 2000."
+- b32. L222-225: Cofactors, PROVED.
+- b33. L226: Separation, PROVED: "15·t_g = k·g + 1 ... (p − 1)/15 ≤ σ_p ≤ (7p + 1)/15."
+- b34. L227: Fibre value is a square, PROVED.
+- b35. L228: Symmetry closure, PROVED.
+- b36. L229: Existence, LEAN. Section 3.2, pairs of gears:
+- b37. L234-237: Joint strikes, PROVED (F1, F2).
+- b38. L238: Least split copy (F3): "both gears act iff c > d ... c is constant on each class of p mod 15d (checked for p < 6000)." No status word.
+- b39. L239-243: Twins as gear pairs (F4, F5): "Twins occur only for p ≡ 11, 17, 29 (mod 30)."; separations; "0 mismatches over 2158 twin, 2135 cousin (including (7, 11)) and 4294 sexy pairs, p in 7..199999."
+- b40. L244-246: Type-C twins (F7). No status word.
+- b41. L247-249: Partner strikes (F8): rule, then MEASURED over d ≤ 20, d < p, p ≤ 20000.
+- b42. L250: "Twin strikers, stands [derived A6, E9] ... Checked on all twin gears ≤ 10⁶."
+- b43. L253-255: Kill rule, PROVED; K\*(d) table for d = 2..30.
+- b44. L256-258: Distance law, PROVED: "(d + 1)² ≥ 2g − 29 in case 1, and (d + 1)² ≥ 2g − 9 in case 19."
+- b45. L259-262: Dormancy, PROVED; MEASURED "among consecutive gears up to 10⁷ (664575 pairs, maximum gap 154) this happens exactly twice".
+- b46. L263: "Complete kill lists, MEASURED ...: r ≤ 12, g ≤ 10⁸ ... The largest killed g is 4517."
+- b47. L264-268: "Not killed by near neighbours, PROVED ...: every range (every q ≥ 7) holds a c_g that is not killed by its r nearest lower gears, for r ≤ 12."; "q ≥ 10¹⁵: imports Rosser–Schoenfeld, with a pigeonhole on prime counts."; "The copy is not claimed revealed."
+- b48. L269-272: Sharing law, PROVED; H(w) values.
+- b49. L273: "Killed runs, PROVED (imports Shiu)". Section 3.3, the missed copy:
+- b50. L277-281: Location, "LEAN and PROVED".
+- b51. L284-287: Strike criterion, PROVED: "Row h < g strikes c_g iff g² ≡ −A or −B (mod h)."; "Checked for gears 7..30000: 10029 strike pairs with 0 mismatches."
+- b52. L288: Class counts, PROVED.
+- b53. L289-293: Reach by reciprocity, PROVED.
+- b54. L294-298: Inert rows: "Rows inert in both cases are exactly 12 classes mod 840".
+- b55. L299: Free classes, PROVED.
+- b56. L300: Revealed counts, MEASURED: 233 case-1 and 95 case-19 gears in 7..199999.
+- b57. L301-303: "Fixed-H density, PROVED (imports CRT and Dirichlet)"; "Summed predictions 298.94 and 125.08, against raw survivors 233 and 95."
+- b58. L304: Range membership, PROVED.
+- b59. L307: Strike law above the square, PROVED.
+- b60. L308-310: Silent run p1, PROVED.
+- b61. L311-319: The n-th missed copy: reach states; "All four states occur for every h ≥ 7. No gear is inert on every copy."; Pell families; MEASURED inert runs; counts for n = 1, 2, 3 with "The single mismatch is at g = 17".
+- b62. L323-326: Escape class counts, PROVED.
+- b63. L327: "Non-empty, PROVED (imports Dirichlet)".
+- b64. L328: "Struck in every class, PROVED (imports Dirichlet)".
+- b65. L329: Level-13 measurement: 1952 escape classes; 1821 / 121 / 10.
+- b66. L330: "Escape characterisation of G, PROVED".
+- b68. L335-337: Cutoff criterion, PROVED (B2); closed formula for λ; exceptions.
+- b69. L338-342: "λ(g) > 2g/3 for every gear g ≥ 41, PROVED (B5(d))"; "imports BMOR 2018 for g ≥ 1.2·10¹⁰."
+- b70. L343: Capped set, PROVED.
+- b71. L344-347: Entering law, PROVED (B7); "Up to 10⁷ there are 42 such kills by row λ(g): 39 with κ = 2, and 3 with κ = 4".
+- b72. L348: "Escape classes with revealed gears, MEASURED (B9)".
+- b73. L352-360: Doomed classes: T1, D1, D2, D3, D4 (imports Dirichlet), R all PROVED; MEASURED level 11, 13, 17; "Shape model, PARTIAL (D6)". Section 3.4, shelves and silence:
+- b74. L364-368: Shelves tile, PROVED.
+- b75. L369-374: Own-shelf silence, PROVED; "Checked to gear 300000. Below 30000: 3242 gears, 576 silent."
+- b76. L375: Deferral law, PROVED.
+- b77. L376: Silent runs, PROVED: "length at most 2".
+- b78. L377: Twins at the gear. No status word.
+- b79. L378: Shelf and machine. No status word.
+- b80. L379-380: Region law, PROVED.
+- b81. L381: Position lemma, PROVED.
+- b82. L387-391: Protected-stretch formulas, PROVED: "l ≥ 3 for every g ≥ 31"; "For g ≥ 31, l(g) ≥ (g − 14)/15".
+- b83. L392-397: Field and comb, PROVED.
+- b84. L398-400: Covered stretches: "A stretch is covered iff it is comb-covered iff it contains no twin copy."; MEASURED list.
+- b85. L401-403: "No fixed-depth certificate, PROVED (imports CRT and Shiu)". Section 3.5, survivor classes:
+- b86. L407-411: Survivor set, PROVED.
+- b87. L412: "Gears above q refine and never delete a class, PROVED".
+- b88. L413: "Machine-gears-only theorem, PROVED ...: some copy of the range is struck by no gear ≤ q."
+- b89. L415: Supply law, PROVED.
+- b90. L416: Unit twist, PROVED.
+- b91. L417-418: Offsets are translates, PROVED.
+- b92. L419: Translation with acting built in (checked for laps < 20000). No status word.
+- b93. L422: Exact downward transfer, PROVED.
+- b94. L423: Source legs: "Both source legs act at r for every exposure with j ≥ 12. MEASURED: for all 187,237 exposures with 4 ≤ j < 2·10⁶, neither source leg strikes r."
+- b95. L424: Transfer cost floor, PROVED.
+- b96. L425-430: Forced pairs, PROVED.
+- b97. L431: Orbit sizes, PROVED.
+- b98. L432: "Orbit statement V1, MEASURED ... exact for q in [7, 61]. For q = 67..113 the witnesses are BPSW-probable."
+Section 3.6:
+- b99. L441-450: Derived machine laws, PROVED (A1, A2, A7, A4, A3, A8, A9, A10, A13).
+- b100. L451-453: "Stands [derived A11, A14, N6]".
+- b101. L457-475: Derivation operator: Idempotence, Fixed points, Tower, Fixed columns, Class counts, Acting stays diagonal, Persistence, Reach, Chain down the tower, Range as a power, each PROVED. Sections 3.7, 3.8, 4:
+- b102. L479-482: LEAN locator theorems.
+- b103. L483-485: "Consequence, PROVED [c.xxvi]: a class silent against [7, X] has N divisible by X#/30. So N exceeds X'²/30, and the class holds at most one member in the certified band."; "0 escapes in 920 tested triples."
+- b104. L486: "Inequality [c.xxvi]: X# > nextprime(X)² for every prime X ≥ 7, verified to X = 4000." No status word.
+- b106. L497-499: Two-clause condition.
+- b107. L500-503: What T implies, PROVED.
+- b108. L504: Missed-copy form, PROVED.
+- b109. L505: Doom form, PROVED.
+- b110. L511-571: Kernel table, seven modules, with the status lines L512-517 and reviewer notes L568-571.
+
+## Regularities whose mechanism is open
+
+- c1. L64: "For every prime q in [7, 3000] it lies below q², inside the window."
+- c2. L108: X strict increase "MEASURED for g'² + A' ≤ 3·10⁸" (open at L712).
+- c3. L137: bracket failures at 17#, 19#, 23#; "none at 11# or 13#."
+- c4. L146: "t_r is a missed copy only at r = 7, and t_r⁺ ≠ m_r⁺ for every r = 7..43."
+- c5. L163, L707: "tail(7) is empty, and tail(r) is non-empty for r = 11..43"; "at every r = 11..61".
+- c6. L180: "among the binding machines below 200 the witness is a missed copy only at q = 59 and q = 149."
+- c7. L181-184: for j ≤ 10⁷ chain(T) holds, and so do chain(T − S_1), chain(T − stretch copies), chain(T − SQ), chain(T − (S_1 ∪ stretch ∪ SQ)).
+- c8. L186: "No c_g is revealed for g in 17..73".
+- c9. L188-190: all 327 hand-offs below 200,000 hold; "Gear 198437 alone serves every prime q in [31, 39,377,242,978]."
+- c10. L192-193: below 10⁷ all 6,547 hand-offs "hold and all are strong. Maximum gap 14,160".
+- c11. L196-197: "The largest revealed gear ≤ X(7) is 43,849,288,261 = X(7) − 3069"; "No revealed gear lies in (g*, X(13)]".
+- c12. L219: "Over the first 2000 gears (7..17417), k0 = 1, 7, 11, 13 occur 488, 507, 497, 508 times."
+- c13. L238, L747: "c is constant on each class of p mod 15d (checked for p < 6000)"; open item "Why the least-c table is constant on p mod 15d".
+- c14. L247-249: partner strikes over d ≤ 20, p ≤ 20000: "p strikes c_q exactly for (13,17), (17,19), (23,31), (29,41), (67,83); q strikes c_p exactly for (17,23), (19,23), (31,43), (41,59), (83,103)."
+- c15. L250: twin strikers "Checked on all twin gears ≤ 10⁶" (status "stands").
+- c16. L255: "The members of K(d) outside K*(d) for d ≤ 30 all have 3 | h + d."
+- c17. L258: "F30 up to 10⁶: 17→19, 353→379, 65537→65899, 76847→77239, 282767→283519, 679793→680959."
+- c18. L262: next-gear strikes among consecutive gears up to 10⁷ happen "exactly twice: 13 strikes c_17 ..., and 17 strikes c_19".
+- c19. L263: kill lists r ≤ 12, g ≤ 10⁸: "The largest killed g is 4517."
+- c20. L302-303, L724: products 0.026292 and 0.010835; "Summed predictions 298.94 and 125.08, against raw survivors 233 and 95."; "The raw/product ratios at 200000 are 1.283 and 1.317."
+- c21. L316: "Pairs (g, h) with h inert on the whole silent run of c_g are exactly (11,7), (29,7) and (29,19), all in case 1."
+- c22. L317: "the longest inert runs for h ≤ 200000 are 8 in case 1 (at 14951 and 53231) and 13 in case 19 (at 38639)."
+- c23. L329: level-13: "In 1821 of them the class's first gear has its c_g struck. 121 classes have one revealed gear before the first struck gear, and 10 have two."
+- c24. L347, L723: κ = 4 kills up to 10⁷ are only 23→31, 67→83, 199→227; "39 with κ = 2".
+- c25. L348, L359: every escape class at levels 7..19 holds a revealed gear ("largest witness is 42,561,936,551"); level 11, 13, 17 largest least witnesses.
+- c26. L360: shape-only model "strikes every gear in 13..2·10⁶ before its cap."
+- c27. L367: "Among gears whose next gear is ≤ 2·10⁶, the only shelves of size ≤ 2 are those of 7, 11 and 17".
+- c28. L374, L376: "Below 30000: 3242 gears, 576 silent."; silent runs of length 2: "282 below 300000."
+- c29. L390: "l = 3 first at g = 59 (all gears 7..10⁷)."
+- c30. L399-400: "the fully covered stretches among gears 7..99,999,989 are exactly those of 17, 29, 37, 41 and 149 ... The only consecutive covered pair is {37, 41}."; "Protected regions with no revealed copy up to g = 10⁶: 17, 29, 41".
+- c31. L414: "all 495 classes of machine 13 hold a revealed copy with j < 10⁶. The latest first revealed copy is copy 35583, in class 548."
+- c32. L422: "For n ≤ 5·10⁶ the targets reach at most copy 27."
+- c33. L423: "for all 187,237 exposures with 4 ≤ j < 2·10⁶, neither source leg strikes r."
+- c34. L432: V1 "exact for q in [7, 61]".
+- c35. L444: "Composite columns can be revealed: 221, 451, 781, … (case 1) and 427, 517, 1477, … (case 19)."
+- c36. L450: one acting striker on three consecutive same-case missed copies: "First instances: 11 on 59, 61, 71 (case 1) and 7 on 17, 23, 37 (case 19)".
+- c37. L485-486: "0 escapes in 920 tested triples."; "X# > nextprime(X)² for every prime X ≥ 7, verified to X = 4000."
+- c38. L745: "21841 (D = 16) and 128521 (D = 26) are not realized below 10⁶."
+- c39. L764: "A closed bound on k* (the measured maximum is 9)."
+- c40. L753: "S_3 has no gear member with y ≤ 2·10⁵ (BPSW)."
+- c41. L173: "Machines q = 29..53 hold copy 2 = (59, 61)".
+- c42. L319: counts for n = 1, 2, 3 (congruence / both legs prime) agree except "327/326 ... g = 17, legs (359, 361), 361 = 19²."
+
+## Construction arguments
+
+- g1. L51: range ⇒ twins unbounded: "The proof picks a prime q ≥ N + 7. The pair it supplies lies above q, hence above N." Completed (LEAN); the hypothesis is RANGE (L571).
+- g2. L56: "the window fixes the cut and the interval in advance. The range certifies copy j with the gears in [7, √(30j + 1)], a set that depends on j."
+- g3. L57-58: fixed cut: "A copy surviving every gear up to X, with 30j + 1 ≤ q#, has its lower leg above X. So it is a twin above √(q#)." Stop: the form "is exactly the window statement at the cut X = isqrt(q#)."
+- g4. L60-62: "the range is one period of the machine's own gears"; "Survivor class 0 has no copy in the range. Each of the ∏(g − 2) − 1 nonzero survivor classes has exactly one copy in the range."
+- g5. L413: "Machine-gears-only theorem, PROVED: some copy of the range is struck by no gear ≤ q." Stop: the gears above q (L412: each "strikes exactly two of the g subclasses of every class").
+- g6. L412: "Gears above q refine and never delete a class ...: each gear g > q ... removes (acts on) nothing below ⌈(g² − 1)/30⌉."
+- g7. L215-216: "The least prime factor p of a composite leg has p² ≤ leg, so p acts."; "every strike that does not act is shadowed."
+- g8. L207: "Survival against any gear set depends on j only through j² mod their product."
+- g9. L213: "two consecutive copies share a striker only if it is 7, and copies two apart only if it is 29 or 31. No single gear covers a stretch of length 3 or more."
+- g10. No quadratic character gates which gears strike."; symmetries: "None preserves acting, since 30j + 1 is injective."
+- g11. L280: "No gear larger than g acts on c_g. The next gear has g'² > g² + 30".
+- g12. L286: "The four targets are distinct mod every h ≥ 7. No h divides both legs of one copy."
+- g13. L299: "The free count h − 1 − e1 − e19 is at least h − 9, and at least 2 at every gear."
+- g14. L307: "So exactly g − 2 of every g consecutive copies above the square are missed."
+- g15. L314: "All four states occur for every h ≥ 7. No gear is inert on every copy."
+- g16. L325-327: "Passing row h refines each class (h − 1 − e_h)-to-1. No class is lost."; "Every row of the level acts on each such gear g > X, and none of them strikes it." Stop: L328 "every unit class mod M holds infinitely many gears whose c_g is struck by an acting row h < g"; L357 "doom has no finite-row certificate".
+- g17. L335: "every striker of c_g is live. So c_g is revealed iff g mod 30·∏_{7≤h≤λ(g)} h lies in a level-λ(g) escape class."
+- g18. L343: "Cap(P) ⊂ (P, max(37, 3P/2)] ... There is at most one capped gear per class mod 30·∏(7..P)."
+- g19. L261: "For h to strike the missed copy of the next gear h' needs (h' − h)² ≥ 2h − B'."
+- g20. L264-268: near neighbours: every range "holds a c_g that is not killed by its r nearest lower gears, for r ≤ 12." Exact stop: L268 "The copy is not claimed revealed."; L743 r > 12 open for 149 ≤ q < 10¹⁵.
+- g21. L273: "gears ≡ 301 (mod 330) are case 1 with 11 | g² + 28. So there are arbitrarily long runs of consecutive gears whose missed copies are all killed."
+- g22. L366-368: "Gear 5 acts there but strikes nothing, so copy 1 is revealed."; "The acting set on every copy of shelf(g) is exactly the primes in [7, g]."
+- g23. L369: own-shelf silence "iff (g, g + off/2 − 1] contains a prime"; L376: "runs of consecutive silent gears have length at most 2."
+- g24. L384: protected length: "No gear larger than g acts there."
+- g25. L393-396: comb: "Three consecutive teeth span exactly h."; "Two strikers cover three consecutive cells only if 7 takes an adjacent pair or 29/31 take the end cells. Otherwise three distinct strikers are needed. No striker takes all three cells."
+- g26. L398: "A stretch is covered iff it is comb-covered iff it contains no twin copy." Stop: L401-403 "No fixed finite striker set forces a revealed cell at fixed depth."
+- g27. L415: supply law: dropping a prime p into the gears "multiplies the copies in one period by p and the surviving copies ... by exactly p − 2, since p rejoins as a gear and takes two classes."
+- g28. L417-418: "the blocked sets, and the open sets, at the open offsets 0, 2 and 3 are exact translates of one another by −e·5⁻¹ mod M"; "Any map moving the known opening off offset 0 costs at least (M − 3)/5 laps."
+- g29. L422: exact downward transfer: "Then j' is revealed and M(j') ≤ n² − 25j'²." Stop: "For n ≤ 5·10⁶ the targets reach at most copy 27."
+- g30. L427-430: "On a forced pair, j revealed ⇒ j' revealed."; "Forced pairs never go upward. A source with j² < M_q has no forced target."
+- g31. L444, L471: "h acts on column x iff h ≤ x, and h = x never strikes."; "Acting stays diagonal".
+- g32. L483-484: locator: "a class silent against [7, X] has N divisible by X#/30. So N exceeds X'²/30, and the class holds at most one member in the certified band. Every congruence locator certifies at most one copy, and only inside the window."
+- g33. "Every rule in the round's proved list except acting is a statement about the strike relation alone. Each holds verbatim in U. U admits a total blame assignment: b(j) = the least prime factor of 30j − 1 ... So no combination of strike-relation rules can forbid a total blame assignment."
+- g36. L504-505: "with all primes ≥ 7 as rows and no cutoff, every c_g is covered. The blame is b(g) = lpf(g² + A_g), which is never g and never below 7."; "with the acting bound removed, every class is doomed and the tree is unchanged."
+- g37. L103, L112: "The first interval [7, 59) is served by g_0 = 7, since 61 ≤ 210."; "If g_{i+2} ≤ p_{i+1} (a strong hand-off), then Δ_{i+1} > Δ_i." Stop: L700 whether the hand-off sequence is infinite is open.
+- g38. L142, L168-169: "The hand-off m_r⁺ + 2 ≤ m_r# already forces m_r > r."; the S_1 hand-off "is not one of RANGE's chain inequalities." Stop: L703-705.
+- g39. L87-88: "The regions do not overlap. They tile every j ≥ 2 except the case-1 head copies. Every revealed j ≥ 2 lies in the region of its top acting gear."
+- g40. L119: "The gears acting on c_m are exactly the primes 7..m, for every m ≥ 0 except m = 6 and m = 10".
+---
+
+## The owner's words
+
+No sentence of the owner is quoted verbatim in this file. Three places name the owner or the brief:
+- d2. The owner withdrew it on 2026-09-23. c.xxvi proves the split is an exact covering identity."
+
+## Open leads
+
+Section 6 (L696-775), "Open (open questions)". Where a later document read in this lane takes an item up, the place is noted. The range and the chain:
+- f1. L699: "RANGE itself." (Ledger L1031: reduced to K; Document 5.)
+- f2. L700: "(a) Is the missed-copy hand-off sequence infinite, with every hand-off ... holding (the R14 target)". (Ledger L1096: "R14, open".)
+- f3. L701: "(b) Are there infinitely many gears g with c_g revealed".
+- f4. L703: "The converse RANGE ⇒ chain(S_1). It is reduced to the S_1 hand-offs at live anchors".
+- f5. L704: "Does RANGE exclude a finite S_1?"
+- f6. L705: "No statement was found that produces a revealed missed copy in (r# − 2, m_r# − 2] from revealed tail or head copies."
+- f7. L706: independence "rests on four instances, not on a residue-level theorem. The fixed-K version (via D8 and Shiu) was not attempted."
+- f8. L707: "Empty tails beyond r = 61."
+- f10. L709: "Whether the limit of the derivation tower contains natural numbers other than 1 and 29 ..., and whether any column of the limit is revealed at every level".
+- f11. L710: "The reverse arrows chain(regions) ⇒ chain(stretch) ⇒ chain(S_1), and chain(SQ) ⇒ chain(G)".
+- f12. L711: "A property weaker than the hand-off that still implies it."
+- f13. L712: "Strict increase of X at every consecutive gear pair." (Ledger 3.10, L1074-1081: partly proved, small-gap pairs missing.)
+- f14. L713: "A primality certificate for g* and its 71-digit legs."
+- f15. L714: "The lattice chain converse: do revealed composite columns shorten any hand-off?"
+Missed copies, escape classes, doom:
+- f16. L717: "Is any escape class doomed?"
+- f17. L718: "'Non-integer paths meet windows only finitely often' is unresolved."
+- f18. L719: the infinite shape model.
+- f19. L720: "Whether tree shape plus window are consistent with doom at all heights, and whether doom depends on E_h at a fixed acting bound."
+- f20. L721: "The leaf question beyond level 17".
+- f21. L722: "Is Cap(q) ∩ Esc(q) = ∅ at infinitely many q?"
+- f22. L723: "Are the κ = 4 entering kills finite? Only g = 31, 83 and 227 occur up to 10⁷."
+- f23. L724: "Does the full-sieve survivor density equal ∏ w_h? Only the fixed-H statement is proved."
+- f24. L725: "Closed forms, in L-values, for the two singular-series constants."
+- f25. L726: "Survivor censuses of the n-th missed copy for n ≥ 4."
+- f26. L727: "Is the inert run length bounded?"
+- f27. L728: "The density law 2^(−r_L) was checked only for h ≤ 200000 and L ≤ 13." (Ledger L1006 repeats this.)
+- f28. L729: "Gears above g acting on copies beyond the protected stretch are not analysed."
+- f29. L730: "Whether every c_g in a range can be killed by some gear."
+Shelves and stretches:
+- f30. L733: "Are there finitely many empty head stretches, empty regions or fully covered stretches? Measured to g = 10⁶ and to 10⁸."
+- f31. L734: "Full covering of three or more consecutive gears beyond 10⁸."
+- f32. L735: "Is D_sq(primes < g) ≥ l(g) for all g > 31?"
+- f33. L736: "A version of D8 with N growing with g, and the whole-stretch S-free variant named in the record."
+- f34. L737: "The lengths of later g-silent runs inside the protected region when L > p1."
+- f35. L738: "Enumerated-class checks of the shelf–survivor identity beyond machine 23." (Ledger L1355: still "only to machine 23".)
+Pairs of gears and kills:
+- f36. L741: "Are the equality families F10, F30, F12e, F28e, F12o, F28o infinite?"
+- f37. L742: "Finiteness of the kill lists beyond 4·10¹⁸. The extension from 10⁸ rests on a published maximal-gap table that was not re-verified." (Ledger L1097, L1323.)
+- f38. L743: "The near-neighbour result (3.2) for r > 12 when 149 ≤ q < 10¹⁵." (Ledger L997-1004 records the RS block law and a bounded-r form of R8, tagged [counting].)
+- f39. L744: "Is K(d) empty for infinitely many d?"
+- f40. L745: "Is each realizable member of S(D) realized infinitely often?" (Ledger L1102: still open.)
+- f41. L746: "ALL-KILLED on the hand-off intervals (g_i, G_i]"; "its defining text is not on disk."
+- f42. L747: "Why the least-c table is constant on p mod 15d; the sexy-pair split-copy count beyond p < 6000." (Ledger 3.8, L1070: "The constancy of c mod 15d is proved".)
+Derived machine and operator:
+- f43. L750: "Class counts at levels k ≥ 4."
+- f44. L751: "The pair rule at level ≥ 3 as Q-polynomials. The coincidence primes 53, 631 and 883 are not characterised."
+- f45. L752: "Persistence closed forms beyond seed periods 1 and 2."
+- f46. L753: "The converse arrows chain(S_(k−1)) ⇒ chain(S_k)."
+- f47. L754: "Der_int(P²): its class counts and pair rule."
+- f48. L755: "The O-shaped range on D's own period, and its relation to RANGE."
+- f49. L756: "Bridging strikers at distance D; the rational residues open under every striker (S-unit search not run); a derived lap-machine centre."
+Offset columns:
+- f50. L759: "V1 ...: measured exact to q = 61, open."
+- f51. L760: "A structural reason for the q = 19 failure of V2 (the machine orbit mod M_q). Control of the untied gears in (X, sh(x)]. Fibre chains other than via the range statement."
+- f52. L761: "S4-type existence for sources near n ≈ q#/6, and target-modulus transfer from above the range."
+- f53. L762: "'No source leg strikes r' is a measurement only (j < 2·10⁶)."
+- f54. L763: "The partner condition of B1.6 was never recomputed."
+- f55. L764: "A closed bound on k* (the measured maximum is 9). Mean cost ≈ X#/4 is open."
+- f56. L765: "A structural rule for when the gears in (q, sh(j')] divide t.
+- f57. L768: "Which acting-based statement forbids a total blame assignment.
+- f58. L771: "B9 at level 19 was not re-run, and level 23 (8,825,600 classes) was not run."
+- f59. L772: "Exact G_31 (3.3·10¹⁰ columns) was not attempted."
+- f60. L773: "D_sq at y = 31 was not computed."
+- f61. L774: "The all-pairs forced enumeration for q ≥ 29 was not run."
+- f62. L775: "The V1 witnesses for q ≥ 67 were not rerun; they are BPSW-probable."
+Loose ends outside section 6:
+- f63. L116: "The record uses S_{≤N} without defining it."
+- f64. L180-181, L194: "It does not define 'binding machine'."; "tightest ratio" and "maximum ratio" given "without saying what quantity the ratio is."
+- f65. L197: "g* itself is BPSW-probable only."
+- f66. L221: below-square strike count has status "Stands", "Checked for all gears ≤ 2000." (Ledger L1058: proved, 2B.15.)
+- f68. L244: Type-C twins "below about q²". (Ledger 3.11, L1083: "The bound is stated imprecisely.")
+- f69. L250: twin strikers "stands", checked ≤ 10⁶. (Ledger L1072: proved, 2B.17.)
+- f70. L451-453: A11 and A14 "Stands"; A14 has only "an argument sketch". (Ledger 3.6-3.7, L1060-1068: still missing.)
+- f71. L486: "X# > nextprime(X)² for every prime X ≥ 7, verified to X = 4000." (Ledger L1141, L1379: kernel 1.19 and the C6 wall checks.)
+- f72. L656: (17) "text not on disk".

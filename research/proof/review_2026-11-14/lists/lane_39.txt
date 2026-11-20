@@ -1,0 +1,6 @@
+Lane 39 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/proof-search/lateral.md : lines 864-3007 only (the file has 3007 lines; the rest belongs to another lane)
+docs/proof-search/lower-sieve.md : whole file, lines 1-162
+docs/proof-search/lp-duality.md : whole file, lines 1-828
+docs/proof-search/mechanic.md : lines 1-1110 only (the file has 4067 lines; the rest belongs to another lane)

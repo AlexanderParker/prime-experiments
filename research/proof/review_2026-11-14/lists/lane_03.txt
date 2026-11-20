@@ -1,0 +1,10 @@
+Lane 03 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/objects_ledger.md : lines 570-815 only (the file has 815 lines; the rest belongs to another lane)
+research/proof/law_register.md : whole file, lines 1-515
+research/proof/rule_register_2026-09-20.md : whole file, lines 1-435
+docs/proofs/01-the-route.md : whole file, lines 1-147
+docs/proofs/02-tooth-rule.md : whole file, lines 1-168
+docs/proofs/03-always-open-columns.md : whole file, lines 1-159
+docs/proofs/04-alignment-law.md : whole file, lines 1-134
+docs/proofs/05-adding-a-gear.md : whole file, lines 1-225

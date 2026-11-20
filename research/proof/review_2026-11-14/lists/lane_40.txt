@@ -1,0 +1,5 @@
+Lane 40 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/proof-search/mechanic.md : lines 1111-4067 only (the file has 4067 lines; the rest belongs to another lane)
+docs/proof-search/section-rerun-plan.md : whole file, lines 1-73
+docs/proof-search/word-tree.md : whole file, lines 1-530

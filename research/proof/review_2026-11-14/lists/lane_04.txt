@@ -1,0 +1,19 @@
+Lane 04 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/proofs/06-saturation.md : whole file, lines 1-115
+docs/proofs/07-deletion-ladder.md : whole file, lines 1-106
+docs/proofs/08-attainment-identity.md : whole file, lines 1-149
+docs/proofs/09-record-law-and-nested-formula.md : whole file, lines 1-192
+docs/proofs/10-word-reduction.md : whole file, lines 1-160
+docs/proofs/11-spectrum-bound-on-L.md : whole file, lines 1-128
+docs/proofs/12-bare-word-cap.md : whole file, lines 1-157
+docs/proofs/13-literal-and-polignac-caps.md : whole file, lines 1-203
+docs/proofs/14-corridor.md : whole file, lines 1-226
+docs/proofs/15-layer-and-shadow-laws.md : whole file, lines 1-134
+docs/proofs/16-peel-triple-middle-sum.md : whole file, lines 1-167
+docs/proofs/17-increment-law-literal-steps.md : whole file, lines 1-149
+docs/proofs/18-case-split-31-37.md : whole file, lines 1-185
+docs/proofs/19-prover-lemmas.md : whole file, lines 1-189
+docs/proofs/20-adversarial-lemma-small-K.md : whole file, lines 1-496
+docs/proofs/21-collision-laws.md : whole file, lines 1-512
+docs/proofs/22-top-machine-laws.md : whole file, lines 1-763

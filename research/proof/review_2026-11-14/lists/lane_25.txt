@@ -1,0 +1,9 @@
+Lane 25 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/twin-prime-program.md : lines 1203-3169 only (the file has 3169 lines; the rest belongs to another lane)
+docs/umbrellas-and-shields.md : whole file, lines 1-126
+research/stack/r8/results_anchors_blind.md : whole file, lines 1-13
+research/stack/r8/results_anchors_caustic.md : whole file, lines 1-27
+research/stack/r8/results_anchors_squares.md : whole file, lines 1-9
+docs/novel/README.md : whole file, lines 1-1509
+docs/novel/anchor-235-layer-laws.md : whole file, lines 1-172

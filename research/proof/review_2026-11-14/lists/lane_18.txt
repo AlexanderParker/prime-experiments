@@ -1,0 +1,10 @@
+Lane 18 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/record_2run.md : whole file, lines 1-794
+research/proof/record_bound_attempt.md : whole file, lines 1-70
+research/proof/record_frame.md : whole file, lines 1-374
+research/proof/recursive_walk.md : whole file, lines 1-311
+research/proof/rich_half.md : whole file, lines 1-665
+research/proof/runs_gain_2026-09-26.md : whole file, lines 1-393
+research/proof/second_moment.md : whole file, lines 1-743
+research/proof/self_feeding.md : whole file, lines 1-400

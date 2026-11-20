@@ -1,0 +1,7 @@
+Lane 20 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/square_vector.md : whole file, lines 1-787
+research/proof/stacked_squares.md : whole file, lines 1-839
+research/proof/step_evidence.md : whole file, lines 1-164
+research/proof/structured_families.md : whole file, lines 1-508
+research/proof/submachine_fibres.md : whole file, lines 1-676

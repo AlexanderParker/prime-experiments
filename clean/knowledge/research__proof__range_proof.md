@@ -1,0 +1,338 @@
+# research/proof/range_proof.md
+
+## Objects
+
+- a1. Justification kinds. L13-18: "[kernel `name`]", "[Mathlib `name`]", "[argument]: an argument written out in full in this document", "[certificate]: a finite exact computation, stated with its method. A certificate is one step of a general proof, never a sample", "[paper: ledger item]", "[published: citation]".
+- a2. Numbers. L28: "the primorial n# (Mathlib `primorial`) is the product of the primes at most n"; "isqrt(n) = `Nat.sqrt n`"; "minFac(n) = `Nat.minFac n`"; "nextprime(n) is the least prime above n; ... written q' when n = q".
+- a3. Column. L30: "For n ≥ 1, column n is the pair (6n − 1, 6n + 1)."
+- a4. Copy and legs. L32: "For j ≥ 1, copy j is the pair (30j − 1, 30j + 1); it is column 5j ... copy 0 (legs −1 and 1) is excluded. The copies are exactly the columns whose lower leg is 29 modulo 30."
+- a5. Gear, machine, period. L34: "A gear is a prime g ≥ 7. The primes 2, 3, 5 lay out the copies and are not gears. Machine q (q ≥ 7) is the set of gears 7..q; q is the size of the machine and its top gear when q is prime. The period of machine q is q#."
+- a6. M. L34: "Write M = M_q = q#/30 (kernel `mirrorM q`; also `gearProd q`, the product of the gears 7..q".
+- a7. Range, range copy. L34: "The range of machine q is the set of copies j with q < 30j − 1 and 30j + 1 ≤ q#: the copies whose two legs both lie in the interval (q, q#]. In index form, for q ≥ 5 the range is {j : ⌊(q + 1)/30⌋ + 1 ≤ j ≤ M − 1}".
+- a8. Strike. L36: "g strikes copy j when g divides (30j − 1)(30j + 1) [kernel `StrikesCopy g j`] ... j ≡ a_g or j ≡ −a_g (mod g), where a_g = 30⁻¹ mod g".
+- a9. Acting. L38: "g acts on copy j when g² ≤ 30j + 1 [kernel `Acts g j`] ... an acting prime factor of a leg is the smaller factor."
+- a10. Home copy. L38: "A home copy of g is a copy one of whose legs equals g ...; a home strike never acts".
+- a11. Deletes. L38: "A prime g deletes copy j at machine q when g > q, g strikes j and g acts on j [kernel `Deleted q j`]."
+- a12. Survivor. L40: "Copy j survives machine q, or is clear of the gears 7..q, when no prime p with 7 ≤ p ≤ q strikes j. The kernel has four names for this one predicate ... S_q is the set of survivors of machine q."
+- a13. Revealed copy, twin copy. L42: "Copy j is revealed, or a twin copy, when both legs are prime".
+- a14. P(j), blamed on. L42: "P(j) = minFac(900j² − 1), the least prime factor of the product of the legs"; "P(j)² ≤ 30j + 1, says that the least prime factor of a leg acts, and then j is blamed on P(j)".
+- a15. Revealed range copy. L42: "a range copy that is a twin copy".
+- a16. X and U_q. L44: "X = X_q = isqrt(q#) [kernel `cutSqrt q`]. U_q is the set of primes g with q < g ≤ X ...: the upper gears that can act on a range copy."
+- a17. ρ and U⁻. L44: "ρ = q#/2 + 1 = 15M + 1 ... U⁻ is the set of primes g > q with g² ≤ ρ".
+- a18. Cases and missed copy. L46: "Case 1 (g² ≡ 1): the offsets are (A_g, B_g) = (28, 30) and J_g = (g² + 29)/30. Case 19 (g² ≡ 19): (A_g, B_g) = (10, 12) and J_g = (g² + 11)/30 ... The missed copy c_g is copy J_g; its legs are g² + A_g and g² + B_g".
+- a19. Kills, revealed gear. L46: "A prime h kills c_g when h divides a leg of c_g. g is a revealed gear when c_g is a twin copy."
+- a20. Mirror pair. L48: "For q ≥ 5 and odd d < M, the mirror pair at d has low member lo = (M − d)/2 ... and high member hi = (M + d)/2 ... The mirror of copy x is M − x."
+- a21. Survivor pair, doubly deleted. L48: "A survivor pair is a mirror pair both of whose members survive machine q; it is doubly deleted when both members are deleted."
+- a22. Twin pair, twin node. L50: "A twin pair is (p, p + 2) with p and p + 2 prime; its lower leg is p. A twin node is the lower leg of a twin pair".
+- a23. Successor node. L50: "its successor node s⁺ is the least node above s [kernel `NextNode s t ...`]; it is unique".
+- a24. Rung. L50: "A rung of s is a node r with s < r and r + 2 ≤ s# [kernel `Rung s r`]."
+- a25. Good. L50: "s is good when s⁺ exists and s⁺ + 2 ≤ s# [kernel `Good s := ∃ t, NextNode s t ∧ t + 2 ≤ primorial s`]."
+- a26. Twin-node classes. L50: "every twin node s ≥ 7 has s mod 30 ∈ {11, 17, 29} ... The twin nodes in class 29 are exactly the lower legs of the twin copies; classes 11 and 17 are twin pairs that are not copies, for example 41, 71, 101, 107, 137".
+- a27. RangeStatement, RangeAll. L52: "RangeStatement q := ∃ p, q < p ∧ p + 2 ≤ q# ∧ p prime ∧ p + 2 prime ...: some twin pair, on or off the copies, has both members in (q, q#]. RangeAll := ∀ q ≥ 7, RangeStatement q".
+- a28. Copy form. L52: "RangeCopyWindow q := ∃ j, 1 ≤ j ∧ q < 30j − 1 ∧ 30j + 1 ≤ q# ∧ both legs of j prime ...: some range copy is revealed ... The ledger writes Range(q) for the copy form and RANGE for 'Range(q) at every prime q ≥ 7'; this document writes S1 for RANGE".
+- a29. Serves. L52: "A twin pair (p, p + 2) serves q when q < p and p + 2 ≤ q#."
+- a30. Chain. L52: "A chain is a function p : ℕ → ℕ that is strictly increasing, with every p k a twin node, p 0 = 29 and p (k + 1) + 2 ≤ (p k)# for every k."
+- a31. GoodReach. L52: "the set of nodes reachable from 29 by steps s → s⁺ taken only when s⁺ + 2 ≤ s#".
+- a32. NS. L52: "every good node s ≥ 29 has s⁺⁺ + 2 ≤ s# [kernel `NS`]."
+- a33. K. L124: "K (node-gap form): for every twin node s ≥ 29, the successor node s⁺ exists and s⁺ + 2 ≤ s#. In words: ... after every twin node s ≥ 29 the next twin pair lies inside (s, s#]." Lean form L126: "`∀ s, TwinNode s → 29 ≤ s → Good s`".
+- a34. E1-E10. L132-141: the ten forms equivalent to K (RangeAll, prime-size, twin-node-size, rung, reach, no terminal node, chain of all twins, gap, certificate-shifted, crossing).
+- a35. S1-S5. L145-149: "S1 (the copy form; the ledger's RANGE)"; "S2 (missed-copy chain)"; "S3 (fixed cut)"; "S4 (NS)"; "S5 (dropped): the mirror existence clause of ledger 3.2".
+- a36. K_ev, K_io. L154-155: "K_ev: ∃ q₀, ∀ prime q ≥ q₀, RangeStatement q."; "K_io: RangeStatement q for infinitely many q."
+- a37. S1_s and R_s. L178-180: "R_s for the range of machine s"; "(S1_s) ∃ j, 1 ≤ j ∧ s < 30j − 1 ∧ 30j + 1 ≤ s# ∧ (30j − 1) prime ∧ (30j + 1) prime."
+- a38. (TB). L183: "(TB) every range copy j of machine s has P(j)² ≤ 30j + 1: every range copy is blamed on its least prime factor, and that factor acts."
+- a39. Survivor classes. L200: "on j ≥ 1 the survivors are a union of residue classes mod M, the survivor classes."
+- a40. G_q. L224: "G_q := {g prime : q < g, g² + 30 ≤ q#}, the primes in (q, isqrt(q# − 30)]."
+- a41. (∗)_q, (∗), MissedAll. L239-240: "(∗)_q : ∃ g prime, q < g ∧ g² + 30 ≤ q# ∧ (g² + A_g) prime ∧ (g² + B_g) prime ⟹ RangeStatement q"; "(∗) := ∀ prime q ≥ 7, (∗)_q"; "MissedAll (a revealed missed copy in every range; Lemma 26(e); S2)".
+- a42. Explicit survivor pair d\*. L258: "there is u with 15u ≡ 1 (mod M). Put d₀ = 2u mod M ... exactly one of d₀ and M − d₀ is odd; call it d*, so 0 < d* < M, d* odd, and 15d* ≡ 2 or −2 (mod M)."
+- a43. Band. L262: "the band {gk : k odd, 15gk ≤ ρ − g²} of a prime g ∈ U⁻ dividing (q# − 2)(q# + 2)".
+- a44. Loss_q, Q, Q\*. L102: "Loss_q (a twin copy with lower leg in (q, Q], Q the largest prime ≤ isqrt(ρ))"; "Q* the largest prime ≤ X_q".
+- a45. ActClear, FreeClear. L96: "ActClear X k means no acting gear of [7, X] strikes k"; L40: "`FreeClear q j` (RangeGen5, with `InGears X g := g.Prime ∧ 7 ≤ g ∧ g ≤ X`)".
+- a46. Copy node. L145: "'copy node' (a twin node ≡ 29 mod 30)".
+- a47. Stratum. L216: "The stratum 30j + 1 ≤ (s + 2)²".
+- a48. Palindrome pair. L296: "the ledger's palindrome pair (the least odd d with gcd(225d² − 1, M) = 1, a different pair: at q = 7 it is d = 3, copies 2 and 5, while d* = 5)".
+- a49. Verification record. L176: "Six strategies were run: period, missed, mirror, contradiction, twin gears, chain transfer"; "the three verifiers"; second round "eight hypotheses, four on the copy route and four on the twin route, each run through a hypothesis lane, a test lane and a prover lane".
+- a1. M and ρ at a twin node p (L300): "M = p#/30, ρ = p#/2 + 1".
+- a2. Copy M and the Euclid copies (L306): "Copy M has legs p# − 1 and p# + 1"; "the class 0 mod M (the Euclid copies kM, legs k·p# ± 1)".
+- a3. The two missed copies c_p and c_{p+2} at a twin node (L308): lower legs "p² + A" and "(p + 2)² + A'", upper legs "≤ (p + 2)² + 30"; "both are range copies of machine p".
+- a4. shelf(g) (L310): "shelf(g) = [j_g, j_{g'}) with j_g = ⌈(g² − 1)/30⌉".
+- a5. The explicit survivor j₀ (L312): "let j₀ be the residue of 2·30⁻¹ mod M"; a member of a mirror pair whose other member also survives.
+- a6. AB_p (L312): "the set AB_p of primes able to delete both members of one pair by themselves".
+- a7. (U), the stop of the twin-gears strategy (L316): "there exists an odd d < M = p#/30 with gcd(225d² − 1, M) = 1 such that at least one of lo = (M − d)/2, hi = (M + d)/2 has both legs prime".
+- a8. Hand-off chain (L324): "Let 29 = p₀ < p₁ < … < p_k be twin nodes with p_{i+1} + 2 ≤ (p_i)# for all i < k."
+- a9. W(s) (L328): "W(s) := ∃ j ≥ 1, s < 30j − 1 ∧ 30j + 1 < (s + 2)² ∧ Surv s j".
+- a10. The exception copy (L328): "The exception copy ((s + 2)² − 1)/30 exists ⟺ (s + 2)² ≡ 1 (mod 30) and (s + 2)² − 2 is prime"; "its upper leg is exactly (s + 2)², outside the strict window".
+- a11. Rungs, reach, NS (L332): "Every rung of a other than a⁺ is a rung of a⁺"; "the reach can stop only at a node with exactly one rung; "never" is NS".
+- a12. (★), the stop of chain transfer (L336): "For every twin node s ≥ 29 there exists a twin node t with s < t and t + 2 ≤ s#."
+- a13. The six stops as tabulated (L340-347): S1_s "a survivor of the range with P(j)² > 30j + 1" (L342); (∗) "a prime g ∈ (s, isqrt(s# − 30)] with c_g a twin copy" (L343); mirror stop "a survivor mirror pair not doubly deleted" (L344); contradiction stop (L345); (U) (L346); (★) (L347).
+- a14. (∗)⁺_s (L361, L426): "a prime g ∈ [s, isqrt(s# − 30)] with c_g a twin copy ((∗)_s with g = s admitted; (∗)⁺_s ⟺ (∗)_s ∨ c_s twin)".
+- a15. E0 (L376): "E0 := {e ≥ 2 : e² − 1 has no prime factor ≥ 7} = {2, 3, 4, 5, 7, 9, 11, 17, 19, 26, 31, 49, 161}".
+- a16. The Størmer pairs and the 26-copy family (L377, L381): for e ∈ E0 "exactly one odd d_e with 0 < d_e < M and 15d_e ≡ ±e (mod M)", written "15d_e = ε_e e + k_e M", "c_e := 15 − k_e"; "the 26 copies are Euclid-type numbers inside the range, the range-internal analogue of copy M".
+- a17. W_E0(s) (L383, L410): "some e ∈ E0 has lo_e or hi_e a twin copy".
+- a18. F_s, X and the class table (L418): "X := isqrt(s# − 30), F_s := {primes g : s ≤ g ≤ X}", with "(b_c, K_c) = (28, 4), (30, 6), (30, 2), (30, 22), (10, 22), (12, 12), (10, 2), (12, 4) for c = 1, 11, 19, 29, 7, 13, 17, 23 (ledger 1.20)".
+- a19. Machine clause, fellow clause, fellow killer (L420): "[machine clause] no prime h ∈ [7, s] divides (g² + A_g)(g² + B_g), a property of g mod s#, and [fellow clause] no prime h ∈ (s, g) with K_c h ≤ (g − h)² + b_c divides a leg of c_g".
+- a20. The band D_s (L421): "D_s := {s, s + 2} ∪ {g ∈ F_s : (g − s − 2)² + b_c < K_c (s + 2)}".
+- a21. g*(s), g_rev(s), H* (L436, L441): "least machine-clear member g*(s) = least revealed member g_rev(s)"; H* := "g*(s) is revealed".
+- a22. Range, window, top band (L454): "R_s the range, Win_s := {k : ⌊(s + 1)/30⌋ + 1 ≤ k ≤ ⌊((s + 2)² − 2)/30⌋} the window and T_s := {M − k : k ∈ Win_s} the top band".
+- a23. Mirrored stratum and H_mir (L459, L463): "for a prime p ∈ (s, X] with p² ≡ 1 (mod 30) and k_p := (p² − 1)/30: copy k_p has legs p² − 2, p²"; "H_mir(s) := some p as in (v) with s# − p² and s# − p² + 2 prime".
+- a24. H_zone (L501, L505): "primes g ∈ [s, s + 2 + √(2s + 6)) with (g − s − 2)² + B_g < 2(s + 2)"; "some gear g ∈ [s, s + 2 + √(2s)) has c_g a twin copy".
+- a25. (TB)_s (L509): "some k with ⌊(s + 1)/30⌋ + 1 ≤ k ≤ ⌊((s + 2)² − 2)/30⌋ has no prime p ∈ [7, s] dividing (30(M − k) − 1)(30(M − k) + 1)".
+- a26. The shelf of s + 2 and its teeth (L513): "g := s + 2, s″ := nextprime(g) [kernel `nextGear (s + 2)`], d := s″ − g, j_g := ⌈(g² − 1)/30⌉, shelf(g) := {j : j_g ≤ j < j_{s″}}, T_g := {j ∈ shelf(g) : g divides a leg of copy j}, and W_s := {j : ⌊(s + 1)/30⌋ + 1 ≤ j < j_{s″}}"; "the own-shelf teeth" (L519).
+- a27. W2(s) (L517): "W2(s) := ∃ j, s < 30j − 1 ∧ 30j + 1 < s″² ∧ j ∉ T_g ∧ Surv s j".
+- a28. The {2,3}-machine (L554): "the {2,3}-machine s := the gears 5..s on the columns n = (6n − 1, 6n + 1) [1.2], N := s#/6 = 5M, range R6_s := {n : ⌊(s + 1)/6⌋ + 1 ≤ n ≤ N − 1} (both legs in (s, s#]), mirror n ↔ N − n, pairs lo = (N − d)/2, hi = (N + d)/2 for odd d < N".
+- a29. The centre pair and its four legs (L557, L672): "d = 1, columns (N ∓ 1)/2, legs s#/2 − 4, s#/2 − 2 | s#/2 + 2, s#/2 + 4 ≡ 11, 13 | 17, 19 (mod 30), a prime-quadruplet slot"; "L1 = s#/2 − 4, L2 = s#/2 − 2, L3 = s#/2 + 2, L4 = s#/2 + 4".
+- a30. Blocks and survivor blocks (L559): "among 30j + {11, 13, 17, 19, 29, 31}"; "a survivor block (all six coprime to s#)".
+- a31. Three heads per gear (L560): "for a prime g ≥ 7 the 5-free columns in (g², g² + 31) are exactly three, one per class".
+- a32. C0 (L593): "for every twin node s ≥ 29 there exists n with ⌊(s + 1)/6⌋ + 1 ≤ n ≤ s#/6 − 1 such that 6n − 1 and 6n + 1 are both prime".
+- a33. H3 and the twin-node shelf (L597): "H3: for every twin node s ≥ 29, writing s + 1 = 6k, there is a prime p with s² ≤ p, p + 2 < (s + 2)² and p + 2 prime"; "the shelf Sh(s) := [6k² − 2k, 6k² + 2k) has exactly 4k = (2s + 2)/3 columns, symmetric about the midpoint 6k²"; "the left end 6k² − 2k has legs (s² − 2, s²)"; near gear "h = s − 2d"; "the near kills land on two parabolas only" (L599).
+- a34. H_t and the lifts (L637): "a the predecessor twin node"; "A := a#"; "the k-th lift is the column with legs (kA − t − 2, kA − t); k = 1 is the mirror of t's own column (t, t + 2) in machine a (leg sums A), k = K := t#/A is t's mirror (t# − t − 2, t# − t) in machine t".
+- a35. Tracks (L669-670): "the tracks n = 5k + 2 (legs 30k + 11, 30k + 13; class 11) and n = 5k + 3 (legs 30k + 17, 30k + 19; class 17)"; survivor sets T11, T17, "T29 = {k : gcd(900k² − 1, M) = 1}".
+- a36. Universal survivor columns and C10 (L674): "the classes 6n ≡ c (mod N) that survive 5..s at every s are exactly the eleven c ∈ {0, ±2, ±3, ±5, ±7, ±17}"; "the ten of C10 := {±2, ±3, ±5, ±7, ±17}".
+- a37. W_c(s) (L678): "W_c(s) := (L1 prime ∧ L2 prime) ∨ (L3 prime ∧ L4 prime)".
+- a38. T_s and (T) (L719, L721): "T_s := ∃ t, s < t ∧ t + 2 ≤ s# ∧ t prime ∧ (t + 2) prime ∧ t mod 30 ∈ {11, 17}"; "(T) := ∀ twin node s ≥ 29, T_s".
+- a39. The three-lift law (L717): "every survivor class r mod M has a twin among its three lifts n ≡ r (mod M), n ≢ ±1 (mod 5)".
+- a40. K and the conditional theorem (L780-782): "If K, then there are infinitely many twin primes."; "for every twin node s ≥ 29 (s and s + 2 both prime), the least twin node t above s exists and satisfies t + 2 ≤ s#, the product of the primes at most s."
+
+## Laws, each with its status
+
+Every kernel name in this document was checked against the source on 2026-09-27." L58: "Every lemma in this section is PROVED."
+- b1. Lemma 1 (L60): primorial monotone. [Mathlib `primorial_mono`; kernel `primorial_le_of_le`]
+- b2. Lemma 2 (L62): (a) Bertrand, [Mathlib `Nat.exists_prime_lt_and_le_two_mul`; published Chebyshev 1852]; (b) a prime ≥ n, [Mathlib `Nat.exists_infinite_primes`]; (c) composite n has minFac(n)² ≤ n, [Mathlib `Nat.minFac_sq_le_self`].
+- b3. Lemma 3 (L64): "7# = 210, and x ≤ 210 gives x ≤ q# for every q ≥ 7." [kernel `primorial_seven`, `le_primorial_of_le_210`]
+- b4. Lemma 4 (L66): a twin pair serves a bound. [kernel `twin_serves`]
+- b5. Lemma 5 (L68): serving intervals. [kernel `serves_interval_of_le`]
+- b6. Lemma 6 (L70): base cases: RangeStatement q for 7 ≤ q ≤ 23 with p = 29; 29 is a twin node; 29 is good ("41 is a rung of 29"). [kernel `small_cases`, `twinNode_29`, `good_29`]
+- b7. Lemma 7 (L72): range statement at every prime gives unbounded twins. [kernel `range_implies_unbounded`]
+- b8. Lemma 8 (L74): a chain gives the range statement. [kernel `chain_implies_range_all`, `chain_implies_range`, `chain_implies_unbounded`]
+- b9. Lemma 9 (L76): "Good s ⟺ some rung of s exists ⟺ RangeStatement s." [kernel `good_iff_exists_rung`, `good_iff_rangeStatement`]
+- b10. Lemma 10 (L78): every node good ⟺ RangeAll ⟺ range statement at every prime. [kernel `rangeAll_of_all_good`, `all_good_of_rangePrime`, `range_iff_all_good`, `rangePrime_iff_all_good`]
+- b11. Lemma 11 (L80): RangeAll gives unbounded twins. [kernel `twins_unbounded_of_rangeAll`]
+- b12. Lemma 12 (L82): the reach form (a)-(d). [kernel `goodReach_iff`, `GoodReach.initial`, `reach_unbounded_iff`, `range_iff_reach_unbounded`, `GoodReach.node`]
+- b13. Lemma 13 (L84): NS: (a) NS ⟹ every twin node ≥ 29 good; (b) NS ⟹ RangeAll ⟹ twins unbounded; (c) "NS ⟺ every twin node s ≥ 29 has two distinct rungs ⟺ no twin node s ≥ 29 has exactly one rung". [kernel `all_good_of_ns`, `ns_step`, `range_of_ns`, `twins_unbounded_of_ns`, `ns_iff_two_rungs`, `ns_iff_no_single_rung`]
+- b14. Lemma 14 (L86): anatomy of a failure (a)-(g), including "(d) Passing from a to a⁺ loses at most the rung a⁺"; "(e) If a is good and a⁺ is not good, then a⁺ is the only rung of a"; "(g) ... 149 is a rung of 29 and of 59". [kernel `exists_prevNode`, `rung_transport`, `overlap_agree`, `rungs_initial`, `rung_ge_next`, `drop_at_most_one`, `first_bad`, `bad_iff_terminal`, `not_parent_unique`]
+- b15. Lemma 15 (L88): copy form gives the range statement. [kernel `copy_range_implies_rangeStatement`, `rangeCopyWindow_rangeStatement`, `rangeCopy_implies_rangeStatement`] "The converse is open".
+- b16. Lemma 16 (L90): least-prime-factor form. [kernel `range_copy_iff`, `no_copy_blame`, `total_blame_iff`]
+- b17. "15X(X + 1) ≤ X#" for prime X ≥ 11; "(2X)² < X#" for prime X ≥ 7; For every X ≥ 7 and every p at most every prime above X ...: p² < X# ...; and nextprime(X)² < X# ⟺ X ≥ 7"; "(f) Acting from one period"; "(g) The window lies in the range." [kernel `two_mul_sq_lt_primorial`, `fifteen_mul_le_primorial`, `four_sq_lt_primorial_of_prime`, `le_two_mul_of_least`, `wall_inequality_nat`, `wall_iff`, `acts_from_period`, `acts_of_mirrorM_le`, `window_below_primorial`, `window_mem_range_iff`]; "[imports Lemma 2(a) through Mathlib]".
+- b18. Lemma 18 (L94): survivors and blame (a)-(g), RangeGen4: "Surv q j ⟺ q < P(j)"; "(e) A survivor j with 30j + 1 ≤ q² is a twin copy"; "(f) ... 30j + 1 = q'², j = (q'² − 1)/30, the lower leg is prime and P(j) = q'"; "(g) The next gear q' strikes a survivor j ≥ 1 of machine q only by acting or at a home copy". [kernel names listed in L94]
+- b19. Lemma 19 (L96): periodicity, acting against acting-free, the fixed cut (a)-(i), RangeGen5: "(g) 'Both legs prime' has no period N ≥ 1"; "(h) Fixed cut"; "(i) A prime striking a twin copy is one of its legs". [kernel names listed in L96]
+- b20. Lemma 20 (L98): locator closure and silent classes (a)-(e): "(d) ... X# ≤ 30N ...; p² < 30N ...; the class has at most one copy j ≥ 1 with 30j ≤ X#"; "(e) Lap bound. ... some k with 1 ≤ k ≤ q' − 1 has q' striking copy r + kM and acting on it". [kernel names listed in L98]
+- b21. Lemma 21 (L100): mirror pairs (a)-(k), RangeMirror and RangeGen3: leg sums; "(c) A prime g > q dividing a leg of each member divides q# − 2 or q# + 2"; "(f) Both members survive or neither; they survive ⟺ gcd(225d² − 1, M) = 1"; "(h) ... g deletes both members ⟺ g | (q# − 2)(q# + 2), g | d and 15d ≤ ρ − g²"; "(i) For a survivor j ≥ 1: Deleted q j ⟺ ¬TwinCopy j"; "(k) RangeCopyWindow q ⟺ some survivor j in [1, M − 1] is a twin copy ⟺ some survivor pair is not doubly deleted". [kernel names listed in L100]
+- b22. Lemma 22 (L102): height split, RangeGen1. [kernel `revealed_iff_split`, `split_disjoint`, `range_iff_split`, `revealed_low_iff`, `revealed_high_iff`, `not_range_iff`, `not_range_iff_residue`, `clear_of_twin`]
+- b23. Lemma 23 (L104): the missed copy (a)-(e); "(e) Reveal rule. c_g is a twin copy ⟺ no prime h with 7 ≤ h < g divides a leg of c_g". [kernel `gear_misses_own_copy`, `larger_gear_sq`, `no_larger_gear_acts`, `legs_coprime_30`, `composite_leg_small_factor`, `missed_copy_revealed_iff`]
+- b24. Lemma 24 (L106): near-neighbour kills: "2h ≤ (g − h)² + a". [kernel `kill_floor`, `near_immune_case1`, `near_immune_case19`]
+- b25. Lemma 25 (L108): single-gear laws. [kernel `copy_strike_iff`, `exists_leg_minus`, `exists_leg_plus`, `centre_law`, `distance_law`, `acting_pair_law`]
+- b26. "(f) A twin pair above a twin node s has lower leg t ≥ s + 3 [argument".
+- b27. Lemma 27 (L112-116): certificates (a)-(d): "[certificate: exact integer arithmetic and trial division to the square root, re-run 2026-09-27; script `research/proof/range_proof_certs.py`]"; (b) 198437 prime with legs 39377242979 and 39377242981 prime; (c) "Among the primes 7 ≤ g ≤ 79, the revealed gears are exactly 7 ..., 11 ..., 13 ... and 79"; (d) twin nodes in [29, 199].
+- b28. Lemma 28 (L118): "RangeStatement q holds for every q with 7 ≤ q ≤ 39,377,242,978.
+- b29. Section 1 facts with justification (L30, L50): "Every twin pair (p, p + 2) with p ≥ 5 is a column [argument"; "every twin node s ≥ 7 has s mod 30 ∈ {11, 17, 29} [argument".
+- b30. 3.4 (L130-141): "Each of E1 to E10 is equivalent to K." E1-E6, E8 by kernel; E7 "[argument on the kernel]"; E9 "[argument]" with Lemma 28; E10 "[E2 re-worded ...; paper: ledger 2B.4]".
+- b31. 3.5 (L143-151): implications proved: "S1 ⟹ K by Lemma 15 at each q and Lemma 10"; "S1 at prime q only ⟺ S1 at all q ≥ 7 ⟺ S1 at every twin node s ≡ 29 (mod 30) [argument"; "S2 ⟹ S1"; "S2 ⟹ K directly [argument"; "S3 ⟹ S1"; "S4 ⟹ K [Lemma 13]"; L151: "Ordering as far as proved: S2 ⟹ S1 ⟹ K; S3 ⟹ S1; S4 ⟹ K; S2, S3, S4 pairwise incomparable. Every machine theorem of the kernel (Lemmas 16 to 25) is a theorem about S1 at one q."
+- b32. 3.6 (L153-157): "[argument]": "K_ev ⟹ twins unbounded"; "K_io ⟺ twins unbounded".
+- b33. 3.7 (L159): "¬K ⟺ some twin node t ≥ 41 has no twin pair in (t, t# − 2] and is the only twin pair in (a, a# − 2] for its predecessor node a ... By Lemma 28 such a t exceeds 39,377,242,978."
+- b34. 3.8 (L161, L168): "s# ≤ 4^s [Mathlib `primorial_le_four_pow` ...; published: P. Erdős ... (1932)]"; Nicely's enumeration "certifies K at every twin node s ≥ 41 with s⁺ ≤ 10¹⁴ ... Lemma 28 does not rely on it."
+- b35. 4.1 (L178-183): the common reduction "(proved)": (R1) Good s follows from S1_s; (R2) facts about a twin node s ≥ 29 "[argument on the kernel]": "nextprime(s) = s + 2"; "15s(s + 1) ≤ s#"; "(s + 2)² < s#"; "(s + 2)² + 30 ≤ ... ≤ s#"; (R3) "¬S1_s ⟺ (TB)".
+- b36. 4.2 (L189): equivalent forms of S1 at one twin-node size.
+- b37. 4.3 Step 2 (L197): "R_s = {j : ⌊(s + 1)/30⌋ + 1 ≤ j ≤ M − 1}." [argument on the kernel]
+- b38. 4.3 Step 3 (L199-203): survivor classes mod M: (a) periodicity; (b) "Class 0 is a survivor class with no range copy"; (c) "Copies below the range are never survivors"; (d) "the range holds exactly one copy per nonzero survivor class". [argument on the kernel]
+- b39. 4.3 Step 4 (L205-209): "S1_s ⟺ some survivor j ∈ R_s is a twin copy ⟺ some nonzero survivor class has its range representative revealed"; exact negation. [kernel]
+- b40. 4.3 Step 5 (L211-216): (a) silent classes; (b) "in every survivor class every gear of U_s strikes exactly two of the first g lifts"; (c) acting from one period; (d) lap bound; (e) variants. [kernel]
+- b41. 4.4 Step 1 (L230): "q' ∈ G_q, G_q ≠ ∅"; the anchor c_q "is a range copy of machine q as well". [argument on the kernel]
+- b42. 4.4 Steps 2-4 (L232-236): each c_g, g ∈ G_q, is a range copy of machine q; "Every acting striker of c_g lies in [7, g)"; reveal rule.
+- b43. 4.4 Step 5 (L238-240): "(∗) ... implies K by Step 0. Position: (∗) ⟹ MissedAll ... ⟹ S1 ⟹ K."
+- b44. 4.4 Step 6 (L242): escape-class refinement (a)-(c): "'no machine row kills c_g' is a property of the class of g modulo q#"; "an upper kill of c_g is a kill by a smaller member of the same family"; "c_q and c_{q'} are exactly the two members of the family whose status is decided by the machine rows 7..q alone."
+- b45. 4.4 Step 7 (L244): (ii) "two members of G_q are distinct modulo q#"; (iii) "the S2 hand-off g_{i+1}² + B ≤ (g_i² + A)# holds automatically whenever g_{i+1} ≤ 2(g_i² + A_{g_i})".
+- b46. "The lane reports (∗)_q at every prime q ≤ 3000, 444 revealed gears below 300,000".
+- b47. 4.5 Step 1 (L256): "RangeCopyWindow q ⟺ some odd d < M has both members surviving and not both deleted." [Lemma 21]
+- b48. 4.5 Step 2 (L258): "a survivor pair exists at every q ≥ 7; explicit witness" d\*; "At q = 7: u = 1, d₀ = 2, d* = 5, the pair is copies 1 and 6 = (29, 31) and (179, 181) [certificate]"; "every survivor copy in [1, M − 1] belongs to a survivor pair." [argument on the kernel]
+- b49. 4.5 Step 3 (L260-266): (3a)-(3e), [kernel] and [argument]; "(3b) ... no band is empty for q ≥ 11 [paper: ledger 2B.8 with kernel `band_empty_minus`, `band_empty_plus`]"; "(3e)(i) ... Every survivor pair with 15d > ρ − q'² is not doubly deleted, and every survivor copy j with 30j + 1 < q'² is a twin copy"; (iii) contrapositive form of Step 1.
+- b50. 4.5 (3f) (L266): "Data, not proof [lane certificate, exact at every prime q in [7, 61]]".
+- b52. 4.6 Step 4a (L285): blamer partition of the range. [kernel and argument]
+- b53. 4.6 Step 4b (L286): "under ¬Good s there is no twin copy with lower leg in (s, (s + 2)² − 2], and the gears 7..s strike every copy of the window (s, (s + 2)²)."
+- b54. 4.6 Step 4c (L287): "The pair at d = 1 ... does not survive: 225 − 1 = 224 = 2⁵·7 and 7 | M".
+- b55. 4.6 Step 4d (L288): "29 strikes copy M − 1: a non-survivor at every s ≥ 29".
+- b56. 4.6 Step 4e (L289): under (TB) the missed copies c_s and c_{s+2} are killed by machine gears.
+- b57. 4.6 Steps 4f-4h (L290-292): mirror pairs all doubly deleted; high half struck by a prime in [7, Q\*]; shape of the first failure.
+Section 4.7 (twin gears), "For every twin node p ≥ 29" (L300):
+- b1. (L302) "Good p ⟺ RangeStatement p; it suffices to produce a twin pair (t, t + 2) with p < t and t + 2 ≤ p#". Status: [Lemma 9, Lemma 10].
+- b2. (L304) "(p + 2)² < p# and (2p)² < p#". Status: [Lemma 17(e), (c)], "[argument on the kernel]".
+- b3. (L306) Euclid-type numbers: "every prime factor of p# − 1 and of p# + 1 exceeds p"; "every odd prime factor of p# ± 2 exceeds p"; "4 | p# ± 2"; "copy M survives machine p [Lemma 19(c)]; every gear g ≤ p + 2 acts on copy M [Lemma 17(f)]"; "the class 0 mod M ... has no member in the range [4.3 Step 3(b)]". Status: "[argument]". Instance: copy M a twin copy "true at p = 11, false at p = 7, 13, 17, 19, 23, 29, 31, 37, 41, 43 [lane certificate]".
+- b4. (L308) Both missed copies lie in the range; "c_g (g = p or p + 2) is a twin copy ⟺ no prime h with 7 ≤ h < g divides a leg; g itself divides neither leg; no prime above g acts on c_g"; "if c_p or c_{p+2} is a twin copy then RangeStatement p [Lemma 15]". Status: "[argument on the kernel]", Lemma 23; "A valid implication for every p; its hypothesis is open."
+- b5. (L310) Twin-gear striker law: "every prime dividing a leg of c_p and a leg of c_{p+2} lies in {11, 29, 31} (p ≡ 29) or {13, 23, 37} (p ≡ 11, 17 mod 30); so for p > 37 every prime ≥ 41 kills at most one of c_p, c_{p+2}". Status: "[paper]", Lemma 26(c); "[checked exactly at every twin node p < 700: 0 violations, lane certificate]".
+- b6. (L310) Own-shelf silence: "a gear g with g + 2 prime strikes 0 copies of shelf(g) if g ≡ 17, exactly 1 if g ≡ 11, exactly 2 if g ≡ 29 (mod 30)"; "for a silent twin gear p ≡ 17 a copy of shelf(p) is revealed ⟺ no prime in [7, p) divides a leg". Status: "[paper: `shelves_cofactors_2026-09-23.md` C4, C7; ledger 2B.13]"; "Both (a) and (b) hold for every p".
+- b7. (L312) Mirror-pair form and coincidence law: "RangeCopyWindow p ⟺ some survivor pair is not doubly deleted" [Lemma 21(k)]; j₀ survives machine p and is a member of a mirror pair [Lemma 21(j), (f)]; "a prime g > p striking both members divides p# − 2 or p# + 2 [Lemma 21(c)], never a cross pair"; "a prime g > p deleting both members satisfies in addition 15d ≤ ρ − g² and lies in U⁻ [Lemma 21(h)]"; AB_p "is contained in the odd prime factors of (p#/2 − 1)(p#/2 + 1) that are ≤ isqrt(ρ), all of which exceed p"; "Deleted p j ⟺ ¬TwinCopy j [Lemma 21(i)]". Status: "[kernel and argument]". Exact values "[lane certificate]": "AB_7 = {}, AB_11 = {17}, AB_13 = {}, AB_17 = {23, 31, 179}, AB_19 = {29, 109}, AB_23 = {587, 4801}, AB_29 = {3917}, AB_31 = {107, 193, 373, 6121, 19139}".
+- b8. (L314) "Consequence (proved for every twin node p ≥ 29): RangeStatement p follows from any one of (i) c_p a twin copy, (ii) c_{p+2} a twin copy, (iii) some survivor mirror pair of machine p with a member that is a twin copy."
+Section 4.8 (chain transfer):
+- b9. (L322) "K ⟺ RangeAll ⟺ RangeStatement at every prime q ≥ 7; Good s ⟺ RangeStatement s; base Good 29". Status: [Lemmas 9, 10, 6(c)].
+- b10. (L324) Hand-off accounting: with the chain of a8, "RangeStatement q for every 7 ≤ q ≤ p_k − 1"; "After k hand-offs the first unserved machine is q = p_k, and it is served ⟺ Good p_k". Status: "[argument on the kernel]", Lemma 5, Lemma 8.
+- b11. (L326) "a twin pair above a twin node s has lower leg t ≥ s + 3" [Lemma 26(f)]; "Good s ⟹ RangeStatement s ∧ RangeStatement (s + 1) ∧ RangeStatement (s + 2)". Status: "[argument]".
+- b12. (L328) Window law: "for every j ≥ 1 with Surv s j and 30j + 1 < (s + 2)², j is a twin copy" [Lemma 18(f)]; "W(s) ⟹ Good s"; "W(s) ⟺ some twin copy has s < 30j − 1 and 30j + 1 < (s + 2)²"; "no gear above s acts on a window copy"; W(s) says "the two classes 30j ≡ ±1 (mod g) [Lemma 25], g prime in [7, s], do not cover the integers j with ⌊(s + 1)/30⌋ + 1 ≤ j ≤ ⌊((s + 2)² − 2)/30⌋". Status: "[kernel and argument]". Measured: "W(s) is strictly stronger than Good s; it holds at every twin node s ≤ 3000 (ledger 5.1), data not proof."
+- b13. (L330) "for every window copy with lower leg > s: Surv s j ⟺ Surv (s + 2) j"; "the window's survivor set is identical for machines s, s + 1, s + 2"; "At a twin node the pair (s, s + 2), read as two gears of the machines just above s, strikes no survivor of machine s below (s + 2)² except its own home copy". Status: "[kernel and argument]", Lemma 18(g); "[Checked as data at the 60 smallest twin nodes, lane certificate; the proof is the argument.]"
+- b14. (L332) "¬K ⟺ some twin node t ≥ 41 has no twin in (t, t# − 2] and its predecessor a has t as its only twin in (a, a# − 2]"; "the number of rungs falls by at most one per good step"; "NS ⟹ K, and K ⟹ NS is open". Status: [Lemma 14], [Lemma 13(c)]. Section 4.9:
+- b15. (L340-347) Relations of the six stops: period "S1_s ⟹ Good s (Lemma 15); converse open"; missed "⟹ S1_s ⟹ Good s; converse open"; mirror "⟺ S1_s"; contradiction "⟺ S1_s, or ⟺ Good s"; twin gears "⟺ S1_s"; chain transfer "⟺ Good s, i.e. K at s".
+- b16. (L350) Kernel inventory: "Every range theorem of the 21 modules is an equivalence ..., a partition or periodicity law ..., a conditional whose hypothesis is open ..., the anatomy of a hypothetical failure ..., or an existence statement for a struck or deleted copy"; "The only existence statements for a clear copy are `freeClear_gearProd` (copy M, class 0, outside the range) and the finite certificates (`good_29`, `small_cases`, Lemma 28)."
+- b17. "inside the range, on survivors, "strikes and acts" differs from "strikes" exactly at the home copies, i.e. at the twin copies [Lemma 18(d), Lemma 19(f)]". Status: [Lemma 26(a)].
+- b18. (L355) Instance data: "Good s at every twin node s ≤ 39,377,242,978" (Lemma 28); "chain(T) over the 388,397 copy twins with j ≤ 10⁷, ledger 5.2"; "the first twin copy above q below q² for primes q ≤ 3000, ledger 5.1"; "the missed-copy chain below 10⁷, ledger 5.2".
+- b19. (L359-366) Relations of the six second-round stops: "(∗)_s ⟹ (∗)⁺_s ⟹ S1_s ⟹ Good s; converses open"; "W(s) ⟹ S1_s ⟹ Good s"; "W(s) ⟹ W2(s) ⟹ S1_s ⟹ Good s"; "H3_s ⟹ Good s directly (not through S1_s); K ⟹ H3 open; H3 and S1 incomparable as proved"; "H ⟹ S1 ⟹ K (the class-29 sub-family of H suffices)"; "T_s ⟹ Good s; Good s ⟺ S1_s ∨ T_s; T and S1 incomparable as proved". Section 4.10: the twenty-eight general statements N1-N28 (L743-772). Common status (L740): "each is proved by a prover-lane argument whose kernel names and arithmetic the check lane confirmed; none has been put to independent verifiers or to Lean, and none implies K." Each is listed with the lane test range from 4.10.1-4.10.8.
+- b20. N1 (L743; statement L377; A1 Theorem A). For every prime q ≥ 13 and e ∈ E0: unique odd d_e; 1 ≤ k_e ≤ 14; both members range copies and survivors; "the 26 copies are distinct; (c_e, ε_e, k_e) depends on e and M⁻¹ mod 15 only." Tested: "every prime q ∈ [13, 1500] (234 primes, 3042 pairs (q, e)", "0 failures" (L385, L390).
+- b21. N2 (L744; L412). "E0 is exactly the set of e ≥ 0 such that for every prime q ≥ 13 some odd d ∈ (0, M_q) has 15d ≡ ±e (mod M_q) and Survives q (mirrorLo q d)"; the 13 values. Status: argument plus "completeness by Lehmer 1964, Theorem 1 (p = 5, n ≤ 3) with the certificate"; "E0 complete to 10⁶" observed (L389). "Completeness enters only in the count 13 and the constant of Theorem C." (L412)
+- b22. N3 (L745; L378; A1 Theorem B). A prime g > q dividing a leg of lo and of hi of the pair at d_e "divides 15e + ε_e k_e (g | q# − 2) or 15e − ε_e k_e (g | q# + 2), so g ≤ 15e + 14; for q ≥ 15e + 14 no single prime strikes, a fortiori deletes, both members". Tested q ∈ [13, 1500]: "all pass" (L393); single-gear coincidences "exactly those five for q ≤ 61 ...; one more at q > 61: (151, 17, 241) ...; none for q ∈ (151, 1500]" (L394).
+- b23. N4 (L746; L379; A1 Theorem C). "A prime g > q dividing legs of two distinct copies of the 26-copy family divides a nonzero integer of absolute value ≤ 6148, exactly; for q ≥ 6148 under ¬S1_q the 26 blamers are pairwise distinct." Status: argument within-pair, "certificate over the eight classes for the cross-copy case". Tested: "160 events, all pass; largest shared prime 1559 at q = 1459" (L401).
+- b24. N5 (L747; L419-420; A2 Σ1, Σ2). Every c_g, g ∈ F_s, is a range copy; "c_g is a twin copy ⟺ no prime of [7, s] divides a leg and no prime h ∈ (s, g) divides a leg"; "no prime ≥ g both strikes and acts on c_g". Kernel names listed L747.
+- b25. N6 (L748; L421; A2 Σ3). "On D_s ... no prime of (s, g) divides a leg of c_g, so c_g is a twin copy ⟺ J_g ∈ S_s; and D_s ⊆ [s, s + 2 + √(22(s + 2) − 30)]." Tested "every twin node s ∈ [29, 300000] (2990 nodes)": "0 violations" (L428, L437-439).
+- b26. N7 (L749; L455-459; A3 (i)-(v), F1). Mirror "Surv s k ⟺ Surv s (M − k) for 1 ≤ k ≤ M − 1, gear by gear (every q ≥ 5)"; acting floor "a non-twin range survivor k has P(k) ≥ s + 2 and (s + 2)² ≤ 30k + 1"; "some copy of T_s survives ⟺ W(s)"; shared-striker law; mirrored-stratum facts; ""some survivor pair has a member at which its P does not act" ⟺ S1_s". Tested: T1 at 24 nodes to 617 (L467-480), T2 full periods q = 11, 13, 17, 19 with 0 violations (L484-489), T3 strata at s = 29, 41, 59 with 0 failures (L495-499).
+- b27. N8 (L750; L514, L519; A4 (a)). "Every prime p > s acting on a copy j with 30j + 1 < nextprime(s + 2)² equals s + 2; for every prime g_k ≥ 7 the acting set of every copy of shelf(g_k) is exactly the primes of [7, g_k]." Tested 231 nodes in [29, 12000): 0 (L527).
+- b28. N9 (L751; L515; A4 (b)). Own-shelf teeth T_{s+2} by (s mod 30, d), exact. Tested: "0 mismatches" at 231 nodes (L528-529); "(b) at all 338 twin nodes in [29, 20000), 0 violations" (L548).
+- b29. N10 (L752; L516; A4 (c)). "(S_s ∩ W_s) \ T_{s+2} = the twin copies of W_s; hence ¬S1_s ⟹ the classes ±a_p (mod p), p ∈ [7, s], cover W_s \ T_{s+2}". Tested: "0 violations" (L530-531).
+- b30. N11 (L753; L517; A4 (d)). "W(s) ⟹ W2(s) ⟹ S1_s ⟹ Good s; the region law on every shelf(g_k)"; "¬S1_s ⟺ [the window (s, (s + 2)²) is covered by [7, s]] ∧ [on every shelf(g_k) with g_k ≤ isqrt(s#) every copy with 30j + 1 ≤ s# has a leg divisible by a prime of [7, g_k]]".
+- b31. N12 (L756; L555; B1 (i); every prime s ≥ 5). "Good s ⟺ some column n with ⌊(s + 1)/6⌋ + 1 ≤ n ≤ s#/6 − 1 has both legs prime".
+- b32. N13 (L757; L556; B1 (ii)). Survivors of the {2,3}-machine "periodic mod N = s#/6 with exactly 3∏_{7 ≤ g ≤ s}(g − 2) classes; class 0 is column N, outside the range; every other class has exactly one representative, in the range"; mirror law with d mod 5 classification; shared-striker law. Tested full periods s = 7..23 (L581).
+- b33. N14 (L758; L557, L672; B1 (iii), B4 (iii)). The centre pair "survives every gear ≤ s, lies in the range, is the unique survivor pair with 3d < s, and its four legs are pairwise coprime with every prime factor > s; the copy machine has no survivor pair with 15d < s at any s". Tested: uniqueness at "every prime s ≤ 2000, 301 primes" (L579).
+- b34. N15 (L759; L558, L673; B1 (iv), B4 (iv)). "If ¬Good s then two distinct primes g, h ≥ s + 2 with g² ≤ s#/2 − 2, g | (s#/2 − 4)(s#/2 − 2), h² ≤ s#/2 + 4, h | (s#/2 + 2)(s#/2 + 4)".
+- b35. N16 (L760; L559; B1 (v); every prime s ≥ 11). Block rigidity ("a prime ≥ 11 divides at most one; 7 divides two exactly when j ≡ 2 (mod 7)", L559); "exactly 2∏_{11 ≤ g ≤ s}(g − 6) survivor-block classes mod M"; "under ¬Good s every survivor block is struck by at least three distinct acting primes of (s, isqrt(s#)], one per column; a survivor block with at most two distinct acting strikers gives Good s". Tested: survivor blocks at s = 11..29 "10, 70, 770, 10010, 170170, 3913910"; "0 cases" of a prime ≥ 11 dividing two numbers at s = 23 (L581).
+- b37. N18 (L762; L597(a)-(c); B2 Lemmas A, B, C). Shelf Sh(s) has 4k columns; "gear s strikes exactly the left end and the midpoint, gear s + 2 exactly the midpoint"; "no prime above s acts on the shelf, a shelf column is a twin ⟺ no prime of [5, s] divides a leg, and the composite shelf legs clear of every prime below s are exactly s² and s(s + 2)". Tested 78 nodes 29 ≤ s ≤ 3000: 0 violations (L617-619).
+- b38. N19 (L763; L597(d); B2 Lemma D). Near-gear map: "For a prime h = s − 2d with 4d² + 10d − 2 < s the shelf marks of h are exactly the column 6k² − 2d(d + 1)/3 (d ≡ 0 mod 3) or the two columns 6k² − 2d(d + 1)/3 and 6k² + 2k − 2(d + 1)²/3 (d ≡ 2 mod 3)". Tested: "0 (370 instances)" (L620); "128 near-gear instances under the sharp condition" (L631).
+- b39. N20 (L764; L597(e),(f); B2 Lemmas E-H). "A prime h | k strikes the shelf symmetrically about 6k² with the legs swapped; the midpoint is a copy ⟺ s ≡ 29 (mod 30)"; "the twin-node hypothesis contributes exactly (b) and C6"; "H3_s ⟹ Good s and (∀ s, H3_s) ⟹ K ⟹ twins unbounded". Tested: "0 (99 instances)" (L621-622).
+- b40. N21 (L765; L639 P1, P2; B3; every twin node t ≥ 41). "No prime ≤ a strikes any lift (kA − t − 2, kA − t), k ≥ 1; every prime p ∈ (a, t + 2] strikes exactly the k-classes t·A⁻¹ and (t + 2)·A⁻¹ mod p". Tested T4: "30 nodes, k ≤ 3t, 36,054 lifts": 0 mismatches (L657).
+- b41. N22 (L766; L639 P3-P5). "The lift k = 1 is struck by neither t nor t + 2; the lift k = t#/a# is (t# − t − 2, t# − t) and never a twin"; "a range lift is a twin ⟺ no prime of (a, isqrt(kA − t)] divides a leg".
+- b42. N23 (L767; L641). "H_t ⟹ Good t; (∀ twin node t ≥ 41, H_t) ⟹ K ⟹ twins unbounded; every lift has lower leg ≡ −(t + 2) (mod 30); H ⟹ S1, and H restricted to the class-29 twin nodes ⟹ S1 ⟹ K."
+- b43. N24 (L768; L663 P9). "If ¬Good t and a# > 2t + 2, the lift k = 1 is a range lift surviving machine a whose acting blamer g lies in (a, t) ∪ (t + 2, isqrt(a# − t)] and has neither g − 2 nor g + 2 prime."
+- b44. N25 (L769; L670; B4 (i); every prime s ≥ 7). Off-copy tracks: "∏_{7 ≤ g ≤ s}(g − 2) survivor classes mod M, one representative each in [0, M − 1], every representative a range column; T11 = T29 − 2·5⁻¹, T17 = T29 − 3·5⁻¹ (mod M)". Tested exhaustively s = 7..23 (counts at s = 29) (L684-694).
+- b45. N26 (L770; L671; B4 (ii)). Cross-class mirror "k ↦ M − 1 − k"; "both members survive iff gcd(9d² − 1, N) = 1"; shared striker "g | (s# − 2)(s# + 2), g | d, one leg type". Tested "every odd d < N at s = 7, 11, 13, 17, 19": failures 0 (L694).
+- b46. N27 (L771; L674; B4 (v) repaired). "The classes 6n ≡ c (mod N) surviving 5..s at every s are exactly c ∈ {0, ±2, ±3, ±5, ±7, ±17}"; "a prime dividing legs of two distinct universal columns is ≤ 180 (exact maximum 130); for s ≥ 181 under ¬Good s the ten blamers are pairwise distinct". Tested "primes s ∈ [7, 300], 59 primes": 0 failures (L713).
+- b47. N28 (L772; L719 G1-G3). "T_s ⟹ Good s; Good s ⟺ S1_s ∨ T_s; T_s ⟺ some range survivor of track 11 or 17 has both legs prime."
+Measured-only statements of 4.10 (existence statements checked on bounded ranges, each named a stop):
+- b48. (L442, L450) (∗)_s: "g_rev(s) exists" "at every node" of the 2990 twin nodes s ∈ [29, 300000]; "both hold at every s ≤ 300000 by the scan". 0 exceptions.
+- b49. (L535-536, L550) W2(s) "holds at all 231" test nodes; "W2 holds at all 338 twin nodes s < 20000". 0 exceptions.
+- b50. (L615-616, L603) H3 "0 failures at 78 nodes" (every twin node 29 ≤ s ≤ 3000); window form "0 failures (window twins 30 at s = 29 up to 53,804 at s = 2999)".
+- b51. (L643-655) H_t: exhaustive at t = 41, 59, 107, 149, 197 (twin lifts 1778, 129244, 92, 85, 100); "T3 (49 twin nodes 41 ≤ t ≤ 1697 ...): a witness at every node". 0 exceptions.
+- b52. (L721) T and S1 "both hold at every twin node s ≤ 599 (test table) and S1 at every s ≤ 39,377,242,978 (Lemma 28)".
+- b53. (L509) W(s) "holds at every prime q ≤ 3000, ledger 5.1, and at the 24 nodes ≤ 617 of T1". Section 5 and appendix:
+- b54. (L780, L785-790) "Theorem (conditional). If K, then there are infinitely many twin primes." Status: "The whole derivation is the single kernel term `twins_unbounded_of_rangeAll (rangeAll_of_all_good hK)` (Lemma 11)". "Step 1 is reversible (Lemma 10). Step 3 is not reversible by any kernel theorem" (L794).
+- b55. (L796) "Lemma 28: RangeStatement q for every q with 7 ≤ q ≤ 39,377,242,978, and Good s for every twin node 29 ≤ s ≤ 39,377,242,978". Status: "What is proved without K."
+- b56. (L804-820) Kernel modules by lemma (table); "RangeDerived, RangeTopBand | not used in the chain" (L820).
+
+## Regularities whose mechanism is open
+
+- c1. L145: "No q at which S1 and RangeStatement q differ is known: both hold for every q ≤ 39,377,242,978".
+- c2. L246: "The lane reports (∗)_q at every prime q ≤ 3000, 444 revealed gears below 300,000".
+- c3. L115: "Among the primes 7 ≤ g ≤ 79, the revealed gears are exactly 7 ..., 11 ..., 13 ... and 79 ...; for the fifteen primes 17 ≤ g ≤ 73 a leg of c_g is composite."
+- c4. L266: the explicit survivor pair d\* "is doubly deleted at q = 17, 19, 23, 29, 37, 41, 43, 47, 53, 59, 61, and contains a twin copy at q = 7, 11, 13, 31 only, among primes q ≤ 61."
+- c5. L296: the palindrome pair contains a twin copy "at q = 7, 11, 17, 19, 53 among primes q ≤ 61 (ledger section 4, row 26; re-checked 2026-09-27)".
+- c6. L270: "Instance data: the first twin copy above q lies below q² for every prime q ≤ 3000 (ledger 5.1)."
+- c7. L176: second round: "every test lane reported HOLDS on the exact statement, every prover reported PARTIAL" for all eight hypotheses.
+- c8. L289: "c_s is not a witness even at good nodes: s = 41 has c_41 = (1709, 1711) with 1711 = 29·59".
+Each item holds with zero or few exceptions in the stated range and the document gives mechanism: open for it (where the document says so, its words are quoted).
+- c2. (L306) Copy M is a twin copy "true at p = 11, false at p = 7, 13, 17, 19, 23, 29, 31, 37, 41, 43".
+- c3. (L328, L509) W(s) "holds at every twin node s ≤ 3000 (ledger 5.1), data not proof"; "no twin node with S1_s and ¬W(s) is known".
+- c5. (L394) Single-gear coincidences of the Størmer pairs: exactly six triples (q, e, g) for q ≤ 1500 ("exactly those five for q ≤ 61"; "one more at q > 61: (151, 17, 241)"; "none for q ∈ (151, 1500]"). The bound g ≤ 15e + 14 is proved (b22); the list itself is observed.
+- c6. (L398, L405) Twin members of the 26-copy family: "none" at q = 37, 41, 47, 53, 59, 71, 101, 107; "0 at each" of s = 59, 71, 101, 107.
+- c7. (L436) "least machine-clear member g*(s) = least revealed member g_rev(s) = 79" at s = 29, 41, 59, 71 and "127" at s = 101, 107.
+- c8. (L440) "over the scan 912 of 2990 nodes have none [machine-clear member of D_s] ...; 2078 nodes have at least one".
+- c10. (L442) "(∗)_s | all | g_rev(s) exists | at every node; largest g_rev(s) − s = 6080 at s = 73607".
+- c11. (L444) "Band width follows K_c." (largest offsets by class listed at L439).
+- c12. (L467-480) Top band: every window survivor's mirror survives (proved), but mirror twins are 3, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1 at s = 29..197 and "0, 0, 2, 0, 0, 2, 1, 0, 1, 0, 2, 1, 1 (prp)" at the 13 further nodes.
+- c13. (L491) "2174 of the 2175 pairs shared by 29 and 582 of the 583 shared by 109 are doubly deleted" (q = 19).
+- c15. (L501) H_zone: "no zone member with c_g a twin copy at s = 29 ..., 41 ..., 59 ..., 101, 107, 137, 149, 179, 191, 197; the one zone twin below 200 is g = 79 at s = 71".
+- c16. (L503) At s = 197 "the gears 167, 193, 197 strike no window copy not already struck."
+- c17. (L536-537) "shelf(s + 2) holds a twin copy | holds | holds at all 231; fewest 2 at s = 41"; "shelf(s) twin-free | only s = 29, 41 | exactly {29, 41} below 12000".
+- c18. (L544) "at 34 of 231 nodes a tooth of g survives machine s ...; at the other 197 nodes every survivor on the shelf is a twin copy"; "On shelf(s″), s + 2 strikes no copy at 68 nodes and s″ is silent on its own shelf at 51".
+- c19. (L576, L711) "a centre column is a twin only at s = 5, 7, 11, 17 (lower) and 5, 7 (upper); at every prime 19 ≤ s ≤ 600 both centre columns are deleted"; "Twin nodes ≥ 29 with a centre column twin: none in [29, 599]."
+- c20. (L577) "s + 2 is a centre striker only at s = 107 (109 | 107#/2 + 2); no striker divides s# ± 2".
+- c21. (L583) "the first survivor block above s already has ≤ 2 strikers at every node" (57 twin nodes s ≤ 2000); "every twin node 59 ≤ s ≤ 1997: j = 601 (18041, 18043, 18047, 18049, 18059, 18061), six primes, 0 strikers, 3 revealed columns".
+- c22. (L585) Heads: "gears with 0/1/2/3 twin heads: 1074/143/7/2 (three at g = 13, 97)"; "least g > s with c_g revealed: 79 (s = 29, 41, 59, 71), 127 (101, 107), 223 (137..197)". (The class split 40/71/52 is given a mechanism at L587: "Gear 7 never strikes the class-17 head in either case".)
+- c23. (L623-625) "no class-29 shelf twin | exactly s = 29, 41"; "twin-free shelf among the 31 nodes s ≤ 1000 | none"; "minimum shelf twins ... 2 at s = 29 only".
+- c24. (L655) "k = 1 is a twin at 0 of 49 nodes"; least k "from 2 (t = 149) and 4 (t = 41) to 45,401 (t = 1301) and 66,799 (t = 1697 ...)".
+- c25. (L661) "No twin node with ¬H_t is known."
+- c26. (L713) Universal columns: twin universal columns "0 at s = 37, 41, 43 and at every prime 53 ≤ s ≤ 197 (9 of 42 primes in [7, 197] have at least one)".
+- c27. (L715) "from s = 19 on no centre column is a twin, and from s = 107 on all four legs are composite at every tested twin node except 431."
+- c28. (L715) "Instance datum: the copy track carries fewer twins than either off-copy track at every s = 7..23 (298408 against 298775 and 298875 at s = 23; 19017 against 19254 and 19178 at s = 19)".
+
+## Construction arguments
+
+Completed (the argument closes inside the document):
+- g1. L30: "Every twin pair (p, p + 2) with p ≥ 5 is a column [argument: p and p + 2 are primes above 3 ... hence p ≡ 5 (mod 6) and p = 6n − 1]."
+- g2. L50: twin-node classes: "the odd residues mod 30 that are 2 mod 3 are 5, 11, 17, 23, 29, and removing 5 (≡ 0 mod 5) and 23 (≡ 3 mod 5) leaves 11, 17, 29".
+- g3. L74 (Lemma 8): a chain gives the range statement: "If k₀ = j + 1, then p j ≤ q by minimality, so p (j + 1) + 2 ≤ (p j)# ≤ q# by Lemma 1, and p (j + 1) > q; Lemma 4 applies."
+- g4. L78 (Lemma 10): "let a be the largest twin node ≤ q ... a is good, so by Lemma 9 it has a rung r ... If r ≤ q, r would be a twin node in (a, q], against the maximality of a".
+- g5. L86 (Lemma 14): "(d) Passing from a to a⁺ loses at most the rung a⁺"; "(e) If a is good and a⁺ is not good, then a⁺ is the only rung of a".
+- g6. "(f) ... for every gear g ≤ X_q and every k ≥ M: g acts on k"; "(g) The window lies in the range."
+- g7. L94 (Lemma 18): "(e) A survivor j with 30j + 1 ≤ q² is a twin copy"; "(g) The next gear q' strikes a survivor j ≥ 1 of machine q only by acting or at a home copy".
+- g8. L98 (Lemma 20): silent classes and the lap bound: "some k with 1 ≤ k ≤ q' − 1 has q' striking copy r + kM and acting on it".
+- g9. L100 (Lemma 21): "(c) A prime g > q dividing a leg of each member divides q# − 2 or q# + 2"; "(h) ... g never divides both legs of a cross pair"; "the acting set of lo is contained in U⁻, which is contained in the acting set of hi".
+- g10. L104 (Lemma 23): "(b) Every prime h > g has h² > g² + 30 ≥ each leg of c_g ...; so no prime above g acts on c_g".
+- g11. L110 (Lemma 26(f)): "A twin pair above a twin node s has lower leg t ≥ s + 3 [argument: t ≠ s + 1, which is even and > 2; t ≠ s + 2, else s, s + 2, s + 4 are three primes > 3 covering all residues mod 3]."
+- g12. L138 (E7): under K the chain p 0 = 29, p (k + 1) = (p k)⁺ is well defined.
+- g13. L146: S2 ⟹ K: "g_{k+1} ≥ g_k + 2 gives g_{k+1}² + A ≥ g_k² + 4g_k + 14 > g_k² + 28 ≥ p (k + 1), so p is strictly increasing".
+- g14. L155: K_io ⟸ twins unbounded: "q# ≥ 30r ≥ 30(n + 1) ≥ 15(p − 1) ≥ p + 2; so RangeStatement (p − 1)".
+- g16. L182 (R2): "nextprime(s) = s + 2, since s + 1 is even and > 2"; "(s + 2)² + 30 ≤ 4s² + 30 ≤ 15s² + 15s ≤ s#". Stopped (the argument and its
+- g18. Period strategy, Steps 2-3 (L197-203): "the range holds exactly one copy per nonzero survivor class". Step 5(a) (L212): "At Y = s the survivor classes mod M attain the bound s# = 30M exactly: they are the silent classes of least modulus ... This bounds silence; it produces no silent copy." Step 5(b) (L213): "in every survivor class every gear of U_s strikes exactly two of the first g lifts; the range representative is the lift k = 0, and nothing here says whether k = 0 is one of the two." Step 5(c) (L214): "at every lift k ≥ 1 a strike by a U_s gear is a deletion ... Inside the range (lift k = 0) acting is not automatic". Exact stop: L220 "First unjustified step (Step 6). For every prime s ≥ 29 with s + 2 prime ...: there exists j with ⌊(s + 1)/30⌋ + 1 ≤ j ≤ M − 1 such that no prime p with 7 ≤ p ≤ s divides (30j − 1)(30j + 1) and P(j)² > 30j + 1." L218: "Everything in Steps 1 to 5 is an equivalence, a partition, a periodicity law, or the existence of a struck or deleted copy."
+- g19. Period strategy, variants (L216): "The stratum 30j + 1 ≤ (s + 2)²: every survivor there is a twin copy except possibly j = ((s + 2)² − 1)/30 ..., so 'a survivor in the stratum' is 'a twin copy in the stratum': the same existence. Class 0: copy M is clear but outside R_s."
+- g20. Missed strategy (L230-244): "q' ∈ G_q, G_q ≠ ∅"; "Every acting striker of c_g lies in [7, g)"; "an upper kill of c_g is a kill by a smaller member of the same family"; "c_q and c_{q'} are exactly the two members of the family whose status is decided by the machine rows 7..q alone"; "the S2 hand-off ... holds automatically whenever g_{i+1} ≤ 2(g_i² + A_{g_i}); the content of the route is the existence of the next revealed gear, not the size of the hand-off." Exact stop: L248 "First unjustified step ((∗), the hypothesis of Step 5). For every prime q ≥ 7 there is a prime g with q < g and g² + 30 ≤ q# such that g² + A_g and g² + B_g are both prime";
+- g21. Mirror strategy, Step 2 (L258): the explicit survivor pair: "225d*² − 1 = (15d* − 1)(15d* + 1) ≡ ... 3 (mod M), so gcd(225d*² − 1, M) = gcd(3, M) = 1 ... Every leg is ≡ ±1 or ±3 (mod M), which is why the pair survives." Stop: L266 "So it is not a general witness."
+- g22. Mirror strategy, Step 3 (L262-265): "single-gear double deletion occurs only at d in the band ... of a prime g ∈ U⁻ dividing (q# − 2)(q# + 2)"; (3e)(i) "any prime g > q has g ≥ q', so g² ≥ q'² > 30lo + 1 and g does not act on lo; so lo is not deleted, so lo is a twin copy"; (ii) "a doubly deleted survivor pair has 15d ≤ ρ − q'²". Exact stop: L268-270 "First unjustified step (Step 4). For every q ≥ 7 ... there exists an odd d with 0 < d < M = q#/30 and gcd(225d² − 1, M) = 1 such that (for every prime g, q < g and g² ≤ ρ − 15d imply g ∤ (ρ − 15d − 2)(ρ − 15d)) or (for every prime h, q < h and h² ≤ ρ + 15d imply h ∤ (ρ + 15d − 2)(ρ + 15d))"; "The constraints of Step 3 confine only the single-gear case ...; the two-gear case g ≠ h is constrained only by g ∈ U⁻, h ∈ (q, isqrt(q#)], g² + h² < q# + 2, gh < ρ and the congruences (3d)".
+- g23. Contradiction strategy, 4b (L286): "under ¬Good s there is no twin copy with lower leg in (s, (s + 2)² − 2], and the gears 7..s strike every copy of the window (s, (s + 2)²). This is where acting is used: the blamer of a non-twin survivor is a prime ≥ s + 2 that must act, and (s + 2)² ≤ P(j)² ≤ 30j + 1 < (s + 2)² is impossible."
+- g24. Contradiction strategy, 4a and 4c-4g (L285-291): "every survivor of the range is blamed on a prime of (s, isqrt(s#)] that acts on it, and every non-survivor on a prime of [7, s]"; "The pair at d = 1 ... does not survive"; "29 strikes copy M − 1"; under (TB) "Both killers are machine gears of s"; every surviving mirror pair is doubly deleted; every high-half copy is struck by a prime ≤ Q\*.
+- g25. Contradiction strategy, exact stop (L294-296): "Step 5 (what remains). To close, one must contradict (TB) at every twin node s > 39,377,242,978, i.e. exhibit one range copy j with 30j + 1 < P(j)² ... Every consequence 4a to 4g is a covering statement ...; none produces a copy that is not struck by an acting prime."; "First unjustified step ((∗), Step 5). For every s with TwinNode s and 39,377,242,978 < s: ∃ j, 1 ≤ j ∧ s < 30j − 1 ∧ 30j + 1 ≤ s# ∧ 30j + 1 < P(j)² ..., or the weaker RangeStatement s, which is Good s itself."
+- g26. S5 (L149): the existence clause builds a pair "both of whose members g deletes ..., i.e. a doubly deleted pair, while `range_iff_pair` needs a pair that is not doubly deleted."
+- g27. S1 against K (L145): "a witness of RangeStatement q may lie in class 11 or 17 mod 30 (1.12), and nothing converts it into a class-29 twin in the same range."
+---
+Each item: the argument "the machine must / cannot do X because of how it is built", then the exact line
+- g1. Euclid copy (L306). Argument: "A prime r ≤ p divides p#, so r ∤ p# ± 1"; "no gear g ≤ p strikes it: copy M survives machine p".
+- g2. The two missed copies at a twin node (L308). Argument: "g itself divides neither leg; no prime above g acts on c_g", so c_g is a twin copy iff no prime 7 ≤ h < g divides a leg.
+- g3. Striker law and own-shelf silence (L310). Argument: a prime dividing a leg of both c_p and c_{p+2} lies in a fixed set of three; a twin gear ≡ 17 is silent on its own shelf.
+- g4. Coincidence law on mirror pairs (L312). Argument: leg sums force a prime striking both members to divide p# ∓ 2 and d.
+- g5. Window law (L328). Argument: "a prime h > s has h ≥ s + 2 and h² ≥ (s + 2)² > 30j + 1, so no gear above s acts on a window copy", so every window survivor is a twin copy.
+- g6. The two new gears at a twin node (L330). Argument: s + 2 strikes a window survivor only by acting or at home, and neither is possible in the window.
+- g7. Rung accounting (L332). Argument: "the number of rungs falls by at most one per good step and rises by the number of twins in (a# − 2, a⁺# − 2]; the reach can stop only at a node with exactly one rung".
+- g8. Argument: "with acting dropped, b(j) = lpf(30j − 1) is a total blame on the same gears and classes, so each stop must use acting".
+- g9. Størmer pairs, A1 (L381). Argument: "Every gear p of [7, q] divides M, so every leg aM + b of the family ... is ≡ b (mod p), and p strikes it iff p | b, iff p | e² − 1, which no gear does for e ∈ E0"; "above q = 15e + 14 the two members are blamed on two distinct primes".
+- g10. Missed-family band, A2 (L424). Argument: "the killers of c_g are exactly the primes h ∈ [7, g), and every one acts"; "on D_s every fellow row is excluded ... so reveal status on D_s is decided by the rows 7..s alone".
+- g11. Mirror transport, A3 (L461). Argument: "the reflection k ↦ M − k sends the class a_p to −a_p and back, so the striking pattern of machine s on [1, M − 1] is symmetric about M/2 gear by gear"; "below that cutoff survival alone decides twin-ness, the one place in H where size alone decides acting".
+- g12. Shelf of s + 2, A4 (L519). Argument: "The primes ≥ s″ are removed by the acting cutoff: p² ≥ s″² > 30j + 1 on the shelf. So the acting set of every copy of shelf(g) is exactly [7, g]".
+- g13. Centre pair and blocks, B1 (L562). Argument: "the copy centre is struck by 7 and the {2,3} centre survives: the prime 2 alone does the work (s#/2 ∓ 2, ∓ 4 are odd with 2-smooth offsets) and no gear of the machine reaches it"; "every survivor block needs three, one per column, since every gear ≥ 11 strikes the six numbers at most once".
+- g14. Twin-node shelf, B2 (L599). Argument: "every composite shelf leg is struck by an acting gear of [5, s], no gear above s acts on the shelf"; "the two consecutive gears strike exactly the left end and the midpoint, and s + 2 removes nothing new"; "the near kills land on two parabolas only".
+- g15. Lifts of the mirror class, B3 (L639). Argument: "Every prime p ≤ a divides A, so the legs of every lift are ≡ −(t + 2), −t (mod p), nonzero because p ≠ t, t + 2: the mirror class survives machine a at every lift"; "Each added prime p ∈ (a, t] strikes exactly two k-classes mod p".
+- g16. Tracks and centre pair, B4 (L676). Argument: "The three tracks see the gears 7..s identically (each gear forbids two residues of k mod g on every track), so the three survivor sets mod M are translates; the one asymmetry is class 0 on the copy track"; "single-gear double deletion is impossible (g | d = 1)".
+- g17. Kernel inventory as a construction statement (L350). "No kernel theorem produces, at a general size, a copy clear of a size-dependent set of gears, and no kernel theorem asserts a twin pair above an unexamined bound. The two theorems the kernel uses to produce primes (Lemma 2) each produce one prime."
+---
+
+## The owner's words
+
+One sentence names the owner; no sentence quotes the owner verbatim.
+No sentence in lines 298-822 is quoted from, or attributed to, the human. The range refers to instructions without quoting them:
+
+## Open leads
+
+- f2. L88: converse of Lemma 15 (RangeStatement q ⟹ copy form) open.
+- f3. L145: K ⟹ S1 open; "No q at which S1 and RangeStatement q differ is known".
+- f4. L146: "S2 implies infinitely many primes g with g² + A_g and g² + B_g prime, which is not known to follow from S1 or K."
+- f6. L161: "TPC ⟹ K is not known".
+- f7. L189: "S1_s ⟹ Good s is Lemma 15 and the converse is open."
+- f8. L213: whether the range representative (lift k = 0) is one of the two struck lifts.
+- f9. L216: c_s a twin copy "is open for general s".
+- f10. L220: first unjustified step of the period strategy (Step 6).
+- f11. L240, L248: (∗) for every prime q; "K ⟹ (∗) is open."
+- f12. L244: "the content of the route is the existence of the next revealed gear, not the size of the hand-off."
+- f13. L268-270: first unjustified step of the mirror strategy (Step 4); "no kernel or Mathlib theorem bounds the union of the acting strike classes of the primes g, h ∈ (q, isqrt(q#)] against the set of odd d < M with gcd(225d² − 1, M) = 1."
+- f14. L270: the window sub-case: "no general explicit bound of that kind is proved (ledger 3B, C3 ...)".
+- f15. L289: twin-gear striker sets under (TB): "exact but unused."
+- f16. L294-296: first unjustified step of the contradiction strategy (Step 5).
+- f17. L246, L266: lane-reported data not part of the proof: "(∗)_q at every prime q ≤ 3000, 444 revealed gears below 300,000"; the d\* table "exact at every prime q in [7, 61]" only.
+- f18. L185: strategies "twin gears" and "chain transfer" (4.7, 4.8) and the second round (4.10) are named at L176 and L185 but lie outside the lines read in this lane.
+- f1. (L342-343, L361-366) Converses marked open and not taken up in the range: "S1_s ⟹ Good s (Lemma 15); converse open"; "(∗) ... converse open"; "(∗)_s ⟹ (∗)⁺_s ⟹ S1_s ⟹ Good s; converses open"; "W(s) ⟹ S1_s ⟹ Good s; converses open"; "W(s) ⟹ W2(s) ⟹ S1_s ⟹ Good s; converses open"; "K ⟹ H3 open"; "H ⟹ S1 ⟹ K ...; converses open".
+- f4. (L740, L796) N1-N28 not formalised: "none has been put to independent verifiers or to Lean"; "these by prover-lane arguments not yet in the kernel".
+- f5. (L372, L822) Certificates not re-run and scripts outside the repo: "they are lane certificates and were not re-run here"; the second-round scripts "live in the round's scratchpad (`scratchpad/k2/` ...), outside `C:/dev/primes`".
+- f6. (L480) A3 test T1 cut short: "time guard stopped before 641".
+- f7. (L472, L477, L479, L480, L399) Primality left at prp (not certified): mirror twins at s = 71, 179, 197 and the 13 further nodes; "e = 9 lo and e = 49 hi (prp)" at q = 61.
+- f10. (L564(b), L583) The few-striker block strengthening: "its hypothesis is open for any general s"; it held at every one of the 57 tested nodes; no later treatment.
+- f11. (L577) Centre-pair blamers: "g ≠ h wherever both known" (some blamers not found); "197: ... lpf > 10⁷ capped" (L708).
+- f13. (L633) "K ⟹ H3 open"; "H3_s ⟹ S1_s open"; "S1_s ⟹ H3_s open"; "H3 and W(s) are incomparable as proved".
+- f14. (L663) "whether k = 1 is itself a range lift, i.e. A > 2t + 2, is not decided for every t, Good a giving only t + 2 ≤ A".
+- f15. (L663) "(A first run of the check script exceeded the five-minute cap and was killed; no process remains.)" The checks reported are at "the 16 twin nodes 41 ≤ t ≤ 347, k ≤ 2t".
+- f16. (L665) "K ⟹ H open"; "S1 ⟹ H open".
+- f17. (L691-692) B4 Part A: at s = 23 total twins "896058 (no direct count)"; at s = 29 twins "not computed".
+- f18. (L715) "Instance datum: the copy track carries fewer twins than either off-copy track at every s = 7..23".
+- f19. (L721) "K ⟹ T open"; "W_c(s) ⟹ S1_s is open".
+- f20. (L450) "no converse is proved (a revealed range copy is a missed copy only when 30j − 1 − A is the square of a prime; copy 1 = (29, 31) is not)".
+- f21. (L509, L550) "the converses are open (no theorem moves a revealed range copy below (s + 2)²)"; "the converses are open (no kernel or Mathlib theorem moves a twin copy from below s# to below s″²)".
+- f22. (L391) "(c_e, ε_e, k_e) a function of M mod 30 alone (tested, not in H)": observed with "8 classes, first at q = 13, 17, 19, 23, 29, 41, 59, 71"; the prover's corollary A2′ (L412) states dependence on "e and M⁻¹ mod 15 only".
+- f23. K, in every one of its equivalent forms E1 to E10; every statement S1 to S4 above it; each strategy's first unjustified step named in 4.3 to 4.8; and the six second-round stops of 4.10 that differ from them, namely (∗)⁺ (A2), W = (TB) (A3), W2 (A4), H3 (B2), H_t (B3) and T (B4), each proved to imply K and none proved to follow from it."

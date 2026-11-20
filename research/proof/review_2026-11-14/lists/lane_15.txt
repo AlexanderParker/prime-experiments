@@ -1,0 +1,8 @@
+Lane 15 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/pinned_letter.md : whole file, lines 1-588
+research/proof/position_frontier.md : whole file, lines 1-511
+research/proof/proof_skeleton.md : whole file, lines 1-354
+research/proof/proof_skeleton_2026-09-11.md : whole file, lines 1-413
+research/proof/proof_skeleton_history.md : whole file, lines 1-268
+research/proof/range_generality_ledger.md : lines 1-981 only (the file has 1440 lines; the rest belongs to another lane)

@@ -1,0 +1,9 @@
+Lane 10 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/half_column.md : whole file, lines 1-575
+research/proof/island_witness.md : whole file, lines 1-729
+research/proof/iwaniec_two_class.md : whole file, lines 1-438
+research/proof/killer_attack_plan.md : whole file, lines 1-134
+research/proof/ladder_attempts.md : whole file, lines 1-260
+research/proof/ladder_closure.md : whole file, lines 1-743
+research/proof/ladder_proof_map.md : whole file, lines 1-455

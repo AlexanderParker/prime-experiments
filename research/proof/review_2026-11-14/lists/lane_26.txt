@@ -1,0 +1,21 @@
+Lane 26 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/novel/bare-word-uniform-cap.md : whole file, lines 1-261
+docs/novel/consistency-over-degree.md : whole file, lines 1-356
+docs/novel/corridor-eigenvalue-closed-form.md : whole file, lines 1-213
+docs/novel/corridor-law.md : whole file, lines 1-156
+docs/novel/corridor-resonance.md : whole file, lines 1-125
+docs/novel/cov-sat-exact-spectra.md : whole file, lines 1-156
+docs/novel/cover-half-counter-ladder.md : whole file, lines 1-188
+docs/novel/covering-hierarchy-exactness.md : whole file, lines 1-126
+docs/novel/covering-lp-certificates.md : whole file, lines 1-529
+docs/novel/deletion-spacing.md : whole file, lines 1-108
+docs/novel/depth-sum-identity.md : whole file, lines 1-142
+docs/novel/dictionary-monotonicity-onset.md : whole file, lines 1-365
+docs/novel/eigenvalue-statistics.md : whole file, lines 1-178
+docs/novel/even-j-mechanism.md : whole file, lines 1-385
+docs/novel/farey-chebyshev-spectrum.md : whole file, lines 1-280
+docs/novel/gear-cell-decomposition.md : whole file, lines 1-371
+docs/novel/golden-spectral-gap.md : whole file, lines 1-88
+docs/novel/island-witness-integers.md : whole file, lines 1-155
+docs/novel/j2-lower-ladder.md : whole file, lines 1-367

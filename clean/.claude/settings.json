@@ -1,0 +1,27 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|Read|Grep|Glob|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --no-project python \"C:/Users/Alex/.claude/hooks/clean_room_guard.py\"",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --no-project python \"C:/Users/Alex/.claude/hooks/clean_room_guard.py\"",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

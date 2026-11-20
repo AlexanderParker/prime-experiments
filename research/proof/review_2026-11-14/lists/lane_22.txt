@@ -1,0 +1,6 @@
+Lane 22 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/top_machine_6.md : whole file, lines 1-876
+research/proof/top_machine_7.md : whole file, lines 1-823
+research/proof/top_machine_8.md : whole file, lines 1-759
+research/proof/top_machine_lean.md : whole file, lines 1-1780

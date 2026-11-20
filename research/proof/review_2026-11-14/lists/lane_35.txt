@@ -1,0 +1,5 @@
+Lane 35 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/proof-search/alignment-rules-index.md : lines 1938-2384 only (the file has 2384 lines; the rest belongs to another lane)
+docs/proof-search/alignment-rules.md : whole file, lines 1-2220
+docs/proof-search/anchor-235.md : whole file, lines 1-550

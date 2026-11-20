@@ -1,0 +1,5 @@
+Lane 45 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/proof-search/archive/harvester-full-r20-24.md : whole file, lines 1-1556
+docs/proof-search/archive/lateral-full-r1-19.md : whole file, lines 1-1848
+docs/proof-search/archive/lateral-full-r20-24.md : whole file, lines 1-1303

@@ -1,0 +1,11 @@
+Lane 30 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+docs/novel/two-n-gap-reordering.md : whole file, lines 1-185
+docs/novel/two-teeth-kill-spacing.md : whole file, lines 1-172
+docs/novel/uniform-order-bound.md : whole file, lines 1-181
+docs/novel/unit1-submission-memo.md : whole file, lines 1-159
+docs/novel/walk-path-parts.md : whole file, lines 1-101
+docs/novel/walk-path-transforms.md : whole file, lines 1-153
+docs/novel/walk-tooth-frame.md : whole file, lines 1-127
+docs/novel/walk-transform-pole-identity.md : whole file, lines 1-197
+research/alignment/harvest_archive.md : lines 1-2831 only (the file has 3687 lines; the rest belongs to another lane)

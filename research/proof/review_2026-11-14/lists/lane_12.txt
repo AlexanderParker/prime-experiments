@@ -1,0 +1,6 @@
+Lane 12 file list. Paths are relative to C:/dev/primes. Line ranges are inclusive, 1-indexed.
+
+research/proof/loop_algorithms.md : lines 893-4043 only (the file has 4043 lines; the rest belongs to another lane)
+research/proof/manager_notes.md : whole file, lines 1-68
+research/proof/manifold_census_large.md : whole file, lines 1-90
+research/proof/merge_forest.md : whole file, lines 1-523
