@@ -1,0 +1,12 @@
+C1 N1 own column into r's replay: exceptions 0 ; ordered pairs 1892, m = 0 in 28
+C2 N2 strike rule on the turn partner: exceptions 0 ; cells 1999396
+C3 cofactor pair pattern = A_tau (tau = 1/v off v, 0 on v): exceptions 0 ; cases 969
+C4 tooth 0: partner open iff no row divides r* - 2; at cut r - 1 iff r lower twin: exceptions 0
+C5 N4 link line: exceptions 0 ; pairs 406, D = 0 in 9
+C6 strikes on a linked pair: exceptions 0
+C7 linked offsets are the CRT halves of D: exceptions 0
+C8 two-sided carry: forward pattern A_(1/v), backward A_(1/u): exceptions 0 ; multipliers 11
+C9 map form: alignment at cut 7 <-> two-sided carry over rows (7, 31]: exceptions 0 ; alignments 2571, quadruples 2571
+C10 (a) home in A_t iff no row divides 2t - 1; = 2 - 1/t: exceptions 0 ; manager's wording refuted at c = 5, t = 10: home aligned True
+C11 (b) inversion = carry by t^-2: exceptions 0 ; units 240, group order 480
+C12 (c) tooth 0 of r on the link line with r' iff r' | r* - 2: exceptions 0

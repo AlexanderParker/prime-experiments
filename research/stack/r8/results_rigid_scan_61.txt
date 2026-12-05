@@ -8,3 +8,7 @@ window start x = 10792416817247023285889 (period 19548063559901161830545); real 
 ILP: feasible in 161s
 window start x = 13169725611018917022346 (period 19548063559901161830545); real pattern struck run from x = 179 (needed >= 178): CERTIFIED
 == L=183
+ILP: not solved in 4908s
+== L=188
+== L=193
+ILP: INFEASIBLE (proved) in 2438s

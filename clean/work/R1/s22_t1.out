@@ -1,0 +1,25 @@
+twin rows to 200,000: 2159; with 35 | n: 136; with 385 | n: 15 [2309, 9239, 11549, 25409, 34649, 43889, 55439, 78539, 92399, 110879, 117809, 133979, 152459, 168629, 180179]
+home-left count against the formula: mismatches 0
+   h = 2309, n = 385, home rows [5, 7, 11]: columns 1540, home struck 1000, left 540 (formula 540.0), other rows strike 489 of the left, open 51, closed only by home rows 111
+   h = 9239, n = 1540, home rows [5, 7, 11]: columns 6160, home struck 4000, left 2160 (formula 2160.0), other rows strike 2009 of the left, open 151, closed only by home rows 311
+   h = 11549, n = 1925, home rows [5, 7, 11]: columns 7700, home struck 5000, left 2700 (formula 2700.0), other rows strike 2502 of the left, open 198, closed only by home rows 387
+   h = 25409, n = 4235, home rows [5, 7, 11]: columns 16940, home struck 11000, left 5940 (formula 5940.0), other rows strike 5603 of the left, open 337, closed only by home rows 734
+   h = 34649, n = 5775, home rows [5, 7, 11]: columns 23100, home struck 15000, left 8100 (formula 8100.0), other rows strike 7679 of the left, open 421, closed only by home rows 920
+   h = 43889, n = 7315, home rows [5, 7, 11, 19]: columns 29260, home struck 20080, left 9180 (formula 9180.0), other rows strike 8633 of the left, open 547, closed only by home rows 1283
+   h = 55439, n = 9240, home rows [5, 7, 11]: columns 36960, home struck 24000, left 12960 (formula 12960.0), other rows strike 12352 of the left, open 608, closed only by home rows 1263
+   h = 78539, n = 13090, home rows [5, 7, 11, 17]: columns 52360, home struck 36160, left 16200 (formula 16200.0), other rows strike 15401 of the left, open 799, closed only by home rows 2137
+   h = 92399, n = 15400, home rows [5, 7, 11]: columns 61600, home struck 40000, left 21600 (formula 21600.0), other rows strike 20664 of the left, open 936, closed only by home rows 1944
+   h = 110879, n = 18480, home rows [5, 7, 11]: columns 73920, home struck 48000, left 25920 (formula 25920.0), other rows strike 24851 of the left, open 1069, closed only by home rows 2321
+   h = 117809, n = 19635, home rows [5, 7, 11, 17]: columns 78540, home struck 54240, left 24300 (formula 24300.0), other rows strike 23172 of the left, open 1128, closed only by home rows 2980
+   h = 133979, n = 22330, home rows [5, 7, 11, 29]: columns 89320, home struck 60160, left 29160 (formula 29160.0), other rows strike 27906 of the left, open 1254, closed only by home rows 3045
+   h = 152459, n = 25410, home rows [5, 7, 11]: columns 101640, home struck 66000, left 35640 (formula 35640.0), other rows strike 34264 of the left, open 1376, closed only by home rows 3028
+   h = 168629, n = 28105, home rows [5, 7, 11, 73]: columns 112420, home struck 74080, left 38340 (formula 38340.0), other rows strike 36806 of the left, open 1534, closed only by home rows 3392
+   h = 180179, n = 30030, home rows [5, 7, 11, 13]: columns 120120, home struck 84480, left 35640 (formula 35640.0), other rows strike 33963 of the left, open 1677, closed only by home rows 4441
+   h = 419, n = 70, home rows [5, 7]: columns 280, home struck 160, left 120 (formula 120.0), other rows strike 96 of the left, open 24, closed only by home rows 19
+   h = 1049, n = 175, home rows [5, 7]: columns 700, home struck 400, left 300 (formula 300.0), other rows strike 277 of the left, open 23, closed only by home rows 53
+   h = 2309, n = 385, home rows [5, 7, 11]: columns 1540, home struck 1000, left 540 (formula 540.0), other rows strike 489 of the left, open 51, closed only by home rows 111
+   h = 2729, n = 455, home rows [5, 7, 13]: columns 1820, home struck 1160, left 660 (formula 660.0), other rows strike 598 of the left, open 62, closed only by home rows 119
+   h = 3359, n = 560, home rows [5, 7]: columns 2240, home struck 1280, left 960 (formula 960.0), other rows strike 894 of the left, open 66, closed only by home rows 108
+   h = 5879, n = 980, home rows [5, 7]: columns 3920, home struck 2240, left 1680 (formula 1680.0), other rows strike 1561 of the left, open 119, closed only by home rows 141
+open share of 35 | n rows / mean of other twin rows within 25%: mean 1.007, min 0.808, max 1.565 over 136
+share of home strikes that only home rows make: mean 0.0492, max 0.1325

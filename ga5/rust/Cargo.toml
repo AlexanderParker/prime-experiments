@@ -1,0 +1,21 @@
+[package]
+name = "ga5"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+members = ["plot"]
+
+[dependencies]
+chrono = "0.4.45"
+csv = "1.4.0"
+dotenvy = "0.15.7"
+lettre = { version = "0.11.25", default-features = false, features = ["smtp-transport", "native-tls", "builder", "hostname"] }
+num-bigint = "0.5.1"
+num-integer = "0.1.47"
+num-traits = "0.2.19"
+rand = "0.10.4"
+ratatui = "0.30.2"
+
+[dev-dependencies]
+tempfile = "3.27.0"

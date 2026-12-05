@@ -1,0 +1,9 @@
+s = 7 -> s' = 11: common home-open columns 13; struck at s 10, at s' 10; struck at both by one same row 0; rows (k > s') sharing a struck class: 1 of 41
+   twins of s' in the common range: 3; of them struck at s: 3 (share 1.000; share of all common home-open columns struck at s: 0.769)
+s = 11 -> s' = 13: common home-open columns 113; struck at s 102, at s' 106; struck at both by one same row 6; rows (k > s') sharing a struck class: 3 of 337
+   twins of s' in the common range: 7; of them struck at s: 7 (share 1.000; share of all common home-open columns struck at s: 0.903)
+s = 13 -> s' = 17: common home-open columns 1317; struck at s 1239, at s' 1255; struck at both by one same row 23; rows (k > s') sharing a struck class: 4 of 3241
+   twins of s' in the common range: 62; of them struck at s: 60 (share 0.968; share of all common home-open columns struck at s: 0.941)
+s = 17 -> s' = 19: common home-open columns 19929; struck at s 19044, at s' 19281; struck at both by one same row 0; rows (k > s') sharing a struck class: 0 of 42323
+   twins of s' in the common range: 648; of them struck at s: 618 (share 0.954; share of all common home-open columns struck at s: 0.956)
+phase law c_k(s') = s'^2 c_k(s) mod k: mismatches 0

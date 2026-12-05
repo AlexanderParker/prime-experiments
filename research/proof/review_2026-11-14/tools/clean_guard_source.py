@@ -9,7 +9,7 @@ import base64
 import sys
 from pathlib import Path
 
-ENDING_CS = r"\bDEAD\b|\bNOT A ROUTE\b"
+ENDING_CS = r"\bDEAD\b|\bNOT A ROUTE\b|\bROOT\b(?!\.\*\*)"
 ENDING_CI = (
     r"not a route|dead[ -]end|\bdead as\b|\bis dead\b|branch (?:is )?(?:dead|closed)|closed as a|"
     r"in disguise|\b(?:is|are) the conjecture|the conjecture itself|restates the root|"
@@ -20,7 +20,9 @@ ENDING_CI = (
     r"\bcaveat\b|\bdisclaimer\b|not (?:independently |yet )?verified|\bunverified\b|"
     r"cannot (?:verify|confirm|guarantee)|taken as (?:solved|proved|true)|it should be noted|"
     r"strictly speaking|worth noting|in fairness|to be clear, this is not|"
-    r"(?:,| and| but) not an? (?:proof|bound|mechanism|result)\b|\bis not a proof\b")
+    r"(?:,| and| but) not an? (?:proof|bound|mechanism|result)\b|\bis not a proof\b|"
+    r"\bharder than\b|stronger (?:claim|statement) than|\bside fact\b|does not move\b|"
+    r"twin-prime question|same question as the root")
 
 TEMPLATE = r'''"""Tool-call screen for one working folder. Not part of the working material."""
 import base64

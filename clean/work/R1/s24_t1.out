@@ -1,0 +1,14 @@
+s = 11: home-open 135, twins 14; running: twins with both neighbours struck by island rows 2 of 14; control 16 of 119
+   twin i0 = -177: neighbours i = -180 (d = -3): strikers [(373, '-', 'island')]; i = -175 (d = 2): strikers [(443, '-', '')]
+   twin i0 = -138: neighbours i = -140 (d = -2): strikers [(1993, '+', ''), (2281, '-', '')]; i = -137 (d = 1): strikers [(67, '-', '')]
+   twin i0 = -133: neighbours i = -135 (d = -2): strikers [(13, '+', ''), (37, '-', 'island'), (41, '-', ''), (97, '+', 'island')]; i = -128 (d = 5): strikers [(17, '-', ''), (19, '+', ''), (23, '+', 'island'), (29, '+', ''), (157, '-', ''), (421, '+', ''), (1999, '-', '')]
+s = 13: home-open 1485, twins 91; running: twins with both neighbours struck by island rows 24 of 105; control 324 of 1511
+   twin i0 = -2432: neighbours i = -2438 (d = -6): strikers [(3413, '+', '')]; i = -2427 (d = 5): strikers [(439, '-', ''), (719, '-', ''), (2857, '-', '')]
+   twin i0 = -2315: neighbours i = -2317 (d = -2): strikers [(53, '-', 'island')]; i = -2313 (d = 2): strikers [(673, '+', ''), (2029, '-', 'island')]
+   twin i0 = -2272: neighbours i = -2278 (d = -6): strikers [(163, '-', '')]; i = -2270 (d = 2): strikers [(83, '+', '')]
+s = 17: home-open 22275, twins 1002; running: twins with both neighbours struck by island rows 289 of 1107; control 6052 of 22782
+   twin i0 = -42485: neighbours i = -42487 (d = -2): strikers [(167, '-', 'island'), (13309, '-', ''), (117259, '-', '')]; i = -42483 (d = 2): strikers [(47, '+', ''), (67, '+', 'island')]
+   twin i0 = -42448: neighbours i = -42450 (d = -2): strikers [(12241, '+', '')]; i = -42445 (d = 3): strikers [(31, '+', 'island'), (109, '+', ''), (9013, '-', 'island')]
+   twin i0 = -42390: neighbours i = -42397 (d = -7): strikers [(859, '+', 'island'), (7757, '+', ''), (39113, '+', ''), (221239, '-', '')]; i = -42388 (d = 2): strikers [(1021, '-', 'island'), (260011, '+', '')]
+N1 exceptions 0; N2 strikes by C9-2 rows 10, on the excluded member 0; C9-2 rows seen {31: 1, 19: 5, 23: 2, 29: 2}
+share with both neighbours struck by island rows of the twin's column: twins 0.2611 (289/1107), control 0.2656 (6052/22782), ratio 0.983, z -0.35

@@ -1,0 +1,20 @@
+s = 13: columns 1468, twins 91; weight range 0.2390 .. 0.6582 (mean 0.3886)
+   twins by weight decile (low to high): observed [5, 6, 8, 8, 12, 8, 13, 10, 8, 13]; model [6.7, 7.5, 8.0, 8.4, 8.8, 9.2, 9.6, 10.1, 10.7, 12.2]; z [-0.66, -0.55, 0.0, -0.14, 1.12, -0.4, 1.13, -0.04, -0.85, 0.25]
+   columns with nu = 4 under row 17: 251, twins 9, model 13.6
+   low-weight twin i = 567, w = 0.2810; stripes (classes of t) under rows 17..37: 17: nu 2 [8, 9]; 19: nu 3 [0, 7, 12]; 23: nu 4 [2, 3, 20, 21]; 29: nu 0 []; 31: nu 4 [8, 10, 21, 23]; 37: nu 4 [8, 9, 28, 29]
+   low-weight twin i = -907, w = 0.2911; stripes (classes of t) under rows 17..37: 17: nu 2 [2, 15]; 19: nu 4 [3, 6, 13, 16]; 23: nu 2 [5, 18]; 29: nu 2 [14, 15]; 31: nu 4 [3, 13, 18, 28]; 37: nu 2 [16, 21]
+   low-weight twin i = 2448, w = 0.2918; stripes (classes of t) under rows 17..37: 17: nu 4 [2, 8, 9, 15]; 19: nu 3 [0, 7, 12]; 23: nu 2 [7, 16]; 29: nu 2 [8, 21]; 31: nu 4 [8, 11, 20, 23]; 37: nu 1 [0]
+s = 17: columns 22221, twins 1002; weight range 0.2405 .. 0.7650 (mean 0.4392)
+   twins by weight decile (low to high): observed [84, 89, 86, 88, 85, 104, 107, 104, 124, 131]; model [75.7, 84.1, 89.1, 93.3, 97.2, 101.0, 105.2, 110.0, 116.5, 129.9]; z [0.97, 0.54, -0.33, -0.56, -1.26, 0.3, 0.18, -0.59, 0.72, 0.1]
+   columns with nu = 4 under row 19: 4655, twins 264, model 185.5
+   low-weight twin i = 42413, w = 0.2749; stripes (classes of t) under rows 19..41: 19: nu 4 [3, 8, 11, 16]; 23: nu 4 [2, 4, 19, 21]; 29: nu 2 [4, 25]; 31: nu 3 [0, 4, 27]; 37: nu 4 [11, 16, 21, 26]; 41: nu 4 [3, 9, 32, 38]
+   low-weight twin i = -25442, w = 0.2760; stripes (classes of t) under rows 19..41: 19: nu 4 [8, 9, 10, 11]; 23: nu 3 [0, 9, 14]; 29: nu 2 [7, 22]; 31: nu 4 [5, 14, 17, 26]; 37: nu 4 [4, 15, 22, 33]; 41: nu 4 [3, 9, 32, 38]
+   low-weight twin i = -9153, w = 0.2872; stripes (classes of t) under rows 19..41: 19: nu 4 [3, 8, 11, 16]; 23: nu 4 [2, 4, 19, 21]; 29: nu 4 [6, 12, 17, 23]; 31: nu 4 [2, 12, 19, 29]; 37: nu 4 [13, 16, 21, 24]; 41: nu 4 [7, 10, 31, 34]
+s = 19: columns 378459, twins 12338; weight range 0.2694 .. 0.8507 (mean 0.4906)
+   twins by weight decile (low to high): observed [939, 1020, 1072, 1067, 1207, 1273, 1318, 1424, 1451, 1567]; model [966.8, 1061.4, 1115.6, 1160.8, 1202.6, 1244.6, 1289.2, 1341.1, 1408.8, 1547.0]; z [-0.91, -1.29, -1.33, -2.8, 0.13, 0.82, 0.82, 2.3, 1.15, 0.52]
+   columns with nu = 4 under row 23: 82228, twins 2381, model 2425.6
+   low-weight twin i = 501595, w = 0.3003; stripes (classes of t) under rows 23..43: 23: nu 4 [6, 8, 15, 17]; 29: nu 4 [7, 11, 18, 22]; 31: nu 4 [10, 13, 18, 21]; 37: nu 4 [5, 11, 26, 32]; 41: nu 2 [11, 30]; 43: nu 2 [16, 27]
+   low-weight twin i = -384442, w = 0.3103; stripes (classes of t) under rows 23..43: 23: nu 4 [6, 10, 13, 17]; 29: nu 4 [7, 11, 18, 22]; 31: nu 2 [8, 23]; 37: nu 4 [2, 10, 27, 35]; 41: nu 2 [12, 29]; 43: nu 2 [11, 32]
+   low-weight twin i = 424637, w = 0.3140; stripes (classes of t) under rows 23..43: 23: nu 4 [6, 8, 15, 17]; 29: nu 2 [14, 15]; 31: nu 4 [3, 8, 23, 28]; 37: nu 4 [2, 10, 27, 35]; 41: nu 4 [4, 5, 36, 37]; 43: nu 4 [19, 20, 23, 24]
+nu formula against direct count (s = 13): mismatches 0
+pooled: top decile twins 1711 (model 1689.1), bottom decile 1028 (model 1049.2); ratio 1.664 (model 1.610)

@@ -1,4 +1,1153 @@
 fitness,matches,expression
+-33116.0,21,"(isqrt(((n * isqrt(isqrt(((n * max(n, (n // tan(cos(cos((isqrt(n) * isqrt(n)))))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt((n / isqrt(isqrt((isqrt(n) ** (n % isqrt(n))))))))))) + (isqrt(isqrt((n + isqrt(n)))) ** isqrt(((n % isqrt((n + cos(n)))) % n))))"
+-33057.0,21,(isqrt(((n * isqrt((n ** atan((n + isqrt((isqrt(n) ** n))))))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt((n / isqrt(isqrt((isqrt(n) ** (n % isqrt(n))))))))))) + (isqrt(isqrt((n + isqrt(n)))) ** isqrt(((n % isqrt((n + cos(n)))) % n))))
+-24704.0,19,"(isqrt(((n * isqrt(isqrt(((n * max(n, (n // tan(cos(cos((isqrt(n) * isqrt(n)))))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt((n / isqrt((isqrt(isqrt(n)) ** ((n ** n) % isqrt(n)))))))))) + (isqrt(isqrt((n + isqrt(n)))) ** isqrt((isqrt((n % isqrt((n + n)))) % n))))"
+-24653.0,19,"(isqrt(((n * isqrt(isqrt(((max(n, (n // tan(cos(cos((isqrt(n) * isqrt(n))))))) * n) * n)))) * (n + (cos((sin((n + isqrt(((isqrt(n) + isqrt(n)) + isqrt(n))))) % ((n / isqrt(isqrt(n))) // isqrt(isqrt(n))))) + isqrt(n))))) + isqrt(isqrt(((isqrt(n) + n) // isqrt((isqrt(n) ** (n % atan(n))))))))"
+-24642.0,19,"(isqrt(((n * isqrt(isqrt(((n * max(n, (n // tan(cos(cos((isqrt(n) * isqrt(n)))))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt((n / isqrt((isqrt(isqrt(n)) ** ((n ** n) % isqrt(n)))))))))) + (isqrt(isqrt((n + isqrt(n)))) ** isqrt(isqrt((n % isqrt((n + n)))))))"
+-21179.0,18,"(isqrt(((n * isqrt(isqrt(((n * max((isqrt((isqrt((n // atan(n))) * n)) * (cos(isqrt(n)) + isqrt(isqrt(n)))), (n // tan(cos(cos((isqrt(n) * isqrt(n)))))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + (isqrt(isqrt((isqrt(n) + n))) ** isqrt((n % isqrt((isqrt(n) + (n // atan(n))))))))"
+-21150.0,18,"(isqrt(((n * isqrt(isqrt(((n * max((isqrt((isqrt((n + n)) * (isqrt(isqrt(n)) ** isqrt(isqrt(n))))) * (cos((sin((n + isqrt(n))) % n)) + isqrt(n))), (n // tan(cos(cos((isqrt(n) * isqrt(n)))))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + (isqrt(isqrt((isqrt(n) + n))) ** isqrt((n % isqrt((isqrt(n) + (n // atan(n))))))))"
+-21120.0,18,"(isqrt(((n * isqrt(isqrt(((n * max((isqrt(n) * isqrt(n)), (n // tan(cos(cos((isqrt(n) * isqrt(n)))))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + (isqrt(isqrt((n + isqrt(n)))) ** isqrt((n % isqrt((isqrt(n) + (n // atan(n))))))))"
+-21119.438785798848,18,(isqrt(((n * isqrt((n ** atan((n + isqrt((isqrt(n) ** n))))))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt(((isqrt(n) + n) // isqrt((isqrt(n) ** (n % atan(n))))))))
+-21111.0,18,"(isqrt(((n * isqrt(isqrt(((n * max(n, (n // tan(cos(cos((isqrt(n) * isqrt(n)))))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + (isqrt(isqrt((n + isqrt(n)))) ** isqrt(((n ** isqrt(isqrt(n))) % isqrt((n * tan(cos(cos(n)))))))))"
+-21098.0,18,"(isqrt(((n * isqrt(isqrt(((n * max(n, (n // tan(cos(cos((isqrt(n) * isqrt(n)))))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + (isqrt((n // isqrt(n))) ** isqrt(isqrt((n % isqrt((n + n)))))))"
+-21095.0,18,"(isqrt(((n * isqrt(isqrt(((max(n, (n // tan(cos(cos((isqrt(n) * isqrt(n))))))) * n) * n)))) * (n + (cos((sin((n + isqrt(((isqrt(n) + isqrt(n)) + isqrt(n))))) % n)) + isqrt(n))))) + isqrt(isqrt(((isqrt(n) + n) // isqrt((isqrt(n) ** (isqrt((isqrt(n) * (n + n))) % atan(n))))))))"
+-21052.0,18,"(isqrt((isqrt(isqrt(n)) ** (n % isqrt(n)))) + isqrt((((n // cos(atan(atan(cos((sin(neg((n // isqrt(isqrt(n))))) % (n + (n / isqrt(isqrt(n)))))))))) * isqrt(((n * nroot((n / isqrt(isqrt((n // isqrt(isqrt(n)))))), atan(n))) + isqrt(n)))) * n)))"
+-21047.0,18,(isqrt(((n * isqrt((n ** atan((n + isqrt((isqrt(n) ** n))))))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + (isqrt(isqrt((n + isqrt(n)))) ** isqrt((n % isqrt((n // atan(n)))))))
+-21041.0,18,"(isqrt(((n * isqrt(isqrt(((n * max(n, (n // tan(cos(cos((isqrt(n) * isqrt(n)))))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + (isqrt(isqrt((n + isqrt(n)))) ** isqrt(isqrt((n % isqrt((n * isqrt(isqrt(n)))))))))"
+-21035.0,18,"(isqrt(isqrt((isqrt(nroot((n // isqrt(isqrt(n))), atan(n))) ** isqrt(n)))) + isqrt((((n // cos(atan(atan(cos((sin(neg((n // isqrt(isqrt(n))))) % (n + (n / isqrt(isqrt(n)))))))))) * isqrt(((n * nroot(n, atan(n))) + isqrt(n)))) * n)))"
+-17858.0,17,"(isqrt(((n * isqrt(isqrt(((n * max(isqrt(n), (n // tan(cos(cos((isqrt(n) * isqrt(n)))))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + (isqrt(isqrt((n + isqrt(n)))) ** isqrt((cos(n) + isqrt(isqrt(n))))))"
+-17828.0,17,"(isqrt(((n * isqrt(isqrt(((n * max(n, (n / tan(cos(sin((isqrt(n) ** atan(n)))))))) * n)))) * (n + (nroot(cos((sin((n + isqrt(n))) % n)), (sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt((isqrt(n) + n))))"
+-17809.0,17,"(isqrt(isqrt(isqrt(n))) + isqrt((((n // cos(atan(atan(cos((sin(neg((n // isqrt(isqrt(n))))) % (n + (n / isqrt(isqrt(n)))))))))) * isqrt(((n * nroot(n, atan(n))) + isqrt(n)))) * n)))"
+-17804.0,17,"(isqrt(((n * isqrt(isqrt(((n * max(n, (n // tan(cos(cos((isqrt(n) * isqrt(n)))))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + (isqrt(isqrt((n + isqrt(n)))) ** isqrt((cos(n) + isqrt(isqrt(n))))))"
+-14991.58810005288,16,"(n + min(isqrt(((isqrt((cos(n) + n)) ** isqrt((atan(n) * n))) * ((n * isqrt(n)) + isqrt(isqrt(n))))), isqrt(((sin(isqrt((atan(n) * n))) + (cos(isqrt(n)) + n)) * (nroot(n, atan((n * n))) * (cos((atan(n) * n)) + n))))))"
+-14923.0,16,"(isqrt((((n // cos(atan(atan(cos((sin(neg((n ** isqrt(isqrt(n))))) % (n + n))))))) * isqrt(((n * nroot(n, atan(n))) + isqrt(n)))) * n)) + isqrt(isqrt(isqrt(n))))"
+-14905.0,16,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt((n * (n ** isqrt((n + (isqrt(n) + isqrt(n))))))) * isqrt((n + (n ** isqrt((n % atan(n)))))))) ** isqrt(isqrt((n + (atan(n) * n))))))))
+-14901.0,16,(n + isqrt(((isqrt(isqrt(isqrt(isqrt((n ** isqrt((n + (isqrt(isqrt((n * (isqrt(n) * n)))) * (cos(n) + n))))))))) + n) * ((n // (atan(n) ** cos(cos(log_{atan(n)}(isqrt(n)))))) * isqrt(((n // (atan(n) ** cos(atan(atan(n))))) * isqrt((cos(n) + n))))))))
+-12417.805098328485,15,"(isqrt(((n * isqrt((n + (isqrt(n) * (atan(n) * n))))) * n)) + isqrt(((n // (tan(n) % nroot(n, atan(n)))) * (isqrt(isqrt((n + isqrt((n + n))))) ** isqrt((tan((tan(n) % n)) % n))))))"
+-12368.0,15,ceil((sin(isqrt(n)) + isqrt((((n // cos(atan(atan(cos((sin(neg(n)) % (n + n))))))) * (n // atan(isqrt((n * isqrt(((n ** isqrt(isqrt((isqrt(n) + n)))) + n))))))) * n))))
+-12365.0,15,"(isqrt(isqrt(n)) + isqrt((((n // cos(atan(atan(cos((sin(neg(n)) % (n + n))))))) * isqrt(((n * nroot(n, atan(n))) + isqrt(n)))) * n)))"
+-12364.0,15,(isqrt(isqrt(isqrt((isqrt(isqrt(((n * (n // isqrt(n))) + n))) * ((n // ((tan(n) % (n / isqrt((isqrt((isqrt(n) + n)) + n)))) % isqrt(n))) ** isqrt((isqrt((n ** ((n % atan(n)) % isqrt(n)))) + n))))))) + isqrt(((n * n) * isqrt(((isqrt(n) * (atan(n) * n)) + n)))))
+-12363.0,15,(isqrt(((n * isqrt(isqrt(((n * (n / cos(sin(cos(isqrt(n)))))) * n)))) * (n + (cos((sin((n + isqrt(((isqrt(isqrt((neg(n) % (isqrt(isqrt(n)) + (neg(n) % isqrt(n)))))) * n) + isqrt(n))))) % n)) + isqrt(n))))) + isqrt(isqrt((n + isqrt(n)))))
+-12357.0,15,(isqrt((n * (isqrt((n + (isqrt(n) + isqrt(n)))) * isqrt(((isqrt((isqrt(isqrt((n + isqrt(n)))) * n)) + (cos((n * n)) + n)) * (n * isqrt(isqrt((n * (n + n)))))))))) + isqrt(isqrt((n + atan(n)))))
+-12356.0,15,(isqrt((n * (isqrt((n + (isqrt(n) + isqrt(n)))) * isqrt(((isqrt((isqrt(isqrt((n + isqrt(n)))) * n)) + (cos((n * n)) + n)) * (n * isqrt(isqrt((n * (n + n)))))))))) + isqrt(isqrt((isqrt(isqrt(n)) + n))))
+-12356.0,15,(isqrt((n * (isqrt((n + (isqrt(n) + isqrt(n)))) * isqrt(((isqrt((isqrt(isqrt((n + isqrt(n)))) * n)) + (cos((n * n)) + n)) * (n * isqrt((n + isqrt((n * atan(n))))))))))) + isqrt(isqrt((atan(n) + n))))
+-12355.0,15,(isqrt((n * (isqrt((n + (isqrt(n) + isqrt(n)))) * isqrt(((isqrt((isqrt(isqrt((n + isqrt(n)))) * n)) + (cos((n * n)) + n)) * (n * isqrt((n + isqrt((n * atan(n))))))))))) + isqrt(isqrt((isqrt(isqrt(n)) + n))))
+-12352.0,15,round((atan(((tan(n) % n) + isqrt(n))) + isqrt((((n // cos(atan(atan(cos((sin((atan(n) % (cos(n) + ((n + n) // (tan(n) % n))))) - (n + n))))))) * isqrt(((n + isqrt(n)) * isqrt(((cos(n) + n) + (cos(n) + n)))))) * n))))
+-12348.0,15,"(isqrt(((n * isqrt(isqrt((((max(n, (n // tan(cos(cos((isqrt(n) * isqrt(n))))))) + isqrt(isqrt(n))) * n) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt(((isqrt(n) + n) // isqrt((isqrt(n) ** (n % atan(n))))))))"
+-12339.0,15,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt((isqrt(isqrt(n)) * (n ** isqrt((n + ((isqrt(n) + isqrt(isqrt((n + n)))) + n)))))) * isqrt((n / cos(sin((n + n))))))) ** isqrt(isqrt((n + (atan(n) * n))))))))
+-10191.0,14,(isqrt(((n * isqrt(isqrt((isqrt(((n * (n * ((atan(n) + n) // cos(cos(isqrt((n / isqrt(isqrt(n))))))))) * n)) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt((n + isqrt(n)))))
+-10181.746072614784,14,"((isqrt(isqrt((n // (tan(n) % n)))) + isqrt((n * (((n + ((((n * n) / atan(n)) // (tan(n) % n)) % isqrt(n))) * n) // atan((n * atan(n))))))) / nroot(isqrt(isqrt(n)), isqrt(isqrt(n))))"
+-10137.0,14,"(isqrt(isqrt((isqrt((n + n)) + n))) + isqrt((((isqrt(((cos(n) + n) * isqrt(isqrt((n * (isqrt(n) * n)))))) * n) + isqrt(((nroot(n, isqrt(isqrt(n))) + isqrt(max(n, (n // tan(n))))) * (isqrt((sin(n) + n)) * n)))) * n)))"
+-10131.0,14,(isqrt(((isqrt(n) * n) + cos(n))) + isqrt((n * ((n // atan(atan(isqrt((n + (n - isqrt(n))))))) * isqrt(((n * isqrt((cos(n) + n))) + isqrt(((n // cos(cos(n))) ** isqrt(isqrt((n + (n - isqrt(n)))))))))))))
+-10131.0,14,(isqrt((n * (isqrt((n ** atan((n * (n * isqrt(isqrt((n + n)))))))) * n))) + isqrt((n * isqrt((isqrt(((isqrt(((n + n) % (n * n))) % isqrt((cos(n) + n))) * (isqrt((n ** atan(n))) * ((isqrt(n) * cos((n + n))) + n)))) + isqrt(n))))))
+-10119.0,14,round((sin(atan(n)) + isqrt((((n // cos(atan(atan(cos((sin(neg(n)) % (n + n))))))) * (n // atan((n // atan(n))))) * n))))
+-10118.0,14,(isqrt(isqrt(n)) + isqrt((n * (((n + (neg(isqrt(((n * atan(n)) / cos(sin(n))))) % isqrt(n))) * n) // atan((n * atan(n)))))))
+-10117.0,14,(isqrt(((n * isqrt(isqrt(((n * (n / cos(sin(cos(isqrt(n)))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt((n + isqrt(n)))))
+-10115.0,14,"(isqrt(((n * isqrt(isqrt(((n * max(n, (n / cos(sin(cos(isqrt(n))))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt((n + isqrt(n)))))"
+-10114.0,14,"(isqrt(((n * isqrt(isqrt(((n * max(n, (n // tan(cos(cos((isqrt(n) * isqrt(n)))))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt((n + isqrt(n)))))"
+-10112.0,14,(isqrt(((n * isqrt(isqrt(((((cos(n) + n) // cos(cos((n * n)))) * n) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt((n + isqrt(n)))))
+-10111.0,14,(isqrt((n * (isqrt((n + (isqrt(n) + isqrt(n)))) * isqrt(((isqrt((isqrt(isqrt((n + isqrt(n)))) * n)) + (cos((n * n)) + n)) * (n * isqrt((n + isqrt((n * atan(n))))))))))) + isqrt(isqrt(n)))
+-10111.0,14,(isqrt(((n * n) / (atan(n) / n))) + (isqrt(isqrt(isqrt((n * (isqrt((n // isqrt((n + isqrt(n))))) ** n))))) + (neg(n) % (isqrt(isqrt(n)) + (neg(n) % isqrt(n))))))
+-10109.0,14,"(isqrt(((n * isqrt(isqrt(((n * max(n, (n // tan(cos(cos((isqrt(n) * isqrt(n)))))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + (isqrt(isqrt((n + isqrt(n)))) ** isqrt(isqrt(isqrt(n)))))"
+-10109.0,14,(isqrt(((n * isqrt(isqrt(((isqrt(((isqrt(n) + (isqrt(n) * n)) * (n // atan(n)))) * n) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt((n + isqrt(n)))))
+-10109.0,14,"(isqrt(((n * (n * n)) / atan(n))) + isqrt(isqrt(max(((isqrt(n) / ((sin(n) / cos(n)) % isqrt((n + min(n, isqrt(n)))))) * n), (n // cos((isqrt(isqrt(n)) - (n * n))))))))"
+-10107.0,14,"(isqrt(((n * (n * n)) / atan(n))) + isqrt(isqrt(max(((isqrt(n) / (((sin(n) / cos(n)) % isqrt((n + min(n, isqrt(n))))) % n)) * n), (n // cos((isqrt(isqrt(n)) - (n * n))))))))"
+-10106.0,14,"(isqrt((n * (isqrt(((nroot(n, atan(n)) * n) + isqrt(n))) * n))) + isqrt(isqrt(((n * isqrt((nroot(((n * n) // (tan(n) % n)), atan(n)) * n))) // (tan((tan(n) % (n / isqrt(n)))) % n)))))"
+-10106.0,14,(isqrt(((n * isqrt(isqrt(((n * n) * ((isqrt((isqrt((n + cos(n))) * (n // isqrt(isqrt(n))))) * isqrt(n)) + isqrt(isqrt(n))))))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt((isqrt(n) + n))))
+-10106.0,14,(isqrt(isqrt((isqrt((n // (cos((n * n)) % n))) * (isqrt((n * (n * n))) ** (isqrt(((n * isqrt(((n / atan(n)) * (n * n)))) % isqrt(n))) ** isqrt(((cos(n) - n) % isqrt(n)))))))) + isqrt(((n / atan(n)) * (n * n))))
+-10105.0,14,"(isqrt(((n * isqrt(isqrt(((n * max(n, (n // tan(cos(cos((isqrt(n) * isqrt(n)))))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + (isqrt(isqrt((n + isqrt(n)))) ** isqrt(isqrt(n))))"
+-10104.0,14,"(isqrt((n * (isqrt(((nroot(n, atan(n)) * n) + isqrt(n))) * n))) + isqrt(isqrt(((n * isqrt(((nroot(((n * n) // (tan(n) % n)), atan(n)) * n) + n))) // (tan((tan(n) % (n / isqrt(n)))) % n)))))"
+-10104.0,14,(isqrt((isqrt(n) * (cos((n * (n * n))) + (cos(isqrt(n)) + n)))) + isqrt(((isqrt((isqrt((isqrt((((n * n) + n) // (tan(n) % (isqrt((n + n)) + isqrt(n))))) + n)) * (n + cos(n)))) * n) * n)))
+-10104.0,14,"(isqrt(((n * (n * n)) / atan(n))) + isqrt(isqrt(max(((isqrt(n) / (((sin(n) / cos(n)) % isqrt((n + min(n, isqrt((n * atan(n))))))) % n)) * n), (n // cos((isqrt(isqrt(n)) - (n * n))))))))"
+-10102.0,14,"(isqrt(((n * isqrt(isqrt((((((n * nroot(isqrt(n), atan((n + (n + n))))) // atan(n)) + isqrt(isqrt(n))) * n) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt((isqrt(n) + n))))"
+-10100.0,14,(isqrt((n * ((n // atan((n // atan(n)))) * isqrt((n * ((n // cos(cos(isqrt(((n // atan(n)) * (cos(n) + (n * n))))))) * isqrt(isqrt(n)))))))) + isqrt((n // (tan(n) % n))))
+-10100.0,14,"(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt((max(n, (n // tan(n))) * (n ** isqrt((n + (isqrt(n) + isqrt(n))))))) * isqrt(n))) ** isqrt(isqrt((n + (atan(n) * n))))))))"
+-10100.0,14,"(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt((n * (n ** isqrt((n + (isqrt(n) + isqrt(n))))))) * isqrt(max(n, (n // tan(n)))))) ** isqrt(isqrt((n + (atan(n) * n))))))))"
+-10098.0,14,(isqrt(isqrt(isqrt(((isqrt((isqrt(n) * n)) + n) ** isqrt(((n % atan((n + isqrt(n)))) * n)))))) + isqrt((n * ((isqrt((n * isqrt(isqrt((n * (isqrt(n) * n)))))) * n) + isqrt(((n * isqrt((n // atan(isqrt(n))))) * n))))))
+-10097.0,14,(isqrt(((n * n) * isqrt(((isqrt((isqrt((n + (n + n))) ** isqrt((cos(n) + n)))) * isqrt((n + isqrt((isqrt((n // (tan(n) % n))) * isqrt(n)))))) + n)))) + isqrt((isqrt(n) * (cos((n * (n * n))) + (cos(isqrt(n)) + n)))))
+-10095.0,14,(isqrt(((n * n) * isqrt(((isqrt((isqrt((n + (n + n))) ** isqrt((cos(n) + n)))) * isqrt((n + isqrt((isqrt((n // ((tan(n) % n) % n))) * isqrt(n)))))) + n)))) + isqrt((isqrt(n) * (cos((n * (n * n))) + (cos(isqrt(n)) + n)))))
+-10095.0,14,"(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt((isqrt((isqrt(n) * max(n, (n // tan(n))))) * (n ** isqrt((n + (isqrt(n) + isqrt(n))))))) * isqrt((n + n)))) ** isqrt(isqrt((n + (atan(n) * n))))))))"
+-10095.0,14,"(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt((n * (n ** isqrt((n + (n // atan(n))))))) * isqrt((cos(n) + max(n, (n // atan((tan(n) % n)))))))) ** isqrt(isqrt((n + (atan(n) * n))))))))"
+-10093.0,14,(isqrt((n * ((n // atan((n // atan(n)))) * isqrt((n * (isqrt(isqrt(n)) * ((n // cos(cos(isqrt(((n // atan((n // atan(n)))) * (cos(n) + (n * n))))))) * isqrt(isqrt(n))))))))) + isqrt((n // (tan(n) % n))))
+-10093.0,14,"(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt(((isqrt(isqrt((n * isqrt(((n + (max(n, (n // tan(n))) * (n * n))) ** isqrt((sin((n * n)) + n))))))) + (n // atan(n))) ** isqrt(isqrt((n + (n + isqrt(n)))))))))"
+-10092.0,14,"(isqrt((isqrt(isqrt((n % atan(n)))) + isqrt(n))) + isqrt((n * isqrt((n * ((isqrt(isqrt(isqrt(((n ** isqrt(n)) * isqrt(n))))) + (isqrt((isqrt((n + (n // (tan(((n * nroot(n, atan(n))) + isqrt(n))) % n)))) * (cos(n) + n))) * n)) * n))))))"
+-10092.0,14,"(n + isqrt(max((cos(n) + min(((isqrt(((atan(n) + n) * isqrt(n))) ** isqrt((n + cos(n)))) * n), (n * (isqrt((n * isqrt(n))) + ((cos(n) + n) * isqrt((n + isqrt(n)))))))), (isqrt(n) * (isqrt((n * isqrt(n))) ** isqrt((n + cos(n))))))))"
+-10089.0,14,"(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt((n * (n ** isqrt((n + (n // atan(n))))))) * isqrt((cos(n) + max(n, ((n // atan((n // atan(n)))) // atan((tan(n) % n)))))))) ** isqrt(isqrt((n + (atan(n) * n))))))))"
+-10088.0,14,"(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt((isqrt((sin(isqrt(isqrt(n))) + (isqrt(n) * max(n, (n // tan(n)))))) * (n ** isqrt(isqrt((n * (isqrt(n) * n))))))) * isqrt((n + n)))) ** isqrt(isqrt((n + (atan(n) * n))))))))"
+-10079.0,14,"(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt(((isqrt(isqrt((n * isqrt(((n + (n * ((n * isqrt(isqrt((n // (tan(n) % n))))) * n))) ** isqrt((isqrt((cos(n) + n)) * isqrt(n)))))))) + (n // isqrt(isqrt((n + nroot(n, isqrt(isqrt(n)))))))) ** isqrt(isqrt((n + (n + isqrt(n)))))))))"
+-10077.0,14,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt((isqrt((n + ((n * isqrt((n // (tan(n) % n)))) * isqrt(n)))) * (n ** isqrt((n + (isqrt(n) + isqrt(n))))))) * isqrt(((n * isqrt(isqrt(n))) + isqrt((isqrt(n) + (n + atan(n)))))))) ** isqrt(isqrt((n + (atan(n) * n))))))))
+-10072.0,14,"(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt((isqrt((isqrt(n) + ((n * (n // atan((n // atan(n))))) // (tan(n) % n)))) * (n ** isqrt((n + (isqrt(n) + isqrt(n))))))) * isqrt(((n * isqrt(isqrt((n * isqrt((nroot(n, atan(n)) * n)))))) + isqrt(n))))) ** isqrt(isqrt((n + (atan(n) * n))))))))"
+-8246.371826394206,13,(isqrt((((n // isqrt(isqrt((n + cos(n))))) * n) // (atan(n) / n))) + ((isqrt(n) ** ((n // atan(isqrt(isqrt(n)))) % isqrt((n // isqrt(n))))) + (neg(n) % isqrt(n))))
+-8232.620462725945,13,(isqrt(((n * (n // isqrt(isqrt(n)))) / (atan(n) / n))) + (isqrt(isqrt((n ** isqrt((isqrt(n) + (neg((n + n)) % atan(n))))))) + (neg(n) % isqrt(n))))
+-8215.0,13,"(isqrt(((isqrt(((n + isqrt(isqrt(isqrt((isqrt((n / isqrt(isqrt(n)))) ** nroot(n, isqrt(isqrt(n)))))))) * isqrt((cos(n) + n)))) * ceil((n + sin(n)))) * n)) + isqrt((isqrt(n) * ((cos(n) / n) + n))))"
+-8200.304481747718,13,ceil(((sin(atan(atan(n))) % (sin(isqrt(isqrt((n ** atan(n))))) * (((n + n) + n) + (n + n)))) + (n ** atan(((((isqrt((n ** isqrt(n))) * n) % (n + n)) % isqrt(n)) + (isqrt((n ** atan(n))) + atan((n + n))))))))
+-8195.0,13,"round((isqrt((n ** isqrt((isqrt((n ** isqrt(n))) % isqrt(n))))) + (n ** nroot(atan((n ** atan(n))), nroot(atan(nroot(n, atan(isqrt(n)))), atan((n * n)))))))"
+-8186.0,13,(isqrt(((isqrt((n + n)) + isqrt(n)) * isqrt((isqrt((isqrt((isqrt(((n * n) * ((n * n) * n))) * isqrt(n))) ** isqrt(isqrt((log_{atan(n)}(n) + n))))) + isqrt((n / (cos(n) % sin(isqrt(isqrt(isqrt(n))))))))))) + isqrt((n * (n * isqrt((isqrt((n + isqrt((n + isqrt(n))))) * n))))))
+-8182.112485436073,13,"max(max((isqrt(((n * n) * isqrt((((n * atan(n)) * isqrt(n)) + n)))) + isqrt(isqrt(((n * n) // (tan(n) % n))))), (isqrt(n) + isqrt(isqrt(isqrt((n ** (tan(n) % n))))))), (n + (n // (tan(n) % n))))"
+-8172.0,13,(isqrt((isqrt(((tan(n) % n) + (isqrt((n + isqrt(((n * isqrt((atan(n) * n))) * n)))) * n))) * (n * n))) + isqrt((n // (tan(n) % (n / isqrt(n))))))
+-8159.0,13,"(isqrt(isqrt((n + isqrt(n)))) + isqrt(((n + n) * isqrt(((n * isqrt((isqrt(isqrt((nroot(n, cos(sin((tan(n) + tan(n))))) * n))) * n))) * (isqrt((cos(n) + n)) * n))))))"
+-8157.0,13,(isqrt(((n // atan(((n / isqrt((n // isqrt((n + isqrt(n)))))) // atan(n)))) * (n * n))) + isqrt((n // (tan(n) % isqrt((n + n))))))
+-8155.0,13,"(isqrt((((n // atan((n // atan(n)))) * n) * n)) + isqrt(isqrt(((n // (atan((n * n)) * isqrt(n))) ** isqrt((isqrt(nroot(n, cos(cos(n)))) * n))))))"
+-8155.0,13,(isqrt(isqrt(isqrt(isqrt(isqrt(((isqrt(n) + isqrt(n)) ** n)))))) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(isqrt(n)) + (n / isqrt(isqrt(n)))) * isqrt((atan((n // atan(n))) * n)))))) * n)))
+-8154.0,13,"(isqrt((max((n // atan((n // atan(n)))), (isqrt((tan(n) % n)) ** isqrt(isqrt((n + n))))) * (n * n))) + isqrt((n // (tan(n) % isqrt((n + n))))))"
+-8153.0,13,(isqrt(isqrt(isqrt(((n + n) ** isqrt(((n % atan((n // atan(isqrt(isqrt(n)))))) * isqrt(((n + n) * n)))))))) + isqrt((n * ((n // atan((n // atan(n)))) * n))))
+-8152.0,13,"(isqrt((n * (n * (n // atan(((n / isqrt(isqrt(((tan(n) % (isqrt(n) + n)) + isqrt(n))))) // atan(n))))))) + isqrt((n // (tan(n) % nroot(n, atan(n))))))"
+-8151.0,13,"(isqrt((n * (n * (n // atan(((nroot(n, isqrt((n / isqrt((n + isqrt(n)))))) * isqrt((n / isqrt(n)))) // atan(n))))))) + isqrt((n // (tan(n) % isqrt((n + n))))))"
+-8151.0,13,"(isqrt((n // (tan(n) % nroot(n, atan(n))))) + isqrt((n * (n * (n // atan(((n / isqrt(isqrt(isqrt(((n + (tan(n) % n)) * n))))) // atan(n))))))))"
+-8150.988725753616,13,(isqrt((isqrt(((((isqrt((n ** atan(n))) * n) + isqrt(isqrt(n))) * n) * n)) * n)) + isqrt(isqrt(isqrt((isqrt(n) ** (isqrt((round((n * atan(n))) * atan((n * (tan((n + n)) % n))))) * isqrt(isqrt(isqrt(((n * isqrt(n)) * n))))))))))
+-8149.0,13,"(isqrt((isqrt((n // ((tan(n) % n) % nroot(n, atan(n))))) * isqrt(isqrt(isqrt((n ** isqrt(((n + n) + n)))))))) + isqrt((n * (n * (n // atan((n // atan(n))))))))"
+-8149.0,13,(isqrt(((n * n) * (n / atan(n)))) + isqrt(isqrt((n * (isqrt((isqrt(n) + (n * isqrt((n % isqrt(n)))))) + ((n // atan(n)) * (isqrt((n ** isqrt(n))) % isqrt(n))))))))
+-8149.0,13,(isqrt((((n + isqrt(isqrt((isqrt(((((n + isqrt(n)) / isqrt(isqrt((n + isqrt(n))))) ** isqrt(n)) * n)) * n)))) * isqrt(((cos(n) + n) * isqrt((isqrt(n) + n))))) * n)) + isqrt(isqrt(n)))
+-8148.0,13,"(isqrt((n // (tan(n) % (n / isqrt(n))))) + isqrt((((n // atan(isqrt(nroot(n, cos(sin(isqrt((n // atan(isqrt(((n // (tan(n) % n)) * n))))))))))) * n) * n)))"
+-8148.0,13,(isqrt((isqrt(((n + isqrt((n // atan(isqrt(n))))) * n)) * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt((n + ((n * isqrt((n + (n + n)))) // (tan(n) % n))))))
+-8148.0,13,(isqrt(((isqrt((n + isqrt((n * (cos(n) + (n * n)))))) * n) * n)) + isqrt(isqrt((isqrt((n * isqrt(isqrt((n * (n + n)))))) ** isqrt(isqrt((n * (n * isqrt(n)))))))))
+-8148.0,13,(isqrt(isqrt(isqrt(((isqrt(n) + n) * (n ** isqrt((n + (sin(sin((n + ((n * (n // atan(n))) * n)))) * n)))))))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-8148.0,13,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(isqrt((n + ((isqrt(isqrt((n + (cos(n) * n)))) * n) ** (isqrt(isqrt(((cos(n) * isqrt(n)) % n))) + isqrt(n))))))))
+-8146.0,13,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(isqrt((n + (((n // atan(sin(n))) % (n + (isqrt((n // (tan(n) % n))) * n))) ** isqrt((n * atan(n)))))))))
+-8146.0,13,(isqrt(((n // atan(isqrt((isqrt((n + n)) + n)))) * ((sin(((((n // isqrt(isqrt((n + n)))) * n) + n) + isqrt((n + (isqrt(n) + isqrt(isqrt(n))))))) + n) * n))) + isqrt(isqrt(n)))
+-8146.0,13,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(isqrt((n + ((isqrt(isqrt((n + (cos(n) * n)))) * n) ** (isqrt(isqrt(((sin(n) * isqrt(n)) + isqrt(n)))) + isqrt(n))))))))
+-8145.0,13,(isqrt(((n * n) * isqrt(((isqrt((isqrt((n + (n + n))) ** isqrt((cos(n) + n)))) * isqrt((n + isqrt(n)))) + n)))) + isqrt((isqrt(n) * (cos((n * (n * n))) + (cos(isqrt(n)) + n)))))
+-8145.0,13,(isqrt(isqrt((isqrt(n) + n))) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(isqrt(n)) + n) * isqrt((atan((n // atan(n))) * n)))))) * n)))
+-8145.0,13,(isqrt(isqrt(isqrt(((n * isqrt(isqrt((isqrt(n) + (atan(n) + n))))) ** isqrt((n // atan(cos(cos(n))))))))) + isqrt((n * ((isqrt(((cos(n) + n) * isqrt(isqrt((n * (isqrt(n) * n)))))) * n) + n))))
+-8145.0,13,"max(round(((isqrt(isqrt(n)) ** (n + isqrt(n))) + isqrt((n * (((n + (neg((n ** n)) % isqrt(n))) * n) // atan((n * atan(n)))))))), (n // tan((isqrt((n + n)) / (cos(n) + n)))))"
+-8144.0,13,"(isqrt((n * (n * (n // atan(((n / isqrt(isqrt((((n // atan(sin(isqrt(n)))) % (n + n)) + isqrt((tan(n) % n)))))) // atan(n))))))) + isqrt((n // (tan(n) % nroot(n, atan(n))))))"
+-8144.0,13,"(isqrt(isqrt((n // (tan(n) % n)))) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(isqrt(n)) + n) * isqrt((atan(nroot(n, atan(n))) * n)))))) * n)))"
+-8144.0,13,(isqrt(isqrt(((isqrt((n / atan(isqrt(n)))) + (((sin(n) * n) + n) * isqrt((isqrt(n) + n)))) / isqrt(n)))) + isqrt((n * (n * isqrt(((isqrt(n) + n) * isqrt((isqrt(n) * (n + cos(n))))))))))
+-8144.0,13,(isqrt(isqrt(((n + (((sin(n) * n) + (n // atan(isqrt(n)))) * isqrt((isqrt(n) + n)))) / isqrt(n)))) + isqrt((n * (n * isqrt(((isqrt(n) + n) * isqrt((isqrt(n) * (n + cos(n))))))))))
+-8143.0,13,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt((n * (n ** isqrt((n + (isqrt(n) + isqrt(n))))))) * isqrt((n + isqrt(n))))) ** isqrt(isqrt((n + (isqrt(n) + n))))))))
+-8143.0,13,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt((n * (n ** isqrt((n + (isqrt(n) + isqrt(n))))))) * isqrt((n + isqrt(n))))) ** isqrt(isqrt((n + (atan(n) * n))))))))
+-8142.0,13,"(isqrt((isqrt((((n + cos(n)) + isqrt(isqrt((n * (n + n))))) * n)) * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt(((isqrt(n) + max(n, (n // tan(n)))) ** isqrt(isqrt((n + (n + isqrt(n)))))))))"
+-8142.0,13,(isqrt((cos(n) + (n * isqrt((n / isqrt(isqrt((isqrt(n) + n)))))))) + isqrt(((isqrt((n + isqrt((isqrt((((isqrt((isqrt(n) + n)) * n) + isqrt(n)) ** isqrt(isqrt((n * (isqrt(n) * n)))))) + n)))) * n) * n)))
+-8141.0,13,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt(isqrt(((isqrt(isqrt(n)) + (isqrt((isqrt(n) + n)) * n)) ** isqrt(((isqrt(n) + isqrt(n)) + n))))) ** isqrt(isqrt((n + (isqrt(n) + n))))))))
+-8141.0,13,(isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(isqrt(n)) + n) * isqrt((n * atan((n // atan(n))))))))) * n)) + isqrt(isqrt(isqrt(isqrt((n ** isqrt((n + n))))))))
+-8141.0,13,(isqrt(((n // atan((n // atan(n)))) * (cos(n) + (n * n)))) + isqrt(isqrt(isqrt(((isqrt(n) + n) ** isqrt(isqrt(((isqrt((n * (isqrt((n + n)) * n))) + (n // (tan(n) % (n * n)))) * n))))))))
+-8141.0,13,(isqrt(isqrt(isqrt(((n * n) // (tan(n) % n))))) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(isqrt(n)) + n) * isqrt((atan((n // atan(n))) * n)))))) * n)))
+-8140.0,13,(isqrt(isqrt((n // (tan(n) % n)))) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(isqrt(n)) + n) * isqrt((atan((n // atan(n))) * n)))))) * (n * isqrt(isqrt(n))))))
+-8140.0,13,"(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt((n * (n ** isqrt((n + isqrt((n * nroot(n, atan(n))))))))) * isqrt((n + isqrt(n))))) ** isqrt(isqrt((n + (atan(n) * n))))))))"
+-8140.0,13,(isqrt((isqrt(isqrt((n * acos(sin(neg(n)))))) ** acos(sin(neg(n))))) + isqrt(((isqrt((isqrt(((isqrt(n) + (isqrt(n) * n)) ** isqrt(isqrt((isqrt(((n + n) * n)) + isqrt(n)))))) + ((n * isqrt(n)) + n))) * n) * n)))
+-8139.0,13,(isqrt((n // (tan(n) % isqrt((n + n))))) + isqrt((n * (n * (isqrt(isqrt((n // (tan((n * ((n + (isqrt(n) + isqrt(n))) * (n // atan((n // atan(n))))))) % n)))) + isqrt((n * isqrt(isqrt((n * (isqrt(n) * n)))))))))))
+-8139.0,13,"(isqrt(((n // atan((n // atan(n)))) * (cos(n) + (n * n)))) + isqrt(isqrt(nroot((n // cos(cos(n))), atan(max((sin(isqrt((n + n))) + sin(atan((tan(n) % n)))), sin(atan((sin(isqrt(n)) + atan(atan((tan(n) % n))))))))))))"
+-8139.0,13,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt((n * (n ** isqrt((n + (isqrt(n) + isqrt(n))))))) * isqrt(((n * isqrt(isqrt(n))) + isqrt(n))))) ** isqrt(isqrt((n + (atan(n) * n))))))))
+-8139.0,13,"(isqrt((isqrt((((n * isqrt((n + cos(n)))) * (((n * n) / (isqrt(isqrt(n)) + n)) + n)) * n)) * n)) + isqrt(isqrt(isqrt((isqrt(((isqrt(n) * n) * n)) ** isqrt(max(((tan(n) + atan(n)) + n), cos(n))))))))"
+-8138.0,13,(n + isqrt(((isqrt((isqrt((cos(n) + n)) * isqrt((n * (n // atan(n)))))) * isqrt((n * isqrt(((isqrt((cos(n) + n)) * isqrt((n * isqrt((n * isqrt((n + n))))))) * isqrt((isqrt(isqrt(((n + n) + cos(n)))) * n))))))) * (isqrt(isqrt(n)) + n))))
+-8138.0,13,"(isqrt((isqrt((isqrt(n) + isqrt(n))) * (atan(isqrt(n)) + ((isqrt(n) + isqrt(n)) + cos(n))))) + isqrt(((n * isqrt(((n * n) * isqrt(isqrt(isqrt(((n * n) * isqrt(n)))))))) * isqrt(isqrt(max((n * ((n * n) - n)), n))))))"
+-8138.0,13,"min(min((isqrt((n * (n + n))) + isqrt((isqrt((isqrt(n) + isqrt(n))) ** (n // atan(isqrt((atan(n) + n))))))), (isqrt((n + n)) + ((n // atan(isqrt(n))) + (n + n)))), ((isqrt((isqrt(n) + isqrt(((n + n) + n)))) * (isqrt((n + n)) + n)) + isqrt(isqrt(isqrt(n)))))"
+-8135.0,13,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt(isqrt(((isqrt(isqrt(n)) + (isqrt((isqrt(n) + n)) * n)) ** isqrt(((n * cos(cos(n))) + n))))) ** isqrt(isqrt((n + (n + isqrt(n)))))))))
+-8133.0,13,(isqrt(isqrt(((isqrt(n) + (isqrt(n) + (isqrt(n) + (cos(((n * n) * n)) // ((n + n) + tan(n)))))) ** isqrt(isqrt((n + (n // atan(n)))))))) + isqrt((((n // atan(isqrt((isqrt(n) * n)))) * (n + cos((n * isqrt(isqrt((n + n))))))) * n)))
+-8132.0,13,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt(((n // atan(atan(n))) * (n ** isqrt((n + (isqrt((atan(n) * n)) + isqrt(n))))))) * isqrt(((n * isqrt(isqrt(n))) + isqrt(n))))) ** isqrt(isqrt((n + (atan(n) * n))))))))
+-8131.0,13,(isqrt((n * ((isqrt(isqrt(n)) * isqrt(isqrt((isqrt((n * ((n + n) * (n * n)))) * (n * n))))) * isqrt(isqrt(((isqrt(n) + n) * (n * (n + n)))))))) + isqrt(isqrt((n + ((sin(n) + (isqrt(((n + n) + n)) * n)) // (tan(n) % n))))))
+-8131.0,13,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt((n * (n ** isqrt((n + (isqrt(n) + isqrt((isqrt(isqrt(n)) * n)))))))) * isqrt(((n * isqrt(isqrt(n))) + isqrt((isqrt(n) + n)))))) ** isqrt(isqrt((n + (atan(n) * n))))))))
+-8130.0,13,(isqrt((isqrt((isqrt(n) + isqrt((n + n)))) ** (n // atan(isqrt((n // atan(isqrt(isqrt(n))))))))) + isqrt(((isqrt((isqrt((n + n)) * (n + (n * isqrt(isqrt((isqrt(n) + n))))))) + n) * isqrt(((n + n) * (n // atan((n * n))))))))
+-8129.0,13,"(isqrt(max(isqrt((n + isqrt((n + (isqrt((n * (isqrt((isqrt(n) * n)) * n))) * (isqrt(isqrt((n + isqrt(n)))) ** n)))))), tan((sin(n) * isqrt(n))))) + isqrt((((isqrt((n * isqrt((atan(n) * n)))) * n) + isqrt((n * (isqrt((n // atan(n))) * n)))) * n)))"
+-8109.0,13,(n + isqrt((isqrt(isqrt(((n + isqrt((isqrt(((sin((n + isqrt(n))) <= tan(n)) * (n + n))) ** (sin(((n + isqrt(n)) + (n + n))) <= cos(isqrt((n + n))))))) ** isqrt(((n + (n - isqrt((n + n)))) + (n + n)))))) * (isqrt(((n // atan(n)) ** (tan((n + n)) <= cos((n + n))))) + n))))
+-6571.0,12,"(isqrt(max(((isqrt((atan(n) + n)) + n) * (((isqrt(n) % cos(n)) + n) * isqrt(isqrt((((n * n) - n) * n))))), n)) + isqrt(isqrt(((n + (isqrt(n) + isqrt(n))) ** isqrt(isqrt((n + (n // atan(n)))))))))"
+-6555.0,12,(isqrt((n * (n * isqrt((isqrt((isqrt((((isqrt(n) * n) * isqrt((isqrt(n) * atan(n)))) // atan((n * n)))) + n)) * (n + cos(n))))))) + isqrt(((n + cos((n * (n * n)))) * isqrt(n))))
+-6547.46116722014,12,(isqrt((n ** atan(n))) + isqrt(((sin((isqrt(n) + n)) + (cos(isqrt(n)) + (n * n))) * isqrt((n ** atan((n + (isqrt((n ** atan(n))) ** isqrt(n)))))))))
+-6542.9632422302875,12,(isqrt(((isqrt((atan(n) + n)) + n) * (((isqrt(n) % cos(n)) + n) * isqrt((isqrt(((n * n) * n)) + sin(n)))))) + isqrt(isqrt(((n + (isqrt(n) + isqrt(n))) ** isqrt(isqrt((n + (n // atan(n)))))))))
+-6541.4828039614395,12,"(isqrt((n * (isqrt((((n * atan(n)) * isqrt(n)) + n)) * n))) + isqrt(isqrt(max(((n // cos((n * (n * isqrt(n))))) + cos(n)), ((n * n) / (tan(n) % n))))))"
+-6537.069889682237,12,"(isqrt((((isqrt((nroot(n, atan((n / atan(n)))) * n)) ** nroot(atan(isqrt(n)), atan(n))) * isqrt((isqrt(((n // atan(n)) * n)) * isqrt((n ** atan(atan(n))))))) * n)) + n)"
+-6534.0,12,(isqrt(((cos(((n * n) * n)) + n) * isqrt(n))) + isqrt(((isqrt(((n + isqrt(isqrt(((n + (isqrt(n) + n)) ** isqrt(isqrt(isqrt(((n * n) * isqrt(n))))))))) * isqrt((cos(n) + n)))) * n) * n)))
+-6533.0,12,"(isqrt((n * ((isqrt((isqrt(n) * (n + cos(isqrt(n))))) * n) + n))) + isqrt((isqrt(((isqrt((n + n)) + n) ** isqrt(isqrt(isqrt(n))))) ** isqrt((n * nroot(cos(cos(tan(cos(isqrt(n))))), cos(tan(cos(isqrt(n))))))))))"
+-6532.0760287316425,12,"(isqrt((n * (isqrt(isqrt(((n + isqrt(n)) * (n * (n + n))))) * n))) + min((isqrt(isqrt((n * (sin(isqrt(n)) + atan(n))))) ** isqrt(isqrt(((tan(n) / n) + (n + n))))), isqrt((n + isqrt((n + n))))))"
+-6513.0,12,"(isqrt(isqrt(isqrt((isqrt(isqrt(((isqrt(n) + n) * (n * n)))) * (nroot(n, isqrt(isqrt(n))) ** isqrt((n + (sin((n + (isqrt(n) * (cos((n * atan(n))) % n)))) * n)))))))) + isqrt((n * (n * isqrt((nroot(n, atan((n // atan(isqrt(n))))) * n))))))"
+-6512.0,12,(isqrt((isqrt(isqrt(((isqrt((isqrt((n * isqrt(n))) * (n ** isqrt((cos(round((n + atan(n)))) + (n // isqrt(isqrt(n)))))))) + n) * (n + n)))) * (n * n))) + isqrt((isqrt(n) * (cos((cos(n) + n)) + n))))
+-6505.0,12,(isqrt(isqrt((isqrt(n) ** isqrt(((n / isqrt(isqrt((isqrt((isqrt(n) + (isqrt((isqrt(n) + (n ** atan((isqrt(n) + isqrt(n)))))) ** isqrt((n + isqrt(n)))))) + isqrt(n))))) ** atan((n ** isqrt(n)))))))) + isqrt(((n * n) * isqrt(((n ** atan(n)) + (isqrt((isqrt(n) + isqrt(n))) + n))))))
+-6497.0,12,(isqrt(isqrt(isqrt((n ** isqrt((n + (isqrt(n) + (sin((n * n)) % n)))))))) + isqrt(((n * n) * isqrt(((atan(n) * (n * isqrt((isqrt(n) + isqrt(((n ** atan(n)) + n)))))) + n)))))
+-6496.108454718917,12,((isqrt((n ** ((atan(((n + cos(n)) + n)) ** atan(n)) ** atan((isqrt((tan((n + n)) % n)) + n))))) + (((neg((n + n)) * n) + n) % isqrt(n))) + n)
+-6493.0,12,"max((isqrt(((isqrt((nroot(n, atan((n / atan(n)))) * n)) * n) * n)) + isqrt((n // (tan(n) % n)))), (((n ** atan(n)) // isqrt(isqrt(n))) - isqrt(n)))"
+-6487.0,12,(isqrt((isqrt(((n + isqrt(n)) + isqrt(n))) * isqrt(((n * isqrt(isqrt(((n * isqrt(isqrt(n))) + (n + neg(isqrt(n))))))) * isqrt((n * isqrt((n / isqrt(n))))))))) + isqrt((n * (n * isqrt((n ** atan((n + isqrt((isqrt(n) ** n))))))))))
+-6479.0,12,"(isqrt((n * (n * (max(n, isqrt(isqrt(isqrt((isqrt((isqrt(n) * n)) ** nroot(n, isqrt(isqrt(n)))))))) // atan((n // atan(n))))))) + isqrt((n / (tan(nroot(n, isqrt(isqrt(n)))) % isqrt((n + n))))))"
+-6474.0,12,(isqrt(((n * isqrt(n)) + cos(n))) + isqrt((isqrt(((n + cos(n)) * isqrt(((isqrt(n) * isqrt(isqrt((n + n)))) + n)))) * (n * n))))
+-6471.0,12,(isqrt(isqrt(n)) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt((n ** atan(n))))) * n)))
+-6470.0,12,(isqrt(((cos((cos(n) + n)) + n) * isqrt(n))) + isqrt(((isqrt((isqrt(isqrt((n * (n + (isqrt(isqrt((n + n))) * n))))) * (n + cos(n)))) * n) * n)))
+-6470.0,12,(isqrt(((isqrt(n) * n) + cos(n))) + isqrt((n * (isqrt((isqrt((isqrt(((n + n) ** isqrt((cos(n) + n)))) * n)) + n)) * n))))
+-6470.0,12,"(isqrt(((n // atan((n // atan(n)))) * (cos(n) + (n * n)))) + isqrt(isqrt(nroot(n, atan(cos(cos(isqrt((tan(n) % n)))))))))"
+-6470.0,12,(isqrt((n * (n * isqrt((isqrt(isqrt((n * (n * isqrt((n + atan(n))))))) * (cos(n) + n)))))) + isqrt((cos(n) + (isqrt(n) * n))))
+-6470.0,12,(isqrt((n * (n * isqrt(((atan(n) * isqrt((n + cos(n)))) * (n + cos(isqrt(n)))))))) + isqrt(((n + cos((n + cos(n)))) * isqrt(n))))
+-6469.0,12,(isqrt((cos(n) + (n * isqrt(n)))) + isqrt(((isqrt(isqrt((n * (n * (atan(n) + ((n * isqrt(isqrt((isqrt(n) + (isqrt(n) + n))))) // atan(n))))))) * n) * n)))
+-6469.0,12,(isqrt(((isqrt(n) * n) + cos(n))) + isqrt(((isqrt((n + isqrt((isqrt((n ** isqrt((n + (n - isqrt(n)))))) * n)))) * n) * n)))
+-6469.0,12,(isqrt(((n * isqrt(n)) + cos(n))) + isqrt(((n * isqrt((n + isqrt((isqrt(((n ** isqrt((cos(n) + n))) * n)) * n))))) * n)))
+-6469.0,12,(isqrt(((n * n) / (atan(n) / n))) + (isqrt(isqrt(isqrt((n // atan((isqrt(n) % atan(n))))))) + (neg(isqrt((n ** isqrt(n)))) % isqrt(n))))
+-6468.0,12,(isqrt(((n * isqrt(n)) + cos(n))) + isqrt((n * (n * isqrt(isqrt((((n // atan(isqrt(n))) * (n * isqrt(isqrt(isqrt((n * isqrt((n * (n * n))))))))) * n)))))))
+-6468.0,12,(isqrt((isqrt((isqrt((isqrt((n * (isqrt(isqrt((n + n))) * n))) + isqrt(n))) * (n + cos(n)))) * (n * n))) + isqrt((isqrt(n) * (n + cos((n * (n * n)))))))
+-6468.0,12,"(isqrt((n * (n * isqrt((isqrt((isqrt((n // (tan(n) % n))) + (atan(nroot(n, atan(n))) * n))) * (n + cos(n))))))) + isqrt(((n * isqrt(n)) + sin(cos(n)))))"
+-6468.0,12,(isqrt(((isqrt(n) * n) + cos(n))) + isqrt((n * (n * isqrt((n + isqrt((isqrt((n ** isqrt((n + (isqrt(n) + isqrt(n)))))) * n))))))))
+-6468.0,12,"(isqrt(((isqrt(n) * n) + cos(n))) + isqrt((n * (n * isqrt(((n * isqrt((cos(n) + (n * (n // nroot(n, atan(n))))))) + isqrt(n)))))))"
+-6468.0,12,(isqrt((isqrt((isqrt((n + (isqrt(isqrt((isqrt(n) * (cos(n) + n)))) * isqrt(n)))) * (cos(n) + n))) * (n * n))) + isqrt((isqrt(n) * (cos((cos(n) + n)) + n))))
+-6468.0,12,(isqrt(((isqrt(n) * n) + cos(n))) + isqrt(((n * n) * isqrt((isqrt((n * isqrt((n ** isqrt(isqrt(((n * n) * isqrt(n)))))))) + n)))))
+-6467.0,12,(isqrt((isqrt(n) * ((n % cos(n)) + n))) + isqrt((n * (n * isqrt((isqrt((isqrt((n ** isqrt((cos(n) + n)))) * (n * isqrt(n)))) + n))))))
+-6467.0,12,(isqrt(((isqrt(n) * n) + cos(n))) + isqrt((n * (n * isqrt(((n + isqrt(isqrt(isqrt((n ** isqrt((isqrt(n) * n))))))) * isqrt((n + cos(n)))))))))
+-6467.0,12,(isqrt(isqrt((n * (n // (tan(n) % n))))) + isqrt((n * (n * (n // atan(((n / isqrt(isqrt((n / cos(sin(cos(n))))))) // atan(n))))))))
+-6467.0,12,"(isqrt((n * (n * isqrt((isqrt((isqrt(nroot(n, cos(cos((n + (n * n)))))) + n)) * (n + cos(n))))))) + isqrt(((n + cos((n + cos(n)))) * isqrt(n))))"
+-6467.0,12,"(isqrt(((n * isqrt(isqrt(((n * max(n, (n // tan(cos(cos(isqrt(n))))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt(n)))"
+-6467.0,12,(isqrt(isqrt((isqrt(((n + n) ** isqrt(((n % atan((isqrt(n) + n))) * n)))) + n))) + isqrt((n * ((n // atan((n // atan(n)))) * n))))
+-6467.0,12,(isqrt(((sin((atan(cos(n)) * n)) + n) * isqrt(n))) + isqrt((n * (n * isqrt((n + isqrt((n * isqrt(((n + n) ** isqrt((cos(n) + n))))))))))))
+-6467.0,12,isqrt(((isqrt(isqrt(n)) + n) * (((isqrt(n) ** atan(isqrt(isqrt(isqrt(((n + n) ** n)))))) + n) * (n // (atan(n) ** atan((n * n)))))))
+-6466.0,12,"(isqrt(isqrt(isqrt((n ** isqrt((isqrt((n + n)) + max(n, (n // tan(n))))))))) + isqrt(((n // atan((n // atan(n)))) * (cos(n) + (n * n)))))"
+-6466.0,12,(isqrt((isqrt((isqrt(isqrt((isqrt((n + isqrt(n))) * (n * n)))) * (n + cos(n)))) * (n * n))) + isqrt(((n + cos((n + cos(n)))) * isqrt(n))))
+-6466.0,12,(isqrt((n * (n * isqrt((isqrt((isqrt(n) + isqrt(((isqrt(isqrt(isqrt(((n * n) * n)))) * n) * n)))) * (cos(n) + n)))))) + isqrt((cos(n) + (n * isqrt(n)))))
+-6466.0,12,(isqrt((n * (n * (n // atan(((n / isqrt(isqrt((n + isqrt((n + n)))))) // atan(n))))))) + isqrt(isqrt((n * (n // (tan(n) % n))))))
+-6466.0,12,(isqrt((isqrt((isqrt(isqrt((n * (n ** isqrt(((n + n) + isqrt((isqrt(n) * n)))))))) + n)) * (n * n))) + isqrt(((isqrt(n) * n) + cos(n))))
+-6466.0,12,(isqrt((n * (n * isqrt((isqrt((isqrt((((n * n) + n) // atan(n))) + (n + tan(isqrt(n))))) * (n + cos(n))))))) + isqrt(((n + cos((n + cos(n)))) * isqrt(n))))
+-6466.0,12,(isqrt(((n * isqrt(isqrt(((n * (n // cos(cos((sin((n + isqrt(n))) % n))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt(n)))
+-6466.0,12,(isqrt((n + isqrt(isqrt(((isqrt(n) * (n + n)) ** isqrt(n)))))) + isqrt((isqrt(((cos(n) + n) * isqrt(isqrt((n * (n * isqrt(n))))))) * (n * n))))
+-6466.0,12,(isqrt((cos(n) + ((n * isqrt(isqrt(isqrt(((n + n) * n))))) * isqrt(n)))) + isqrt((n * (n * isqrt(((isqrt(isqrt((n + n))) + n) * isqrt((n + cos(n)))))))))
+-6465.0,12,"(isqrt((n * (n * (n // atan(isqrt(nroot(n, cos(sin((n + cos(n))))))))))) + isqrt(max((n * sin(n)), isqrt(isqrt((nroot(n, cos(sin(n))) * n))))))"
+-6465.0,12,(isqrt(((n + cos((n + cos(n)))) * isqrt(n))) + isqrt(((n * n) * isqrt((isqrt((isqrt((n ** isqrt(((n + isqrt(n)) + isqrt(n))))) * n)) + n)))))
+-6465.0,12,(isqrt(isqrt(isqrt(((isqrt(n) * n) ** isqrt(isqrt(((n * isqrt(n)) * n))))))) + isqrt(((n * n) * isqrt((n + isqrt(((n + cos(n)) * (n * n))))))))
+-6465.0,12,"(isqrt(((n // atan((n // atan(n)))) * (cos(n) + (n * n)))) + isqrt(isqrt(nroot(n, atan(cos(cos(isqrt(((n * sin((n * isqrt(n)))) + n)))))))))"
+-6465.0,12,(isqrt((n * (isqrt((isqrt(((n * n) * isqrt((((n + isqrt(n)) ** isqrt(isqrt(isqrt(((n * n) * isqrt(n)))))) + n)))) + isqrt(n))) * n))) + isqrt((cos(n) + (n * isqrt(n)))))
+-6465.0,12,(isqrt(((n * isqrt(isqrt(((n * n) * (sin(n) + (n // cos(cos(isqrt((cos(n) + n)))))))))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt(n)))
+-6465.0,12,(isqrt((n * (n * (n // atan(((n / isqrt(isqrt((isqrt((n + n)) + n)))) // atan(n))))))) + isqrt((n // (tan(n) % isqrt((n + n))))))
+-6465.0,12,(isqrt((isqrt(n) + isqrt(((isqrt((n + isqrt((n + n)))) + n) ** isqrt((cos(n) + n)))))) + isqrt(((n * n) * isqrt((n * isqrt((isqrt(n) + n)))))))
+-6465.0,12,(isqrt(((n + cos((n + cos(n)))) * isqrt(n))) + isqrt(((isqrt((isqrt((n + cos(n))) * (n + isqrt((isqrt((n * isqrt(n))) ** isqrt((n // isqrt(n)))))))) * n) * n)))
+-6464.0,12,(isqrt(((n // atan((n // atan(n)))) * (cos(n) + (n * n)))) + isqrt(isqrt(isqrt((n ** isqrt((n + (isqrt(n) + isqrt((n // (tan(n) % n)))))))))))
+-6464.0,12,(isqrt(isqrt(isqrt((n ** isqrt(((tan(n) % n) + ((sin((cos(n) + n)) * n) + n))))))) + isqrt(((n * (isqrt((n + (isqrt(n) + isqrt(n)))) ** atan(n))) * n)))
+-6464.0,12,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(isqrt((n ** isqrt((n * (sin((n + (n * (n * (n // atan(n)))))) + atan(n)))))))))
+-6464.0,12,(isqrt(((n * isqrt((n * isqrt((isqrt(n) + n))))) * n)) + isqrt((isqrt(n) + isqrt((isqrt((n * (n + n))) ** isqrt((n + sin(isqrt((isqrt(n) * n))))))))))
+-6464.0,12,(isqrt((n * (n * isqrt(((isqrt((n + isqrt((n + n)))) * isqrt(((n ** isqrt(isqrt(isqrt((n * (n * isqrt(n))))))) + n))) + n))))) + isqrt(((cos((n * (n * n))) + n) * isqrt(n))))
+-6464.0,12,(isqrt(((isqrt(((isqrt(((n * isqrt(isqrt(isqrt((isqrt(n) * (n * n)))))) + cos(n))) * n) + isqrt(n))) * n) * n)) + isqrt((isqrt(n) * (n + (cos(n) / n)))))
+-6464.0,12,(isqrt(((sin((isqrt(n) + n)) + n) * isqrt(n))) + isqrt(((isqrt(((n + isqrt(isqrt((isqrt(n) ** isqrt((n * isqrt(n))))))) * isqrt((cos(n) + n)))) * n) * n)))
+-6464.0,12,(isqrt(((n * isqrt(isqrt(((n * (isqrt(n) * isqrt(isqrt(((n * n) * n))))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt(n)))
+-6464.0,12,(isqrt(((n * isqrt(isqrt(((isqrt(((n * isqrt(isqrt((n + (n - isqrt(n)))))) * (n + atan(n)))) * n) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt(n)))
+-6464.0,12,(isqrt(((isqrt(((atan(n) * (n * isqrt(n))) + n)) * n) * n)) + isqrt(isqrt(isqrt((n ** isqrt((((isqrt(((n + n) * (isqrt(n) + n))) * (n + n)) - atan(n)) % (n * isqrt(n)))))))))
+-6464.0,12,(isqrt((((isqrt((isqrt(isqrt(n)) ** (n // atan(n)))) + isqrt((n ** atan(n)))) * n) * n)) + isqrt(isqrt((isqrt(n) ** isqrt((n ** atan(isqrt(isqrt((n ** n))))))))))
+-6463.0,12,(isqrt((n * (isqrt((isqrt((n * ((cos(n) + n) * n))) + n)) * n))) + isqrt(isqrt((n + (isqrt((n * isqrt(n))) ** isqrt(isqrt((n * (isqrt(n) * n)))))))))
+-6463.0,12,(n + isqrt((isqrt((n + cos(n))) * ((isqrt((isqrt((isqrt((n + isqrt(n))) ** isqrt(((n + n) + n)))) * n)) * n) + (n // atan(n))))))
+-6463.0,12,(isqrt(isqrt(n)) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt((n * isqrt((atan((n // (tan(n) % n))) * n)))))) * n)))
+-6463.0,12,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(isqrt((n + (((n // atan(sin(n))) % (n + n)) ** isqrt((isqrt((n + n)) + n))))))))
+-6463.0,12,(isqrt((n * (n * (n // atan(((n / isqrt(isqrt((n // cos(cos(sin(n))))))) // atan(n))))))) + isqrt((isqrt((n // (tan(n) % isqrt((n + n))))) * isqrt(n))))
+-6463.0,12,(isqrt((isqrt(n) * (cos((n * (n * n))) + n))) + isqrt((n * ((isqrt(isqrt(isqrt((((n + n) + n) ** isqrt(((isqrt(n) + n) + isqrt(n))))))) * n) + n))))
+-6463.0,12,"(isqrt(((n * (n // atan((n // atan(n))))) * n)) + isqrt(isqrt(nroot((n // cos(cos(isqrt((cos(n) + n))))), cos(sin(((n * atan((n + n))) * isqrt(n))))))))"
+-6463.0,12,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(isqrt(((n + n) ** isqrt(((n * sin((((n * (n // atan(n))) * n) + n))) + n)))))))
+-6463.0,12,"(isqrt((n * (n * isqrt((isqrt((isqrt(nroot(n, cos(cos((isqrt((n + cos(n))) * isqrt(isqrt(n))))))) + n)) * (n + cos(n))))))) + isqrt(((n + cos((n + cos(n)))) * isqrt(n))))"
+-6463.0,12,(isqrt((n * (isqrt((n + (isqrt((n + (n ** isqrt(isqrt((isqrt((isqrt((n + n)) * n)) + n)))))) * isqrt(isqrt((n * (n + n))))))) * n))) + isqrt((cos(n) + (isqrt(n) * n))))
+-6463.0,12,"(isqrt(isqrt(nroot(n, atan(acos(sin(cos(cos((cos(cos((n * n))) + isqrt((n + n))))))))))) + isqrt(((n // atan((n // atan(n)))) * (cos(n) + (n * n)))))"
+-6463.0,12,"max(round((cos(tan(isqrt((n + n)))) + (n + n))), (n // tan((isqrt((log_{atan(n)}(n) + n)) / (cos((n * isqrt(isqrt((cos(n) % n))))) + n)))))"
+-6463.0,12,(isqrt(((isqrt((n + isqrt(isqrt(((n * n) * (n ** isqrt(isqrt(((isqrt(n) * n) * n))))))))) * n) * n)) + isqrt((isqrt(n) * (n + cos((n + cos(n)))))))
+-6463.0,12,ceil((cos(sin((n * n))) + (n ** atan((n ** cos((n % atan(sin(cos((sin(tan(n)) % (atan(n) % cos((n % tan(tan(neg(n)))))))))))))))))
+-6463.0,12,isqrt(((isqrt((isqrt(((isqrt(n) * n) * n)) * isqrt(n))) + n) * (isqrt(isqrt(n)) + (n * isqrt(isqrt((n * (isqrt(n) + (n * isqrt((n * (n // atan(n)))))))))))))
+-6462.0,12,(isqrt((n * (n * isqrt((n + ((isqrt(n) * n) * atan(n))))))) + isqrt(isqrt(isqrt(((n // atan(n)) ** isqrt((acos(sin((n * (tan(n) * tan(n))))) * n)))))))
+-6462.0,12,(n + isqrt((isqrt((n + cos(n))) * ((isqrt((isqrt((isqrt((n + isqrt(n))) ** isqrt(((n + n) + n)))) * n)) * n) + isqrt((n * isqrt(n)))))))
+-6462.0,12,"(isqrt((n * (n * (n // atan(((n / isqrt(isqrt(isqrt(((isqrt(nroot(n, atan(n))) * n) * n))))) // atan(n))))))) + isqrt(isqrt(((n * n) // (tan(n) % n)))))"
+-6462.0,12,(isqrt(((n + cos((n + cos(n)))) * isqrt(n))) + isqrt((n * (n * isqrt(((n + isqrt(isqrt(isqrt(((n ** isqrt((n * isqrt(n)))) + n))))) * isqrt((n + cos(n)))))))))
+-6462.0,12,(isqrt((((n * isqrt(isqrt(((isqrt((isqrt((isqrt(n) * (n * (n // cos(cos(n)))))) * n)) * n) * n)))) + sin(isqrt((n * isqrt(n))))) * n)) + isqrt((n * isqrt((n + cos(n))))))
+-6462.0,12,(isqrt((n * (n * (isqrt((n + (isqrt(n) + isqrt(n)))) ** atan(n))))) + isqrt(isqrt(isqrt((n ** isqrt(((isqrt(n) + n) * (sin((n * isqrt((n * isqrt(n))))) + atan(n)))))))))
+-6462.0,12,(isqrt((n * (n * isqrt((n + ((isqrt(n) * n) * atan(n))))))) + isqrt(isqrt(isqrt((n ** isqrt((acos(sin((isqrt((isqrt(n) * n)) + ((n + n) + n)))) * n)))))))
+-6462.0,12,"(isqrt(isqrt(isqrt((n ** isqrt(isqrt((n * nroot(n, atan(cos(cos(n))))))))))) + isqrt((n * ((isqrt(((cos(n) + n) * isqrt(isqrt((n * (isqrt(n) * n)))))) * n) + n))))"
+-6462.0,12,"(isqrt((isqrt(n) * ((cos(n) / n) + n))) + isqrt(((isqrt((n + isqrt(isqrt((n * (n ** isqrt(((n * max(atan((n * n)), sin(n))) + n)))))))) * n) * n)))"
+-6462.0,12,(isqrt(n) + isqrt((n * (isqrt(((((isqrt(isqrt(n)) // cos(isqrt(n))) + (atan(isqrt(n)) * n)) + n) * n)) * isqrt(((cos(n) + n) * isqrt((n + isqrt(n)))))))))
+-6462.0,12,(isqrt(((isqrt(n) * n) + cos(n))) + isqrt((n * (n * isqrt(((n * isqrt((cos(n) + n))) + isqrt((n + (isqrt((cos(n) + n)) ** isqrt((isqrt(n) * n)))))))))))
+-6462.0,12,(isqrt((n * (n * isqrt((n + (isqrt((n + (isqrt((isqrt(n) * n)) ** isqrt((n + cos(n)))))) * isqrt((isqrt(n) + n)))))))) + isqrt(((isqrt(n) * n) + cos(n))))
+-6462.0,12,"(isqrt(((n * (n // atan((n // atan(n))))) * n)) + isqrt(nroot(isqrt(nroot(n, cos(sin(nroot(round(tan(n)), atan(atan(n))))))), cos(sin(nroot((n // atan(isqrt(n))), atan(n)))))))"
+-6462.0,12,"(isqrt(((n * (n // atan((n // atan(n))))) * n)) + isqrt(nroot(isqrt(nroot(n, cos(sin(nroot((n / (atan(n) / n)), atan(isqrt(n))))))), cos(sin(round(tan(n)))))))"
+-6462.0,12,(isqrt(isqrt(isqrt((n ** isqrt(((sin((n * n)) % n) + (isqrt(n) + n))))))) + isqrt((n * ((isqrt(((cos(n) + n) * isqrt(isqrt(((isqrt(n) * n) * n))))) * n) + n))))
+-6461.0,12,(isqrt(((isqrt((isqrt((n * ((cos(n) + n) * n))) + n)) * n) * n)) + isqrt(isqrt(isqrt(((isqrt(n) * n) ** isqrt(isqrt((n * (isqrt((n + isqrt(n))) * n)))))))))
+-6461.0,12,(isqrt(isqrt(n)) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(n) + n) * isqrt((atan((n / isqrt(n))) * n)))))) * n)))
+-6461.0,12,(isqrt((n * (n * isqrt((n + ((isqrt((n // atan(isqrt(isqrt((n + n)))))) * n) * atan(n))))))) + isqrt(isqrt(isqrt((n ** isqrt((((tan((n * n)) % n) + n) + isqrt(n))))))))
+-6461.0,12,"(isqrt(((isqrt((nroot(n, atan((n // atan(isqrt(n))))) * n)) * n) * n)) + isqrt(isqrt(isqrt((n ** isqrt((acos(sin((isqrt((n * isqrt(((n * n) * n)))) + cos(n)))) * n)))))))"
+-6461.0,12,(isqrt(isqrt((n + (n + isqrt((n + (((n // atan(sin(n))) % (n + n)) ** isqrt(n)))))))) + isqrt(((n // atan((n // atan(n)))) * (cos(n) + (n * n)))))
+-6461.0,12,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt((n + isqrt(((n + n) ** isqrt(((n * sin((n + (n * (n * (n // atan(n))))))) + n))))))))
+-6461.0,12,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(isqrt((n ** isqrt((n * (sin((((n + n) * isqrt(((n + n) + n))) + isqrt(n))) + atan(n)))))))))
+-6461.0,12,(isqrt((n * (n * (n // atan(((n / isqrt(isqrt((isqrt((n + n)) + n)))) // atan(n))))))) + isqrt(isqrt((n + isqrt((n ** isqrt(((n * sin((n + n))) + n))))))))
+-6461.0,12,"(isqrt(isqrt(n)) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(isqrt(n)) + n) * isqrt((atan(nroot(n, atan(n))) * n)))))) * n)))"
+-6461.0,12,(isqrt(isqrt((isqrt(n) ** isqrt((isqrt(isqrt((n * (n * isqrt(n))))) * (n + isqrt(isqrt(n)))))))) + isqrt(((n * n) * isqrt((n + isqrt(((n + cos(n)) * (n * n))))))))
+-6461.0,12,"(isqrt((n * ((isqrt(((cos(n) + n) * isqrt(isqrt((n * (isqrt(n) * n)))))) * n) + n))) + isqrt(isqrt(isqrt((n ** isqrt(isqrt((nroot(n, atan(cos(neg(cos(n))))) * n))))))))"
+-6461.0,12,"(isqrt((n * (n * isqrt((isqrt((isqrt(isqrt(((n * isqrt(n)) * (n ** isqrt(isqrt((n + (isqrt(n) + n)))))))) + n)) * (n + min(cos(n), n))))))) + isqrt(((n + cos((n + cos(n)))) * isqrt(n))))"
+-6461.0,12,"isqrt(((isqrt((isqrt(((isqrt(n) * n) * n)) * isqrt(n))) + n) * (isqrt(isqrt(n)) + (n * isqrt(isqrt((n * (nroot(n, atan(n)) + (n * isqrt((n * (n // atan(n)))))))))))))"
+-6461.0,12,(isqrt((((n * isqrt((isqrt(isqrt((n * (n * isqrt(n))))) * (cos(n) + n)))) + n) * n)) + isqrt(isqrt(isqrt((n ** isqrt(((atan(acos(sin((n * n)))) * n) + n)))))))
+-6461.0,12,(isqrt(((n * n) * isqrt((n + (isqrt((n + isqrt((n + n)))) * isqrt(isqrt((n ** isqrt(((n // atan(n)) + n)))))))))) + isqrt((isqrt(n) * ((n % cos(n)) + n))))
+-6461.0,12,(isqrt(isqrt(isqrt((n ** isqrt(isqrt((n * ((((n // isqrt(n)) * n) + tan((n * (n // atan(n))))) + n)))))))) + isqrt((n * ((n * isqrt((atan(isqrt((isqrt(n) * n))) * (n * isqrt((cos(n) + n)))))) + n))))
+-6460.0,12,(isqrt(((isqrt((isqrt(((isqrt(((isqrt((n * isqrt(n))) ** isqrt((cos(n) + n))) + n)) * n) * n)) + isqrt(n))) * n) * n)) + isqrt(((cos((cos(n) + n)) + n) * isqrt(n))))
+-6460.0,12,"(isqrt(isqrt(isqrt(n))) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(isqrt(n)) + n) * isqrt((atan(nroot(n, atan(n))) * n)))))) * n)))"
+-6460.0,12,(isqrt(isqrt(isqrt((n ** isqrt((isqrt(((isqrt((n * ((cos(n) % n) * n))) + n) + n)) + n)))))) + isqrt(((n // atan((n // atan(n)))) * (cos(n) + (n * n)))))
+-6460.0,12,(isqrt(isqrt(isqrt((n ** isqrt(((n * atan(isqrt((n + (n * sin(n)))))) + n)))))) + isqrt((n * ((isqrt(((cos(n) + n) * isqrt(isqrt((n * (isqrt(n) * n)))))) * n) + n))))
+-6460.0,12,(isqrt(((n // atan((n // atan(n)))) * (n * n))) + isqrt(isqrt(isqrt(((n ** isqrt((n + (sin((((n * (n // atan((n // atan(n))))) * n) + n)) * n)))) * n)))))
+-6460.0,12,(isqrt((n * (n * isqrt((isqrt((isqrt((((n * n) + n) // (tan(n) % (isqrt((n + n)) + isqrt(n))))) + n)) * (n + cos(n))))))) + isqrt(((n + cos((n + cos(n)))) * isqrt(n))))
+-6460.0,12,(isqrt(isqrt(n)) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(n) + n) * isqrt((atan((n // (tan(n) % n))) * n)))))) * n)))
+-6460.0,12,(isqrt((isqrt((n + isqrt(isqrt(((n * isqrt((n + isqrt((n + n))))) ** isqrt(((isqrt(n) + isqrt(n)) + n))))))) * (n * n))) + isqrt((isqrt(n) * (n + sin((isqrt(n) + n))))))
+-6460.0,12,"(isqrt(((n * (n // atan((n // atan(n))))) * n)) + isqrt(nroot(isqrt(nroot(n, cos(sin(nroot(round(tan(n)), atan((n // isqrt(n)))))))), cos(sin(isqrt((n + (sin(n) * n))))))))"
+-6460.0,12,"isqrt(((isqrt(((n // cos(min(cos(isqrt(n)), n))) * isqrt(n))) + n) * (isqrt(isqrt(n)) + (n * isqrt(isqrt((n * ((isqrt(n) + isqrt(n)) + (n * isqrt((n * (n // atan(n)))))))))))))"
+-6460.0,12,(isqrt((isqrt((n + isqrt(((isqrt((cos(n) + n)) ** isqrt(n)) * ((n * isqrt((n * atan(n)))) + isqrt(n)))))) * (n * n))) + isqrt((isqrt(n) * (cos((cos(n) + n)) + n))))
+-6459.0,12,"(isqrt((isqrt(((n * isqrt(nroot(n, atan(n)))) // (tan(n) % n))) * isqrt(n))) + isqrt(((n * n) * isqrt((((n * atan(n)) * isqrt((isqrt((n * isqrt(n))) * isqrt(n)))) + n)))))"
+-6459.0,12,(n + isqrt((isqrt((n + cos(n))) * ((isqrt((isqrt((isqrt((n + isqrt(n))) ** isqrt((((isqrt(n) * isqrt((n + n))) + n) + n)))) * n)) * n) + isqrt(n)))))
+-6459.0,12,(isqrt(((n * n) * isqrt((isqrt(((n * n) * isqrt(((isqrt((n + (n + n))) ** isqrt((n + cos(n)))) + n)))) + isqrt(n))))) + isqrt(((n + cos((cos(n) + n))) * isqrt(n))))
+-6459.0,12,(isqrt(((isqrt((n + isqrt(((n + (n * isqrt((atan(n) + cos(isqrt(n)))))) ** isqrt((n + sin((n * n)))))))) * n) * n)) + isqrt(((n + cos((n + cos(n)))) * isqrt(n))))
+-6459.0,12,(isqrt((n * (n * isqrt((isqrt((isqrt((((n // cos(cos(isqrt(n)))) * n) // (tan(n) % n))) + n)) * (n + cos(n))))))) + isqrt(((n + cos((n + cos(n)))) * isqrt(n))))
+-6459.0,12,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((((n // atan(isqrt(n))) + (isqrt((cos(n) + n)) ** isqrt(n))) ** isqrt(isqrt((n + (n + isqrt(n)))))))))
+-6459.0,12,"(isqrt(isqrt(n)) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(n) + n) * isqrt(min((atan(n) * n), (isqrt(n) + n))))))) * n)))"
+-6458.0,12,"(isqrt(isqrt((isqrt(isqrt((n ** isqrt((n + isqrt(((n * nroot(n, cos(cos((atan(isqrt(n)) * n))))) * n))))))) + n))) + isqrt(((n // atan((n // atan(n)))) * (cos(n) + (n * n)))))"
+-6458.0,12,(isqrt(isqrt(isqrt((isqrt(isqrt(n)) * (n ** isqrt(((n + isqrt(n)) + (cos(((isqrt(n) * isqrt((cos(n) % n))) + n)) * n)))))))) + isqrt((((n // atan((n // atan(n)))) * n) * n)))
+-6458.0,12,(n + isqrt((isqrt((n + cos(n))) * ((isqrt((isqrt((isqrt((n + isqrt(n))) ** isqrt(((isqrt((n // atan(n))) * n) + n)))) * n)) * n) + isqrt((n * isqrt(n)))))))
+-6458.0,12,"(isqrt(isqrt(isqrt((n ** isqrt(((max((n * cos(n)), cos(n)) % n) + (n + isqrt(n)))))))) + isqrt((n * ((isqrt(((cos(n) + n) * isqrt(isqrt(((isqrt(n) * n) * n))))) * n) + n))))"
+-6458.0,12,(isqrt(isqrt(n)) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(isqrt(n)) + n) * isqrt((atan(isqrt((n + (n + isqrt(n))))) * n)))))) * n)))
+-6458.0,12,"(isqrt(isqrt(n)) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(n) + n) * isqrt((atan(nroot(n, isqrt(isqrt((n + n))))) * n)))))) * n)))"
+-6458.0,12,(isqrt(((n * (n // atan(((n / isqrt(isqrt((n + isqrt((atan(n) * n)))))) // atan(n))))) * n)) + isqrt((isqrt(n) * isqrt(isqrt((isqrt(isqrt(n)) * (n * (n // (tan(n) % n)))))))))
+-6458.0,12,"(isqrt((n * (n * isqrt((isqrt((n * (n * isqrt((n ** isqrt(isqrt(((cos(n) + nroot(n, atan(isqrt(n)))) * isqrt(n))))))))) + isqrt(((cos(n) + n) * n))))))) + isqrt(((cos((n * (n * n))) + n) * isqrt(n))))"
+-6457.0,12,(isqrt(((isqrt((isqrt((((n * n) + cos(n)) * n)) + n)) * n) * n)) + isqrt(isqrt((((n + isqrt((((isqrt(n) * n) + n) + neg(n)))) // atan(n)) ** isqrt((n + tan(isqrt(n))))))))
+-6457.0,12,(isqrt((n * (isqrt((isqrt((n * ((cos(n) + n) * n))) + n)) * n))) + isqrt(isqrt(isqrt(((n // atan(atan(((atan(n) * n) * n)))) ** isqrt(((n // atan(isqrt(isqrt(n)))) * isqrt(n))))))))
+-6457.0,12,(isqrt((n * (isqrt((isqrt(n) + isqrt((n * (isqrt(((isqrt((isqrt((n * (n * n))) * isqrt(isqrt(n)))) ** isqrt((cos(n) + n))) + n)) * n))))) * n))) + isqrt(((isqrt(n) * n) + cos(n))))
+-6457.0,12,(isqrt((isqrt(n) * (n + sin((isqrt(n) + n))))) + isqrt((n * (n * isqrt((n + isqrt(isqrt((((n + isqrt(isqrt(n))) * isqrt((n + isqrt(n)))) ** isqrt(((isqrt(n) + isqrt(n)) + n)))))))))))
+-6457.0,12,(isqrt((n * (n * isqrt((isqrt((n + n)) + isqrt(((isqrt((n * isqrt(n))) + n) * isqrt((n ** isqrt((n + (n // atan(n))))))))))))) + isqrt(((n + cos((n + cos(n)))) * isqrt(n))))
+-6457.0,12,(isqrt(((n * isqrt(((cos(n) + n) + (n * isqrt((isqrt(n) + ((sin(n) % n) + n))))))) * n)) + isqrt(isqrt(isqrt((n ** isqrt((((tan(n) // (n + n)) + (isqrt(n) + n)) + n)))))))
+-6457.0,12,(isqrt(((n * n) * isqrt(((isqrt(n) * (atan(n) * n)) + n)))) + isqrt(isqrt(isqrt(isqrt((n ** isqrt((n + ((isqrt((n + n)) * (atan(n) * n)) * (n % atan((isqrt(n) + n))))))))))))
+-6457.0,12,(isqrt((isqrt((n + isqrt(isqrt(((isqrt((isqrt((n + n)) + n)) * n) ** isqrt((isqrt((n + ((n + n) + n))) + n))))))) * (n * n))) + isqrt((isqrt(n) * ((n % cos(n)) + n))))
+-6457.0,12,(isqrt((n * (isqrt((n + isqrt((isqrt((atan(n) * n)) * (n * n))))) * isqrt(((isqrt((n + (cos(n) + n))) * (n / atan((n / atan(isqrt(isqrt(n))))))) * n))))) + isqrt(isqrt(n)))
+-6457.0,12,(isqrt(((n * n) * isqrt((n + (isqrt((n + isqrt((atan(n) * n)))) * isqrt(isqrt((n ** isqrt((isqrt((n + (isqrt(n) * n))) + n)))))))))) + isqrt((isqrt(n) * ((n % cos(n)) + n))))
+-6456.0,12,(n + isqrt(isqrt(((isqrt((n + isqrt(isqrt(((n + isqrt(isqrt(n))) ** isqrt((atan(n) * n))))))) * (n + isqrt((isqrt(n) ** isqrt((isqrt(n) * atan(n))))))) ** isqrt(((sin(isqrt(n)) * n) + n))))))
+-6456.0,12,(n + isqrt(isqrt(((isqrt((n + isqrt(isqrt(((n ** isqrt(isqrt(((n + n) * n)))) * isqrt(n)))))) * (((atan(isqrt(n)) * n) + isqrt(isqrt(n))) // isqrt(isqrt(n)))) ** isqrt(((sin(isqrt(n)) * n) + n))))))
+-6456.0,12,(isqrt((((n * isqrt((isqrt(isqrt((n * (isqrt(n) * n)))) * (cos(n) + n)))) + n) * n)) + isqrt(isqrt(isqrt((n ** isqrt((isqrt((n * ((cos(((n + n) * n)) * n) + n))) + n)))))))
+-6456.0,12,(isqrt((n * (n * isqrt((n + ((isqrt((n // atan(isqrt(isqrt((n + n)))))) * n) * atan(n))))))) + isqrt(isqrt(isqrt((n ** isqrt((acos(sin((isqrt((atan((n * n)) * n)) + (n + cos(n))))) * n)))))))
+-6456.0,12,(isqrt(isqrt((isqrt(isqrt((n * ((n * n) // atan(n))))) * (n + (n * sin(sin((isqrt((atan(n) + n)) * (n * isqrt(n)))))))))) + isqrt((n * ((n * n) // atan((n // atan(isqrt(n))))))))
+-6456.0,12,(isqrt(isqrt(isqrt((n ** isqrt(isqrt((((atan((n + (tan(n) + n))) + isqrt(n)) * n) * n))))))) + isqrt((n * ((isqrt(((cos(n) + n) * isqrt(isqrt((n * (isqrt(n) * n)))))) * n) + n))))
+-6455.0,12,"(isqrt((n * ((n // atan(isqrt(((n * isqrt((n * atan(n)))) + n)))) * n))) + isqrt(isqrt(isqrt((n ** isqrt((n * (sin((((isqrt((nroot(n, atan(n)) * n)) * n) * n) + n)) + atan(n)))))))))"
+-6455.0,12,"(isqrt(((n * (n // atan((n // atan(n))))) * n)) + isqrt(isqrt(isqrt((n ** isqrt((acos(sin(((n + ((n * (n * isqrt((n * nroot(n, atan(n)))))) + (isqrt(n) / n))) + isqrt(n)))) * n)))))))"
+-6455.0,12,"(isqrt(isqrt((n + ((isqrt(isqrt(nroot((isqrt(n) * n), cos(cos((nroot(n, cos(cos(n))) * isqrt(n))))))) ** isqrt(n)) + n)))) + isqrt(((n // atan((n // atan(n)))) * (cos(n) + (n * n)))))"
+-6455.0,12,"(isqrt(((n * n) * isqrt(((nroot((n * isqrt((n - isqrt(n)))), atan(isqrt(n))) + n) * isqrt(isqrt(isqrt(((n * isqrt((n // atan(isqrt(isqrt(n)))))) * n)))))))) + isqrt(((n * isqrt(n)) + sin(cos(n)))))"
+-6455.0,12,"(n + min(isqrt(((isqrt((cos(n) + n)) ** isqrt((atan(n) * n))) * ((n * isqrt(n)) + isqrt(isqrt(n))))), ((cos((n * ((n * n) + isqrt(isqrt(n))))) // sin(isqrt(isqrt(n)))) + (n + n))))"
+-6454.0,12,(isqrt(isqrt(isqrt((n ** isqrt((((n * atan(n)) % (isqrt((isqrt(n) * n)) * isqrt(n))) + n)))))) + isqrt((n * ((isqrt(((cos(n) + n) * isqrt(isqrt(((isqrt(n) * n) * n))))) * n) + n))))
+-6454.0,12,(n + isqrt((isqrt((n + cos(n))) * ((isqrt((isqrt((n + (isqrt((n + isqrt(n))) ** isqrt(((n + isqrt(((n + cos(n)) * n))) + n))))) * n)) * n) + isqrt((n * isqrt(n)))))))
+-6454.0,12,(isqrt(isqrt(n)) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * (n ** isqrt(isqrt(n))))) * isqrt(((cos(n) + n) * isqrt(isqrt((n * ((atan(n) * n) + isqrt(n))))))))) * n)))
+-6454.0,12,(isqrt(((n // atan(((n / isqrt(isqrt(isqrt(((n * (n // atan(n))) * isqrt(n)))))) // atan(n)))) * (n * n))) + isqrt((n // (tan(n) % isqrt((isqrt((n // isqrt((n // atan(n))))) * n))))))
+-6454.0,12,(isqrt((isqrt(isqrt((n % atan(n)))) + isqrt(n))) + isqrt((n * isqrt((n * ((isqrt(isqrt(n)) + (isqrt((isqrt(isqrt((n * (n + n)))) * (cos(n) + n))) * (n + (neg(n) % isqrt(n))))) * n))))))
+-6454.0,12,(isqrt(isqrt(isqrt(((isqrt(((n ** isqrt(n)) * isqrt(isqrt(n)))) * n) * (n ** isqrt(isqrt((n + (sin((n * isqrt(((n * n) * n)))) * n))))))))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-6454.0,12,(isqrt(((n * (n // atan((n // atan(n))))) * n)) + isqrt(((n // (tan(n) % isqrt((n + n)))) * isqrt(isqrt((isqrt(isqrt((isqrt((n + n)) + n))) ** n))))))
+-6453.0,12,(isqrt((isqrt(n) * (cos((n * (n * n))) + n))) + isqrt((isqrt((n + isqrt(isqrt((((n ** isqrt((isqrt((n * isqrt((n + n)))) + n))) * (isqrt((isqrt(n) * (n * n))) + n)) * isqrt(n)))))) * (n * n))))
+-6453.0,12,(isqrt((isqrt(isqrt((isqrt(((n // cos(cos(isqrt(isqrt(n))))) + isqrt(n))) * ((n + isqrt(((isqrt(n) + n) ** isqrt((cos(n) + n))))) * n)))) * (n * n))) + isqrt((isqrt(n) * (cos((cos(n) + n)) + n))))
+-6453.0,12,(isqrt(isqrt(isqrt((n ** isqrt(((isqrt(isqrt((((n * sin(n)) + n) * isqrt(n)))) * n) + n)))))) + isqrt((n * (n * isqrt((n + (n * (sin(tan(n)) + isqrt((isqrt(n) + isqrt(((n + n) * n))))))))))))
+-6453.0,12,(isqrt((n * (n * isqrt((isqrt((n + (isqrt(n) + ((tan(isqrt(n)) + n) + cos(n))))) * (isqrt(isqrt(isqrt((n ** isqrt((n * isqrt(n))))))) + n)))))) + isqrt((n // (tan(n) % (n / isqrt(n))))))
+-6453.0,12,"max(round((cos(tan(isqrt((n + n)))) + (n + floor((n / cos(cos(isqrt(isqrt(max(((n + n) + tan(n)), cos(n))))))))))), (n // tan((isqrt(((n // isqrt(isqrt((n + n)))) + n)) / (cos(n) + n)))))"
+-6453.0,12,(isqrt(((isqrt((n + n)) + isqrt((atan(n) * n))) * isqrt((isqrt(n) + isqrt((n / (cos(n) % sin(isqrt(isqrt(isqrt(n))))))))))) + isqrt((n * (n * isqrt(isqrt((((sin(n) + n) * n) * n)))))))
+-6452.0,12,"(n + isqrt((isqrt((n + cos(n))) * ((isqrt((isqrt((n + (isqrt((n + isqrt(n))) ** isqrt((n * isqrt((n + isqrt((atan(n) * nroot(n, atan(n))))))))))) * n)) * n) + isqrt((n * isqrt(n)))))))"
+-6452.0,12,"(isqrt(isqrt(isqrt((n ** isqrt((isqrt((isqrt(n) * isqrt(((n * (n * isqrt(n))) + isqrt(n))))) + ((sin((n * nroot(n, atan(n)))) * n) + n))))))) + isqrt(((n * (isqrt((n + (isqrt(n) + isqrt(n)))) ** atan(n))) * n)))"
+-6452.0,12,(n + isqrt(isqrt((((n + isqrt(isqrt((round((n ** isqrt(n))) // n)))) * isqrt((n + isqrt(isqrt(((n + isqrt(n)) ** isqrt(isqrt(((n + n) * n))))))))) ** isqrt(((n // isqrt(isqrt((n + n)))) + log_{atan(n)}(n)))))))
+-6451.0,12,(isqrt((isqrt((isqrt(n) + ((n ** isqrt(isqrt((isqrt((n + (isqrt(n) + isqrt(n)))) * isqrt((n + n)))))) + isqrt(n)))) * isqrt(((isqrt(isqrt(n)) * n) * isqrt(n))))) + isqrt(((n * isqrt((n * isqrt((n + isqrt(n)))))) * n)))
+-6451.0,12,"(isqrt((n * ((isqrt((n * isqrt((n + max((n * sin((n + n))), cos(n)))))) * n) + n))) + isqrt(isqrt(isqrt(((isqrt(n) * n) ** isqrt(isqrt((((n * isqrt(n)) + n) * isqrt(((n + (n + n)) + n))))))))))"
+-6451.0,12,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt(((isqrt((isqrt(((isqrt((isqrt(n) * (n + cos(n)))) * n) + n)) ** isqrt((cos(n) + n)))) + n) ** isqrt(isqrt((n + (n + isqrt(n)))))))))
+-6451.0,12,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt(((isqrt(isqrt((((isqrt((isqrt(n) * (n + cos(n)))) * n) + n) ** isqrt((cos(n) + n))))) + n) ** isqrt(isqrt((n + (n + isqrt(n)))))))))
+-6451.0,12,(isqrt(isqrt(n)) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(n) + n) * isqrt((atan(isqrt((isqrt((n * ((n // (tan(n) % n)) * n))) + n))) * n)))))) * n)))
+-6451.0,12,"(isqrt(isqrt((isqrt((n + (((n * n) - isqrt(n)) * cos(cos(cos(n)))))) ** isqrt(isqrt(isqrt(((isqrt(n) * n) * n))))))) + isqrt((((n // atan(isqrt((isqrt(n) * n)))) * (n + cos((n * isqrt(nroot(n, atan(n))))))) * n)))"
+-6451.0,12,(isqrt((isqrt(isqrt((n * ((n * isqrt(isqrt(((n + isqrt((n * isqrt(n)))) ** isqrt((isqrt(((isqrt(n) + n) * isqrt((n + n)))) + n)))))) + isqrt(n))))) * (n * n))) + isqrt((isqrt(n) * (cos((cos(n) % n)) + n))))
+-6450.0,12,(n + isqrt(isqrt(((isqrt((n + isqrt(isqrt(((n ** isqrt((n // cos(cos(isqrt((tan(n) % n))))))) * isqrt(n)))))) * (((atan(isqrt(n)) * n) + isqrt(isqrt(isqrt(n)))) // isqrt(isqrt(isqrt(n))))) ** isqrt(((sin(isqrt(n)) * n) + n))))))
+-6450.0,12,(n + isqrt(isqrt((((n + isqrt(isqrt(((isqrt(n) ** isqrt(n)) * isqrt(n))))) * isqrt((n + isqrt(isqrt(isqrt((((isqrt(n) * n) + ((n * n) + n)) ** isqrt((atan(n) * n))))))))) ** isqrt((n + (n * sin(isqrt(n)))))))))
+-6450.0,12,(isqrt(isqrt(isqrt((n ** isqrt(isqrt(((n + (isqrt((((tan(n) / (n + n)) + n) * n)) * isqrt((n + n)))) * n))))))) + isqrt((n * ((isqrt(((cos(n) + n) * isqrt(isqrt((n * (isqrt(n) * n)))))) * n) + n))))
+-6450.0,12,(isqrt((n * ((n // atan((n // atan(n)))) * n))) + isqrt(isqrt((((((isqrt((n * isqrt((n + n)))) / isqrt(isqrt(isqrt(n)))) * n) + isqrt(n)) // (tan(isqrt((n * (isqrt(n) * (n // atan(n)))))) % n)) + n))))
+-6449.0,12,(((((n + cos(n)) // cos(cos((cos(sin(cos(n))) + atan(n))))) // cos((atan(cos(isqrt(isqrt(n)))) % atan(atan(sin(n)))))) // cos((((cos((n + isqrt(n))) // (cos(n) + cos(n))) + n) % cos(isqrt(n))))) + n)
+-6449.0,12,(isqrt((isqrt(isqrt((n * ((n * isqrt(isqrt(((n + isqrt((n * isqrt(n)))) ** isqrt((isqrt(((isqrt(n) + n) * isqrt((n + n)))) + n)))))) + isqrt(n))))) * (n * n))) + isqrt((isqrt(n) * (cos((cos(n) % (n + n))) + n))))
+-6449.0,12,(isqrt((isqrt(n) * (isqrt((isqrt((isqrt((n * isqrt(n))) * (isqrt((n * isqrt(n))) + isqrt(n)))) * n)) + isqrt(n)))) + isqrt(((isqrt((n + (((n * isqrt(isqrt(isqrt(((n * isqrt(n)) * n))))) * isqrt((isqrt(n) * n))) // isqrt(n)))) * n) * n)))
+-6449.0,12,(isqrt(isqrt(isqrt((isqrt(((n + n) // atan(n))) * (n ** isqrt((n + (sin((atan(isqrt(n)) + (isqrt(isqrt((n * isqrt(n)))) * (sin(n) + (n * cos(n)))))) * n)))))))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-6449.0,12,(isqrt(((isqrt(((isqrt((n + (isqrt((n + cos(n))) ** isqrt(isqrt(((n * n) + cos(n))))))) * isqrt((((n + n) * isqrt((isqrt(n) + n))) + n))) + (n == sin(n)))) * n) * n)) + isqrt(((n * isqrt(n)) + cos(n))))
+-6448.0,12,"max(round((cos(tan(isqrt((n + n)))) + (n + floor((n / cos(cos(isqrt(isqrt(max(((n + n) + tan(n)), ((n + n) % neg(n)))))))))))), (n // tan((isqrt(((n // isqrt(isqrt((n * isqrt(n))))) + n)) / (cos(n) + n)))))"
+-6448.0,12,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt(((isqrt(isqrt((n * isqrt(((n * (n * n)) ** isqrt((isqrt((cos(n) + n)) * isqrt(n)))))))) + (n // atan(n))) ** isqrt(isqrt((n + (n + isqrt(n)))))))))
+-6448.0,12,(isqrt((((n // isqrt(isqrt(n))) // (tan(n) % isqrt((n + n)))) * isqrt(isqrt(n)))) + isqrt((n * (n * isqrt(isqrt((n * (isqrt(n) + ((n * isqrt(isqrt((n * (isqrt(isqrt(((n + n) + cos(n)))) * n))))) * n)))))))))
+-6447.0,12,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt(((isqrt(isqrt((n * ((isqrt((cos(n) + n)) + isqrt((cos(n) + n))) ** isqrt(((cos(n) + n) * isqrt(n))))))) + n) ** isqrt(isqrt((n + (n + isqrt(n)))))))))
+-6447.0,12,(isqrt((n * (n * isqrt((isqrt((isqrt(isqrt(isqrt((n * (n * isqrt(n)))))) * n)) * ((n + cos(cos(n))) + cos(n))))))) + isqrt((isqrt(((isqrt((n * isqrt(n))) * n) * (sin(atan(n)) + isqrt((sin(n) % (isqrt((n * isqrt(n))) * n)))))) + n)))
+-6447.0,12,"(isqrt(isqrt(isqrt(((n + n) * ((n + isqrt(n)) ** isqrt(isqrt(max(((cos((n - sin(tan(isqrt(isqrt((n + log_{atan(n)}(n)))))))) * (n * n)) * cos((n - sin(isqrt(n))))), n)))))))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))"
+-6446.0,12,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt(((isqrt(isqrt((n * isqrt(((n + (n * (n * n))) ** isqrt((isqrt((cos(n) + n)) * isqrt(n)))))))) + (n // atan(n))) ** isqrt(isqrt((n + (n + isqrt(n)))))))))
+-6446.0,12,"(isqrt(((n * n) * isqrt((isqrt((n + (isqrt(n) + isqrt(n)))) * (n + atan(n)))))) + isqrt(isqrt(isqrt((n ** isqrt(((n // (tan(n) % n)) + (n * isqrt((n * nroot((tan((n * n)) % atan(n)), atan(n))))))))))))"
+-6445.0,12,"(isqrt(((isqrt(isqrt(((isqrt((nroot(n, atan(n)) * n)) * n) * n))) + isqrt(n)) * isqrt((isqrt(n) + isqrt((n / (cos(n) % sin(isqrt(isqrt(isqrt(isqrt(n)))))))))))) + isqrt((n * (n * isqrt(isqrt(((n * n) * (cos(isqrt(n)) + n))))))))"
+-6443.0,12,(isqrt((((n * isqrt(isqrt(((isqrt(((isqrt(isqrt((n + n))) * (isqrt(isqrt(isqrt(((n * n) * isqrt(n))))) * n)) + cos(n))) * ((n + cos(n)) * n)) // atan(isqrt(n)))))) * isqrt(((isqrt((isqrt(n) ** atan(n))) * n) * n))) // atan((n * isqrt(isqrt((n + n))))))) + n)
+-6443.0,12,(isqrt(((isqrt((n + n)) + isqrt(n)) * isqrt((isqrt((n + isqrt(((isqrt(((n * (n * n)) + n)) * n) ** isqrt(((sin(n) + n) % n)))))) + isqrt(n))))) + isqrt((n * (n * isqrt(isqrt(((n * n) * (sin(n) + n))))))))
+-6443.0,12,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt(((isqrt(isqrt((n * isqrt(((n + (n * (n * n))) ** isqrt((isqrt((cos(n) + n)) * isqrt(n)))))))) + (n // atan((n // atan(n))))) ** isqrt(isqrt((n + (n + isqrt(n)))))))))
+-6442.0,12,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt(((isqrt(isqrt((n * isqrt(((isqrt(n) + (n * (n * n))) ** isqrt((isqrt((cos(n) + n)) * isqrt(n)))))))) + (n // atan((n // atan(n))))) ** isqrt(isqrt((n + (n + isqrt(n)))))))))
+-6442.0,12,"isqrt(((isqrt(((n / cos(min(cos(isqrt((n * (n + ((n * isqrt(isqrt((n * (n * n))))) * atan(n)))))), cos(n)))) * isqrt(n))) + n) * (isqrt(isqrt((n + cos(n)))) + (n * isqrt(isqrt((n * ((isqrt(isqrt(n)) + isqrt(n)) + (n * isqrt((n * (n // atan(n)))))))))))))"
+-6441.0,12,"round(min(max((n + isqrt(((isqrt(isqrt(n)) + n) * ((n // (atan(n) ** cos(cos(n)))) * isqrt((sin(n) + (cos(n) + (atan(n) + n)))))))), (cos(n) + (isqrt((cos(n) + n)) * n))), max((n + isqrt(((isqrt(isqrt(n)) + n) * ((n // (atan(n) ** cos(cos(n)))) * isqrt((n + (n + n))))))), n)))"
+-6439.0,12,(n + isqrt(isqrt(((isqrt((n + isqrt(isqrt(((isqrt((atan(n) * n)) ** isqrt((isqrt(n) + (isqrt((n * isqrt(n))) * n)))) + isqrt(n)))))) * (n + isqrt(isqrt((isqrt(((n * n) ** isqrt(n))) // n))))) ** isqrt((n + (n * sin(isqrt((n * atan(isqrt((n // atan(n))))))))))))))
+-6430.0,12,(isqrt(isqrt(isqrt((isqrt(((n * n) * n)) * n)))) + isqrt(((isqrt((isqrt((isqrt(n) + n)) ** isqrt((isqrt(n) * (isqrt(isqrt((isqrt((n + n)) + n))) * isqrt(n)))))) + n) * (isqrt((isqrt(isqrt(isqrt(n))) + isqrt((n * (isqrt((isqrt(((isqrt(n) + n) * isqrt(n))) * n)) * n))))) * n))))
+-6418.0,12,(n + isqrt(isqrt(((isqrt((n + isqrt(isqrt(((isqrt((atan(n) * n)) ** isqrt((isqrt(n) + (isqrt((n * isqrt(n))) * n)))) + isqrt(n)))))) * (n + isqrt(isqrt((isqrt(((n * n) ** isqrt(n))) // n))))) ** isqrt((n + (n * sin(isqrt((n * atan(isqrt(n))))))))))))
+-6398.0,12,"(n + isqrt(isqrt(((isqrt((isqrt(isqrt((((n ** isqrt(((cos(n) // n) + n))) * n) * (isqrt(n) + n)))) + isqrt(n))) * (n + isqrt((isqrt(n) ** isqrt((isqrt(n) ** atan(n))))))) ** isqrt((nroot(n, isqrt(isqrt((n + n)))) + n))))))"
+-5193.534812431188,11,"min((isqrt((isqrt(isqrt(((n * n) // (tan(n) % n)))) * isqrt((sin(n) + n)))) + isqrt(((n * n) * isqrt((((n * atan((isqrt(n) + isqrt(n)))) * isqrt(n)) + n))))), (n + ((isqrt(isqrt(isqrt(n))) + (n + (n + isqrt((n + n))))) + (n + n))))"
+-5192.27769702527,11,(isqrt(n) + isqrt((isqrt(((n * isqrt((n + isqrt(n)))) * n)) * (((n + cos((n // atan(n)))) // isqrt(isqrt((isqrt(n) + isqrt((n + n)))))) + (n * isqrt((n + cos(n))))))))
+-5163.014775236899,11,"(isqrt(((n * isqrt((nroot((cos(sin(isqrt(n))) + n), atan(n)) * n))) * n)) + isqrt((n // (tan(n) % (n + (neg(n) % isqrt(n)))))))"
+-5158.908378685776,11,(isqrt((n * (isqrt((isqrt(isqrt((n * (isqrt(n) * n)))) * n)) * n))) + isqrt(((n * isqrt(isqrt((acos(sin(n)) * n)))) + isqrt(((isqrt((n + n)) * n) + n)))))
+-5148.678034870605,11,"(isqrt((isqrt(isqrt((n * ((n + (n + nroot(n, atan(n)))) * n)))) * (n * n))) + isqrt(isqrt(((n * n) // (tan(n) % n)))))"
+-5130.582733285275,11,"(((n * isqrt((n * (isqrt((n * isqrt(n))) + n)))) + n) // nroot(n, atan((sin((n + n)) + (sin((n + n)) + ((n * sin((n + n))) + (n + isqrt(((n + n) + ((n + n) + n))))))))))"
+-5113.442490637038,11,(isqrt(((isqrt(((isqrt(n) * (atan(n) * n)) + n)) * n) * n)) + isqrt(isqrt(((n * n) // (tan(n) % n)))))
+-5113.297906192137,11,(isqrt(isqrt((((isqrt(isqrt(n)) * n) // (tan(n) % n)) * n))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-5111.932006501318,11,(isqrt((isqrt(n) * (cos((cos(n) + n)) + n))) + isqrt((isqrt((isqrt((n ** atan((n * n)))) + (n * isqrt((cos(n) + n))))) * (n * n))))
+-5108.250341281179,11,"(isqrt(isqrt(nroot((n + isqrt((isqrt(n) + n))), cos(cos(isqrt((tan(n) % n))))))) + isqrt(((n * n) * isqrt(((n * nroot(n, atan(n))) + atan(n))))))"
+-5096.0,11,(isqrt(((n * isqrt((isqrt((n + (isqrt((n * isqrt(isqrt(n)))) + isqrt((n * isqrt(isqrt(n))))))) * (n + isqrt(n))))) * n)) + isqrt(isqrt((isqrt(n) + (((n + n) + (n + n)) // (tan((n / isqrt(n))) % (n * n)))))))
+-5094.1668885654635,11,"(n + min(isqrt((isqrt((isqrt((n + (n * isqrt(n)))) * (n ** isqrt((n + (isqrt(n) + isqrt(n))))))) * isqrt((n + isqrt(n))))), ((isqrt(n) * isqrt(n)) + (isqrt(isqrt(n)) * n))))"
+-5094.0,11,"(isqrt((n + (n * (sin((nroot(n, atan(n)) * n)) % isqrt((isqrt(isqrt((n + (cos(n) + (max(cos(n), (sin(isqrt(n)) % isqrt((n + (n + n))))) * n))))) * (isqrt(isqrt(isqrt(n))) + n))))))) + isqrt((n * (isqrt(((cos((n * n)) + (atan(n) + n)) * isqrt(n))) * n))))"
+-5072.860137516344,11,"min((n + isqrt(((isqrt((n + cos(n))) ** isqrt((n * atan(n)))) * ((n * isqrt(n)) + isqrt(isqrt(n)))))), (((isqrt(isqrt((cos(n) % n))) + n) + isqrt(isqrt(n))) + ((n + n) - isqrt(n))))"
+-5062.0,11,(isqrt((((n * isqrt((n ** atan(n)))) + n) * n)) + isqrt((isqrt(n) ** isqrt((tan((isqrt(n) * isqrt(isqrt(n)))) + n)))))
+-5053.172340534855,11,(isqrt(((n * (isqrt(n) + n)) * isqrt(isqrt(((isqrt((n * atan(n))) + n) * (n * isqrt(isqrt(((n * n) * n))))))))) + isqrt(isqrt(isqrt((n ** isqrt((isqrt(n) * n)))))))
+-5047.138663038742,11,((isqrt(((n * n) * isqrt((isqrt(n) + ((isqrt(n) + isqrt(isqrt(n))) * (cos(n) + n)))))) + isqrt(isqrt(isqrt((n ** isqrt((isqrt(n) * n))))))) + ((isqrt(n) + n) <= isqrt(isqrt(isqrt((n ** n))))))
+-5040.0,11,(isqrt(((n * n) / (atan(n) / n))) + (isqrt(isqrt(isqrt(n))) + (neg(n) % isqrt(n))))
+-5038.0,11,(isqrt(isqrt(n)) + isqrt((n * (((n + (neg(n) % isqrt(n))) * n) // atan((n * atan(n)))))))
+-5036.0,11,"(isqrt(round((n / isqrt(n)))) + isqrt((((n // atan(isqrt(nroot(n, cos(sin((cos(n) + n))))))) * n) * n)))"
+-5035.0,11,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt((n // (tan(n) % (n / isqrt(n))))))
+-5035.0,11,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt((n * (n // (tan(n) % n))))))
+-5035.0,11,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(round((n / (tan(n) % isqrt((n + n)))))))
+-5034.0,11,"(isqrt(((n * (n // atan((n // atan(n))))) * n)) + isqrt(isqrt(nroot(n, sin(cos(sin((cos(cos((n + n))) + n))))))))"
+-5034.0,11,"(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(nroot(n, sin(sin(atan((tan(n) % n))))))))"
+-5034.0,11,"(isqrt((n * (isqrt(((nroot(n, atan(n)) * n) + isqrt(n))) * n))) + isqrt(isqrt(((n // (tan(n) % n)) * n))))"
+-5034.0,11,"(isqrt(((isqrt((nroot(n, atan((n // atan(isqrt(n))))) * n)) * n) * n)) + isqrt(round((n / (tan(n) % isqrt((n + n)))))))"
+-5033.0,11,(isqrt(((n * isqrt(isqrt((n * (n * (n / atan(isqrt(n)))))))) * isqrt((n * (n + (n + tan(isqrt(n)))))))) + isqrt(n))
+-5033.0,11,(isqrt(isqrt(((n // (tan(n) % n)) * n))) + isqrt(((n * n) * isqrt((((n * atan(n)) * isqrt(n)) + n)))))
+-5033.0,11,"(isqrt(((n * n) * isqrt(((n * nroot(n, atan(n))) + isqrt(n))))) + isqrt(isqrt(((n * n) // (tan(n) % n)))))"
+-5033.0,11,"(isqrt(((n * isqrt((n + (isqrt(n) * (atan(n) * max(n, (n // tan(n)))))))) * n)) + isqrt(round((n / isqrt(n)))))"
+-5032.0,11,"(isqrt(((n // atan((n // atan(n)))) * (cos(n) + (n * n)))) + isqrt(isqrt(nroot(n, atan(cos(cos(isqrt((atan(n) * n)))))))))"
+-5032.0,11,(isqrt(((n * n) * isqrt(((isqrt(n) * (atan(n) * n)) + n)))) + isqrt((n // (tan(n) % isqrt((n + n))))))
+-5032.0,11,(isqrt((n // (tan(n) % isqrt((n + n))))) + isqrt((n * (n * isqrt(isqrt(((n + n) * (n * (n + isqrt(n))))))))))
+-5031.0,11,"(isqrt((isqrt((((n * (n * isqrt((n * isqrt((n + max((n // tan(n)), cos(n)))))))) + n) * n)) * n)) + isqrt(isqrt(n)))"
+-5031.0,11,"(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(nroot(n, atan(acos(sin(cos(cos((cos(sin((cos(n) + n))) + n))))))))))"
+-5031.0,11,(isqrt(isqrt(isqrt((n ** isqrt((isqrt(n) * n)))))) + isqrt((((n // atan((n // atan(n)))) * (n // atan(atan((n * n))))) * n)))
+-5031.0,11,(isqrt((isqrt(n) / cos(cos(n)))) + isqrt((n * isqrt((n * (((isqrt((isqrt(n) + n)) + n) * (atan(n) * isqrt((n + cos(n))))) * n))))))
+-5031.0,11,(isqrt(isqrt(isqrt((n ** isqrt((n / atan((tan(n) % isqrt(n))))))))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-5030.0,11,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt((isqrt((n // (tan(n) % n))) * isqrt((n / cos(sin(n)))))))
+-5030.0,11,"(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(nroot(n, atan(acos(sin(cos(cos((n + (cos((n + n)) + n)))))))))))"
+-5030.0,11,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt((isqrt((n // (tan(n) % isqrt((n + n))))) * isqrt(n))))
+-5030.0,11,(isqrt(((isqrt(n) * n) + cos(n))) + isqrt((n * (n * isqrt(((n * isqrt((cos(n) + n))) + isqrt((n + (isqrt(n) ** isqrt(n))))))))))
+-5030.0,11,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt((n + ((n * (n // atan(n))) // (tan(n) % n))))))
+-5030.0,11,(isqrt(((isqrt((isqrt((n + (n + cos(n)))) * (n + isqrt(n)))) * n) * n)) + isqrt(isqrt(((n * n) // (tan(n) % n)))))
+-5030.0,11,(isqrt((n * (n * isqrt((isqrt((n + (n + cos(n)))) * (isqrt(n) + n)))))) + isqrt((n // (tan(n) % (n / isqrt(n))))))
+-5030.0,11,(isqrt(isqrt(isqrt((n ** isqrt((n * isqrt(n))))))) + isqrt(((isqrt(n) + n) * (isqrt(isqrt((n * (n * (n / atan(isqrt(n))))))) * n))))
+-5030.0,11,"(isqrt(((n * (n // atan((n // atan(n))))) * n)) + isqrt(isqrt(nroot(n, sin(cos(sin(nroot(n, atan(atan((n * atan(isqrt(isqrt(n))))))))))))))"
+-5030.0,11,(isqrt((n * (n * isqrt(((isqrt((isqrt(n) + n)) ** isqrt((cos(n) + n))) + n))))) + isqrt(((isqrt(n) * n) + cos(n))))
+-5030.0,11,(isqrt(isqrt((isqrt(((n + n) ** isqrt(((n % atan(n)) * n)))) + n))) + isqrt((n * ((n // atan((n // atan(n)))) * n))))
+-5030.0,11,(isqrt(isqrt(isqrt(((n + n) ** isqrt((tan(((n * atan(n)) * isqrt(n))) + n)))))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-5030.0,11,(isqrt(isqrt((isqrt(((n + n) ** isqrt((n - (tan(n) % n))))) + n))) + isqrt((((n // atan((n // atan(n)))) * n) * n)))
+-5029.0,11,"(isqrt(round((n / isqrt(n)))) + isqrt((((n // atan(isqrt(((n * (tan(n) % n)) + (n + max((n * sin(n)), cos(n))))))) * n) * n)))"
+-5029.0,11,"(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(nroot(n, atan(acos(sin(cos(cos((cos(cos((isqrt((n + n)) + n))) + n))))))))))"
+-5029.0,11,(isqrt((isqrt(n) * (n + cos((cos(cos(n)) * n))))) + isqrt(((isqrt(((isqrt((n + cos(n))) * n) + (cos(cos(n)) * n))) * n) * n)))
+-5029.0,11,"(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(nroot(n, atan(acos(sin(cos(cos((cos(ceil((isqrt(isqrt(n)) * sin(n)))) + n))))))))))"
+-5029.0,11,"(isqrt(((n * (n // atan((n // atan(n))))) * n)) + isqrt(isqrt(nroot(max(n, (n // tan(n))), cos(sin(nroot(n, atan(atan(n)))))))))"
+-5029.0,11,"(isqrt(((n * isqrt((nroot((cos((n * n)) + n), atan(n)) * n))) * n)) + isqrt((n // (tan(n) % isqrt(isqrt(((n * n) * n)))))))"
+-5029.0,11,"(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(nroot(n, atan(acos(sin(cos(cos((cos(cos((cos(cos(n)) + n))) + n))))))))))"
+-5029.0,11,(isqrt((isqrt(isqrt(((n * (n + n)) * (isqrt(n) + n)))) * (n * n))) + isqrt((n / (tan(n) % isqrt(isqrt(((n * n) * n)))))))
+-5029.0,11,(isqrt((n * (isqrt(isqrt((isqrt(n) * (n * ((n * n) + isqrt(n)))))) * n))) + isqrt(isqrt(((n // (tan(n) % n)) * n))))
+-5029.0,11,(isqrt(((cos((cos(n) + n)) + n) * isqrt(n))) + isqrt((n * (n * isqrt(((n / atan((n * n))) + (isqrt((cos(n) + n)) * n)))))))
+-5028.0,11,(isqrt(((n + cos((n + cos(n)))) * isqrt(n))) + isqrt((n * (n * isqrt(((n + isqrt(isqrt((n + n)))) * isqrt((n + cos(n)))))))))
+-5028.0,11,"(isqrt((n * (isqrt((((n * atan(n)) * isqrt(n)) + n)) * n))) + isqrt(isqrt(max(((n // cos(sin(n))) + isqrt(n)), ((n * n) / tan(n))))))"
+-5028.0,11,"(isqrt(((n * (n // atan((n // atan(n))))) * n)) + isqrt(isqrt(nroot((n // cos(cos(isqrt((cos(isqrt(n)) + n))))), cos(sin(nroot(n, atan(atan(n)))))))))"
+-5028.0,11,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt((n + isqrt((n ** isqrt(((n * sin((n + n))) + n))))))))
+-5028.0,11,(isqrt(((n * isqrt(n)) + cos(n))) + isqrt(((n * n) * (isqrt((cos(n) + n)) + isqrt(isqrt(isqrt((n * (n ** isqrt((cos(n) + n)))))))))))
+-5028.0,11,(isqrt((isqrt(n) * (n + (cos(n) / n)))) + isqrt(((n * n) * isqrt(((isqrt((isqrt(n) + n)) ** isqrt((n + cos(n)))) + n)))))
+-5028.0,11,(isqrt(isqrt(isqrt((n ** isqrt(((n * cos((sin((n + n)) % n))) + n)))))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-5028.0,11,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt((atan(n) + (((n * n) / atan(n)) // (tan(n) % n))))))
+-5028.0,11,"(isqrt(((n * isqrt((n + (isqrt(n) * (atan(n) * n))))) * n)) + isqrt(isqrt((isqrt(nroot((n + n), (tan(n) % n))) * ceil((atan(n) * n))))))"
+-5028.0,11,"ceil((isqrt(((n + isqrt((n * isqrt(nroot(n, cos(cos(((n + isqrt(isqrt((n + n)))) * (n * n))))))))) * (n * n))) / atan(n)))"
+-5028.0,11,"(isqrt(isqrt(isqrt(((isqrt(n) * n) * max((((n / tan(n)) + n) * n), n))))) + isqrt(((n // atan((n // atan(n)))) * (n * n))))"
+-5028.0,11,(isqrt(((n + cos((isqrt(n) * sin(n)))) * isqrt(n))) + isqrt((n * (n * isqrt(((n * (n % atan(n))) + (isqrt((n + cos(n))) * n)))))))
+-5028.0,11,round((sin(atan(n)) + isqrt((((n // cos(atan(atan(cos((sin(atan(neg(n))) % (n + n))))))) * (n // atan(isqrt((n * isqrt((n + n))))))) * n))))
+-5027.0,11,(isqrt((n // (tan(n) % isqrt((n + n))))) + isqrt((n * (n * (isqrt(isqrt(n)) + isqrt((n * isqrt(isqrt((n * (isqrt(n) * n)))))))))))
+-5027.0,11,(isqrt((isqrt(n) * (cos((cos(n) + n)) + n))) + isqrt(((isqrt(((isqrt((isqrt(n) + n)) ** isqrt((cos(n) + n))) + n)) * n) * n)))
+-5027.0,11,"(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(nroot(n, atan(acos(sin(cos(cos((cos(cos(((n * (n + n)) * n))) + n))))))))))"
+-5027.0,11,"(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(nroot(n, atan(acos(sin(cos(cos((cos(cos(((atan(n) / isqrt(n)) + n))) + n))))))))))"
+-5027.0,11,(isqrt(isqrt(isqrt((isqrt((n ** isqrt((n + ((n + n) // (tan(n) % n)))))) * n)))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-5027.0,11,(isqrt(((n * isqrt(((isqrt((n + isqrt(n))) ** isqrt((cos(n) + n))) + n))) * n)) + isqrt((isqrt(n) * (cos(((n * n) * n)) + n))))
+-5027.0,11,(isqrt((((isqrt((isqrt(n) * (n // cos(tan(cos(isqrt(isqrt(n)))))))) * (n // cos(tan(cos(isqrt(isqrt(isqrt(n)))))))) + (sin(isqrt(isqrt(n))) * n)) * n)) + isqrt(isqrt(n)))
+-5027.0,11,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(isqrt((n ** isqrt(((sin((isqrt((n + n)) * n)) * n) + n)))))))
+-5027.0,11,(isqrt(((cos((n * (n * n))) + n) * isqrt(n))) + isqrt(((isqrt(((n + isqrt(isqrt((n * isqrt(n))))) * isqrt((cos(n) + n)))) * n) * n)))
+-5027.0,11,"(isqrt(((n * isqrt((nroot(n, atan(n)) * n))) * n)) + isqrt(((n * isqrt(isqrt(((sin(isqrt(isqrt(n))) * n) + n)))) // (tan(n) % n))))"
+-5027.0,11,(isqrt(isqrt(((n + cos(n)) * n))) + isqrt((n * ((n * isqrt(((n * isqrt((n + (n + cos(n))))) + n))) + (sin((n + n)) // n)))))
+-5026.0,11,"(isqrt((((n // atan((n // atan(n)))) * n) * n)) + isqrt(isqrt(isqrt(((n // atan(n)) ** isqrt(nroot(n, cos(cos((isqrt((cos(n) + n)) + n))))))))))"
+-5026.0,11,(isqrt(isqrt(isqrt((n ** isqrt((n // atan(cos(cos(n))))))))) + isqrt((n * ((isqrt(((cos(n) + n) * isqrt(isqrt((n * (isqrt(n) * n)))))) * n) + n))))
+-5026.0,11,(isqrt((((n * isqrt((isqrt(isqrt((n * (n * isqrt(n))))) * n))) + n) * n)) + isqrt((isqrt((n // (tan(n) % isqrt((n + n))))) * isqrt(n))))
+-5026.0,11,(isqrt((n * (n * isqrt((isqrt((n + (isqrt(n) + isqrt(n)))) * (isqrt(n) + n)))))) + isqrt((n // (tan(n) % (n / isqrt(n))))))
+-5026.0,11,(isqrt((((n * isqrt(isqrt(((isqrt((isqrt((isqrt(n) * (n * n))) * n)) * n) * n)))) + sin(isqrt((n * isqrt(n))))) * n)) + isqrt((n * isqrt((n + cos(n))))))
+-5026.0,11,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt((isqrt(n) + ((((n // atan(n)) * n) + n) // (tan(n) % n))))))
+-5026.0,11,(isqrt((isqrt((isqrt(n) + isqrt(n))) ** isqrt(((n * (n // atan((n // atan(n))))) + isqrt(n))))) + isqrt((n * ((sin((n * n)) + n) + n))))
+-5026.0,11,(isqrt(((n * isqrt((n * isqrt(isqrt((n * (n * isqrt(n)))))))) * n)) + isqrt(((isqrt(n) * isqrt((isqrt((cos(n) + n)) ** isqrt(n)))) + n)))
+-5026.0,11,(isqrt((n * ((n // atan((n // atan(n)))) * n))) + isqrt(isqrt(((((isqrt((isqrt(n) * n)) * n) + isqrt(n)) // (tan(n) % n)) + n))))
+-5025.0,11,(isqrt((isqrt((isqrt(n) * (n + (n + n)))) * isqrt(n))) + isqrt((isqrt((n + (isqrt((isqrt(n) + n)) ** isqrt((n - isqrt(isqrt(n))))))) * (n * n))))
+-5025.0,11,(isqrt((n * (n * (n // atan(((n / isqrt(isqrt((isqrt(n) + isqrt((((cos(n) % n) + n) * n)))))) // atan(n))))))) + isqrt(round((n / isqrt(n)))))
+-5025.0,11,(isqrt(((isqrt(((n * isqrt((n + cos(n)))) + isqrt(((isqrt(n) ** isqrt(n)) + n)))) * n) * n)) + isqrt((isqrt(n) * (n + cos((atan(n) ** atan(n)))))))
+-5025.0,11,(isqrt((isqrt(n) * (isqrt(n) + isqrt((isqrt((n + n)) * n))))) + isqrt(((isqrt(((isqrt((isqrt(n) + n)) ** isqrt((cos(n) + n))) + n)) * n) * n)))
+-5025.0,11,(isqrt(isqrt(isqrt((n ** isqrt((isqrt((n * isqrt(n))) + ((sin(n) * n) + n))))))) + isqrt(((n * (isqrt((n + (isqrt(n) + isqrt(n)))) ** atan(n))) * n)))
+-5025.0,11,"(isqrt((((n * isqrt((isqrt(isqrt((n * (n * isqrt(n))))) * n))) + n) * n)) + isqrt((isqrt((n // (tan(n) % n))) * isqrt((n * (n // nroot(n, atan(n))))))))"
+-5025.0,11,"(isqrt(((n * isqrt(isqrt(((n * max(n, (n // tan(n)))) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt(n)))"
+-5025.0,11,"(isqrt(isqrt((isqrt(isqrt(max((n * ((n * (n * tan((n + n)))) * isqrt(n))), n))) * n))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))"
+-5025.0,11,(isqrt(isqrt(isqrt((n ** isqrt((n * isqrt(n))))))) + isqrt((n * ((isqrt(n) + n) * isqrt((isqrt(n) + isqrt((n * (n * isqrt(isqrt(((n * n) * n))))))))))))
+-5025.0,11,"(isqrt(((n * (n // atan((n // atan(n))))) * n)) + isqrt(nroot(isqrt(nroot(n, cos(sin(nroot(round(tan(n)), atan(atan(n))))))), cos(sin(nroot(round(tan(n)), atan(n)))))))"
+-5025.0,11,(isqrt(((1 + (isqrt((n + cos(n))) ** isqrt((n + cos(n))))) * isqrt((isqrt(n) + isqrt(n))))) + isqrt((n * (n * isqrt((n * isqrt((n + isqrt(n)))))))))
+-5025.0,11,(isqrt(isqrt(isqrt(n))) + isqrt(((n * ((isqrt((cos(n) + n)) + n) - atan((n * n)))) * isqrt((n + isqrt(((n * atan((n + (n + n)))) * (n * n))))))))
+-5025.0,11,"(isqrt(isqrt(max(isqrt((n ** isqrt((n + (n * sin(tan(n))))))), (n // acos(sin(n)))))) + isqrt((((n // atan((n // atan(n)))) * n) * n)))"
+-5025.0,11,(isqrt(isqrt(isqrt(((n * n) * (isqrt(((n // (tan(n) % n)) * isqrt(n))) ** isqrt(n)))))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-5024.0,11,(isqrt(isqrt(isqrt((isqrt(n) * (n * n))))) + isqrt((n * ((isqrt((isqrt(isqrt((n * (n * isqrt(n))))) * n)) * (cos(tan(isqrt((n * (n + n))))) + n)) + n))))
+-5024.0,11,(isqrt(isqrt(isqrt((n ** isqrt(((sin((n // atan(n))) % n) + n)))))) + isqrt((n * ((isqrt(((cos(n) + n) * isqrt(isqrt(((isqrt(n) * n) * n))))) * n) + n))))
+-5024.0,11,(isqrt((isqrt((isqrt(n) + isqrt(n))) ** isqrt(((n * isqrt((isqrt(((n + n) + n)) * n))) + isqrt(n))))) + isqrt((n * ((sin((n * n)) + n) + n))))
+-5024.0,11,(isqrt((n * (n * isqrt((isqrt((isqrt((((n * n) + n) // (tan(n) % n))) + n)) * (n + cos(n))))))) + isqrt(((n + cos((n + cos(n)))) * isqrt(n))))
+-5024.0,11,"(isqrt(((n * isqrt((n + (isqrt(n) * (atan(n) * n))))) * n)) + isqrt(isqrt((isqrt(nroot(isqrt((n * (n + n))), (tan(n) % n))) * ceil((atan(n) * n))))))"
+-5024.0,11,(isqrt((n * (isqrt((isqrt(isqrt((n * (isqrt(n) * n)))) * n)) * n))) + isqrt(((n * isqrt(isqrt((acos(sin(n)) * n)))) + isqrt(((acos(sin(n)) * n) + n)))))
+-5024.0,11,"(isqrt(isqrt(isqrt((n ** isqrt((tan(((n * atan(n)) * isqrt(n))) + (nroot(n, atan(isqrt(n))) + n))))))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))"
+-5024.0,11,(isqrt((n * ((n // atan((n // atan(n)))) * n))) + isqrt(isqrt(((isqrt((n ** isqrt(((sin((isqrt((n + n)) * n)) * n) + n)))) + isqrt(n)) + n))))
+-5024.0,11,(isqrt(((n * isqrt((n + (isqrt((n + isqrt(n))) ** isqrt((cos(isqrt(n)) + n)))))) * n)) + isqrt((isqrt((n + (isqrt(n) * (n * isqrt(n))))) * isqrt(n))))
+-5024.0,11,(isqrt((n * ((n * isqrt(((cos(n) + n) * isqrt(n)))) + n))) + isqrt(isqrt((isqrt(isqrt((n * (n * isqrt(n))))) ** isqrt(ceil(((atan(n) * n) + n)))))))
+-5024.0,11,"(isqrt((n * (isqrt((n + (isqrt(n) + isqrt(n)))) * isqrt(((isqrt(n) + n) * (n * isqrt((n + isqrt(n))))))))) + isqrt(isqrt(ceil(max(n, (n / tan(n)))))))"
+-5024.0,11,(isqrt((n * (n * isqrt((isqrt(isqrt((n ** isqrt((n + ((n + n) * atan(n))))))) + n))))) + isqrt((isqrt(n) * isqrt((((n + n) + n) * isqrt(n))))))
+-5024.0,11,(isqrt((isqrt((n * isqrt(isqrt((isqrt(n) * (n * n)))))) * (n * n))) + isqrt((((n // atan(isqrt(n))) + (n * isqrt(isqrt(isqrt((isqrt(n) * (n * n))))))) + cos(n))))
+-5024.0,11,"(isqrt((n * ((n + n) + sin((n * n))))) + isqrt((isqrt((isqrt(n) + isqrt(n))) ** isqrt((nroot(isqrt(((n + isqrt(n)) * (n + n))), atan(n)) * n)))))"
+-5023.0,11,(isqrt(isqrt(isqrt((n ** isqrt((n * isqrt(n))))))) + isqrt((n * ((isqrt(n) + n) * isqrt(isqrt((n * ((isqrt((n + isqrt(n))) + n) * isqrt(isqrt((n * (n * n))))))))))))
+-5023.0,11,(n + isqrt(((isqrt(isqrt(n)) + n) * (isqrt(((isqrt(n) * isqrt((cos(n) + n))) * n)) * isqrt(((cos((n * n)) * isqrt(n)) + (atan(n) * n)))))))
+-5023.0,11,(isqrt((isqrt(n) ** atan(n))) + isqrt((n * (isqrt((((isqrt(isqrt(n)) + (atan(isqrt(n)) * n)) + n) * n)) * isqrt(((cos(n) + n) * isqrt((n + isqrt(n)))))))))
+-5023.0,11,(isqrt(isqrt(isqrt(((n * n) * (n ** isqrt(isqrt((n + (sin((n * isqrt((n + n)))) * n))))))))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-5023.0,11,(isqrt((n * ((n * isqrt((isqrt(isqrt(((isqrt(n) * n) * n))) * n))) + isqrt((isqrt((n * ((isqrt(n) * n) + n))) * n))))) + isqrt(isqrt(isqrt((n * (n * isqrt(n)))))))
+-5023.0,11,(isqrt(((n * isqrt((isqrt((n + (n + cos(n)))) * (n + isqrt(n))))) * n)) + isqrt(isqrt((n + ((isqrt(isqrt((n * (n * n)))) * n) // (tan(n) % n))))))
+-5023.0,11,(isqrt((isqrt((isqrt(n) + isqrt(n))) ** isqrt(((n / atan((isqrt(n) * n))) * (n + sin(isqrt(n))))))) + isqrt(((n + (cos((cos(n) + n)) + n)) * n)))
+-5023.0,11,(n + isqrt((isqrt(isqrt((isqrt(n) + (isqrt(n) * n)))) * (((cos(tan(isqrt((n + n)))) + n) + n) * (isqrt((n + cos(n))) * isqrt(n))))))
+-5023.0,11,"(isqrt(((cos((cos(n) + n)) + n) * isqrt(n))) + isqrt((n * (n * isqrt((isqrt(nroot(n, cos(sin((cos((n * n)) + n))))) + (isqrt((cos(n) + n)) * n)))))))"
+-5023.0,11,(isqrt((((isqrt(isqrt((isqrt(((n * n) * n)) ** isqrt(n)))) * (n // isqrt(isqrt((isqrt(n) ** isqrt(n)))))) + n) * n)) + isqrt(isqrt(isqrt((n ** isqrt((n + isqrt(n))))))))
+-5022.0,11,"(n + isqrt(isqrt(((isqrt(isqrt((n * (isqrt(n) * n)))) * (n + isqrt(isqrt(((n ** isqrt(n)) / n))))) ** isqrt((nroot(n, isqrt(isqrt((n + n)))) + n))))))"
+-5022.0,11,"(isqrt(((n * isqrt((isqrt(n) + (nroot(n, atan(n)) * n)))) * n)) + isqrt(isqrt(((n * (sin(isqrt((isqrt(n) + (n * isqrt((n * (sin(n) % isqrt(isqrt(n))))))))) % n)) + n))))"
+-5022.0,11,(n + isqrt(isqrt(((isqrt(isqrt((n * (isqrt(n) * n)))) * (n + isqrt((isqrt(n) ** isqrt((isqrt(n) * atan(n))))))) ** isqrt(((sin(isqrt(n)) * n) + n))))))
+-5022.0,11,(isqrt(isqrt((n // cos(cos((isqrt(n) + n)))))) + isqrt((n * ((isqrt((n * isqrt(isqrt((n * (isqrt(n) * n)))))) * n) + isqrt(((n * isqrt((cos(n) + n))) * n))))))
+-5022.0,11,"(n + isqrt(isqrt(((isqrt(isqrt((max(n, (isqrt(n) * n)) * n))) * (n + isqrt(isqrt(((n ** isqrt(n)) // n))))) ** isqrt((n + (n * sin(isqrt(n)))))))))"
+-5022.0,11,(isqrt((isqrt(n) ** isqrt((n * atan(atan(isqrt(isqrt(((n + n) ** isqrt((isqrt(n) * atan(n)))))))))))) + isqrt(((n * n) * isqrt((n + isqrt(((cos(n) + n) * (n * n))))))))
+-5022.0,11,(isqrt(isqrt(isqrt((n * (isqrt(n) * n))))) + isqrt((n * ((isqrt((n * isqrt(isqrt((n * (isqrt(n) * n)))))) * n) + isqrt(((n * isqrt((n // atan(n)))) * n))))))
+-5022.0,11,(isqrt(isqrt((n + ((isqrt((isqrt(n) * n)) * n) // (tan(n) % n))))) + isqrt((n * (n * isqrt(((isqrt(n) + n) * isqrt(((isqrt(n) * isqrt(n)) + n))))))))
+-5021.0,11,(isqrt(((n * isqrt((isqrt(isqrt((n * (isqrt(n) * n)))) * n))) * n)) + isqrt(((((isqrt(n) ** isqrt((n % isqrt(n)))) * n) * cos(sin((isqrt(n) * n)))) + n)))
+-5021.0,11,"(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(nroot(n, atan(acos(sin(cos(cos((cos(cos(((atan(n) / acos(log_{(n + sin(n))}(isqrt(n)))) * n))) + n))))))))))"
+-5021.0,11,(isqrt((n * (n * isqrt((n + ((isqrt((n // atan(isqrt(isqrt((n + n)))))) * n) * atan(n))))))) + isqrt(isqrt(isqrt((n ** isqrt((acos(sin((isqrt(((n * n) * n)) + n))) * n)))))))
+-5021.0,11,"(isqrt(((n // atan(isqrt((n * isqrt((n + n)))))) * (n * n))) + isqrt(isqrt(((tan((isqrt(n) * atan(atan(sin(cos((n * max(n, (n // tan(n)))))))))) + n) + n))))"
+-5021.0,11,"(isqrt(isqrt(n)) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(n) + n) * isqrt((atan(nroot(n, atan(n))) * n)))))) * n)))"
+-5021.0,11,(isqrt(isqrt(isqrt((isqrt((n ** isqrt((((n * sin((n * isqrt((n + n))))) + n) * isqrt(n))))) * n)))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-5021.0,11,(n + isqrt(isqrt(((isqrt(isqrt((isqrt(n) * (n * n)))) * (n + isqrt(isqrt(((isqrt(n) ** isqrt(n)) * isqrt(n)))))) ** isqrt((floor((n * sin(isqrt(n)))) + n))))))
+-5021.0,11,"(isqrt(((n * (n // atan((n // atan(n))))) * n)) + isqrt(isqrt(nroot(isqrt(max(n, max((isqrt((n * (n * nroot(n, atan(n))))) * n), n))), cos(sin(nroot(n, atan(atan(n)))))))))"
+-5021.0,11,(isqrt((isqrt(((atan(n) + n) * (isqrt((isqrt(n) * (n // atan((n // isqrt(n)))))) * (n // atan(n))))) * (isqrt((cos(n) + n)) * (n // atan((n // isqrt(n))))))) + n)
+-5021.0,11,(isqrt(isqrt(isqrt((n ** isqrt(((sin((isqrt((n + n)) * n)) * n) + n)))))) + isqrt((n * (n * isqrt(((n + isqrt(n)) * isqrt((n + (cos(n) + n)))))))))
+-5021.0,11,(isqrt(isqrt(isqrt(((n * n) * (n ** isqrt(isqrt((n + (sin(((isqrt((atan(n) * n)) * n) + isqrt(n))) * n))))))))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-5021.0,11,"round((isqrt((((isqrt((n * isqrt((atan(n) * isqrt(((n + isqrt(n)) * n)))))) * n) + isqrt((max(n, (n // tan(n))) * (isqrt((cos(n) + n)) * n)))) * n)) + sin(isqrt(isqrt(n)))))"
+-5021.0,11,(n + isqrt(((n + ((n + sin(n)) < n)) * (isqrt(isqrt(((n + isqrt(n)) + n))) * (isqrt((isqrt(n) * (isqrt(n) + n))) * isqrt((n + cos(n))))))))
+-5021.0,11,(isqrt((((isqrt(isqrt((isqrt(((n * n) * n)) ** isqrt(n)))) * (n // isqrt(isqrt(((tan(cos(n)) + n) + n))))) + n) * n)) + isqrt(isqrt(isqrt((n ** isqrt((n + isqrt(n))))))))
+-5021.0,11,(isqrt(isqrt(((n // atan(isqrt(((n // atan(isqrt(isqrt(n)))) // atan(n))))) ** isqrt(((n // atan(isqrt(isqrt(isqrt(n))))) // isqrt(n)))))) + isqrt((n * (n * (n // atan((n // atan(n))))))))
+-5021.0,11,"(isqrt((n * (isqrt((nroot(n, atan(n)) * (n + n))) + n))) + isqrt((isqrt((isqrt(n) + isqrt(n))) ** (isqrt((isqrt((n * isqrt((isqrt(n) + n)))) * n)) + isqrt(isqrt(n))))))"
+-5020.0,11,"(isqrt((isqrt((isqrt(n) + isqrt(n))) ** isqrt(((n * isqrt((isqrt(((nroot(n, isqrt(isqrt(n))) + n) + n)) * n))) + isqrt(n))))) + isqrt((n * ((sin((n * n)) + n) + n))))"
+-5020.0,11,(n + isqrt((((n + isqrt(isqrt(n))) * isqrt((n * isqrt(isqrt(((isqrt((n + isqrt(n))) + (isqrt(n) ** isqrt(n))) * (n ** isqrt((n + isqrt(n)))))))))) * isqrt((n + cos(n))))))
+-5020.0,11,(isqrt(((n * n) * isqrt(((isqrt(n) * (atan(n) * n)) + n)))) + isqrt(isqrt(isqrt(isqrt((n ** isqrt(((n + n) + ((isqrt((n + n)) * n) * (n % atan(n)))))))))))
+-5020.0,11,(isqrt((isqrt(isqrt(((n + cos(isqrt(n))) * ((n + cos(n)) * n)))) * ((n + isqrt((isqrt((n + isqrt(n))) ** isqrt(n)))) * n))) + isqrt(isqrt(isqrt((isqrt(n) * (n * n))))))
+-5020.0,11,(n + isqrt((isqrt(isqrt((n + (atan(n) * n)))) * (((n + cos((n // isqrt(isqrt(isqrt((n * (n * n)))))))) + n) * (isqrt((n + cos(n))) * isqrt(n))))))
+-5019.0,11,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + isqrt(((n + (n - isqrt(n))) * n))))) + isqrt(isqrt((((n - isqrt(n)) + n) ** isqrt(isqrt((n + (n + isqrt(n)))))))))
+-5019.0,11,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt((n + isqrt((n + (((isqrt((tan(tan(n)) + (n * n))) // atan(sin(n))) % (n + n)) ** isqrt(n))))))))
+-5019.0,11,"(isqrt(isqrt(n)) + isqrt((n * isqrt((n * ((isqrt(isqrt(n)) + (isqrt((isqrt(isqrt(if(floor(tan(n)), n, (n + n)))) * isqrt(((n * n) // (atan(isqrt(n)) / n))))) * n)) * n))))))"
+-5019.0,11,(isqrt((((isqrt((n + cos(n))) * n) / atan(((n / isqrt(isqrt((isqrt((((n * n) / atan(isqrt(n))) * n)) + isqrt(isqrt(n)))))) / (isqrt(n) ** atan(n))))) * n)) + n)
+-5019.0,11,(isqrt(((n * isqrt((isqrt((isqrt(n) * n)) + isqrt(((((n / isqrt(n)) * n) + (n // sin(isqrt((n + cos(n)))))) * n))))) * n)) + isqrt(((n * isqrt(n)) + sin(cos(n)))))
+-5019.0,11,(n + isqrt(isqrt(((isqrt((isqrt((n * (isqrt(n) * n))) + cos(n))) * (n + isqrt((isqrt(n) ** isqrt((isqrt(n) ** atan(n))))))) ** isqrt(((n * sin(isqrt(n))) + n))))))
+-5019.0,11,(isqrt(isqrt(isqrt(((n * n) * (n ** isqrt(isqrt((n + (sin(((n + isqrt(n)) + (n + isqrt(n)))) * n))))))))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-5019.0,11,(isqrt(isqrt(isqrt((n ** isqrt(isqrt(((((n + neg(tan(n))) % n) * isqrt(n)) * n))))))) + isqrt(((isqrt(((n + (n + cos(n))) + (n * isqrt(n)))) * n) * n)))
+-5019.0,11,(n + isqrt((isqrt(isqrt(isqrt((n * (n * n))))) * ((((cos((n * n)) + n) + cos(((n + n) * cos(n)))) + n) * (isqrt((n + cos(n))) * isqrt(n))))))
+-5019.0,11,(isqrt(((n * n) * isqrt((((atan(n) * n) * isqrt((isqrt(n) + isqrt(n)))) + n)))) + isqrt(isqrt((isqrt(n) ** isqrt(isqrt(((n * (atan(n) * n)) * (n - isqrt(isqrt(n))))))))))
+-5019.0,11,(isqrt((n * (n * isqrt(((n * isqrt((n + cos(n)))) + (n + (n - sin(n)))))))) + isqrt(isqrt(isqrt((n ** isqrt(isqrt(((n + n) * (n + ((sin(n) * n) + n))))))))))
+-5018.0,11,(isqrt(isqrt(isqrt((n ** isqrt(isqrt(((isqrt(n) * (atan(n) + (n + tan((n * (isqrt(n) * n)))))) * n))))))) + isqrt((n * ((isqrt(((cos(n) + n) * isqrt((n * atan(n))))) * n) + n))))
+-5018.0,11,(isqrt(isqrt(n)) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(n) + n) * isqrt((atan(isqrt((n + (n + isqrt(n))))) * n)))))) * n)))
+-5018.0,11,(isqrt(((n * n) * isqrt((n + (isqrt((n + isqrt(n))) * isqrt(isqrt((n ** isqrt((isqrt((((n + n) + n) + n)) + n)))))))))) + isqrt((isqrt(n) * ((n % cos(n)) + n))))
+-5018.0,11,(isqrt((isqrt(isqrt(isqrt((n % atan(n))))) + isqrt(n))) + isqrt((n * isqrt((n * ((isqrt(isqrt(n)) + (isqrt((isqrt((n + (n // (tan(n) % n)))) * (cos(n) + n))) * n)) * n))))))
+-5018.0,11,(isqrt((n + isqrt((isqrt(n) + (n * (isqrt((n * isqrt(n))) ** isqrt(isqrt(isqrt(((n * isqrt(n)) * n)))))))))) + isqrt((n * (isqrt((n * isqrt(isqrt(((n * isqrt(n)) * n))))) * n))))
+-5018.0,11,(isqrt(isqrt(isqrt(((n * n) * (n ** isqrt(isqrt((n + (sin((n + (isqrt(n) * (n + (n * cos(n)))))) * n))))))))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-5018.0,11,(n + isqrt(((isqrt(isqrt(n)) + n) * ((n // (atan(n) ** cos(cos(n)))) * isqrt(isqrt(isqrt(((n * isqrt((n + isqrt(n)))) ** isqrt((isqrt((isqrt((n * (n * n))) + n)) + n))))))))))
+-5017.0,11,"(isqrt(((n * (n // atan((n // atan(n))))) * n)) + isqrt(isqrt(nroot(n, sin(cos(sin(nroot(n, atan(atan(cos(sin(nroot(n, acos(log_{(((n + isqrt(n)) + n) + isqrt((n + n)))}(isqrt(n))))))))))))))))"
+-5017.0,11,(isqrt(isqrt(isqrt(n))) + isqrt((((isqrt(((isqrt(((n // atan(n)) + n)) * isqrt((n + n))) + n)) * isqrt(((n - isqrt(n)) + n))) + (isqrt((n * isqrt(isqrt((n * (n * isqrt(n))))))) * n)) * n)))
+-5017.0,11,(n + isqrt(isqrt(((isqrt((n + isqrt(isqrt(((n ** isqrt(n)) * isqrt(n)))))) * (((atan(isqrt(n)) * n) + isqrt(isqrt(n))) // isqrt(isqrt(n)))) ** isqrt(((sin(isqrt(n)) * n) + n))))))
+-5017.0,11,(isqrt(((n * isqrt(((isqrt(isqrt(((n + (n + n)) * n))) * isqrt((isqrt((n + (isqrt(n) + isqrt(n)))) ** isqrt(n)))) + n))) * n)) + isqrt((isqrt(n) * ((n % cos(n)) + n))))
+-5017.0,11,(isqrt(isqrt(isqrt((n ** isqrt(((n * atan(isqrt(n))) * isqrt(((isqrt(n) * isqrt((n * atan(n)))) % n)))))))) + isqrt((n * (n + (n * isqrt((n * isqrt((n * atan(n))))))))))
+-5017.0,11,(isqrt((n * ((n + isqrt(((n * isqrt(n)) - isqrt(isqrt(n))))) * isqrt(isqrt((n * ((n + n) * isqrt(isqrt((n * (n * isqrt(n)))))))))))) + isqrt(isqrt(isqrt(((n * isqrt(n)) * n)))))
+-5017.0,11,(isqrt(((n + (n * isqrt((n * isqrt((atan(n) * n)))))) * n)) + isqrt(((n // (tan(n) % n)) * isqrt(isqrt(isqrt((isqrt((isqrt(n) + isqrt(n))) ** isqrt(((n / atan(n)) * n)))))))))
+-5016.0,11,(n + isqrt((isqrt((n + cos(n))) * ((isqrt((isqrt((n + (isqrt((n + isqrt(n))) ** isqrt(((n + isqrt(((n // atan(n)) * n))) + n))))) * n)) * n) + isqrt((n * isqrt(n)))))))
+-5016.0,11,(n + isqrt(isqrt(((isqrt(isqrt((n * (isqrt(n) * n)))) * (n + isqrt(isqrt(((n ** isqrt(n)) / n))))) ** isqrt(((n // isqrt(isqrt((n + n)))) + isqrt((isqrt(n) * (n + n)))))))))
+-5016.0,11,(isqrt(isqrt(isqrt((n ** isqrt(((sin(isqrt(isqrt((n * (sin(n) + isqrt(isqrt(n))))))) * n) + n)))))) + isqrt((n * (n * isqrt((n + (n * (sin(tan(n)) + isqrt((isqrt(n) + (isqrt(n) + n)))))))))))
+-5016.0,11,"(isqrt((nroot(isqrt((isqrt(isqrt(nroot(n, atan(isqrt(isqrt(n)))))) * n)), atan(isqrt(n))) * n)) + isqrt(((n * isqrt(((isqrt((isqrt(isqrt(n)) + nroot(n, atan(isqrt(isqrt((isqrt(n) ** isqrt(n)))))))) ** isqrt(n)) + n))) * n)))"
+-5016.0,11,"(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt((n + isqrt((n + (((isqrt((tan(isqrt((nroot((n * isqrt(n)), atan(n)) * n))) + (n * n))) // atan(sin(n))) % (n + n)) ** isqrt(n))))))))"
+-5016.0,11,"round((isqrt((((n * (n // atan(isqrt((n + (isqrt(n) * n)))))) // (n // atan(n))) * (isqrt((n + ((n - atan(n)) * nroot(n, atan(n))))) * n))) + atan((n + isqrt((isqrt(n) * n))))))"
+-5016.0,11,(isqrt((n * (isqrt(((isqrt(n) * n) + isqrt((isqrt((isqrt((((n * (isqrt(n) * n)) * isqrt((isqrt((n % atan(n))) ** n))) + n)) * n)) * (n * n))))) * n))) + isqrt(round((n / isqrt(n)))))
+-5016.0,11,"min((n + isqrt((isqrt((((cos(n) + n) // cos(atan(isqrt(n)))) ** isqrt((n + isqrt(n))))) + (n ** isqrt((cos(n) + n)))))), ((isqrt(n) + isqrt(n)) + (n + (isqrt(n) + n))))"
+-5015.0,11,"(isqrt((n * (n * isqrt((n * nroot(n, atan((isqrt((n + n)) + isqrt(n))))))))) + isqrt(isqrt((n + (n * isqrt((n * isqrt(((isqrt(n) + n) * (isqrt(n) // (tan(n) % isqrt((n + n)))))))))))))"
+-5015.0,11,(n + isqrt(isqrt(((isqrt((n + ((isqrt(isqrt((n + n))) * isqrt(isqrt(n))) * isqrt(n)))) * (n + isqrt((isqrt(n) ** isqrt((isqrt(n) * atan(n))))))) ** isqrt(((sin(isqrt(n)) * n) + n))))))
+-5015.0,11,(isqrt((((n + cos(isqrt((n + (n * (isqrt((n + n)) * isqrt((n + n)))))))) * (isqrt((n + cos(n))) * n)) * atan(isqrt(isqrt(((isqrt(isqrt(isqrt(n))) + atan(n)) * n)))))) + n)
+-5014.0,11,(isqrt(isqrt(isqrt((n ** isqrt(isqrt(((isqrt(n) * (atan(n) + (n + tan((isqrt(isqrt(n)) * (isqrt(n) * (n * n))))))) * n))))))) + isqrt((n * ((isqrt(((cos(n) + n) * isqrt((n * atan(n))))) * n) + n))))
+-5014.0,11,"((n // atan(max((sin(isqrt((n + n))) + sin(atan((tan(n) % n)))), sin(atan(((sin(isqrt(n)) % n) + atan(atan((tan(n) % (n * sin((sin(isqrt(n)) + sin(isqrt(n)))))))))))))) + n)"
+-5014.0,11,"(n + isqrt(isqrt(((isqrt((n + isqrt(nroot(n, atan((atan(isqrt(isqrt(n))) + tan(tan(isqrt(n))))))))) * (n + isqrt((isqrt(n) ** isqrt((isqrt(n) * atan(n))))))) ** isqrt(((sin(isqrt(n)) * n) + n))))))"
+-5014.0,11,"(n + (n // atan(max(max((max(round((n * sin(isqrt((isqrt((n + n)) * n))))), cos(n)) * sin(atan(n))), cos(n)), cos(cos(sin((n * sin(cos(isqrt((n + n))))))))))))"
+-5013.0,11,(isqrt(((isqrt((isqrt((isqrt(isqrt(((isqrt(((isqrt(n) * n) + n)) * n) ** isqrt((isqrt(n) + n))))) * n)) * n)) * isqrt((cos(isqrt(n)) + n))) * (isqrt((isqrt(n) + atan((isqrt(n) + tan(n))))) + n))) + n)
+-5013.0,11,(isqrt(((n + isqrt((cos(cos((isqrt(n) * n))) * (n * isqrt(n))))) * (n * isqrt((isqrt((n * (n * isqrt(((n + n) + n))))) + isqrt(n)))))) + isqrt(isqrt(isqrt((n * (isqrt(n) * n))))))
+-5013.0,11,round((((isqrt(isqrt((n + (n + isqrt(n))))) ** cos(cos((sin((sin(n) % (n * (n * isqrt(n))))) + isqrt(n))))) * n) + round((sin(((sin(n) + isqrt((cos(n) + (n + n)))) + n)) + n))))
+-5012.0,11,"(isqrt((isqrt((((n * (n * isqrt(max(round((cos(n) + (n + n))), ((isqrt((((n * isqrt(n)) - isqrt(n)) * (n + n))) + n) / tan(n)))))) + n) * n)) * n)) + isqrt(isqrt(max(n, neg(tan(n))))))"
+-5010.0,11,"(isqrt((n * (isqrt((isqrt((n * (n * isqrt((n * (n * isqrt(n))))))) + n)) * n))) + isqrt(isqrt((isqrt((n ** isqrt(((n * sin(max(((cos((isqrt(n) + n)) + n) + n), n))) + n)))) + isqrt((n * atan(n)))))))"
+-5010.0,11,(n + isqrt(((((n + cos(n)) + isqrt((n + (isqrt((isqrt(n) ** isqrt(n))) ** (n // isqrt(isqrt((isqrt(n) ** isqrt(n))))))))) * isqrt((n // atan(isqrt(n))))) * isqrt((isqrt(n) + n)))))
+-5010.0,11,(isqrt((n * (n * isqrt((isqrt(((isqrt(isqrt(n)) + (n * (isqrt((n + cos(n))) ** isqrt((n + isqrt(n)))))) * isqrt(n))) + n))))) + isqrt(((n + cos(isqrt((isqrt(((cos(n) % n) * n)) + n)))) * isqrt(n))))
+-5010.0,11,(isqrt((n * (isqrt((isqrt((((n * isqrt(isqrt((n + isqrt((n + isqrt((n * (n * n))))))))) * isqrt(((n * isqrt(isqrt(n))) + n))) * (atan(n) * n))) + isqrt(n))) * n))) + isqrt(((n + (n % sin(cos(n)))) * isqrt(n))))
+-5008.0,11,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt(((isqrt(isqrt((n * isqrt(((isqrt(n) + (isqrt(n) * (n * n))) ** isqrt((isqrt((cos(n) + n)) * isqrt(n)))))))) + n) ** isqrt(isqrt((n + (n + isqrt(n)))))))))
+-5008.0,11,(n + isqrt(((isqrt(isqrt(n)) + n) * isqrt((((isqrt((n ** isqrt(n))) % isqrt(n)) + n) * isqrt(isqrt(((n + isqrt(((isqrt(n) * sin(isqrt(n))) % n))) ** (n - isqrt(isqrt((n + (n - tan(n))))))))))))))
+-5007.0,11,"(isqrt((n * ((n * isqrt((isqrt((sin((n * n)) + n)) * max(n, (n // tan(n)))))) + max(n, (n // tan((cos(((sin(n) + n) * n)) + n))))))) + isqrt(isqrt(isqrt((n * (n ** isqrt((n / cos(sin(cos(isqrt(n))))))))))))"
+-5007.0,11,(isqrt((((isqrt(n) * n) + (isqrt((cos(n) + n)) * n)) * n)) + isqrt(isqrt(((isqrt(isqrt(((isqrt((isqrt(n) + isqrt(n))) * ((n + n) + isqrt(n))) ** isqrt((cos(n) + n))))) + n) ** isqrt(isqrt((n + (n + isqrt(n)))))))))
+-5007.0,11,"max(((isqrt(n) + tan(sin((isqrt(n) - (n // sin(isqrt(n))))))) // sin(isqrt(n))), (n + ((n + tan(sin((isqrt((nroot(n, atan(n)) + n)) - n)))) // sin(sin(isqrt((n // atan(n))))))))"
+-5006.0,11,"(floor((cos((n * n)) + nroot(n, cos(cos((nroot(cos(atan((atan(cos((n // isqrt(n)))) * cos(cos(ceil((cos((sin(cos(cos(n))) * n)) % n))))))), cos(atan((atan(n) * cos((n // cos(cos(cos(n))))))))) + cos(atan(n)))))))) + n)"
+-5006.0,11,"(isqrt((isqrt(isqrt((n * (isqrt(n) * n)))) * (isqrt(((isqrt(((n * isqrt((isqrt(n) * n))) * (n % isqrt((n + n))))) + n) * isqrt((isqrt(n) * n)))) * (n + cos(max(isqrt(n), (n + cos(isqrt(n))))))))) + n)"
+-5005.0,11,"(max(isqrt((max(isqrt(n), (((isqrt(isqrt((n + n))) * n) * isqrt(n)) // cos((n * isqrt(n))))) + n)), isqrt(((n * isqrt((n * isqrt((((n + n) + isqrt(n)) * n))))) * (sin((n + n)) % isqrt(n))))) + n)"
+-5005.0,11,(isqrt(((sin((atan(n) * n)) + n) * isqrt(n))) + isqrt((n * ((n * isqrt(isqrt(n))) * isqrt((n + isqrt((isqrt(n) * isqrt(((isqrt(isqrt(((n + n) ** isqrt((n + isqrt(n)))))) + n) ** isqrt(((isqrt((n * atan(n))) + isqrt(n)) + n))))))))))))
+-5005.0,11,(isqrt(((isqrt(isqrt(((n + n) * ((n * n) * isqrt(n))))) + (n * isqrt((n + isqrt((((n * isqrt(n)) + isqrt(isqrt(n))) * isqrt(isqrt((isqrt(((n + n) * (n * isqrt(n)))) ** isqrt((n + n))))))))))) * n)) + isqrt((n + sin((n * n)))))
+-5004.0,11,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((isqrt((isqrt((isqrt((n + (n * isqrt(n)))) * (n ** isqrt((n + (isqrt(n) + isqrt(n))))))) * isqrt(((n * isqrt(isqrt(n))) + isqrt(n))))) ** isqrt(isqrt((n + (atan(n) * n))))))))
+-5004.0,11,"(isqrt((isqrt((isqrt((cos(n) + n)) * isqrt((nroot(n, atan(n)) * n)))) * ((n + isqrt(isqrt(n))) * isqrt((isqrt(n) * ((isqrt(isqrt((isqrt((sin(cos(n)) + n)) * isqrt((isqrt((n + n)) * n))))) * n) + (n - (cos(n) <= n)))))))) + n)"
+-5003.0,11,(isqrt(isqrt(isqrt((n ** isqrt((isqrt((isqrt(n) * (n * n))) + n)))))) + isqrt((n * ((isqrt(n) + n) * isqrt(((isqrt(isqrt(n)) ** (isqrt(n) + (isqrt(n) + n))) + isqrt((n * ((isqrt((atan(n) * n)) + n) * isqrt(isqrt((n * (n * n)))))))))))))
+-5000.0,11,(n + isqrt(isqrt(((isqrt((n + isqrt(isqrt(isqrt(((((isqrt(n) - cos(n)) // atan(isqrt(n))) + n) ** isqrt(((n + (n + (cos(n) + n))) + n)))))))) * (n + isqrt(isqrt((isqrt(((n * n) ** isqrt(n))) // n))))) ** isqrt((n + (n * sin(isqrt(n)))))))))
+-4997.0,11,(isqrt((isqrt(((((isqrt(((n * isqrt(isqrt(n))) * isqrt((isqrt(n) + n)))) * n) + isqrt(isqrt(n))) * (cos(n) + n)) * n)) * n)) + isqrt(isqrt(isqrt((isqrt(n) ** (isqrt((round((n * atan(n))) * atan((n * (tan((n + n)) % n))))) * isqrt(isqrt(isqrt(((n * isqrt(n)) * n))))))))))
+-4990.0,11,"(n + isqrt(((n + isqrt((isqrt((isqrt(((isqrt(isqrt((n + (n + isqrt(n))))) + isqrt(n)) * isqrt(((isqrt(n) + n) ** isqrt(n))))) * isqrt(((isqrt(isqrt(n)) + n) ** isqrt((n + cos(n))))))) ** isqrt(isqrt((n + (n + isqrt(n)))))))) * isqrt(((isqrt(isqrt(n)) + n) ** isqrt((nroot(n, atan(isqrt(n))) + cos(n))))))))"
+-3974.692327873667,10,(isqrt((isqrt(isqrt((isqrt((((cos(n) + n) + atan(n)) + atan(n))) * ((n + n) * n)))) * (n * n))) + isqrt(((isqrt(n) ** isqrt(isqrt(((n + isqrt(n)) + isqrt(n))))) * (((n * cos(n)) % cos(isqrt(n))) + n))))
+-3961.0,10,(isqrt(((isqrt((atan(n) + n)) + n) * ((((n * (n * n)) % cos(n)) + n) * isqrt(isqrt(((n * n) * n)))))) + isqrt(isqrt(((n + (isqrt(n) + isqrt(n))) ** isqrt(isqrt((n + (n // atan(n)))))))))
+-3944.855704164494,10,(isqrt((((isqrt(isqrt(((n * n) * isqrt(n)))) * n) + (isqrt((cos(n) + n)) * n)) * n)) + isqrt(isqrt((isqrt(isqrt(((n // isqrt(n)) + n))) * (isqrt(isqrt((n + atan(n)))) * isqrt(((n ** (isqrt(n) // isqrt(isqrt(n)))) * n)))))))
+-3935.376417139356,10,"max(round((cos(tan(isqrt((n + n)))) + (n + n))), (n // tan((isqrt(((n // isqrt(isqrt((n + n)))) + (n * isqrt(isqrt(n))))) / (cos(n) + n)))))"
+-3905.2215264478855,10,"(((n ** (atan((n + atan(n))) * atan(max((n * atan(n)), ((n + n) // max(cos(n), tan(n))))))) // n) + n)"
+-3901.3109693813935,10,"(isqrt(((isqrt((isqrt((sin(n) + n)) * ((n + cos(n)) // atan(n)))) * (n // nroot(atan(n), isqrt(isqrt((n + (n + cos(n)))))))) * (n + atan(n)))) + n)"
+-3898.5436329564654,10,"((((n + (isqrt((isqrt(n) * (n + cos(n)))) % isqrt(n))) * n) + n) // nroot(n, atan((isqrt(n) + (n + ((n ** n) % (isqrt(n) * (n + n))))))))"
+-3892.1172794417057,10,"(((cos(n) + n) // max(max(sin(sin(max(max(cos((n + n)), sin(isqrt(n))), cos((atan(n) * (n + n)))))), sin(((atan(n) ** isqrt(n)) + sin(n)))), sin(min(cos(n), sin(cos(sin(atan(n)))))))) + n)"
+-3890.231689547787,10,"(isqrt((((n * n) * isqrt(((n * isqrt((cos(n) + n))) // atan(n)))) // (atan(n) ** max(sin(n), sin(isqrt(n)))))) + n)"
+-3888.6799510523288,10,"round(((isqrt((((isqrt(isqrt(n)) + (atan(n) * cos((n * n)))) + n) * isqrt((cos(n) + n)))) ** (atan(isqrt(n)) ** atan(isqrt(n)))) + nroot(n, nroot(atan(isqrt(isqrt(isqrt(n)))), isqrt(isqrt(n))))))"
+-3842.0,10,ceil(((sin(sin(isqrt(isqrt(n)))) % ((sin(sin(isqrt(n))) * n) + isqrt(n))) + (n ** atan(((n % isqrt(n)) + (isqrt((n ** atan(n))) + atan((n + n))))))))
+-3838.0,10,"isqrt(((sin(n) * (n + ((tan(n) + n) // min(sin((n + (n * n))), atan((tan(n) + n)))))) + ((n ** cos(min(atan(atan(cos(n))), atan(cos((cos(n) + (n + sin(n)))))))) * (n + (n * n)))))"
+-3833.0,10,"(n + isqrt((((isqrt(isqrt(n)) ** isqrt(isqrt(n))) + n) * isqrt(isqrt(((n + isqrt(isqrt(nroot(n, atan(isqrt(isqrt((n + (n // atan(n)))))))))) ** isqrt(((n + n) + nroot(n, atan(isqrt(isqrt((n + isqrt(n))))))))))))))"
+-3831.0,10,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt((n // (tan(n) % n))))
+-3826.0,10,"(isqrt(nroot(n, (tan(n) % n))) + isqrt((n * (n + (isqrt((isqrt(n) * n)) * n)))))"
+-3825.0,10,(isqrt(((n // atan(isqrt((n + (isqrt((isqrt(n) + n)) * n))))) * (n * n))) + isqrt((n // (tan(n) % n))))
+-3824.0,10,floor(((n ** atan((atan(n) + (isqrt(n) + isqrt((n ** (n % atan(n)))))))) + isqrt((n ** sin(atan(isqrt(n)))))))
+-3823.0,10,(isqrt((((n * isqrt((isqrt(isqrt((n * (n * isqrt(n))))) * n))) + n) * n)) + isqrt((isqrt((n // (tan(n) % n))) * isqrt(n))))
+-3823.0,10,(isqrt(isqrt(isqrt((n ** isqrt((n + n)))))) + isqrt((n * (isqrt((n + ((n + isqrt(n)) * isqrt((cos(n) + n))))) * n))))
+-3823.0,10,(isqrt(isqrt((n / acos(sin(isqrt(n)))))) + isqrt((n * (n * isqrt(((isqrt(n) + n) * isqrt((isqrt(n) * (cos(n) + n)))))))))
+-3823.0,10,(isqrt(isqrt((n + (tan((isqrt(n) * n)) + n)))) + isqrt(((n * n) * (n // atan(isqrt(((n // acos(sin(n))) + n)))))))
+-3822.0,10,(isqrt(((n * n) * isqrt((n + (atan(n) * (n * isqrt((cos(n) + n)))))))) + isqrt(isqrt(isqrt(((n ** isqrt(n)) * n)))))
+-3822.0,10,(isqrt(((n * n) * (n // atan((n // atan(n)))))) + isqrt((isqrt(n) ** isqrt(((n // atan(isqrt(isqrt(n)))) // isqrt(n))))))
+-3822.0,10,(isqrt(isqrt(isqrt((n ** isqrt((n + n)))))) + isqrt((n * (n * isqrt((((isqrt((cos(n) + n)) * atan(n)) * n) + n))))))
+-3821.0,10,(isqrt(isqrt(isqrt((n ** isqrt((n + n)))))) + isqrt(((n * isqrt((((isqrt((n + (isqrt(n) + isqrt(n)))) * n) + tan(n)) + n))) * n)))
+-3821.0,10,"round(max((isqrt(((isqrt((nroot(n, atan(n)) * n)) * n) * n)) + isqrt((n // isqrt(n)))), (round(((cos(n) + n) + n)) / tan(n))))"
+-3821.0,10,(isqrt(((isqrt((isqrt((((n * n) + cos(n)) * n)) + n)) * n) * n)) + isqrt(isqrt(round((n ** isqrt((n + tan(isqrt(n)))))))))
+-3821.0,10,"(isqrt((max(n, (n * (isqrt(isqrt(((n // atan(n)) + n))) + isqrt((n * isqrt((n * atan(n)))))))) * n)) + isqrt((n // (tan(n) % n))))"
+-3821.0,10,(isqrt((isqrt(((isqrt((n + cos(n))) * isqrt(((n + n) * n))) + n)) * (n * n))) + isqrt(isqrt(isqrt((n ** isqrt((n + n)))))))
+-3821.0,10,"max(round((cos(tan(isqrt((n + n)))) + (n + n))), (n // tan((isqrt((n + log_{atan(n)}(n))) / (cos(n) + n)))))"
+-3821.0,10,"(isqrt((isqrt((((isqrt((n + cos(n))) * atan(n)) * n) + n)) * (n * n))) + isqrt(min(isqrt(isqrt((n * (n ** isqrt(n))))), n)))"
+-3821.0,10,(isqrt(isqrt(isqrt(n))) + isqrt(((n + n) * isqrt(((n * isqrt((isqrt(isqrt(((isqrt(n) * n) * n))) * n))) * (isqrt((cos(n) + n)) * n))))))
+-3821.0,10,(isqrt(((n * n) * isqrt((isqrt((n + (isqrt(n) + isqrt(n)))) * (n + atan(n)))))) + isqrt(isqrt(isqrt((n ** isqrt(((isqrt(n) + (n * isqrt(n))) + (tan(n) + isqrt(n)))))))))
+-3820.0,10,(isqrt(isqrt(isqrt((n ** isqrt((n + n)))))) + isqrt((n * ((n * isqrt((atan(isqrt((n + n))) * (n * isqrt((cos(n) + n)))))) + n))))
+-3820.0,10,(isqrt(isqrt(isqrt(n))) + isqrt(((isqrt((n + (isqrt((n + cos(n))) * (n + isqrt(n))))) * isqrt((n * (n + isqrt((isqrt(n) * n)))))) * n)))
+-3820.0,10,(isqrt(isqrt(isqrt(((n ** isqrt(n)) * n)))) + isqrt(((n + (isqrt((isqrt((n - isqrt(isqrt(n)))) * (n // atan(isqrt(isqrt(isqrt(n))))))) * n)) * n)))
+-3820.0,10,(isqrt((n * (n * isqrt(isqrt(((((n % atan(n)) * n) + (isqrt(n) + n)) * (n * n))))))) + isqrt(isqrt(isqrt((n * (n ** isqrt(n)))))))
+-3820.0,10,(isqrt(isqrt(isqrt((n ** isqrt((n + n)))))) + isqrt(((isqrt(((isqrt((n + cos(n))) * n) + (n + (n + cos(n))))) * n) * n)))
+-3820.0,10,(isqrt((isqrt((n ** isqrt(isqrt(((n * isqrt(n)) * n))))) / isqrt(n))) + isqrt((((n * isqrt((isqrt(n) * (n + cos(n))))) + n) * n)))
+-3820.0,10,(isqrt(((n * isqrt(((n + isqrt(n)) * isqrt(((n + cos(n)) * isqrt(n)))))) * n)) + isqrt(isqrt(((tan((n * isqrt(n))) + n) + n))))
+-3819.0,10,"(isqrt(((isqrt((nroot(n, atan((n // atan(isqrt(n))))) * n)) * n) * n)) + isqrt(isqrt(nroot((n + isqrt(n)), cos(cos(((isqrt(isqrt(n)) + n) * n)))))))"
+-3819.0,10,(isqrt(((n * n) * isqrt((isqrt((n + (isqrt(n) + isqrt(n)))) * (n + isqrt((cos(n) + n))))))) + isqrt(isqrt(isqrt((n ** isqrt((n + n)))))))
+-3819.0,10,(isqrt(round((n / isqrt(n)))) + isqrt((((n // atan(isqrt((((n + (sin(n) * n)) * isqrt((n // isqrt(n)))) + n)))) * n) * n)))
+-3819.0,10,"(isqrt(isqrt(isqrt((n ** isqrt((n + n)))))) + isqrt((n * (isqrt(((n + (n * isqrt((n + isqrt((n * nroot(n, atan(n)))))))) + tan(n))) * n))))"
+-3819.0,10,(isqrt(isqrt(isqrt((n ** isqrt((n + n)))))) + isqrt((n * ((isqrt(((cos(n) + n) * isqrt(isqrt((n * (isqrt(n) * n)))))) * n) + n))))
+-3819.0,10,(isqrt((((n * isqrt((n * isqrt(((n * isqrt(isqrt(isqrt((n * (n * isqrt(n))))))) * atan(n)))))) + n) * n)) + isqrt(round((n / isqrt(n)))))
+-3819.0,10,(isqrt(((isqrt(((n + isqrt((n + cos(n)))) * isqrt(((n + isqrt(n)) + isqrt(n))))) * n) * n)) + isqrt(isqrt(isqrt((n * (n ** isqrt(n)))))))
+-3819.0,10,"(n + isqrt((isqrt(((n * isqrt((cos(n) + n))) // atan(n))) * ((((n * nroot(isqrt(n), atan((n + isqrt(n))))) // atan(n)) * n) // atan(n)))))"
+-3818.0,10,"(isqrt((n * ((isqrt((n * isqrt((n + max((n * sin((n + n))), cos(n)))))) * n) + n))) + isqrt(isqrt(isqrt((n ** isqrt((n + n)))))))"
+-3818.0,10,(isqrt(((n * isqrt(((n + (isqrt((cos(n) + n)) * n)) - neg((n * atan(atan(n))))))) * n)) + isqrt(isqrt(isqrt(((n ** isqrt(n)) * n)))))
+-3818.0,10,(isqrt(isqrt(n)) + isqrt(((isqrt((((isqrt(isqrt((n ** isqrt(n)))) + n) * n) * isqrt((isqrt(n) + n)))) * n) * isqrt((isqrt(n) + (n + isqrt(n)))))))
+-3818.0,10,(isqrt(isqrt(n)) + isqrt((n * ((isqrt(((n // cos(cos(isqrt((n + cos(n)))))) * isqrt((n + isqrt(n))))) * (cos(tan(isqrt((n + n)))) + n)) + n))))
+-3818.0,10,(isqrt(((n // atan(isqrt((n + ((n + (n * sin(n))) + atan(isqrt(n))))))) * (n * n))) + isqrt(isqrt(((tan((isqrt(n) * n)) + n) + n))))
+-3818.0,10,(isqrt(isqrt(n)) + isqrt(((isqrt((n + (n * cos(cos(n))))) * n) * isqrt(((isqrt((n ** isqrt(isqrt(((n + n) * n))))) + n) * n)))))
+-3818.0,10,"max(round((cos(tan(isqrt((n + n)))) + (n + n))), (n // tan((isqrt(((cos(n) + log_{atan(n)}(n)) + n)) / (cos(n) + n)))))"
+-3818.0,10,(isqrt(round((n / isqrt(n)))) + isqrt((n * (n * isqrt((isqrt(((n * (isqrt((n / cos(cos((n + cos(n)))))) * n)) * n)) + atan(n)))))))
+-3818.0,10,"max(round((cos(tan(isqrt((n + n)))) + (n + n))), (n // tan((isqrt(((n // isqrt(isqrt((n + n)))) + n)) / (cos(n) + n)))))"
+-3818.0,10,"max(round((cos(tan(isqrt((n + n)))) + (n + n))), (n // tan((isqrt((n // atan(cos(cos(isqrt((n + n))))))) / (cos(n) + n)))))"
+-3818.0,10,(isqrt(isqrt(n)) + isqrt((isqrt((n * (isqrt((n * isqrt(n))) + n))) * ((n * isqrt((isqrt((cos(n) + n)) * (n // atan(isqrt(isqrt(n))))))) + n))))
+-3817.0,10,(isqrt(isqrt((n + (tan((n * isqrt(n))) + n)))) + isqrt((n * (n * (n // atan(((n / isqrt(isqrt(isqrt((isqrt(n) * (n * n)))))) // atan(n))))))))
+-3817.0,10,(isqrt(isqrt(isqrt((n ** isqrt((n + n)))))) + isqrt(((n * isqrt((((isqrt((isqrt((((isqrt(n) * n) + n) + n)) + n)) * n) + tan(n)) + n))) * n)))
+-3817.0,10,(isqrt((((n * isqrt(((n * isqrt((cos(n) + n))) / atan(isqrt(isqrt(n)))))) + n) * n)) + isqrt(isqrt(isqrt((isqrt((n * (n * n))) ** isqrt(n))))))
+-3817.0,10,"(isqrt((((n * isqrt((isqrt(ceil(max(n, (n / tan(n))))) * n))) + max(n, (n / tan(n)))) * n)) + isqrt(ceil((n / isqrt(n)))))"
+-3817.0,10,(isqrt((n * (n + (n * isqrt((n * isqrt(isqrt((n * (n * isqrt(n))))))))))) + isqrt(isqrt(isqrt((n ** isqrt((n * (sin((n + n)) + atan(n)))))))))
+-3817.0,10,(n + isqrt((isqrt((n * (isqrt(isqrt(((n + isqrt(n)) * atan(n)))) * n))) * ((n * isqrt(((n * isqrt((cos(isqrt(n)) + n))) / atan(n)))) / atan(n)))))
+-3817.0,10,"max(round((cos(tan(isqrt((n + n)))) + (n + n))), (n // tan((isqrt(((n // isqrt(isqrt((n * isqrt(n))))) + n)) / (cos(n) + n)))))"
+-3817.0,10,(isqrt(((n * n) * isqrt(((n + (n - isqrt(isqrt(n)))) + (isqrt((n + cos(n))) * n))))) + isqrt(isqrt(isqrt((n * ((n ** isqrt(n)) + n))))))
+-3817.0,10,"max(round((cos(tan(isqrt((n + n)))) + (n + n))), (n // tan((isqrt(((cos(n) + (n + isqrt(n))) + isqrt(n))) / (cos(n) + n)))))"
+-3817.0,10,(isqrt(((isqrt(((isqrt(n) + isqrt(n)) + n)) * n) * isqrt((n * ((n + isqrt((isqrt(n) ** isqrt(n)))) * isqrt((n + isqrt(n)))))))) + isqrt(isqrt(n)))
+-3817.0,10,(isqrt(isqrt(isqrt(((n ** isqrt(n)) * n)))) + isqrt((n * (n * isqrt((((isqrt((n + isqrt(((isqrt((n + n)) * n) + n)))) * n) + tan(n)) + n))))))
+-3817.0,10,(n + isqrt(((isqrt(isqrt(n)) + n) * isqrt(isqrt((((isqrt(n) // atan((n * atan(n)))) + n) ** isqrt((n + ((n + n) * atan(n))))))))))
+-3816.0,10,"round(max((isqrt((((n * isqrt((isqrt(n) * n))) + n) * n)) + isqrt((n // isqrt(n)))), (round(((cos(n) + n) + n)) / tan(n))))"
+-3816.0,10,(isqrt((n * (isqrt((n + (isqrt(n) + isqrt(n)))) * isqrt(((isqrt(n) + n) * (n * isqrt((n + isqrt(n))))))))) + isqrt(isqrt((n + (isqrt(n) + isqrt(n))))))
+-3816.0,10,(isqrt(isqrt(isqrt((n ** isqrt((isqrt(isqrt((n * (n * isqrt(n))))) * n)))))) + isqrt(((n * n) * isqrt((n + isqrt(((n + cos(n)) * (n * n))))))))
+-3816.0,10,(isqrt(isqrt((n + (tan((n * isqrt(n))) + n)))) + isqrt(((n * isqrt(isqrt((((n + (n + (isqrt((cos(n) + n)) ** isqrt(n)))) * n) * n)))) * n)))
+-3816.0,10,"(isqrt(isqrt((n + ((cos(sin(tan(tan(sin(atan(n)))))) <= cos(cos(n))) * (n * n))))) + isqrt(((n * n) * isqrt(((n * nroot(n, atan(n))) + isqrt(n))))))"
+-3816.0,10,(isqrt((isqrt(((n * (isqrt(((atan(n) * n) + tan(n))) + cos(cos(n)))) * n)) * (isqrt((n + (isqrt(n) + isqrt(n)))) * n))) + isqrt(isqrt((n + n))))
+-3816.0,10,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(isqrt((n + ((isqrt(isqrt((n + (cos(n) * n)))) * n) ** (isqrt(isqrt(n)) + isqrt(n))))))))
+-3816.0,10,"(isqrt((n * (isqrt((n + isqrt(isqrt((isqrt(((n / isqrt(isqrt(n))) ** n)) * (((n + isqrt(n)) + isqrt(n)) + n)))))) * (n / isqrt(isqrt((isqrt(n) + n))))))) + isqrt((nroot(isqrt(n), isqrt(isqrt((n + n)))) * (n + cos(n)))))"
+-3815.0,10,(isqrt(((n * n) * isqrt((isqrt((n + (isqrt(n) + isqrt(n)))) * (n + isqrt((isqrt(isqrt(n)) * (cos(n) + n)))))))) + isqrt(isqrt(isqrt((n ** isqrt((n + n)))))))
+-3815.0,10,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt((((n // (tan(n) % n)) + n) ** isqrt(isqrt((n + (isqrt(n) + n))))))))
+-3815.0,10,(isqrt((isqrt(isqrt((((isqrt(n) // atan((n * atan(n)))) + n) ** isqrt(((n + (n + (cos(n) + n))) + n))))) * (isqrt(isqrt(n)) + n))) + n)
+-3815.0,10,(isqrt((isqrt(isqrt((((isqrt(n) // atan((n * atan(n)))) + n) ** isqrt(((n + (n + (n // atan(n)))) + n))))) * (isqrt(isqrt(n)) + n))) + n)
+-3815.0,10,(isqrt(((n + isqrt(((isqrt((n + (isqrt(n) ** isqrt(((sin(n) * isqrt(n)) + isqrt(n)))))) * n) * n))) * (n * isqrt((n + cos(n)))))) + isqrt(isqrt(n)))
+-3815.0,10,"(isqrt(isqrt(isqrt((n ** isqrt((n + n)))))) + isqrt((n * (isqrt((isqrt(((max(n, ((n * atan(n)) // tan(n))) + cos(n)) * (n * n))) + n)) * n))))"
+-3815.0,10,(isqrt(isqrt((n ** isqrt(isqrt(isqrt(((isqrt(n) * n) * n))))))) + isqrt((((n // atan(isqrt((isqrt(n) * n)))) * (n + cos((n * isqrt(isqrt((n + n))))))) * n)))
+-3815.0,10,(isqrt((n // (sin(tan(n)) % (tan(n) % n)))) + ((n * isqrt((n // atan(n)))) // cos(sin((sin(isqrt((n + (n - atan(n))))) % atan(n))))))
+-3815.0,10,(isqrt(isqrt(((tan((n * isqrt(n))) + n) + n))) + isqrt((n * (isqrt((((isqrt(n) * n) + (isqrt((n + cos(n))) ** isqrt((sin(n) + n)))) + n)) * n))))
+-3815.0,10,(isqrt(isqrt(isqrt((n * (isqrt(n) * n))))) + isqrt((n * ((isqrt((n * isqrt(isqrt((n * (isqrt(n) * n)))))) * n) + isqrt(((n * isqrt((cos(n) + n))) * n))))))
+-3815.0,10,"(isqrt(((max(n, ((isqrt(((isqrt((n + cos(n))) * (n // cos(cos(isqrt(n))))) // atan(n))) * n) / atan((n // cos(cos(isqrt(n))))))) * n) + cos(n))) + n)"
+-3814.0,10,(isqrt((isqrt(isqrt((((isqrt(n) // atan((isqrt((n * isqrt(n))) + n))) + n) ** isqrt(((n + (n + (n // atan(n)))) + n))))) * (1 + n))) + n)
+-3814.0,10,"(isqrt((isqrt(isqrt((((isqrt(n) // atan((n * atan(n)))) + n) ** isqrt((atan(n) * (n + (n + nroot(n, atan(n))))))))) * (isqrt(isqrt(n)) + n))) + n)"
+-3814.0,10,"max(round((cos(tan(isqrt((n + n)))) + (n + n))), (n // tan((isqrt((isqrt(((n + (sin(isqrt(n)) * n)) * isqrt(n))) + n)) / (cos(n) + n)))))"
+-3814.0,10,(isqrt((isqrt(isqrt((((isqrt(n) // atan((atan(n) * n))) + n) ** isqrt(((n + (n + (cos(isqrt(n)) + n))) + n))))) * (isqrt(isqrt(n)) + n))) + n)
+-3814.0,10,((((cos(n) + n) // cos(cos(isqrt(n)))) // cos((sin(((cos(n) + n) // sin(isqrt(n)))) * cos(sin(cos((n % sin(isqrt(n))))))))) + n)
+-3814.0,10,(isqrt(isqrt((isqrt(n) * (isqrt((isqrt(isqrt((n + n))) ** n)) + n)))) + isqrt((n * (n * isqrt((isqrt((n + (n // atan(isqrt((n + n)))))) * (isqrt((n + cos(n))) + n)))))))
+-3813.0,10,(isqrt(isqrt(n)) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n ** isqrt(n)) * n)))) * n)) * isqrt(((cos(n) + n) * isqrt((atan(n) * n)))))) * n)))
+-3813.0,10,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt((n + isqrt((n + (((isqrt((tan(n) + (n * n))) // atan(sin(n))) % (n + n)) ** isqrt(n))))))))
+-3813.0,10,(isqrt(isqrt(((n + (((sin(n) * n) + n) * isqrt((isqrt(n) + n)))) / isqrt(n)))) + isqrt((n * (n * isqrt(((isqrt(n) + n) * isqrt((isqrt(n) * (n + cos(n))))))))))
+-3813.0,10,(isqrt(((isqrt(n) + (isqrt((n + cos(n))) ** isqrt((n + cos(n))))) * isqrt((isqrt(n) + isqrt(n))))) + isqrt((n * (n * isqrt(isqrt(((n * n) * n)))))))
+-3813.0,10,(isqrt((((isqrt(isqrt((isqrt(((n * n) * n)) ** isqrt(n)))) * (n // isqrt(isqrt(((tan(n) + n) + n))))) + n) * n)) + isqrt(isqrt(isqrt((n ** isqrt((n + isqrt(n))))))))
+-3813.0,10,(n + isqrt(((n + isqrt(isqrt(n))) * isqrt(isqrt(((isqrt((isqrt((ceil((n - atan(n))) + n)) + sin(n))) + n) ** isqrt(((atan(n) * (n + n)) + n))))))))
+-3812.0,10,"round(max((isqrt((((n * isqrt((isqrt(n) * n))) + n) * (n ** isqrt(isqrt(n))))) + isqrt((n // isqrt(n)))), (round(((cos(n) + n) + n)) / tan(n))))"
+-3812.0,10,(isqrt(isqrt((isqrt(n) + (n * isqrt(round((n / isqrt(n)))))))) + isqrt((n * ((n * isqrt(isqrt(((n // isqrt(isqrt((n + n)))) ** isqrt((n * isqrt(n))))))) + n))))
+-3812.0,10,(isqrt(isqrt(isqrt((n ** isqrt((n * isqrt((isqrt(n) + isqrt(n))))))))) + isqrt(((n * ((isqrt(n) ** isqrt((n % isqrt(n)))) + isqrt((n * isqrt((n // atan(n))))))) * n)))
+-3812.0,10,(n + isqrt(isqrt(((isqrt(isqrt((n * (n * isqrt(n))))) * (n + isqrt(isqrt(((n ** isqrt((round(tan(n)) + n))) / n))))) ** isqrt(((n // isqrt(isqrt((n + n)))) + n))))))
+-3812.0,10,"(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt((n ** isqrt(isqrt(nroot(n, cos(cos((isqrt(((isqrt(isqrt((n * (n * n)))) + n) * n)) * n))))))))))"
+-3812.0,10,(isqrt(isqrt(isqrt((n ** isqrt((n * (n % isqrt((n * isqrt((n + n))))))))))) + isqrt(((n * n) * isqrt((n + isqrt((n * (n * (cos(n) + n)))))))))
+-3812.0,10,(isqrt(isqrt(isqrt((n ** isqrt((n + ((n + isqrt(n)) * (isqrt(n) // atan(n))))))))) + isqrt(((n * isqrt(((n + (isqrt((n // atan(isqrt(n)))) * n)) + (n // atan(n))))) * n)))
+-3811.0,10,(isqrt(((isqrt((n + n)) + isqrt(n)) * isqrt((isqrt(n) + isqrt((n / (cos(n) % sin(isqrt(isqrt(isqrt(n))))))))))) + isqrt((n * (n * isqrt(isqrt(((n * n) * n)))))))
+-3811.0,10,(isqrt(((n // atan((n // atan(n)))) * (n * n))) + isqrt(isqrt((n ** isqrt(isqrt(isqrt((n * (((n + n) // isqrt(isqrt((n ** isqrt(n))))) ** isqrt((n * atan(n))))))))))))
+-3811.0,10,(isqrt(((n * isqrt((floor((cos(n) + n)) + isqrt(((n * n) * n))))) * n)) + isqrt(isqrt(isqrt((n ** isqrt(isqrt((isqrt((((n + n) * n) * n)) * (isqrt(n) * n)))))))))
+-3811.0,10,(isqrt((isqrt(isqrt((((isqrt(n) // atan(((isqrt(n) + n) + atan(n)))) + n) ** isqrt(((n + (n + (cos(n) + n))) + n))))) * (isqrt(isqrt(isqrt(n))) + n))) + n)
+-3810.0,10,(isqrt(isqrt(isqrt((n ** isqrt(((n * isqrt(isqrt((n * isqrt(n))))) + isqrt(n))))))) + isqrt((n * ((isqrt(((cos(n) + n) * isqrt(isqrt((n * (isqrt(n) * n)))))) * n) + n))))
+-3810.0,10,"(isqrt((isqrt((((isqrt((n + cos(n))) * atan(n)) * n) + n)) * (n * n))) + isqrt(min(isqrt(isqrt((n * (isqrt((n + (n + atan(n)))) ** isqrt(isqrt(((n * n) * n))))))), n)))"
+-3809.0,10,(n + isqrt(((n + isqrt(isqrt(n))) * isqrt((isqrt((n ** isqrt(isqrt((n * (n * n)))))) + isqrt(((n ** isqrt(isqrt((n * (n * (n // atan(isqrt(n)))))))) * n)))))))
+-3809.0,10,(ceil((((isqrt(((isqrt(n) + isqrt(((isqrt(n) + (n + cos(n))) * n))) * n)) * n) // cos(isqrt(isqrt(isqrt(n))))) + cos(n))) // isqrt((isqrt((isqrt(n) + isqrt(n))) * ((n + n) + n))))
+-3809.0,10,(isqrt(isqrt(isqrt((n * (n ** isqrt(n)))))) + isqrt((n * (isqrt((isqrt((((isqrt(((cos(n) + ((n // (tan(n) % n)) * n)) + n)) + n) * n) * n)) + isqrt(n))) * n))))
+-3808.0,10,"(isqrt(((n * n) * isqrt((isqrt((n + (isqrt(n) + isqrt(n)))) * (n + atan(n)))))) + isqrt(isqrt(isqrt((n ** isqrt((n + (n * isqrt((n * nroot((n % atan(n)), atan(n))))))))))))"
+-3808.0,10,"(isqrt((n * (isqrt((isqrt((n * (isqrt((n * (isqrt((n * isqrt(n))) ** isqrt((cos((n // isqrt(n))) + n))))) * n))) + n)) * n))) + isqrt(isqrt((isqrt(nroot(n, acos(sin(isqrt(n))))) + n))))"
+-3808.0,10,"(n + isqrt((isqrt((((isqrt(n) * max(n, (n // tan(n)))) + isqrt(isqrt((isqrt(n) * n)))) ** isqrt((n + (n * sin(isqrt(n))))))) + (n // sin(isqrt((n + isqrt(n))))))))"
+-3808.0,10,(isqrt(((isqrt(((n + n) * isqrt((n + n)))) + n) * n)) + isqrt((isqrt((isqrt(n) + isqrt(n))) ** isqrt((n * (cos(n) + (n // atan(isqrt((n + isqrt(n)))))))))))
+-3808.0,10,(isqrt((((n * isqrt((isqrt((atan(n) * n)) * (cos(n) + n)))) + n) * n)) + isqrt(isqrt(isqrt((n ** isqrt(isqrt(((n * (isqrt((isqrt(n) * n)) * isqrt(n))) * n))))))))
+-3808.0,10,(isqrt(isqrt(((n + tan((n * isqrt(n)))) + n))) + isqrt(((isqrt(((isqrt(n) * n) + isqrt(((isqrt(n) + n) * isqrt((n ** isqrt((n + isqrt((n + ((n + n) + n))))))))))) * n) * n)))
+-3808.0,10,(n + isqrt((((isqrt(isqrt(n)) ** isqrt((atan(n) ** isqrt(n)))) + n) * isqrt(isqrt(((n + (isqrt(n) // atan((atan(n) * n)))) ** isqrt(((n // atan(n)) + (n + (n + n))))))))))
+-3807.0,10,(isqrt((n * isqrt((isqrt((isqrt((n * ((isqrt(isqrt((n * (n * (n // isqrt(n)))))) ** isqrt(n)) % n))) + isqrt(n))) * isqrt(n))))) + isqrt((n * (n * (n // atan((n * n)))))))
+-3807.0,10,((n // sin(isqrt((isqrt(n) ** atan(n))))) + (floor((n + cos(n))) + (neg(n) % isqrt((isqrt(isqrt(((n * isqrt((n ** isqrt(n)))) ** isqrt(isqrt(n))))) * (n ** isqrt(isqrt((n + n)))))))))
+-3807.0,10,(isqrt((isqrt(((((isqrt(isqrt((n * ((n // cos(cos(isqrt((cos(n) + n))))) * n)))) * n) + atan(n)) * (cos(n) + n)) * n)) * n)) + isqrt(isqrt(isqrt((n * (n * isqrt(n)))))))
+-3807.0,10,(isqrt((isqrt((isqrt((n + isqrt(n))) * (isqrt(isqrt(isqrt((isqrt(n) * (n * n))))) * n))) * (n * n))) + isqrt((isqrt((isqrt(n) * n)) * (isqrt((isqrt(n) + isqrt(n))) + isqrt(isqrt(n))))))
+-3807.0,10,(isqrt(((n * isqrt((n * (isqrt((isqrt((atan((isqrt(((isqrt(n) * (isqrt(n) + n)) % n)) * n)) * n)) * n)) + n)))) * isqrt((((isqrt(n) + atan(n)) * n) + isqrt((isqrt(n) * n)))))) + isqrt(isqrt(n)))
+-3806.0,10,(isqrt((n * (n * isqrt((n + isqrt(isqrt(((isqrt((isqrt(n) * n)) * n) * (n ** isqrt((n + isqrt(((n * n) * isqrt(n)))))))))))))) + isqrt(((n // isqrt(isqrt((n + n)))) * isqrt(n))))
+-3806.0,10,(isqrt(((n * isqrt((n + ((atan(n) * n) * isqrt(isqrt((n + ((n + (atan(n) * n)) * isqrt(n))))))))) * n)) + isqrt(isqrt((n + isqrt((isqrt((isqrt(n) * n)) ** (n // atan(n))))))))
+-3806.0,10,(n + isqrt(isqrt(((isqrt((isqrt(((n // (tan(n) % n)) * n)) + n)) * (isqrt(isqrt((isqrt(n) ** isqrt(((n + cos(n)) + n))))) + n)) ** isqrt(((sin(isqrt(n)) * n) + n))))))
+-3805.0,10,"round(max((isqrt((isqrt((nroot(n, atan(n)) * n)) ** isqrt(n))) + max(n, (n // tan(n)))), ((isqrt(n) + (isqrt((cos(n) + (cos(n) + n))) * n)) - sin((n * atan(n))))))"
+-3805.0,10,(isqrt(isqrt(isqrt(((n * n) * (n ** isqrt(isqrt((n + (sin((n + (isqrt(isqrt((n * isqrt(n)))) * (n + (n * cos(n)))))) * n))))))))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-3805.0,10,(n + isqrt((isqrt(isqrt((isqrt(((n ** n) + (n ** n))) * (n + (n % (isqrt(n) * isqrt(n))))))) * (n + isqrt(((n // cos(n)) ** ((n + (n + n)) % isqrt(n))))))))
+-3804.0,10,(n + isqrt(((n + isqrt((isqrt((isqrt(((n * isqrt((n ** isqrt((n + cos(n)))))) * isqrt(n))) * isqrt(n))) ** isqrt((n + isqrt(n)))))) * isqrt((n ** isqrt(isqrt(((n + isqrt((n + n))) * isqrt(n)))))))))
+-3804.0,10,"(isqrt(isqrt(isqrt((n ** isqrt((n + n)))))) + isqrt((n * (n * isqrt((isqrt((isqrt((isqrt(n) * (n + isqrt((n + n))))) + n)) * (n + isqrt(isqrt(isqrt(((n + n) * (n * floor((nroot(n, atan(n)) * n))))))))))))))"
+-3804.0,10,"(isqrt(((n * isqrt((nroot(n, atan((atan(n) * n))) * (cos(n) + n)))) * n)) + isqrt(isqrt(isqrt((n ** isqrt(isqrt((isqrt(n) * (n * ((n + isqrt((n + n))) + (isqrt(n) * n)))))))))))"
+-3803.0,10,"(isqrt(isqrt((isqrt(nroot(n, acos(sin(isqrt(n))))) + n))) + isqrt((n * ((isqrt((n * isqrt(isqrt(isqrt((((isqrt((atan(n) * n)) * n) + isqrt(n)) ** isqrt(((n + isqrt(n)) + isqrt(n))))))))) * n) + n))))"
+-3803.0,10,(isqrt(isqrt((n ** isqrt((isqrt(((n + cos(n)) * isqrt(n))) + cos(n)))))) + isqrt(((atan(isqrt(n)) + isqrt(((n + cos(n)) * ((n * isqrt((isqrt((n * (n * n))) + cos(isqrt(n))))) * n)))) * n)))
+-3802.0,10,(isqrt(isqrt(isqrt((n ** isqrt((n + n)))))) + isqrt((n * (n * isqrt((isqrt((isqrt((isqrt((n + n)) * (n + isqrt(n)))) + (isqrt(isqrt((isqrt(((n + isqrt(n)) * isqrt(n))) + n))) * n))) * (n + atan(n))))))))
+-3801.0,10,(isqrt(isqrt(((n ** isqrt(((isqrt((isqrt(n) + isqrt(n))) * isqrt((isqrt(n) + isqrt(n)))) + n))) * (n + isqrt(isqrt(((n ** isqrt(((isqrt(n) * (isqrt(n) + n)) + n))) * (n + (isqrt((n + n)) + n))))))))) + n)
+-3801.0,10,(isqrt(isqrt(isqrt(((isqrt(n) + (isqrt((cos(n) + n)) * n)) ** isqrt(isqrt((n * (isqrt(n) * n)))))))) + isqrt((n * (n * isqrt((isqrt((isqrt((isqrt(n) * (n + isqrt((n + n))))) + n)) * (n + atan(n))))))))
+-3800.0,10,"(isqrt(((sin((cos(isqrt(isqrt(n))) + isqrt(n))) + n) * ((n * isqrt((max(n, (n * isqrt((n + sin(n))))) // atan(isqrt((ceil((n / tan((n + cos(n))))) + (n * isqrt((n + n))))))))) // atan(n)))) + n)"
+-3800.0,10,(isqrt(((isqrt(((n ** isqrt((cos(n) + (cos(n) + n)))) * isqrt((n + isqrt(((n ** isqrt((n / cos(sin((n + n)))))) * isqrt(n))))))) * n) + isqrt(n))) + n)
+-3797.0,10,(isqrt((((isqrt((atan(n) * (n + cos((n / sin(n)))))) * n) + (isqrt(((cos(n) + n) // isqrt(isqrt(n)))) * n)) * n)) + isqrt(isqrt(isqrt(((n * isqrt((n + (n ** isqrt(isqrt((n + n))))))) * isqrt(((n ** isqrt(n)) * n)))))))
+-3797.0,10,(isqrt(((n * isqrt(((n ** isqrt((n + (cos(n) + cos(n))))) * isqrt(isqrt(((n + isqrt(n)) ** isqrt(isqrt(((n * isqrt(n)) * n))))))))) + isqrt(n))) + n)
+-3797.0,10,(n + isqrt((isqrt(n) + isqrt(((isqrt((n * (isqrt(n) + n))) ** isqrt(((n * sin(isqrt(n))) + n))) * (isqrt(((n * isqrt(isqrt(((isqrt(n) + n) + isqrt(n))))) ** isqrt((n + isqrt(n))))) + isqrt((n * ((n * isqrt(n)) + n)))))))))
+-3796.0,10,"(isqrt(isqrt(((n + ((isqrt(n) + n) * isqrt((n + n)))) / isqrt((isqrt(n) ** isqrt(n)))))) + isqrt((n * (n * isqrt(((isqrt(n) + n) * isqrt(max(((isqrt(((isqrt((cos(n) + n)) ** isqrt(n)) + min(n, isqrt(n)))) * isqrt(n)) + n), n))))))))"
+-3796.0,10,"(isqrt((isqrt((n * (n * isqrt(isqrt((n * (n + ((n * isqrt(n)) * n)))))))) * (n + isqrt((isqrt(((isqrt((n // (tan(n) % n))) * isqrt(n)) * (isqrt((n // min(n, atan(n)))) * n))) * ((isqrt(n) * n) + n)))))) + isqrt(isqrt(n)))"
+-3794.0,10,"(isqrt((n * (((n * isqrt(isqrt(n))) // atan(max(((n // atan(n)) / sin((n + ((n * n) * n)))), (n // atan(n))))) * n))) - neg(isqrt(isqrt(((isqrt((n - neg((isqrt((n + n)) * isqrt((n + n)))))) ** isqrt((n + isqrt(n)))) + n)))))"
+-3790.0,10,(isqrt((isqrt((isqrt((isqrt(((isqrt(isqrt(n)) + n) ** isqrt((n + cos(n))))) * (isqrt(n) + n))) * isqrt((isqrt(((isqrt(isqrt(n)) + n) ** isqrt(n))) * (isqrt(n) + n))))) * isqrt((isqrt(((isqrt(isqrt(n)) + n) ** isqrt((n + isqrt(n))))) * (isqrt(isqrt(n)) + n))))) + n)
+-3787.0,10,(floor((cos(n) + n)) + isqrt(((n + isqrt((n + n))) * isqrt(((((n * isqrt(isqrt(((cos(isqrt(isqrt((isqrt(n) * n)))) + n) + n)))) * isqrt(isqrt(((n + n) - isqrt(n))))) + isqrt(n)) * ((n * isqrt(isqrt((isqrt((n + n)) + n)))) * isqrt(isqrt(((isqrt(n) + n) + n)))))))))
+-3781.0,10,(isqrt((isqrt(n) + n)) + isqrt(((isqrt(((n + (isqrt(n) ** isqrt((tan(sin(n)) % n)))) * isqrt((n / cos(cos(isqrt(n))))))) + n) * isqrt((n ** isqrt((n + isqrt((n + ((isqrt(n) + n) + n))))))))))
+-3780.0,10,(n + isqrt(isqrt(((isqrt(isqrt((n * (isqrt(n) * n)))) * (n + isqrt(isqrt(((n ** isqrt(n)) / n))))) ** isqrt(((n // isqrt(isqrt((n + n)))) + n))))))
+-3779.0,10,(n + isqrt(((isqrt((isqrt(((atan(n) + n) * isqrt(n))) ** isqrt((n + cos(n))))) - n) + ((isqrt(((isqrt(isqrt((n + n))) + n) * isqrt(n))) ** isqrt(((n + cos(n)) + cos(n)))) * n))))
+-3778.0,10,(n + isqrt(isqrt(((isqrt(isqrt((n * (n * isqrt(n))))) * (n + isqrt(isqrt(((isqrt(n) ** isqrt(n)) * isqrt(n)))))) ** isqrt(((n // isqrt(isqrt((n + n)))) + n))))))
+-3768.0,10,(n + isqrt(isqrt((((n * isqrt(isqrt((n * (n * isqrt(n)))))) + isqrt(isqrt(((isqrt((n * ((acos(sin(n)) + isqrt(n)) * n))) + isqrt(n)) ** isqrt(n))))) ** isqrt(((isqrt(n) + (isqrt(n) + cos(n))) + n))))))
+-3765.0,10,"(n + isqrt((((isqrt((isqrt((isqrt(n) + n)) * (n ** isqrt(isqrt(n))))) ** isqrt(((n + cos(n)) + cos(n)))) * max((n + cos(isqrt(n))), isqrt((((isqrt(n) ** isqrt((n + cos(n)))) * max((n + cos(isqrt(n))), (isqrt(isqrt(isqrt(n))) ** isqrt(isqrt(n))))) + isqrt(n))))) + isqrt(n))))"
+-3017.0689468373707,9,"(n + min(isqrt(((isqrt(ceil(nroot(n, atan(n)))) ** isqrt((atan(n) * n))) * ((n * isqrt(n)) + isqrt(isqrt(n))))), isqrt((n * (nroot(n, atan((n + (n + n)))) * n)))))"
+-3016.828509275497,9,isqrt((((isqrt(((cos(isqrt(n)) + n) * isqrt(isqrt((isqrt(n) + n))))) + n) * (isqrt((n + n)) + (isqrt(isqrt(((n * n) * n))) * n))) + ((cos((cos(isqrt(n)) + n)) + (cos(n) + isqrt(n))) * n)))
+-3014.832771649964,9,"isqrt(((n + n) * ((cos(isqrt(((n * n) * isqrt((n + n))))) + (isqrt(isqrt((n + n))) ** isqrt(nroot(n, atan(isqrt(n)))))) + (n ** atan(((n * n) / (cos(n) % n)))))))"
+-3004.4223089421284,9,((isqrt(((isqrt((isqrt((n + n)) + (isqrt((n + n)) + n))) + isqrt(n)) * isqrt((isqrt(n) + isqrt(((isqrt(n) + isqrt(n)) + n)))))) * isqrt(isqrt((n + (isqrt(n) + isqrt(n)))))) + isqrt((n * (n * isqrt(isqrt(((n * n) * n)))))))
+-3003.5552190012118,9,isqrt((n * (((isqrt((n ** atan((n + (n + (n + n)))))) * n) + (isqrt((isqrt(n) * n)) + isqrt((n ** atan((n + n)))))) + (n + cos((n * isqrt(n)))))))
+-2991.7863686992187,9,isqrt((((n * n) + isqrt(isqrt(n))) * (isqrt((isqrt((n + cos(n))) + isqrt((n * isqrt((n + n)))))) + isqrt((n * isqrt((n + isqrt(n))))))))
+-2940.0,9,(isqrt((isqrt((n ** atan((n + n)))) * (n ** (atan(n) ** atan(((((n + n) // (atan(n) ** isqrt(n))) + isqrt(isqrt(n))) + (atan(cos(n)) + atan(n)))))))) + n)
+-2915.090167527037,9,isqrt(((n + atan(n)) * ((isqrt(isqrt(((n * n) * n))) * n) + (n + cos(n)))))
+-2913.2156099372983,9,isqrt(((((n + (cos(n) + cos(n))) + n) + (n * isqrt(isqrt(((n * n) * n))))) * n))
+-2912.7636562659864,9,(isqrt((isqrt(isqrt((n * (n * n)))) * (n ** (atan(n) ** atan((n + cos(n))))))) + n)
+-2912.4630958992075,9,isqrt((((n ** atan((n + (n ** (n % isqrt(n)))))) + isqrt(n)) * ((n + cos((n * n))) + n)))
+-2909.6373811783587,9,(isqrt((n * (isqrt((n ** atan(((isqrt(n) ** isqrt(n)) * n)))) * n))) + isqrt(((n * atan((n ** n))) + atan(n))))
+-2908.9373068369164,9,(isqrt((atan((n ** n)) * (cos((n * n)) + n))) + isqrt((n * (isqrt(isqrt((n * (n * n)))) * n))))
+-2896.785051277531,9,"(isqrt(((sin(max(cos(n), (n // tan(cos(n))))) + n) * (isqrt((sin(n) + n)) * n))) + n)"
+-2893.3434119348954,9,"((((cos(n) + n) // max(max(atan(cos(cos(sin(n)))), sin((isqrt(n) + sin(n)))), cos(n))) * isqrt(isqrt(n))) + n)"
+-2890.0,9,(isqrt((n * (n * isqrt(isqrt(((n * n) * n)))))) + isqrt((isqrt((isqrt(n) + (n + isqrt(n)))) ** isqrt((isqrt(((n + (isqrt(n) + n)) * atan(n))) + isqrt(n))))))
+-2884.0,9,"(n + isqrt(((n ** (atan(n) ** atan(nroot((n + n), atan(n))))) * isqrt((n ** atan((n + n)))))))"
+-2872.0,9,(isqrt((n + (cos(cos(isqrt(n))) * n))) + isqrt(((n * n) * isqrt((n ** atan((n ** atan(isqrt(n)))))))))
+-2834.0,9,ceil((isqrt(((n + isqrt(isqrt((n * (n * n))))) * (n * n))) / atan(n)))
+-2833.0,9,"(n + isqrt(isqrt(((isqrt(((isqrt(n) + n) // (sin(nroot(n, isqrt(isqrt((isqrt(n) + n))))) % n))) + n) ** isqrt((((n + (sin(n) % n)) + n) + isqrt(n)))))))"
+-2832.0,9,"(isqrt(((n * isqrt((nroot(n, atan(n)) * n))) * n)) + isqrt((n // (tan(n) % n))))"
+-2831.0,9,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(round((n / isqrt(n)))))
+-2831.0,9,"(isqrt(ceil((n / isqrt(n)))) + isqrt(((n * isqrt((nroot(n, atan(n)) * n))) * n)))"
+-2829.0,9,"(isqrt(((n // atan((n // atan(n)))) * (n * n))) + isqrt(isqrt(nroot(n, cos(sin(tan(isqrt(n))))))))"
+-2829.0,9,(isqrt((n * (isqrt(((atan(n) * (n * isqrt(n))) + n)) * n))) + isqrt(round((n / isqrt(n)))))
+-2829.0,9,"(n + isqrt(isqrt((((n * isqrt(isqrt((n * (n * isqrt((atan(n) * n))))))) + isqrt((isqrt(n) * (isqrt(n) ** isqrt(n))))) ** isqrt((nroot(n, isqrt(isqrt(n))) + ceil(nroot(n, atan(n)))))))))"
+-2829.0,9,(isqrt((n ** (cos(((cos(n) // n) / isqrt(n))) + atan((isqrt((n + n)) ** isqrt(isqrt((isqrt(n) + (n + n))))))))) + n)
+-2828.0,9,"(isqrt(((n * (n // atan((n // atan(n))))) * n)) + isqrt(isqrt(nroot(n, cos(sin(nroot(n, atan(atan(n)))))))))"
+-2828.0,9,(isqrt(isqrt((isqrt((n // (cos(n) % n))) * n))) + isqrt(((n / atan(n)) * (n * n))))
+-2828.0,9,"(isqrt(((isqrt((nroot(n, atan(n)) * n)) * n) * n)) + isqrt(isqrt(((n * n) // (tan(n) % n)))))"
+-2828.0,9,(isqrt(((n // atan((n // atan(n)))) * (n * n))) + isqrt((n // (isqrt(n) * atan(isqrt(isqrt(n)))))))
+-2828.0,9,"(isqrt((n * (n * isqrt((n * nroot(n, atan(n))))))) + isqrt(isqrt((n / acos(sin(isqrt(n)))))))"
+-2827.0,9,(isqrt(isqrt(((n + isqrt(n)) + n))) + isqrt(((n // atan((n // atan(n)))) * (cos(n) + (n * n)))))
+-2827.0,9,"(isqrt((n * ((n // atan((n // atan(n)))) * n))) + isqrt(isqrt(nroot(n, cos(cos(cos(sin(isqrt(n)))))))))"
+-2827.0,9,(isqrt((n * (n + n))) + isqrt((isqrt((isqrt(n) + isqrt(n))) ** (n // atan(isqrt((atan(n) + n)))))))
+-2827.0,9,(isqrt(((isqrt((isqrt(isqrt((n * (isqrt(n) * n)))) * n)) * n) * n)) + isqrt(((n * cos(cos(n))) + n)))
+-2827.0,9,"(isqrt((isqrt((isqrt(n) + isqrt(n))) ** (n - isqrt(nroot(n, atan(n)))))) + isqrt(((n + n) * n)))"
+-2826.0,9,"(isqrt(((n * isqrt((nroot(n, atan(n)) * n))) * n)) + isqrt(((n // sin(sin(atan(n)))) / isqrt(n))))"
+-2826.0,9,(isqrt((((n * isqrt(((n * isqrt((n + sin(n)))) // atan(n)))) / atan(n)) * n)) + n)
+-2826.0,9,"(isqrt(((n * isqrt((nroot(n, atan(n)) * n))) * n)) + isqrt(isqrt((n + ((n + n) // (tan(n) % n))))))"
+-2826.0,9,(isqrt((isqrt((isqrt(n) + isqrt(n))) ** (n + neg(isqrt(isqrt((n + n))))))) + isqrt((n * (n + n))))
+-2826.0,9,(isqrt(((n // atan((n * n))) * (n * n))) + isqrt(((n * isqrt(n)) / isqrt(isqrt((n + n))))))
+-2826.0,9,"(isqrt(isqrt(nroot(n, cos(cos((n + (n * n))))))) + isqrt(((n * isqrt((nroot(n, atan(n)) * n))) * n)))"
+-2825.0,9,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt((tan((isqrt(n) * n)) + (n + n)))))
+-2825.0,9,(isqrt((isqrt(n) + isqrt(((n + n) * n)))) + isqrt((isqrt((isqrt(isqrt((isqrt(n) * (n * n)))) * n)) * (n * n))))
+-2825.0,9,"(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt((isqrt(isqrt(nroot(n, acos(sin(isqrt(n)))))) * n))))"
+-2825.0,9,"(isqrt(((isqrt((nroot(n, atan(n)) * n)) * n) * n)) + isqrt(isqrt(nroot(n, cos(cos(((cos(n) + n) * isqrt(n))))))))"
+-2825.0,9,(isqrt((n * (n + n))) + isqrt((isqrt((n / isqrt(isqrt((n + n))))) ** (n // atan(isqrt((atan(n) + n)))))))
+-2825.0,9,"(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt((isqrt(nroot(n, acos(sin(isqrt(n))))) + n))))"
+-2825.0,9,(isqrt(isqrt(((n * sin(isqrt(n))) + (n * atan(n))))) + isqrt((n * (n * (n // atan((n // atan(n))))))))
+-2825.0,9,(isqrt(((n + n) * isqrt((((n * isqrt((sin(cos(n)) + n))) * isqrt((n * isqrt((isqrt(n) + n))))) * n)))) + isqrt(isqrt(n)))
+-2824.0,9,"(isqrt(((isqrt((nroot(n, atan(n)) * n)) * n) * n)) + isqrt(isqrt((tan((n * isqrt(n))) + (n + n)))))"
+-2824.0,9,(isqrt(isqrt(isqrt(((n ** isqrt(n)) * n)))) + isqrt(((n * n) * isqrt((n + isqrt(((n * n) * (n + cos(n)))))))))
+-2824.0,9,(n + (isqrt((isqrt((n * (cos(n) + (isqrt((sin(n) + n)) * n)))) * n)) // atan(isqrt(isqrt(n)))))
+-2824.0,9,(isqrt(((n * n) * (n // atan((n // atan(n)))))) + isqrt((isqrt(((n + isqrt(isqrt(n))) // isqrt(n))) * isqrt(n))))
+-2824.0,9,"(isqrt(((floor((n / cos(cos(isqrt(isqrt(((n + n) + cos(n)))))))) * isqrt((nroot(n, atan(n)) * n))) * n)) + 1)"
+-2824.0,9,(isqrt(((n + n) * n)) + isqrt((isqrt((isqrt(n) + isqrt(n))) ** isqrt((n * (n / atan(isqrt((n + n)))))))))
+-2824.0,9,(isqrt((isqrt((((n * (n * isqrt((atan(n) + isqrt(((n * n) // (atan(n) / n))))))) + n) * n)) * n)) + isqrt(isqrt(isqrt(n))))
+-2824.0,9,(isqrt(isqrt((n + n))) + isqrt((n * (n + (isqrt(isqrt((n * (n * n)))) * (cos(n) + n))))))
+-2824.0,9,(isqrt((n + (isqrt((cos(n) + n)) * isqrt(n)))) + isqrt((n * (isqrt((isqrt(isqrt((isqrt(n) * (n * n)))) * n)) * n))))
+-2824.0,9,round((isqrt(((isqrt((n * atan(n))) + n) * (n * isqrt(isqrt(((n * n) * n)))))) + sin(isqrt(n))))
+-2823.0,9,(isqrt((n * (isqrt((isqrt((n * ((cos(n) + n) * n))) + n)) * n))) + isqrt(isqrt(isqrt((n ** isqrt((n + n)))))))
+-2823.0,9,(isqrt((n * ((n // cos(cos(isqrt(isqrt(((n + n) + cos(n))))))) * (n // atan((n // atan(n))))))) + isqrt(isqrt(isqrt(n))))
+-2823.0,9,"(n + isqrt(((n * isqrt(isqrt(((isqrt(n) + n) ** isqrt((n + (nroot(n, atan(isqrt(isqrt(n)))) + n))))))) + isqrt(n))))"
+-2823.0,9,(isqrt(isqrt(isqrt(n))) + isqrt((n * isqrt((n * ((isqrt(isqrt(n)) + (isqrt((isqrt((n + isqrt(n))) * (cos(n) + n))) * n)) * n))))))
+-2823.0,9,"(isqrt((n * (n * isqrt((nroot(n, atan(n)) * n))))) + isqrt(isqrt(nroot(n, atan(atan(isqrt(isqrt(isqrt((n ** isqrt(n)))))))))))"
+-2823.0,9,(isqrt(((isqrt(isqrt(((n + n) * (n * (isqrt(n) + n))))) * n) * n)) + isqrt(isqrt((n * (sin(isqrt(n)) + atan(n))))))
+-2823.0,9,"(isqrt(isqrt(nroot(n, cos(cos(((isqrt(isqrt(n)) + n) * n)))))) + isqrt((n * (n * (n // atan((n // atan(n))))))))"
+-2823.0,9,(isqrt((n * isqrt((n * (n + (n * (n * isqrt(((cos(n) + n) * isqrt((n * atan(n)))))))))))) + isqrt(isqrt(n)))
+-2823.0,9,"(isqrt((nroot(n, cos(cos(isqrt(ceil((n / cos(sin(isqrt(n))))))))) * isqrt((n / atan(cos(cos(isqrt(n)))))))) + n)"
+-2823.0,9,(isqrt((n * isqrt((n * ((isqrt(isqrt(n)) + (isqrt((isqrt(isqrt(n)) + isqrt(((n * n) // (atan(n) / n))))) * n)) * n))))) + 1)
+-2823.0,9,round((isqrt((((isqrt((n * isqrt((atan(n) * n)))) * n) + isqrt((n * (isqrt((cos(n) + n)) * n)))) * n)) + atan(n)))
+-2823.0,9,(isqrt(((((isqrt(((isqrt((n + sin(n))) * n) // atan(n))) * n) // atan(n)) * n) + isqrt(n))) + n)
+-2823.0,9,"(isqrt((nroot(isqrt(n), isqrt(isqrt((n + n)))) * n)) + isqrt((n * (isqrt(isqrt(((n * n) * n))) * n))))"
+-2823.0,9,"(isqrt(((n + n) * isqrt(max(n, (((n * isqrt((sin(cos(n)) + n))) * isqrt((n * isqrt((isqrt(n) + n))))) * n))))) + isqrt(isqrt(n)))"
+-2823.0,9,"(((cos(n) + n) // max(atan(max(tan(n), cos(cos(sin(n))))), sin((isqrt(n) + sin(n))))) + n)"
+-2823.0,9,(isqrt(isqrt(isqrt(n))) + isqrt((n * (isqrt(isqrt((n * (n * n)))) * isqrt((((n + tan(isqrt((isqrt(n) * atan(n))))) + n) * n))))))
+-2823.0,9,(isqrt(isqrt(n)) + isqrt(((isqrt((n * (n * isqrt((cos(n) + n))))) + (n * isqrt((n * isqrt((atan(n) * n)))))) * n)))
+-2822.0,9,(isqrt(((n * n) * isqrt((isqrt((n + (isqrt(n) + isqrt(n)))) * (n + atan(n)))))) + isqrt(isqrt(isqrt((n ** isqrt((n + n)))))))
+-2822.0,9,(n + isqrt((((n * (isqrt((n / atan(isqrt(n)))) ** isqrt((n * atan(n))))) + isqrt(isqrt(n))) * isqrt(n))))
+-2822.0,9,"(isqrt((n * (n * isqrt((n * nroot(n, atan(n))))))) + isqrt(isqrt((isqrt(n) + (n * isqrt((n * nroot((n % atan(n)), atan(n)))))))))"
+-2822.0,9,(isqrt(isqrt(isqrt((n ** ((cos(n) + n) // isqrt(n)))))) + isqrt((n * ((isqrt((n * isqrt((n * atan(n))))) * n) + n))))
+-2822.0,9,(isqrt(((n * isqrt(isqrt(((n * n) * n)))) * (n + (cos((sin((n + isqrt(n))) % n)) + isqrt(n))))) + isqrt(isqrt(n)))
+-2822.0,9,(isqrt(isqrt((n + n))) + isqrt(((n + ((cos(n) + n) * isqrt((n * isqrt((isqrt(n) + n)))))) * n)))
+-2822.0,9,(isqrt(isqrt(n)) + isqrt((n * ((isqrt((n * isqrt(isqrt((n * (isqrt(n) * n)))))) * n) + isqrt(((n * isqrt((cos(n) + n))) * n))))))
+-2822.0,9,"(isqrt(((n * isqrt((nroot(n, atan(n)) * n))) * n)) + isqrt(isqrt(isqrt((n * nroot(n, atan(cos(cos(cos((sin(n) * n)))))))))))"
+-2822.0,9,(isqrt(((n * isqrt(isqrt(((isqrt(n) + n) ** isqrt((n + (n + ((n * atan(n)) + isqrt(n))))))))) + isqrt(n))) + n)
+-2822.0,9,(isqrt(((n * isqrt((isqrt((n + (n + cos(n)))) * (n + isqrt(n))))) * n)) + isqrt(isqrt(((n / cos(sin(isqrt(n)))) + (n - isqrt(n))))))
+-2822.0,9,"(isqrt((isqrt((isqrt(((cos(n) % n) * n)) + n)) * nroot(n, cos(cos(isqrt((n + log_{atan(n)}(n)))))))) + n)"
+-2822.0,9,(n + isqrt((((n * n) / atan(n)) * isqrt((isqrt(((n * n) * ceil((tan(isqrt(n)) % n)))) // atan(n))))))
+-2822.0,9,(isqrt((isqrt(n) ** isqrt(isqrt(isqrt(((n * n) * n)))))) + isqrt((((isqrt(n) + n) * isqrt(isqrt(((n * n) * (n // atan(isqrt(n))))))) * n)))
+-2822.0,9,"(isqrt((nroot(isqrt(n), isqrt(isqrt((n + n)))) * n)) + isqrt((n * (isqrt((n * isqrt((n + isqrt(n))))) * n))))"
+-2822.0,9,"(((cos(n) + n) // max(sin(sin(max(atan(cos(atan(isqrt(isqrt(n))))), sin(isqrt(n))))), sin((isqrt(n) + sin(n))))) + n)"
+-2822.0,9,(isqrt(isqrt((n / acos(sin(isqrt(n)))))) + isqrt((n * (n + (isqrt((isqrt((atan(n) * n)) * n)) * n)))))
+-2822.0,9,(isqrt((n + log_{atan(n)}((isqrt(n) * isqrt(n))))) + isqrt((n * (n * isqrt(isqrt(((n * n) * n)))))))
+-2822.0,9,(isqrt((((n // atan((n // atan(n)))) * (n // sin(isqrt(isqrt(isqrt(n)))))) * n)) + isqrt((n // (isqrt(n) ** isqrt(n)))))
+-2822.0,9,(isqrt(((n // atan(isqrt((isqrt((n + n)) * n)))) * (n * n))) + isqrt(isqrt(((tan((isqrt(n) * n)) + n) + n))))
+-2822.0,9,(isqrt((isqrt(n) + (n * isqrt(isqrt(((isqrt(n) + n) ** isqrt(((tan(isqrt(n)) % (n + n)) + (n + n))))))))) + n)
+-2821.0,9,(n + isqrt((n + (((n * isqrt((sin(n) + n))) - isqrt(n)) * (n + cos((atan(n) - (n + sin(n)))))))))
+-2821.0,9,(isqrt((isqrt((((n * (n * isqrt((isqrt((((n * isqrt((n + n))) + n) * n)) + isqrt(n))))) + n) * n)) * n)) + isqrt(isqrt(n)))
+-2821.0,9,(isqrt(isqrt(n)) + isqrt((n * ((isqrt((n * isqrt((n * atan(n))))) * (cos(tan(isqrt((n + n)))) + n)) + n))))
+-2821.0,9,(isqrt((isqrt((isqrt(n) + isqrt(n))) ** isqrt(((n / atan((n * n))) * (n + isqrt(isqrt(n))))))) + isqrt(((n + n) * n)))
+-2821.0,9,(isqrt((isqrt((isqrt((isqrt((n + sin(n))) * (n + (n * n)))) + sin(n))) * ((n / atan(n)) * n))) + n)
+-2821.0,9,(isqrt((n * (n * isqrt((isqrt((isqrt(n) + n)) * (n + cos(n))))))) + isqrt(((n + cos((n + cos(n)))) * isqrt(n))))
+-2821.0,9,(isqrt((n * (isqrt((isqrt((sin(n) + (atan(n) * n))) * n)) * n))) + isqrt(((n * sin(isqrt(n))) + n)))
+-2821.0,9,(isqrt((((n * isqrt((isqrt((atan(n) * n)) * (cos(n) + n)))) + n) * n)) + isqrt(isqrt(isqrt((n ** isqrt((n + n)))))))
+-2821.0,9,(isqrt((isqrt((isqrt(n) + isqrt(n))) ** isqrt((isqrt(((n + n) * n)) * isqrt((n + (n + n))))))) + isqrt(((n + n) * n)))
+-2821.0,9,(isqrt(isqrt(((tan((n * isqrt(n))) + n) + n))) + isqrt((n * (n * isqrt(isqrt((n * (n + ((n * isqrt(n)) * n)))))))))
+-2821.0,9,(isqrt((isqrt((cos(n) + n)) * (n * round((atan((cos((n // sin(isqrt((n + n))))) * (isqrt(n) * n))) + n))))) + n)
+-2821.0,9,"(isqrt((max(isqrt(n), (n * sin(isqrt(n)))) * isqrt(n))) + isqrt(((n * isqrt(isqrt(((n * n) * n)))) * n)))"
+-2821.0,9,(n + isqrt(round((isqrt((sin(n) + (atan(n) + (n + cos(n))))) * ((cos(atan(cos(cos(n)))) * n) * n)))))
+-2821.0,9,(n + isqrt((isqrt((n * (isqrt((isqrt((n + n)) * floor((sin(n) + n)))) * n))) * (n + cos((n * n))))))
+-2821.0,9,(isqrt((n + log_{atan(n)}((isqrt(n) * isqrt(n))))) + isqrt((n * (n * isqrt((n * isqrt((isqrt(n) + n))))))))
+-2821.0,9,(isqrt(((n + isqrt(n)) / (atan(n) * n))) + isqrt((n * (n + (n * isqrt((n * isqrt((n * isqrt((n * atan(n))))))))))))
+-2821.0,9,(isqrt(((cos((cos(n) + n)) + n) * isqrt(n))) + isqrt((n * (n * isqrt((isqrt(n) + (isqrt((cos(n) + n)) * n)))))))
+-2821.0,9,(n + isqrt((isqrt(isqrt((isqrt(n) + (isqrt(n) * n)))) * (((n + cos(n)) + n) * (isqrt((n + cos(n))) * isqrt(n))))))
+-2821.0,9,((isqrt((n ** isqrt(n))) <= n) + isqrt((n * (isqrt(isqrt((n * (n * n)))) * (isqrt((atan(n) * n)) + n)))))
+-2821.0,9,(isqrt((isqrt(n) * ((n % cos(n)) + n))) + isqrt((n * (n * isqrt(isqrt(((n / atan(isqrt(n))) * (n * n))))))))
+-2821.0,9,(n + isqrt((isqrt(isqrt((round((n * atan(isqrt(n)))) ** isqrt((((n + n) * atan(n)) + n))))) * (n + isqrt(isqrt(n))))))
+-2821.0,9,(isqrt(isqrt(((n + n) + tan((isqrt(n) * n))))) + isqrt((n * (n + (n * isqrt((isqrt(isqrt((n * (isqrt(n) * n)))) * n)))))))
+-2821.0,9,"(n + isqrt((((n * n) * max(isqrt(((n - isqrt(isqrt(n))) * isqrt(isqrt((n ** atan(n)))))), tan(n))) // atan(n))))"
+-2820.0,9,(isqrt(isqrt((n + isqrt((isqrt((n * (n + (cos(n) * n)))) * (n + n)))))) + isqrt((((n // atan((n // atan(n)))) * n) * n)))
+-2820.0,9,(isqrt(((n + n) * n)) + isqrt((isqrt((isqrt(n) + isqrt(n))) ** isqrt((n * (cos(n) + (n // atan(isqrt((isqrt(n) + n))))))))))
+-2820.0,9,(isqrt(isqrt(((n * sin(isqrt(n))) + (n * atan(n))))) + isqrt((n * (isqrt((isqrt((n * (n * n))) + n)) * n))))
+-2820.0,9,(isqrt(((isqrt(isqrt(n)) + (n * (isqrt(isqrt(((n * n) // atan(n)))) ** isqrt((isqrt(n) + n))))) * isqrt(n))) + n)
+-2820.0,9,"(isqrt(isqrt(nroot(n, cos(cos(((cos(n) + n) * isqrt(n))))))) + isqrt((n * ((isqrt((n * isqrt((n * atan(n))))) * n) + n))))"
+-2820.0,9,(isqrt((isqrt((isqrt(n) + isqrt(n))) ** isqrt(((n * isqrt((isqrt((n + (n + n))) * n))) + isqrt(n))))) + isqrt((n * (n + n))))
+-2820.0,9,(isqrt(isqrt(isqrt(n))) + isqrt((n * isqrt((n * ((isqrt(isqrt(n)) + (isqrt((isqrt(isqrt(n)) + isqrt(((n * n) // (atan(n) / n))))) * n)) * n))))))
+-2820.0,9,"(round((nroot(n, isqrt(isqrt((n + n)))) * sin(isqrt(n)))) + isqrt(((isqrt(n) * n) + (isqrt((n / atan(isqrt(n)))) ** n))))"
+-2820.0,9,(isqrt((n * (n * isqrt(isqrt(((cos(n) + n) * (n * (n * isqrt(n))))))))) + isqrt(isqrt((n + (n + tan((n * isqrt(n))))))))
+-2820.0,9,(isqrt((isqrt(((((isqrt(isqrt((n * (n * n)))) * n) + isqrt(isqrt(n))) * (cos(n) + n)) * n)) * n)) + isqrt(isqrt(n)))
+-2820.0,9,(isqrt(isqrt(isqrt((n * (n ** isqrt(n)))))) + isqrt((n * (isqrt((((sin(isqrt(n)) * n) + n) * isqrt(n))) * n))))
+-2820.0,9,(isqrt((isqrt((cos(n) + n)) * (isqrt(n) + isqrt((n + n))))) + isqrt(((isqrt(isqrt(((n * n) * n))) * n) * n)))
+-2820.0,9,(isqrt(isqrt(n)) + isqrt(((n + (isqrt(((n + isqrt((n * (cos(n) + atan(n))))) * n)) * isqrt((n * isqrt((atan(n) * n)))))) * n)))
+-2820.0,9,(n + isqrt(((isqrt((isqrt(isqrt(n)) + isqrt((n + n)))) ** isqrt((n + isqrt(n)))) * ((n * isqrt(n)) + isqrt(isqrt(n))))))
+-2820.0,9,(isqrt(((isqrt(isqrt(n)) + (n * isqrt(n))) * (isqrt(((cos(n) + cos(n)) + n)) ** isqrt((n + isqrt(n)))))) + n)
+-2820.0,9,(floor((isqrt(n) + sin(n))) + isqrt(((n + (isqrt((isqrt(isqrt(isqrt(n))) * (isqrt((atan(n) * n)) * (cos(n) + n)))) * n)) * n)))
+-2820.0,9,(isqrt(((isqrt(isqrt(((n * n) * n))) * n) * isqrt((((cos(isqrt(n)) + n) + n) * (cos(n) + n))))) + isqrt(isqrt(n)))
+-2820.0,9,round((n + (n + (cos(((n // atan(isqrt((isqrt(n) * n)))) + sin(isqrt(n)))) * isqrt((isqrt(n) * n))))))
+-2820.0,9,(isqrt(isqrt(((n + tan((n * isqrt(n)))) + n))) + isqrt(((isqrt(((n * isqrt(((isqrt(n) * n) + isqrt(n)))) + isqrt(n))) * n) * n)))
+-2819.0,9,(isqrt(isqrt((n + (tan((n * isqrt(n))) + n)))) + isqrt(((n * isqrt(isqrt((((n + (isqrt(n) + n)) * n) * n)))) * n)))
+-2819.0,9,"(isqrt(((isqrt((nroot(n, atan(n)) * n)) * n) * n)) + isqrt(isqrt(nroot(n, atan((atan(isqrt(n)) / acos(log_{((n + n) + n)}(isqrt(n)))))))))"
+-2819.0,9,(isqrt((isqrt((isqrt(n) * (n + (n <= (n / cos(n)))))) * (n * n))) + isqrt((isqrt(n) + isqrt(((n + n) * n)))))
+-2819.0,9,"round((atan(n) * (isqrt((isqrt((sin(n) + n)) * (max(tan((n + n)), sin(n)) + (n * isqrt(isqrt((n + n))))))) + n)))"
+-2819.0,9,round((atan(n) + ((atan(n) ** atan((n * n))) * isqrt((n + (isqrt((n * (isqrt((n + isqrt(n))) * n))) * n))))))
+-2819.0,9,(isqrt((isqrt(n) + (isqrt(isqrt(((isqrt(n) + n) ** isqrt(((isqrt(n) + n) * (atan(n) * isqrt((isqrt(n) + isqrt(n))))))))) * n))) + n)
+-2819.0,9,(n + isqrt(((isqrt(n) - n) + ((isqrt(((atan(n) + n) * isqrt(n))) ** isqrt(((n + cos(n)) + cos(n)))) * n))))
+-2819.0,9,(isqrt((n * ((n * isqrt((n * isqrt((atan(n) * n))))) + n))) + isqrt(isqrt((n + (tan((isqrt(n) * n)) + n)))))
+-2819.0,9,"(n + isqrt(max(n, ((n * (isqrt((n * isqrt((isqrt(n) + n)))) ** isqrt((n // isqrt(isqrt((n + n))))))) - isqrt(n)))))"
+-2819.0,9,(isqrt(isqrt((tan((isqrt(n) * n)) + (n + n)))) + isqrt(((isqrt((((n + cos(n)) + (isqrt(n) * n)) + n)) * n) * n)))
+-2819.0,9,(isqrt(isqrt(isqrt(((n * n) * (n ** isqrt((isqrt((n + cos(n))) // isqrt(n)))))))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-2819.0,9,(((n // cos(cos(isqrt(isqrt(n))))) // atan(cos(cos(isqrt((n // atan(cos(sin(isqrt(n)))))))))) + isqrt((n // cos(cos(isqrt(n))))))
+-2819.0,9,(n + isqrt(((n + isqrt((n * isqrt(n)))) * isqrt((n * (isqrt((n * isqrt((n + isqrt(n))))) ** isqrt((n + cos(n)))))))))
+-2819.0,9,(isqrt(isqrt(n)) + isqrt(((isqrt((n * (isqrt((isqrt(n) * n)) + n))) * (isqrt((n + cos(n))) + isqrt((n * atan(n))))) * n)))
+-2819.0,9,(isqrt((isqrt(isqrt((n * ((n + (atan(n) * n)) * n)))) * (n * n))) + isqrt(isqrt((n + ((isqrt(n) + n) / isqrt(isqrt((isqrt(n) ** isqrt(n)))))))))
+-2819.0,9,(isqrt(((n * isqrt((n + isqrt(((isqrt((cos(n) + n)) * n) * n))))) * n)) + isqrt((isqrt(n) * ((cos(n) / n) + n))))
+-2819.0,9,(isqrt(((isqrt((n + n)) + isqrt(n)) * isqrt((cos(n) + n)))) + isqrt(((n * isqrt((n * isqrt((isqrt(n) + n))))) * n)))
+-2819.0,9,(isqrt(((n * n) * isqrt((isqrt(n) + ((isqrt(n) + isqrt(isqrt(n))) * (cos(n) + n)))))) + isqrt(isqrt(isqrt((n ** isqrt((n + n)))))))
+-2819.0,9,(isqrt(isqrt((((isqrt((n + isqrt(n))) * n) + isqrt(((n ** isqrt(n)) // n))) ** isqrt((log_{atan(n)}(n) + n))))) + n)
+-2818.0,9,(isqrt(isqrt((((n * isqrt((n * isqrt(isqrt((n ** isqrt((isqrt(n) + n)))))))) * n) * (n ** isqrt((tan(cos(n)) + n)))))) + n)
+-2818.0,9,"(isqrt((isqrt((isqrt(((cos(n) % n) * n)) + n)) * nroot(n, cos(cos(isqrt((atan(n) * isqrt((cos(n) % (n * n)))))))))) + n)"
+-2818.0,9,(isqrt((isqrt(isqrt((((isqrt(n) // atan(n)) + n) ** isqrt(((n + (n + (cos(n) + n))) + n))))) * (isqrt(isqrt(n)) + n))) + n)
+-2818.0,9,(isqrt(((isqrt((n + n)) + isqrt(n)) * isqrt((isqrt(n) + isqrt(n))))) + isqrt((n * (n * isqrt(isqrt(((n * n) * n)))))))
+-2818.0,9,(isqrt((n / cos(cos(isqrt(n))))) + ((n // cos(cos(isqrt(isqrt(n))))) // sin(cos(cos(sin(isqrt(((n * sin(isqrt(n))) + n))))))))
+-2818.0,9,(n + isqrt((isqrt(((isqrt((sin(n) + n)) * n) * ((isqrt((isqrt(n) + n)) * n) // atan(n)))) * (cos((n * n)) + n))))
+-2818.0,9,(n + isqrt((isqrt((((cos(n) + n) // cos(atan(isqrt(n)))) ** isqrt((n + isqrt(n))))) + (n ** isqrt((n // atan(isqrt(n))))))))
+-2818.0,9,(isqrt((isqrt(isqrt(((n + n) * isqrt(n)))) ** isqrt(isqrt((((n * isqrt((n + (n + n)))) * n) * n))))) + isqrt(((n + n) * n)))
+-2818.0,9,(isqrt(isqrt(n)) + isqrt(((n + (isqrt(((n + isqrt((isqrt(n) + n))) * (cos(n) + n))) * isqrt((n * isqrt((atan(n) * n)))))) * n)))
+-2818.0,9,(n + isqrt((isqrt(((n * isqrt((((n + isqrt(n)) * isqrt(n)) + (n * sin(n))))) * n)) * (cos((n * n)) + n))))
+-2818.0,9,(n + isqrt((isqrt((n * (n * isqrt((n * isqrt(((n * isqrt(isqrt((n + n)))) + isqrt(n)))))))) * (n + cos((n * n))))))
+-2818.0,9,(isqrt(isqrt(isqrt((n ** isqrt((n + n)))))) + isqrt((n * (n * isqrt((isqrt((isqrt((isqrt(n) * (n + isqrt((n + n))))) + n)) * (n + atan(n))))))))
+-2818.0,9,((n // sin(isqrt((isqrt(n) ** atan(n))))) + (floor((n + cos(n))) + (neg(n) % isqrt((isqrt(n) * (n ** isqrt(isqrt((n + n)))))))))
+-2818.0,9,(n + isqrt(isqrt(((isqrt((n + isqrt(n))) * (n + isqrt(isqrt(((n ** isqrt(n)) / n))))) ** isqrt((log_{atan(n)}(n) + n))))))
+-2818.0,9,(isqrt(((cos((n * n)) + n) * isqrt((n * (isqrt((n * isqrt(((isqrt(n) + n) * isqrt(isqrt((n + n))))))) * n))))) + n)
+-2818.0,9,(isqrt(isqrt((acos(sin(cos(isqrt((isqrt(n) * n))))) * n))) + isqrt((((n * isqrt((isqrt((atan(n) * n)) * n))) + n) * n)))
+-2818.0,9,(n + (isqrt((n * (round((cos((n * n)) + n)) // cos(cos(cos(tan((n + n)))))))) // cos(atan(cos(sin(cos(n)))))))
+-2818.0,9,(isqrt(((tan(cos((n * n))) + n) * isqrt(((n + (n * (isqrt(isqrt(((isqrt(n) + n) + n))) * n))) * isqrt(n))))) + n)
+-2818.0,9,"(isqrt((isqrt(n) * (cos(n) + n))) + min(isqrt((n * (isqrt(isqrt((n * (n * n)))) * n))), (isqrt(isqrt(n)) + (n + n))))"
+-2818.0,9,(isqrt(isqrt((((isqrt((n + isqrt(n))) * n) + isqrt((n ** (isqrt(n) // atan(n))))) ** isqrt((log_{atan(n)}(n) + n))))) + n)
+-2818.0,9,(n + (((n // cos(cos(isqrt(isqrt(n))))) // atan(atan((n // isqrt(n))))) // atan((n // isqrt((isqrt((isqrt(n) * n)) * n))))))
+-2818.0,9,(isqrt(((n * isqrt(((n + isqrt(((isqrt(n) ** isqrt((n + isqrt(n)))) * n))) ** isqrt((tan(cos(n)) + n))))) + isqrt(n))) + n)
+-2818.0,9,"round(max((atan(n) * (n + (isqrt(max((n + tan((n + n))), (tan(sin(n)) + n))) ** atan(((tan(n) % n) * n))))), ((tan(n) % n) ** atan(n))))"
+-2818.0,9,((n + isqrt(isqrt((((n * isqrt((isqrt(n) + n))) + isqrt(((isqrt(n) ** isqrt(n)) * isqrt((n + isqrt(n)))))) ** isqrt(((isqrt(n) + acos(sin(n))) + n)))))) / isqrt(isqrt(n)))
+-2817.0,9,round((isqrt((((isqrt((n * isqrt((atan(n) * n)))) * n) + isqrt((n * (isqrt((sin(n) + n)) * n)))) * n)) + sin(isqrt(n))))
+-2817.0,9,(isqrt((n * ((isqrt((isqrt(n) * (n + cos(n)))) * n) + n))) + isqrt(isqrt(((isqrt(n) + n) ** isqrt(isqrt((n + (n + isqrt(n)))))))))
+-2817.0,9,"round(max((isqrt(isqrt(((isqrt((n + n)) * n) ** isqrt(n)))) + n), ((isqrt(n) + (isqrt((cos(n) + n)) * n)) - sin((n * atan(n))))))"
+-2817.0,9,(n + isqrt(isqrt((((isqrt(n) + (n * isqrt(isqrt((n + (n + isqrt(n))))))) * (n ** isqrt((log_{atan(n)}(n) + n)))) * isqrt(n)))))
+-2817.0,9,(isqrt((n * ((n * isqrt(isqrt(((n + isqrt(n)) ** isqrt((n + (n // isqrt(isqrt((n * isqrt(n))))))))))) + isqrt(n)))) + isqrt(isqrt(n)))
+-2817.0,9,(n + isqrt(isqrt(((isqrt((n + isqrt(n))) * (n + isqrt(isqrt(((n ** isqrt(n)) / n))))) ** isqrt(((sin(isqrt(n)) * n) + n))))))
+-2817.0,9,(isqrt(((n + n) * n)) + isqrt(((isqrt((isqrt(n) + isqrt(n))) ** isqrt((n + (isqrt((n + isqrt(n))) * n)))) * isqrt((cos(n) + n)))))
+-2817.0,9,(isqrt(((n + isqrt((n ** isqrt((ceil(tan(sin(isqrt(n)))) + (n + isqrt(n))))))) * n)) + isqrt(isqrt((n ** isqrt((isqrt(n) + (n + isqrt(n))))))))
+-2817.0,9,(isqrt((n + (cos(n) + (sin(isqrt(n)) * n)))) + isqrt((n * (isqrt(((cos(n) + (isqrt(isqrt(n)) + n)) * isqrt(n))) * n))))
+-2817.0,9,(n + isqrt(((isqrt(isqrt(n)) + n) * ((n // (atan(n) ** cos(cos(isqrt(n))))) * isqrt((sin(n) + (cos(n) + (atan(n) + n))))))))
+-2817.0,9,"(isqrt(((n + (isqrt((isqrt((sin(n) + (atan(n) * n))) * n)) * n)) * n)) + isqrt(isqrt(((n // (tan(max(isqrt(n), n)) % n)) * n))))"
+-2817.0,9,(n + isqrt((isqrt(isqrt(((n + isqrt((isqrt(n) ** atan(n)))) ** isqrt(((n + (n - isqrt(n))) + (n + n)))))) * (isqrt(isqrt(n)) + n))))
+-2817.0,9,(isqrt((isqrt(isqrt(((isqrt((isqrt(n) ** atan(n))) + n) ** (n // atan(isqrt((isqrt(n) ** (n // atan(n))))))))) * (isqrt(isqrt(n)) + n))) + n)
+-2816.0,9,(n + isqrt(isqrt(((isqrt(((isqrt(isqrt(n)) + isqrt(n)) ** isqrt(n))) + (isqrt((n + isqrt(n))) * n)) ** isqrt((n + log_{atan(n)}(n)))))))
+-2816.0,9,"(isqrt((max(n, ((isqrt((n * isqrt((atan(n) * n)))) * n) + n)) * n)) + isqrt(isqrt(round((n + (n + tan((isqrt(n) * n))))))))"
+-2816.0,9,(n + isqrt((isqrt((((isqrt(n) * n) + isqrt(isqrt(n))) ** isqrt((n + (n * sin(isqrt(n))))))) + (n // sin(isqrt((n + isqrt(n))))))))
+-2816.0,9,(isqrt(isqrt(isqrt(((n * n) * (n ** isqrt(isqrt((isqrt(isqrt(((n + n) + n))) // isqrt(n))))))))) + isqrt(((n * (n // atan((n // atan(n))))) * n)))
+-2816.0,9,(isqrt((isqrt(isqrt((isqrt((n + isqrt(n))) * ((n + n) * n)))) * (n * n))) + isqrt((isqrt(n) * (cos((cos(n) + n)) + n))))
+-2816.0,9,(isqrt((isqrt(isqrt(((n + isqrt((isqrt(n) * atan(n)))) ** isqrt(((n + (sin(isqrt(n)) * n)) * isqrt(n)))))) * (isqrt(isqrt(n)) + n))) + n)
+-2816.0,9,(isqrt((isqrt((isqrt((((n // isqrt(n)) // cos(sin(n))) ** isqrt(n))) * n)) * n)) + ((n * n) // ceil((n * cos(isqrt(isqrt(n)))))))
+-2816.0,9,(n + isqrt(ceil(((isqrt(n) % n) + ((n * (isqrt((cos(n) + n)) ** isqrt((isqrt(n) + n)))) * isqrt(n))))))
+-2816.0,9,(n + isqrt(((isqrt(isqrt(n)) + n) * isqrt(isqrt(((isqrt((atan(n) + isqrt(n))) + n) ** isqrt(((n + isqrt((((n + n) + n) * n))) + n))))))))
+-2815.0,9,(n + isqrt(isqrt(((isqrt((n + isqrt(n))) * (n + isqrt(isqrt(((n ** isqrt(n)) / n))))) ** isqrt(((n // isqrt(isqrt((n + n)))) + n))))))
+-2815.0,9,(isqrt(isqrt(isqrt(((n // isqrt((isqrt(n) ** isqrt(isqrt((n + n)))))) * (n * n))))) + isqrt((n * (n * (isqrt(isqrt(n)) + isqrt((n * isqrt((n * atan(n))))))))))
+-2815.0,9,(n + isqrt((isqrt((isqrt((n + (n * isqrt(n)))) * (n ** isqrt((n + (isqrt((n + n)) + isqrt(isqrt(n)))))))) * isqrt((n + isqrt(n))))))
+-2815.0,9,(n + isqrt(isqrt(((isqrt((n + isqrt(n))) * (n + isqrt((isqrt(n) ** isqrt((isqrt(n) * atan(n))))))) ** isqrt(((sin(isqrt(n)) * n) + n))))))
+-2815.0,9,(isqrt(isqrt(((n + ((isqrt(n) + n) * isqrt((isqrt(n) + n)))) / isqrt(n)))) + isqrt((n * (n * isqrt(((isqrt(n) + n) * isqrt(((isqrt(n) * isqrt(n)) + n))))))))
+-2815.0,9,"(n + isqrt((n + isqrt(((isqrt(isqrt((n ** isqrt(n)))) + (isqrt(isqrt(nroot(n, acos(sin(isqrt(n)))))) * n)) ** isqrt(((cos(n) + n) + n)))))))"
+-2815.0,9,(isqrt(isqrt(isqrt((n * (n ** isqrt(n)))))) + isqrt((n * (isqrt((isqrt((((isqrt(isqrt(((n * ((n + n) + n)) * n))) + n) * n) * n)) + atan(n))) * n))))
+-2815.0,9,(isqrt((isqrt(n) + isqrt(((n * (n * isqrt(isqrt(isqrt(((n * n) * n)))))) * (isqrt(n) * (n ** isqrt((tan(cos(n)) + n)))))))) + n)
+-2815.0,9,(isqrt(((cos((cos(n) + n)) + n) * isqrt(n))) + isqrt((n * (n * isqrt((isqrt(((n ** isqrt((cos(n) + n))) * isqrt(n))) + n))))))
+-2815.0,9,(isqrt((isqrt((isqrt(n) + n)) * (n + atan(n)))) + isqrt((isqrt((n ** isqrt((n + (n // isqrt(isqrt((n + n)))))))) * (n + isqrt(n)))))
+-2815.0,9,(n + isqrt((isqrt(isqrt(((isqrt((atan(n) + isqrt(n))) + n) ** isqrt((((n * sin(isqrt(n))) + n) * isqrt(n)))))) * ((cos(n) < n) + n))))
+-2815.0,9,(isqrt(isqrt(isqrt((((isqrt(n) + (n * isqrt(n))) * n) ** isqrt((n + log_{atan(n)}(n))))))) + isqrt(((isqrt((isqrt(n) + n)) * n) * n)))
+-2814.0,9,"(n + isqrt(((n * (isqrt((isqrt(n) * (n + (atan(n) * n)))) * isqrt((cos(n) + isqrt((n * nroot(n, atan(isqrt(isqrt(n)))))))))) + cos(n))))"
+-2814.0,9,(n + isqrt(isqrt(((isqrt((n + isqrt(n))) * (n + isqrt(isqrt((isqrt(((n * n) ** isqrt(n))) // n))))) ** isqrt((n + (n * sin(isqrt(n)))))))))
+-2814.0,9,(n + isqrt(((n + isqrt(isqrt(n))) * isqrt(isqrt(((isqrt((isqrt(n) + atan(n))) + n) ** isqrt(((n * isqrt((n + n))) + (cos(n) * n)))))))))
+-2814.0,9,(isqrt((isqrt(n) + n)) + isqrt(((isqrt(((n + n) * isqrt(n))) + n) * isqrt((n ** isqrt((n + isqrt((n + ((isqrt(n) + n) + n))))))))))
+-2814.0,9,(isqrt((isqrt(((n * isqrt(n)) // sin(isqrt(((tan(isqrt((n + n))) % n) + n))))) * (n - (n % (sin(n) - n))))) + n)
+-2814.0,9,(n + isqrt((isqrt(n) * isqrt(((isqrt(isqrt(((n + n) ** isqrt((n + isqrt(n)))))) + n) ** isqrt((((isqrt(n) + cos(n)) + isqrt(n)) + n)))))))
+-2814.0,9,(n + isqrt(isqrt(((isqrt((isqrt((n + (n + tan(n)))) ** isqrt(n))) + (n * isqrt((n + isqrt(n))))) ** isqrt((n + (n * sin(isqrt(n)))))))))
+-2814.0,9,(n + isqrt(isqrt(((((n // isqrt(isqrt(((n + cos(n)) * isqrt(n))))) * isqrt((n + isqrt(n)))) + isqrt((n + cos(n)))) ** isqrt(((n + cos(n)) + n))))))
+-2814.0,9,(isqrt(isqrt((((isqrt(n) ** isqrt(isqrt((n + (cos(n) + n))))) + (isqrt((n * atan(n))) * n)) ** isqrt(((sin(isqrt(n)) * n) + n))))) + n)
+-2813.0,9,(isqrt(((isqrt((isqrt(((isqrt((n // atan(isqrt(n)))) * n) // atan(n))) * n)) * (cos(isqrt(n)) + n)) * isqrt((isqrt((isqrt(n) + n)) * n)))) + n)
+-2813.0,9,(n + isqrt(isqrt(((isqrt((n + isqrt(n))) * (n + isqrt((isqrt(n) ** isqrt((isqrt(n) ** atan(n))))))) ** isqrt(((n // isqrt(isqrt((n + n)))) + n))))))
+-2813.0,9,(isqrt(isqrt((((isqrt(isqrt(((n ** isqrt(n)) / n))) + n) * isqrt((n + isqrt(n)))) ** isqrt(((isqrt(n) + isqrt((isqrt(n) + isqrt(n)))) + n))))) + n)
+-2813.0,9,(n + isqrt(((isqrt(((n + isqrt((isqrt((isqrt(n) * (n + isqrt(n)))) ** isqrt((isqrt(n) + n))))) ** isqrt((n / atan(isqrt(n)))))) * n) + isqrt(n))))
+-2812.0,9,(n + isqrt(isqrt(((isqrt(((isqrt(n) ** isqrt(n)) * isqrt(n))) + (isqrt((isqrt(n) + n)) * n)) ** isqrt(((isqrt((isqrt(n) + isqrt(n))) + isqrt(n)) + n))))))
+-2812.0,9,(isqrt(isqrt(((isqrt(isqrt((n ** isqrt((n + isqrt(n)))))) * (n ** isqrt((n + (isqrt(n) + isqrt(n)))))) * (isqrt(n) + n)))) + n)
+-2812.0,9,(isqrt((isqrt(isqrt(((n + isqrt(isqrt((n + (cos(n) + n))))) ** isqrt((isqrt((isqrt(n) + (n + isqrt(n)))) * (n + atan(n))))))) * (n + isqrt(isqrt(n))))) + n)
+-2812.0,9,(isqrt(((sin(n) + n) * isqrt((((cos((n * n)) + n) * isqrt((((cos((n * n)) + n) * n) * isqrt(n)))) * isqrt((n + isqrt(n))))))) + n)
+-2812.0,9,(isqrt(isqrt(((isqrt((n ** isqrt((isqrt(n) + atan(n))))) + (n * isqrt((atan(n) * n)))) ** isqrt((n + (isqrt(n) + isqrt((isqrt(n) + isqrt(n))))))))) + n)
+-2811.0,9,(n + isqrt(isqrt(((isqrt(isqrt(isqrt(((n * (isqrt(n) * n)) ** isqrt(n))))) + (n * isqrt((n + isqrt(n))))) ** isqrt((n + (isqrt((n + n)) + atan(n))))))))
+-2811.0,9,"(isqrt((isqrt(n) + isqrt((isqrt(nroot(n, cos(sin((cos((cos(sin((n + n))) + n)) + n))))) * (n * (n ** isqrt((n + (isqrt(n) + isqrt(n)))))))))) + n)"
+-2810.0,9,(isqrt(isqrt(n)) + isqrt(((n + (isqrt(((n + isqrt(isqrt(((n + (n * cos(isqrt(((n * n) - n))))) * n)))) * n)) * isqrt((n * isqrt((atan(n) * n)))))) * n)))
+-2810.0,9,"floor((nroot(n, atan((atan(((isqrt(isqrt(n)) + sin(isqrt((n + isqrt(n))))) + isqrt(n))) + tan(tan(isqrt((n + nroot(n, atan((atan(isqrt(isqrt(n))) + sin(isqrt(n)))))))))))) + n))"
+-2810.0,9,((n + isqrt((((n * isqrt(isqrt(((n + isqrt(n)) + n)))) + cos(n)) * n))) + isqrt(((isqrt((n + cos(n))) * (n + isqrt(n))) % isqrt((n * isqrt(n))))))
+-2809.0,9,"(n + (max(n, (n // tan(n))) // nroot(atan((n // isqrt((n * isqrt((n * isqrt(n))))))), atan(atan(max(atan(atan((isqrt((n + n)) // isqrt(n)))), (n // cos(n))))))))"
+-2809.0,9,(isqrt(((n // atan(isqrt((isqrt((((n * n) * atan((n ** isqrt(n)))) * n)) + (tan(n) + n))))) * (n * n))) + isqrt(isqrt(((tan((isqrt(n) * n)) + n) + n))))
+-2809.0,9,(isqrt((n * (n + (n * isqrt((n * isqrt((n * atan(n))))))))) + ((isqrt(isqrt(((isqrt(n) + n) + n))) * isqrt(isqrt(isqrt(n)))) / isqrt(isqrt(isqrt((n ** isqrt(n)))))))
+-2808.0,9,ceil(((((((round(tan(isqrt(isqrt(n)))) % isqrt(n)) + n) % isqrt((isqrt((n * isqrt(n))) * n))) + n) - (tan((isqrt(n) * n)) <= n)) + (n - sin(isqrt((n + n))))))
+-2808.0,9,(n + isqrt(((isqrt((isqrt(n) * isqrt((n * (isqrt(isqrt(((isqrt(n) * n) + isqrt(n)))) * n))))) // sin((isqrt(isqrt(((n + n) + (n + n)))) / n))) * (cos(n) + n))))
+-2808.0,9,(isqrt((isqrt(n) * isqrt(((isqrt(isqrt(((n + n) ** isqrt((isqrt(n) + n))))) + n) ** isqrt((n + (n * cos(cos(n))))))))) + n)
+-2807.0,9,(isqrt((isqrt(((isqrt((isqrt((isqrt(n) * n)) + cos(n))) + isqrt((isqrt((n ** isqrt((isqrt(n) + n)))) * n))) ** isqrt(((n + cos(n)) + cos(n))))) * (isqrt(n) + n))) + n)
+-2807.0,9,(n + isqrt((((isqrt(isqrt(n)) + n) * isqrt((n * isqrt(((isqrt(n) + n) * isqrt(n)))))) * isqrt((cos(n) + isqrt(((n * isqrt((n * isqrt(n)))) * isqrt((isqrt((n + n)) * n)))))))))
+-2807.0,9,"(isqrt((((isqrt((n * atan(sin(atan(n))))) * min(n, atan(n))) + n) * isqrt(n))) + isqrt((((isqrt(n) + n) * isqrt((round(tan(sin(n))) + (n // sin(sin(atan(n))))))) * n)))"
+-2806.0,9,"if(round(tan(isqrt(n))), if(round(tan(isqrt((ceil((n - atan(n))) + n)))), (n + (n // atan(n))), (ceil(((sin((sin(n) + sin(n))) + n) - atan(neg(n)))) + n)), (n + isqrt(nroot(n, sin(n)))))"
+-2806.0,9,(isqrt((isqrt((isqrt((n * (n + isqrt(((n + (n + n)) * n))))) ** isqrt(((isqrt((n + n)) + atan(n)) + n)))) * isqrt((isqrt((isqrt(n) * (isqrt(n) ** isqrt(n)))) + n)))) + n)
+-2806.0,9,"(n + isqrt(isqrt(((isqrt((n ** isqrt(isqrt((atan(n) * (isqrt(n) + n)))))) + (isqrt((isqrt(n) + n)) * n)) ** isqrt((n - (sin(n) - (isqrt(n) + nroot(atan(n), isqrt(isqrt(n)))))))))))"
+-2805.0,9,"(isqrt(isqrt(((isqrt(isqrt((isqrt(n) + (n + n)))) * (n + (isqrt(n) * (n * n)))) * (n ** isqrt(min(min((n + cos(n)), (n ** isqrt(n))), n)))))) + n)"
+-2805.0,9,"(isqrt(max((n * (n + ((n - atan(n)) * cos((n / sin(isqrt(n))))))), ((isqrt(n) * max((((neg(isqrt(n)) % n) + n) / atan(n)), n)) / sin(isqrt((n + isqrt(n))))))) + n)"
+-2804.0,9,(isqrt(isqrt(((isqrt((n + isqrt(n))) * (n + isqrt(isqrt((n ** isqrt(((cos(n) + n) * isqrt(n)))))))) * (n ** isqrt(((isqrt(n) + n) + isqrt(n))))))) + n)
+-2803.0,9,isqrt(((isqrt((isqrt((isqrt(n) + n)) * ((n + isqrt(isqrt(((cos(n) + n) * isqrt(n))))) ** isqrt((cos(n) + n))))) + n) * (n + floor((n + atan(n))))))
+-2802.0,9,(isqrt((((isqrt((atan(n) * n)) * n) + (isqrt(((cos(n) + n) // isqrt(isqrt(n)))) * n)) * n)) + isqrt(isqrt(isqrt(((n * isqrt((n + (n ** isqrt(isqrt((n + n))))))) * isqrt(((n ** isqrt(n)) * n)))))))
+-2801.0,9,(n + isqrt((n + isqrt((((isqrt((isqrt(n) + n)) * n) + (isqrt(n) * isqrt(isqrt((isqrt(n) * (cos(n) + n)))))) ** isqrt((isqrt(n) * (cos(n) + (n / isqrt(isqrt((isqrt(n) * (cos(n) + n)))))))))))))
+-2801.0,9,(n + isqrt((isqrt(isqrt(((n ** isqrt((n + (n * atan(isqrt((isqrt((n * (n + (n * isqrt(n))))) * isqrt(n)))))))) * ((isqrt(n) ** isqrt(n)) + (n + isqrt((n + isqrt(n)))))))) * (isqrt(isqrt(n)) + n))))
+-2800.0,9,"(isqrt((isqrt((n * ((n * isqrt((n * isqrt(n)))) + n))) * (n + isqrt((isqrt(((isqrt((n // (tan(n) % n))) * isqrt(n)) * (isqrt((n // min(n, atan(n)))) * n))) * ((n + n) + n)))))) + isqrt(isqrt(n)))"
+-2799.0,9,(n + isqrt(isqrt((((n + isqrt(isqrt(((isqrt(n) ** isqrt(n)) * isqrt(n))))) * isqrt((n + isqrt(n)))) ** isqrt(((isqrt(n) + isqrt(n)) + n))))))
+-2797.0,9,(isqrt(isqrt(((isqrt((isqrt(n) + n)) * (isqrt(isqrt((n ** isqrt((atan(n) + isqrt(n)))))) + n)) ** isqrt(((n / atan(isqrt((n + n)))) + n))))) + n)
+-2795.0,9,"((n * isqrt(isqrt((n + n)))) + isqrt((isqrt((max(((n // sin(sin(isqrt((n + n))))) + (max(tan((n * isqrt(n))), (n // isqrt((n + n)))) ** isqrt(n))), ((isqrt(isqrt(n)) ** isqrt(isqrt(n))) // sin(isqrt(n)))) ** isqrt(n))) + n)))"
+-2765.0,9,"(n + isqrt(max(max(max(max(max((isqrt(((n + isqrt((isqrt(((isqrt(n) * n) * n)) * n))) * n)) / sin((n / sin(sin(n))))), (isqrt((isqrt(((isqrt(n) * n) * (n + n))) * n)) / sin(((n * n) * n)))), (n * (isqrt((isqrt(n) + n)) * (n * sin(cos(n)))))), n), ((n + n) / tan(n))), (n * (tan((n + (n + n))) * (n * sin(cos(n))))))))"
+-2023.0,8,"(isqrt(((n * isqrt((nroot(n, atan(n)) * n))) * n)) + isqrt(isqrt(isqrt((n * (n * n))))))"
+-2020.0,8,(isqrt((n * (n * (n // atan((n // atan(n))))))) + isqrt(isqrt(((n + isqrt(n)) + n))))
+-2020.0,8,(n + isqrt((n * (isqrt((isqrt(n) + (n * isqrt(n)))) ** isqrt((cos(n) + n))))))
+-2020.0,8,(isqrt(((n * isqrt(isqrt(((n * n) * n)))) * n)) + isqrt(((cos(n) + n) * isqrt(n))))
+-2020.0,8,(isqrt(isqrt(isqrt((n * (n * n))))) + isqrt(((n * n) * isqrt((((n * atan(n)) * isqrt(n)) + n)))))
+-2020.0,8,(n + floor((cos(n) + floor((n / cos(cos(cos(cos(isqrt((isqrt(n) + n)))))))))))
+-2020.0,8,(n + (((cos(n) // n) + n) // sin(cos(sin(cos((isqrt(n) + sin(n))))))))
+-2019.0,8,(isqrt(isqrt((n + (isqrt(n) + n)))) + isqrt((n * (n * isqrt(((n + (n + sin(n))) * isqrt(n)))))))
+-2019.0,8,(isqrt(((isqrt((isqrt(n) * ((n + n) + sin(n)))) * n) * n)) + isqrt(isqrt(((atan(n) * n) + n))))
+-2019.0,8,(isqrt(((isqrt((n * atan(n))) + n) * (n * isqrt(isqrt(((n * n) * n)))))) + isqrt(isqrt(n)))
+-2018.0,8,(isqrt((isqrt(n) * (cos(n) + n))) + isqrt((n * (n * isqrt((n * isqrt((isqrt(n) + n))))))))
+-2018.0,8,((isqrt(((n * isqrt(isqrt(((n * n) * n)))) * n)) // sin(isqrt(isqrt((isqrt(((n + n) * n)) + n))))) + isqrt(n))
+-2017.0,8,"round(max((isqrt(n) + n), ((isqrt(n) + (isqrt((cos(n) + n)) * n)) - sin((n * atan(n))))))"
+-2017.0,8,(isqrt(isqrt(isqrt(((n * n) * n)))) + isqrt((n * ((isqrt((n * isqrt(isqrt((n * (isqrt(n) * n)))))) * n) + n))))
+-2017.0,8,(isqrt(isqrt(isqrt((n * (n * n))))) + isqrt((n * ((isqrt((n * isqrt((n * atan(n))))) * n) + n))))
+-2017.0,8,(isqrt(isqrt(isqrt((n * (n * n))))) + isqrt((n * (n * isqrt(isqrt(((isqrt(n) + (n + n)) * (n * n))))))))
+-2017.0,8,(isqrt((((n * isqrt(((n + cos(n)) // sin(isqrt(isqrt(isqrt(n))))))) * n) // atan(n))) + n)
+-2016.0,8,"(isqrt(isqrt((n ** isqrt((isqrt(n) + n))))) + (n // atan(cos(cos(isqrt((n + nroot(n, atan(isqrt(n))))))))))"
+-2016.0,8,(isqrt((n * (isqrt((isqrt((n * (n * n))) + n)) * n))) + isqrt(isqrt(((isqrt(n) + n) + n))))
+-2016.0,8,(isqrt(isqrt((isqrt(n) + (n + n)))) + isqrt((((isqrt((n * isqrt((atan(n) * n)))) * n) + n) * n)))
+-2015.0,8,(isqrt(isqrt((isqrt((isqrt(n) + n)) * n))) + isqrt(((n * n) * isqrt((n + isqrt((n * (n * n))))))))
+-2015.0,8,(n + isqrt(isqrt((((isqrt((n + isqrt(n))) * n) + isqrt(n)) ** isqrt(((isqrt(n) + n) + isqrt(n)))))))
+-2015.0,8,(n + isqrt(isqrt((((isqrt((atan(n) * n)) * n) + isqrt(n)) ** isqrt(((n + isqrt(n)) + isqrt(n)))))))
+-2015.0,8,(isqrt(isqrt(((isqrt(n) + (isqrt((atan(n) * n)) * n)) ** isqrt(((sin(isqrt(n)) * n) + n))))) + n)
+-2015.0,8,(n + isqrt(isqrt((((n * isqrt((n + isqrt(n)))) + isqrt(n)) ** isqrt((n + (sin(isqrt(n)) * n)))))))
+-2015.0,8,(isqrt((n * (isqrt(isqrt((isqrt(n) * (n * ((n * n) + isqrt(n)))))) * n))) + isqrt(isqrt((isqrt(n) + (n + n)))))
+-2015.0,8,round(((n / ((isqrt(n) + (n // isqrt(isqrt((n + (isqrt(n) + (isqrt(n) * n))))))) / n)) + n))
+-2015.0,8,(n + isqrt(isqrt(((isqrt(n) + (n * isqrt((n + isqrt(n))))) ** isqrt((n // cos(isqrt((atan(n) * isqrt(n))))))))))
+-2015.0,8,ceil(((((n // sin(isqrt(isqrt(n)))) + n) + cos((n * n))) - sin(isqrt(((isqrt(n) + n) + n)))))
+-2014.0,8,(((n // cos(cos(isqrt(isqrt(n))))) // atan(cos(cos(tan(isqrt((n + (n // atan((n // atan(n))))))))))) + isqrt(n))
+-2014.0,8,(n + isqrt(isqrt(((isqrt((isqrt(n) + n)) * (isqrt(isqrt(n)) + n)) ** isqrt(((sin(isqrt(n)) * n) + n))))))
+-2014.0,8,(isqrt(((cos(n) + n) * isqrt(n))) + isqrt(((isqrt(((n + isqrt(isqrt(n))) * isqrt((sin(n) + n)))) * n) * n)))
+-2014.0,8,(n + (isqrt(((isqrt((atan(n) * n)) + n) * n)) // atan((n // isqrt((isqrt((isqrt(n) * n)) * n))))))
+-2013.0,8,"(n + isqrt((isqrt((n // sin(isqrt(((n + cos(n)) + n))))) * nroot(n, cos(cos(cos(cos(cos(cos((isqrt(n) + n)))))))))))"
+-2013.0,8,"round((nroot((n * n), atan(n)) + (isqrt(n) * sin(sin((cos(sin(nroot(n, atan(n)))) // cos(n)))))))"
+-2013.0,8,"(isqrt(((sin((n + n)) + n) * max(isqrt((n + n)), (cos((isqrt(n) + cos(n))) % (n + n))))) + n)"
+-2013.0,8,round(((atan(isqrt(((n + n) ** isqrt(isqrt((n + isqrt(((n + n) * n)))))))) * floor((cos(n) + n))) + n))
+-2013.0,8,(n + isqrt(((atan(((cos((n * n)) * n) * n)) + n) * (n + ((cos(n) * n) % n)))))
+-2012.0,8,(isqrt(((((n * isqrt(((atan(n) + n) + tan(sin((n + isqrt(isqrt(n)))))))) // atan(n)) * n) + isqrt(n))) + n)
+-2012.0,8,"(n + isqrt((isqrt(((n * isqrt(((n * isqrt(n)) + (n * min(n, sin(n)))))) * n)) * (cos((n * n)) + n))))"
+-2012.0,8,"floor((cos((n * n)) + (min((n / cos(sin(sin((n * n))))), (n / cos(cos(atan(neg(cos(n))))))) + n)))"
+-2012.0,8,"round(((atan(n) * n) + isqrt(max((cos((n - sin(n))) * ((n + sin(n)) * n)), n))))"
+-2011.0,8,(isqrt((n + isqrt(n))) + isqrt(((n * ((isqrt(isqrt(((n + n) + (isqrt(n) + n)))) * n) * isqrt(n))) + sin(n))))
+-2011.0,8,(n + isqrt((n + isqrt((((n * isqrt((n + isqrt(n)))) + isqrt(n)) ** isqrt((n + log_{atan(n)}((isqrt(n) * isqrt(n))))))))))
+-2011.0,8,(n + isqrt(((n * isqrt((n / sin(isqrt(((cos(n) + n) + n)))))) / atan(atan(atan(cos(cos(isqrt((n / atan(atan(atan(n)))))))))))))
+-2011.0,8,(isqrt((isqrt(n) + (n * isqrt(isqrt(((isqrt(n) + n) ** isqrt((isqrt(((n * n) * n)) + n)))))))) + n)
+-2011.0,8,"(n + isqrt((n + isqrt((((isqrt((n + isqrt(n))) * n) + isqrt(n)) ** isqrt((n * nroot(isqrt(n), isqrt(isqrt((n + n)))))))))))"
+-2010.0,8,(isqrt(((isqrt(isqrt(n)) + n) * isqrt(isqrt(((isqrt(isqrt(n)) + n) ** isqrt(((n * (isqrt(n) * atan(n))) + n))))))) + n)
+-2010.0,8,"((n // atan(ceil((cos((n * n)) % n)))) + max(n, (isqrt((cos(n) + (n * atan(n)))) ** isqrt((n + cos(n))))))"
+-2009.0,8,"max(round((cos(tan(isqrt((n + n)))) + (n + n))), (n // tan((isqrt(((cos(n) + n) + n)) / (cos(n) + n)))))"
+-2009.0,8,(n + isqrt((n + isqrt((((n * isqrt((isqrt(n) + n))) + isqrt(tan(tan((isqrt(n) + isqrt(n)))))) ** isqrt(((cos(n) + n) * isqrt(n))))))))
+-2008.0,8,(isqrt((((n * isqrt((isqrt(isqrt(((n ** isqrt(n)) * isqrt(n)))) * n))) + n) * n)) + isqrt(isqrt((isqrt(n) + (n + n)))))
+-2008.0,8,(n + isqrt((((n * isqrt(n)) + cos(n)) + (n * (isqrt(isqrt(((n // cos(sin(isqrt(n)))) + n))) // sin(isqrt((n + (cos(n) + n)))))))))
+-2008.0,8,((((n // atan((n / atan(n)))) // cos(cos(sin(isqrt(((n + n) + cos(n))))))) // cos(atan(sin(sin(n))))) + n)
+-2008.0,8,(n + isqrt(isqrt(((n ** isqrt(((cos(n) + n) * isqrt(n)))) * (n + (n + ((n + n) // (tan(n) % n))))))))
+-2008.0,8,"(((n // atan(if((cos(n) // n), (sin(isqrt((n + atan(n)))) * n), nroot(isqrt((n + n)), n)))) // atan(isqrt(isqrt(n)))) + n)"
+-2008.0,8,(isqrt((n * ((atan(n) + n) * isqrt((cos(n) + n))))) + (n // atan(((n // isqrt(n)) / isqrt(isqrt((n + (n // atan(atan(atan(n)))))))))))
+-2008.0,8,"max((isqrt((isqrt(n) ** (tan(tan(cos((tan(tan(tan(n))) // cos(n))))) % n))) + n), (n // acos(sin(isqrt((tan(tan(n)) % n))))))"
+-2007.0,8,"(isqrt(max((tan((n * tan(n))) % (n * ((isqrt(n) * n) + sin(n)))), (tan(n) % (n * ((sin(cos(n)) * n) * isqrt(n)))))) + n)"
+-2007.0,8,(n + isqrt((isqrt(isqrt((((n + isqrt(isqrt(n))) ** isqrt((n * isqrt((n + isqrt(n)))))) * (isqrt(isqrt(n)) + n)))) * (isqrt(isqrt(n)) + n))))
+-2007.0,8,"round(max((n * (isqrt((n + cos(n))) + sin((sin(((n + n) % cos((isqrt(n) < n)))) % n)))), ((n + n) * sin(isqrt(n)))))"
+-2006.0,8,(isqrt((n + ((n + (isqrt(n) + cos((n * n)))) * (n // cos(cos(ceil(tan(isqrt((n // cos(cos(sin(cos(n)))))))))))))) + floor((cos(n) + n)))
+-2005.0,8,"(isqrt(max((tan((n * tan(n))) % (n * ((isqrt(n) * n) + sin(n)))), (tan(n) % (n * ((isqrt(n) + isqrt((n + n))) * isqrt(n)))))) + n)"
+-2004.0,8,((n + isqrt((((n // (atan(n) + isqrt(n))) // atan(n)) * n))) + ((n + cos(n)) // log_{(n + n)}((n + (n // isqrt((atan(n) + n)))))))
+-2003.0,8,(isqrt(isqrt(((isqrt(isqrt(((isqrt(n) + n) + n))) * n) * ((isqrt(n) + n) ** isqrt(((n + n) + cos(n))))))) + n)
+-2003.0,8,(isqrt((isqrt(n) + (isqrt((sin(n) + n)) * (isqrt(((n + isqrt(isqrt((n * (n + n))))) * isqrt((isqrt((n * isqrt((n * isqrt(n))))) * n)))) * n)))) + n)
+-2003.0,8,"(isqrt((n * (n * isqrt((n + n))))) + isqrt((isqrt(n) * isqrt(isqrt(((isqrt(isqrt(n)) + n) ** ((n / isqrt(nroot(n, atan(n)))) // atan((n // isqrt(n))))))))))"
+-2002.0,8,"max((isqrt(n) + isqrt(((n / isqrt((n + isqrt(n)))) * ((n // sin(isqrt((n + (n - sin(n)))))) * isqrt(isqrt((n + (isqrt(n) + n)))))))), (n // cos(isqrt(isqrt(n)))))"
+-2001.0,8,(isqrt((isqrt(isqrt((isqrt(n) + ((tan(n) + n) + n)))) * ((((n % cos(n)) // n) + n) * isqrt((n ** isqrt(isqrt(n))))))) + isqrt(((isqrt((n + n)) * n) * n)))
+-2000.0,8,(n + isqrt((n + isqrt((((n * isqrt((n * atan(n)))) + isqrt(isqrt(n))) ** isqrt(((n + cos(n)) * isqrt(n))))))))
+-2000.0,8,(n + isqrt((n + isqrt((((isqrt((n + isqrt(n))) * n) + isqrt(isqrt(n))) ** isqrt(((cos(n) + n) * isqrt(n))))))))
+-1998.0,8,"(n + isqrt((n + (max(((isqrt(n) + n) // tan(isqrt(((n + cos(n)) * n)))), (tan(tan(n)) % (n + sin(isqrt(n))))) ** isqrt(n)))))"
+-1985.0,8,(isqrt((n * (n + n))) + isqrt((isqrt(n) ** (n // atan(isqrt((isqrt(isqrt(n)) + n)))))))
+-1984.0,8,(isqrt((isqrt(n) + n)) + isqrt((((isqrt((isqrt((isqrt(n) + n)) * isqrt(((n * (isqrt(n) + (isqrt((n + cos(n))) + (n * (n * isqrt(isqrt((isqrt(isqrt(n)) * (n + n))))))))) + n)))) + (n + cos(n))) * isqrt((sin(n) + n))) * n)))
+-1944.0,8,"(((cos((n * n)) + n) // sin(isqrt(n))) + max((atan((n // atan(n))) // cos((n + n))), (n // cos(atan(sin(cos((((cos(n) + n) // sin(isqrt((n // atan(n))))) + n))))))))"
+-1919.0,8,"(isqrt(isqrt((max((isqrt((n + n)) + ceil((cos(n) % isqrt(isqrt(((isqrt(n) * (n * isqrt(n))) ** isqrt(n))))))), ((n * (n + tan(n))) // cos(n))) ** isqrt((n * isqrt(isqrt((n + n)))))))) + (n // atan(sin(isqrt(n)))))"
+-1563.2134062786392,7,(((n * n) // isqrt(((isqrt(((n + (n + n)) * atan(n))) + (isqrt(n) * isqrt((isqrt(n) * n)))) + n))) + isqrt((isqrt((isqrt((isqrt((isqrt((n + n)) + isqrt(n))) * n)) * n)) * n)))
+-1407.0,7,"(isqrt((n ** cos(sin(log_{cos(sin(n))}(n))))) + round((n ** atan(nroot(n, isqrt(isqrt(n)))))))"
+-1385.0,7,round(((n ** atan(n)) + isqrt((atan(n) + acos(sin(n))))))
+-1384.0,7,(isqrt(((n * isqrt(isqrt(((n * n) * n)))) * n)) + isqrt((isqrt(n) * n)))
+-1382.0,7,"(isqrt(nroot((sin(min(tan(sin(n)), tan(n))) + n), acos(sin(isqrt(n))))) + n)"
+-1382.0,7,((n + isqrt(((n + isqrt(isqrt(n))) * isqrt(((n + isqrt(isqrt(n))) * isqrt(isqrt(((n ** n) // isqrt(n))))))))) % (n + ((n + isqrt((n + n))) * isqrt(n))))
+-1379.0,7,round((sin(((sin(isqrt(n)) * n) * tan(n))) + isqrt((n * (n * n)))))
+-1378.0,7,"ceil(max(round(((cos(tan(isqrt((n + n)))) + n) + n)), ((n + n) / tan(n))))"
+-1377.0,7,"(round((cos((n + sin((atan(n) * n)))) + n)) + if(floor(tan(n)), n, (isqrt(n) + n)))"
+-1376.0,7,ceil((n / cos(atan((n % (atan((n % (cos((cos(cos(n)) + sin(n))) + isqrt(n)))) + isqrt(n)))))))
+-1374.0,7,"max((n // tan((n / cos(floor(neg(cos(n))))))), (((n / cos(floor((tan(tan(n)) % isqrt(n))))) // atan(n)) + n))"
+-1373.0,7,"round(max(round(((cos((sin((n + isqrt(n))) + n)) + n) + n)), (round(((cos(n) + n) + n)) / tan(n))))"
+-1373.0,7,(isqrt((isqrt(((n + isqrt(isqrt(n))) ** isqrt((n * isqrt((atan(n) * n)))))) + (n ** isqrt((n + sin(n)))))) + n)
+-1373.0,7,"(round((atan(max((isqrt(((cos((n / cos(n))) % n) * n)) // cos(n)), atan(isqrt(n)))) * n)) + n)"
+-1372.0,7,((n + n) + (sin((isqrt((isqrt(((n + atan(n)) * isqrt(n))) * n)) % cos(n))) // sin(isqrt((n + n)))))
+-1371.0,7,"(n + isqrt(max((isqrt(n) / (sin(sin((tan(n) - cos(n)))) / n)), ((n / sin(atan(atan(n)))) / atan(sin(isqrt((n + n))))))))"
+-1370.0,7,"(((cos(n) + n) // sin(atan((isqrt(n) + sin(nroot(n, atan((isqrt(n) + sin((n // atan(isqrt((n + n))))))))))))) + n)"
+-1369.0,7,"round(max(tan(n), (max(n, (n / tan(n))) - (atan((n / sin((n - (isqrt(n) - sin(sin(isqrt(n)))))))) - n))))"
+-1368.0,7,"ceil((n / sin(max(((n * cos(cos(tan((n * sin(cos(sin(n)))))))) * sin(sin(n))), atan(cos(cos(cos((sin(n) * n)))))))))"
+-1367.0,7,"(isqrt(((n * if(floor(tan(nroot(n, atan(n)))), isqrt(n), (max(tan((n + n)), isqrt(n)) + n))) + isqrt(n))) + n)"
+-1365.0,7,(n + isqrt(((isqrt(((n // atan((n / isqrt(isqrt(((n * (isqrt(n) * n)) + n)))))) ** isqrt((n + n)))) * n) + isqrt(n))))
+-1363.0,7,(n + isqrt((n + isqrt(((isqrt(n) + (n * isqrt((n + isqrt(n))))) ** isqrt((n * isqrt(n))))))))
+-1361.0,7,"(isqrt(max((tan((n * tan(n))) % (n * ((isqrt(n) + (n * tan(n))) * isqrt(n)))), (tan(n) % (n * ((isqrt(n) + isqrt((n + n))) * isqrt(n)))))) + n)"
+-1361.0,7,(isqrt((n + isqrt(((isqrt(n) + (n // atan(sin(isqrt((n * isqrt(n))))))) ** isqrt(n))))) + isqrt((n * (isqrt(isqrt(((n + n) + isqrt(n)))) * (atan(n) + n)))))
+-975.5240994400466,6,(((n // atan((n // ((cos(n) + n) // atan(n))))) * isqrt(isqrt((n + n)))) + n)
+-899.0,6,ceil((tan(cos((sin((n * n)) % n))) + (n * isqrt(n))))
+-898.0,6,round((n + (n + atan((n * cos(n))))))
+-897.0,6,round(((cos(tan(isqrt((n + n)))) + n) + n))
+-896.0,6,(isqrt(n) + (n // atan(cos(cos(isqrt((n + n)))))))
+-895.0,6,"(isqrt(((isqrt(nroot(n, cos(atan(atan((n + n)))))) * n) * n)) + 1)"
+-895.0,6,(n + ((cos(n) + n) // sin(isqrt((n // atan(n))))))
+-895.0,6,(n + (floor(((n - (cos(n) % n)) + n)) // atan(n)))
+-895.0,6,((n // sin(cos(cos(tan(isqrt((n + n))))))) + isqrt(n))
+-895.0,6,(n + round((n + cos((n + sin((n * atan(n))))))))
+-895.0,6,(((n // cos(cos((cos(n) // n)))) // atan(n)) + n)
+-895.0,6,round((n + (n + cos((cos(tan(tan(n))) + n)))))
+-895.0,6,round((n + (cos((n + tan((n + n)))) + n)))
+-894.0,6,((n // atan((n ** (isqrt(n) <= (cos(n) % n))))) + n)
+-894.0,6,(isqrt(((n * n) * isqrt((n + n)))) + isqrt((isqrt(n) * n)))
+-894.0,6,"(n + isqrt(nroot(n, atan(atan(atan(cos(cos(sin(isqrt((n + n)))))))))))"
+-893.0,6,((n // atan((n // isqrt((n * isqrt((n * isqrt(n)))))))) + n)
+-893.0,6,(n + (n // atan(((n // isqrt((sin(n) + n))) // isqrt(n)))))
+-893.0,6,round((n + (n + sin((n * sin(cos(isqrt((n + n)))))))))
+-893.0,6,(isqrt(((isqrt((n + n)) + n) * n)) + floor((cos(n) + n)))
+-893.0,6,(isqrt(isqrt(n)) + isqrt((n * (n + (n * isqrt((isqrt(n) * n)))))))
+-893.0,6,(n + isqrt((n * ((n * atan(n)) + (cos(n) * isqrt(n))))))
+-892.0,6,(isqrt((n / (cos(isqrt(n)) % sin(cos(cos(isqrt((n + n)))))))) + n)
+-892.0,6,ceil(((n / isqrt(n)) + isqrt((isqrt((isqrt(n) * n)) * (tan(n) + (n * n))))))
+-892.0,6,round(((n * atan((atan(isqrt(n)) * isqrt((atan(sin(n)) + n))))) + n))
+-892.0,6,"max(((isqrt((sin(n) + n)) * n) + isqrt(isqrt(n))), (n // cos(isqrt(isqrt(n)))))"
+-892.0,6,ceil((n + (sin((n + (n / sin(n)))) % (cos(n) + n))))
+-891.0,6,(isqrt((isqrt(n) * n)) + isqrt(((n + (isqrt((sin(n) + n)) * n)) * n)))
+-891.0,6,(isqrt((((isqrt(n) * cos(n)) + n) * isqrt((n * (n + n))))) + n)
+-891.0,6,"(isqrt(n) + (n // sin(max(sin(isqrt((isqrt(n) * n))), cos(isqrt(isqrt(n)))))))"
+-891.0,6,(isqrt(n) + isqrt((n * ((n / cos(cos(tan(n)))) * isqrt(n)))))
+-891.0,6,ceil(((cos((n // tan(n))) % (cos((n + cos(n))) + n)) + n))
+-891.0,6,(isqrt(isqrt((n * (isqrt(((n + n) * n)) ** isqrt((n + n)))))) + n)
+-890.0,6,(n + isqrt(isqrt(((n * ((isqrt(n) * n) // sin(isqrt((n + n))))) * n))))
+-890.0,6,(ceil((acos(sin(n)) / n)) + isqrt((((n * isqrt((isqrt(n) * n))) + n) * n)))
+-890.0,6,isqrt(((n + isqrt(isqrt(n))) * (n + (isqrt((n ** isqrt((n * isqrt(n))))) + n))))
+-888.0,6,floor(((n + atan(atan((tan(isqrt(n)) * floor(tan(n)))))) + (n / cos(cos(isqrt(n))))))
+-887.0,6,(isqrt((isqrt((isqrt(n) + (n * isqrt(((n + n) ** isqrt((n + n))))))) * (n // atan(n)))) + n)
+-886.0,6,"round(max(round((tan(isqrt(n)) * n)), (cos(((tan(n) + n) + n)) + (n * isqrt(n)))))"
+-883.0,6,"(n + isqrt((isqrt(((n - atan(n)) + n)) * (max((n / cos(n)), ((cos(n) * n) + n)) + n))))"
+-536.0,5,ceil((n / atan(cos(cos((n * cos(sin(isqrt(n)))))))))
+-534.0,5,((n + (isqrt((n + cos(n))) * isqrt(n))) // atan(isqrt(isqrt(n))))
 -42.0,2,(1 - neg(n))
 -41.0,2,(n - (sin((pi / n)) - n))
 -41.0,2,((n + n) - sin((pi / n)))

@@ -1,0 +1,7 @@
+stripe classes against direct division: 4864244 cases, mismatches 0
+home rows of P_s against the small-number pattern: mismatches 0
+primes q in [31, 20000]: 2252; no t within M^2 <= q^2: 14 [31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89]
+least t distribution: {1: 2216, 3: 22}
+   s = 5 (P_s = 5, home-open columns per t 3): q 36, found 22, least t = 1 at 0; largest least t 3; record bound (q^2 - 1)/(2 P_s) at the smallest q: 96
+   s = 7 (P_s = 35, home-open columns per t 15): q 297, found 297, least t = 1 at 297; largest least t 1; record bound (q^2 - 1)/(2 P_s) at the smallest q: 636
+   s = 11 (P_s = 385, home-open columns per t 135): q 1919, found 1919, least t = 1 at 1919; largest least t 1; record bound (q^2 - 1)/(2 P_s) at the smallest q: 6936

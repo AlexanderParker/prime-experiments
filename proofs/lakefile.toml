@@ -2469,3 +2469,57 @@ name = "RangeNearKill"
 
 [[lean_lib]]
 name = "RangeTopBand"
+
+[[lean_lib]]
+name = "GearColumnMutual"
+
+[[lean_lib]]
+name = "GearColumnThree"
+
+[[lean_lib]]
+name = "GearColumnRun"
+
+[[lean_lib]]
+name = "GearColumnStretch"
+
+[[lean_lib]]
+name = "GearColumnPairs"
+
+[[lean_lib]]
+name = "GearColumnGenCheck"
+
+[[lean_lib]]
+name = "GearColumnGen"
+
+[[lean_lib]]
+name = "GearColumnPairClasses"
+
+[[lean_lib]]
+name = "GearColumnX"
+
+[[lean_lib]]
+name = "GearColumnXCheck"
+
+[[lean_lib]]
+name = "GearColumnM"
+
+[[lean_lib]]
+name = "TwinStretchR2"
+
+[[lean_lib]]
+name = "TwinChain"
+
+[[lean_lib]]
+name = "PrimorialFlip"
+
+[[lean_lib]]
+name = "SquareDifference"
+
+[[lean_lib]]
+name = "ParabolaBundles"
+
+[[lean_lib]]
+name = "TransposeBundles"
+
+[[lean_lib]]
+name = "MapWalk"

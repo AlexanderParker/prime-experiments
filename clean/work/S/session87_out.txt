@@ -1,0 +1,29 @@
+C1 strike rule: 1932 cells, exceptions 0 (classes), 0 (one tooth)
+C2 machine 5..7: P = 35; keeping s: [-82, -47, -12, 23, 58, 93]; predicted [-82, -47, -12, 23, 58, 93]
+C2 machine 5..11: P = 385; keeping s: [-1027, -642, -257, 128, 513, 898]; predicted [-1027, -642, -257, 128, 513, 898]
+C2 machine 5..13: P = 5005; keeping s: [-13347, -8342, -3337, 1668, 6673, 11678]; predicted [-13347, -8342, -3337, 1668, 6673, 11678]
+C3 centre: s in -300..300 with centre open at every cut: [0]; exceptions 0
+C4 carry against mirror: 324816 cells, exceptions 0; composition exceptions 0
+C5 cut 19, row 23, s = 0 -> s' = -8: carried 183, on the comb 183, equal True; all alignments about M_s' in the carried range 4309
+C5 cut 19, row 31, s = 0 -> s' = 10: carried 183, on the comb 183, equal True; all alignments about M_s' in the carried range 5813
+C5 cut 31, row 37, s = 0 -> s' = 12: carried 219, on the comb 219, equal True; all alignments about M_s' in the carried range 8271
+C5 cut 31, row 97, s = 0 -> s' = 32: carried 219, on the comb 219, equal True; all alignments about M_s' in the carried range 21689
+C5 cut 19, row 23, s = 1 -> s' = -31: carried 187, on the comb 187, equal True; all alignments about M_s' in the carried range 4317
+C5 cut 19, row 29, s = -3 -> s' = 77: carried 184, on the comb 184, equal True; all alignments about M_s' in the carried range 5431
+C5 cut 31, row 41, s = 5 -> s' = -219: carried 210, on the comb 210, equal True; all alignments about M_s' in the carried range 9172
+C5 cut 31, row 43, s = -7 -> s' = -287: carried 295, on the comb 295, equal True; all alignments about M_s' in the carried range 12834
+C6 own column and teeth: rows 5..97, m in -50..50, 2323 cells, exceptions 0
+   pre-registered 'same sign between home and its image, ends included' fails first at row 5, column 0: pair (-1, 11)
+C7 the moved mirror: rows 5..97, columns -400..400, 18423 cells; pre-registered ends: 24 exceptions; corrected statement: 0 exceptions
+   cut 31, row 97, aligned pairs between home and its image: [(-193, -1), (-157, -37), (-151, -43), (-127, -67), (-97, -97)]
+C8 cut 19, rows 23, 29: t = 667, s = 222; alignments in columns -3000..3000: 1416 = 1 (pp') + 53 (p) + 55 (p') + 1307 (prim); sources verified True
+C8 cut 13, rows 17, 19: t = -323, s = -108; alignments in columns -3000..3000: 1782 = 7 (pp') + 100 (p) + 87 (p') + 1588 (prim); sources verified True
+C8 cut 31, rows 37, 43: t = 1591, s = 530; alignments in columns -4000..4000: 1490 = 1 (pp') + 45 (p) + 42 (p') + 1402 (prim); sources verified True
+C9 machine 5..11: t_D = 385; removal rule for each row, exceptions 0
+C9 machine 5..13: t_D = 5005; removal rule for each row, exceptions 0
+C10 machine 5..11: t with A_t = A_1 or its image under M_u: 10 values, equal to the t = +-1 mod 385: True; first ones [-2696, -2309, -1541, -1154, -386, 1, 769, 1156]
+C11 the carry tree: 6000 columns, exceptions 0
+   pre-registered 'iff every row divides k_p' fails first at cut 5, row 11 (p* = -11, k_p = 2)
+C12 translation and offsets: pre-registered iff: 16 exceptions; corrected: 0 exceptions; instance cut 5, row 7: column 0 aligned about M_2 True (numbers -1, -13), column 0 - k_7 = 1 aligned about M_0 False (numbers 5, -7)
+
+exceptions by check: {'C1 teeth': 0, 'C1 one tooth': 0, 'C2': 0, 'C3 centre column': 0, 'C3 centre pair': 0, 'C4 conj': 0, 'C4 comp': 0, 'C5': 0, 'C6 centre': 0, 'C6 tooth': 0, 'C6 mirror': 0, 'C7 home image': 0, 'C7 corrected': 0, 'C7 difference': 0, 'C7 common': 0, 'C7 sum': 0, 'C8': 0, 'C9': 0, 'C10': 0, 'C11': 0, 'C12 pairing': 0, 'C12 iff': 0, 'C12 offset': 0}

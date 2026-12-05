@@ -1,0 +1,8 @@
+stripes against primality (t < 400 and t = 0 mod 7): mismatches 0
+centres 323322; column +2 open 4566 (0.0141), -2 open 6771 (0.0209), both 92; empty 312077 (0.9652)
+first striker of column +2 at empty centres (top 8): [(7, 89689), (11, 62177), (17, 17855), (19, 14088), (31, 13140), (13, 12920), (23, 10394), (29, 7542)]
+first striker of column -2 at empty centres (top 8): [(7, 90506), (17, 22430), (11, 20994), (19, 17722), (13, 16150), (23, 13092), (43, 11291), (29, 9497)]
+   type both: empty observed 54262, product model 54262.0, z +0.00
+   type plus only: empty observed 465259, product model 465287.3, z -0.27
+   type minus only: empty observed 329995, product model 330008.3, z -0.18
+   type neither: empty observed 6016178, product model 6016136.3, z +0.09

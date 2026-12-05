@@ -1,0 +1,14 @@
+[package]
+name = "ga5-plot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ga5 = { path = ".." }
+# accesskit: screen readers can read the window, and so can the tests.
+eframe = { version = "0.33.3", default-features = false, features = ["accesskit", "glow", "default_fonts"] }
+egui_plot = "0.34.1"
+
+[dev-dependencies]
+egui_kittest = "0.33.3"
+tempfile = "3.27.0"

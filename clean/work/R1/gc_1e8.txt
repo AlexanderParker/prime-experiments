@@ -1,0 +1,13 @@
+gate: Lemma 27(c) and 27(d) reproduced
+open gear columns <= qmax: 91120 first: [2, 3, 5, 7, 17, 23, 47, 103, 107, 137, 283, 313]
+GC_q failures (a, b, first failing q): 0 []
+max ratio all: 2.4285714285714284 at 7
+max ratio p>=100: 2.065693430656934 at 137
+  max ratio p>=1000: 1.27395
+  max ratio p>=10000: 1.05948
+  max ratio p>=100000: 1.02206
+  max ratio p>=1000000: 1.0028
+  max ratio p>=10000000: 1.00071
+max gap between open gear columns: 12324 after 30802483
+mutual strike pairs (h, g), g <= 1e5: 5 [(5, 29), (5, 31), (7, 41), (7, 43), (11, 13)]
+elimination list: [(5, 29), (5, 31), (7, 41), (7, 43), (11, 13)] equal: True

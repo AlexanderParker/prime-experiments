@@ -1,0 +1,13 @@
+s = 17: P = 85085, J_top = 6857929378; |A| = 86675, |B| = 86675, |C| = 86675; A-B 0, B-A 0, A-C 0, C-A 0
+   J1 = 15712 (0.1847 P), J1' = 1770 (0.0208 P); two-point j: 114, largest 8790; above J1: 0; j != 0 mod 3: largest 475, above J1': 0
+   residue-rule exceptions: {'parity': 0, 'mod 3': 0, 'mod 8 (3)': 0, '-u residue mod 5': 0, 'mod 8 (7)': 0, '-u residue mod 7': 0, '-u residue mod 13': 0, '-u residue mod 11': 0, '-u residue mod 17': 0}
+   points with j >= J1: 84673; j mod 2 [0.4995, 0.5005]; mod 3 [0.5006, 0.2497, 0.2497]; mod 5 [0.3339, 0.168, 0.1625, 0.1682, 0.1674]; mod 7 [0.1687, 0.1654, 0.1359, 0.1176, 0.1176, 0.1317, 0.163]; mod 19 (first share 0.052, range 0.051..0.0545, 1/p = 0.0526); mod 23 (range 0.0422..0.0449, 1/p = 0.0435)
+   j mod home rows: max deviation from the partner-corrected weights: {5: 0.0042, 7: 0.0037, 11: 0.0035, 13: 0.0024, 17: 0.0014}
+   fractional form: max | |a - alpha|(sqrt Q + y) - |u| | = 6.33e-05; max |a - alpha| = 0.9747
+   cuts inside the I_a (j in I_a, a admissible, no strike): {'partner member home-struck': 92751, '3 | b': 165734, 'home row | b': 151671, 'b < a': 1}
+   run a = 19: I_a = [6857915943, 6857929377] (13435 j), j_a = 6857922660.0, landing 2346; u steps (smallest) [38, 76, 114, 152]
+   run a = 23: I_a = [5665146129, 5665157226] (11098 j), j_a = 5665151677.6, landing 1948; u steps (smallest) [46, 92, 138, 184]
+   run a = 29: I_a = [4492941313, 4492950114] (8802 j), j_a = 4492945713.1, landing 1538; u steps (smallest) [58, 116, 174, 232]
+   run a = 31: I_a = [4203041197, 4203049430] (8234 j), j_a = 4203045313.6, landing 1439; u steps (smallest) [62, 124, 186, 248]
+   run a = 37: I_a = [3521384169, 3521391067] (6899 j), j_a = 3521387618.0, landing 1209; u steps (smallest) [74, 148, 222, 296]
+   run a = 41: I_a = [3177784692, 3177790917] (6226 j), j_a = 3177787804.4, landing 1085; u steps (smallest) [82, 164, 246, 328]

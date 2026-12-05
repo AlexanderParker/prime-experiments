@@ -1,0 +1,14 @@
+# Settings of the ga5 UI, written whenever one changes. Delete the file to go back to the defaults.
+tune.population = 10
+tune.generations = 5
+tune.stop_limit = 100
+tune.count_hits = at any n
+tune.keep_best = 5
+tune.workers = 10
+best.stop_limit = 100
+best.count_hits = auto: a rule drawn at random for each run
+best.stall_limit = 0
+best.workers = 10
+best.email = on
+memory.score_gb = 8
+memory.values_from_nodes = 128

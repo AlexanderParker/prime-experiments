@@ -26,3 +26,4 @@ q = 31: 9 gears, 154 columns, one free shift per gear with the tooth pair rigid
 exact answer: NO residue vector kills the window
 fewest uncovered columns met: 14;  nodes 138157831 in 160.1 s
 
+

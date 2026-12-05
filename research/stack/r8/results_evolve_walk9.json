@@ -1,0 +1,386 @@
+{
+ "elite": [
+  {
+   "origin": {
+    "kind": "top_twin",
+    "a": 0
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "top_twin",
+    "a": 3
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 5,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "top_twin",
+    "a": 0
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "top_twin",
+    "a": 0
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "top_twin",
+    "a": 0
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 9,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "top_twin",
+    "a": 0
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "top_twin",
+    "a": 3
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "top_twin",
+    "a": 0
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "top_twin",
+    "a": 0
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "top_twin",
+    "a": 1
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "top_twin",
+    "a": 1
+   },
+   "steps": [
+    {
+     "type": "flip",
+     "mirror": {
+      "kind": "B",
+      "a": 4
+     },
+     "period": {
+      "kind": "top",
+      "a": 5
+     },
+     "dir": {
+      "kind": "up",
+      "a": 0
+     }
+    },
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "top_twin",
+    "a": 1
+   },
+   "steps": [
+    {
+     "type": "flip",
+     "mirror": {
+      "kind": "B",
+      "a": 4
+     },
+     "period": {
+      "kind": "top",
+      "a": 5
+     },
+     "dir": {
+      "kind": "up",
+      "a": 0
+     }
+    },
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "top_twin",
+    "a": 1
+   },
+   "steps": [
+    {
+     "type": "flip",
+     "mirror": {
+      "kind": "B",
+      "a": 4
+     },
+     "period": {
+      "kind": "top",
+      "a": 5
+     },
+     "dir": {
+      "kind": "up",
+      "a": 0
+     }
+    },
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "home",
+    "a": 0
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "home",
+    "a": 0
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "home",
+    "a": 0
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "home",
+    "a": 0
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "home",
+    "a": 0
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "home",
+    "a": 0
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  },
+  {
+   "origin": {
+    "kind": "home",
+    "a": 0
+   },
+   "steps": [
+    {
+     "type": "settle",
+     "order": "desc",
+     "w": "all",
+     "K": 15,
+     "R": 2,
+     "flex": true
+    }
+   ]
+  }
+ ],
+ "best_fitness": [
+  282,
+  288,
+  288,
+  -99,
+  -1
+ ],
+ "best": "origin top_twin[0]; settle desc memory all K15 R2 flex",
+ "log": [
+  "gen 0: streak from 31: 282 (to q = 5981); from 11: 0; total 287 of 288; memory 99; 1 steps: origin home[0]; settle desc memory all K15 R2 flex",
+  "gen 1: streak from 31: 282 (to q = 5981); from 11: 0; total 287 of 288; memory 99; 1 steps: origin home[0]; settle desc memory all K15 R2 flex",
+  "gen 2: streak from 31: 282 (to q = 5981); from 11: 0; total 287 of 288; memory 99; 1 steps: origin home[0]; settle desc memory all K15 R2 flex",
+  "gen 3: streak from 31: 282 (to q = 5981); from 11: 0; total 287 of 288; memory 99; 1 steps: origin home[0]; settle desc memory all K15 R2 flex",
+  "gen 4: streak from 31: 282 (to q = 5981); from 11: 288; total 288 of 288; memory 99; 1 steps: origin top_twin[0]; settle desc memory all K15 R2 flex",
+  "gen 5: streak from 31: 282 (to q = 5981); from 11: 288; total 288 of 288; memory 99; 1 steps: origin top_twin[0]; settle desc memory all K15 R2 flex",
+  "gen 6: streak from 31: 282 (to q = 5981); from 11: 288; total 288 of 288; memory 99; 1 steps: origin top_twin[0]; settle desc memory all K15 R2 flex"
+ ]
+}

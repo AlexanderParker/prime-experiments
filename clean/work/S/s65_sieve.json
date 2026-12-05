@@ -1,0 +1,29 @@
+{
+ "19": {
+  "q": 19,
+  "period": 1616615,
+  "open_columns": 378675,
+  "open_expected": 378675,
+  "largest_gap": 25,
+  "longest_struck_run": 24,
+  "sec": 0.0
+ },
+ "23": {
+  "q": 23,
+  "period": 37182145,
+  "open_columns": 7952175,
+  "open_expected": 7952175,
+  "largest_gap": 34,
+  "longest_struck_run": 33,
+  "sec": 0.2
+ },
+ "29": {
+  "q": 29,
+  "period": 1078282205,
+  "open_columns": 214708725,
+  "open_expected": 214708725,
+  "largest_gap": 43,
+  "longest_struck_run": 42,
+  "sec": 6.5
+ }
+}

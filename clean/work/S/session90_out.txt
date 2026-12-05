@@ -1,0 +1,9 @@
+C1 carry on a turn pair: exceptions 0 ; cells 13400
+C2 rows kept off a progression of carries: exceptions 0
+C3 turn of a product: exceptions 0
+C4 square step: exceptions 0 ; examples [(1, 141, 845, -847), (5, 17985, 107909, -107911)]
+C5 level step: exceptions 0 ; rows seen 148; examples [(1, 33, 197, [197], 199, [199]), (2, 282, 1691, [19, 89], 1693, [1693]), (3, 963, 5777, [53, 109], 5779, [5779]), (7, 12327, 73961, [73961], 73963, [37, 1999])]
+C6 level image of column 2n = column 2m, m = square image of n: exceptions 0
+C7 twin base, next level: exceptions 0 ; first twin columns (n, left prime, right prime, rows = 1 mod (X+1)^2): [(1, True, True, 'prime'), (2, False, True, [False, False]), (3, False, True, [False, False]), (5, False, False, [False, False]), (7, True, False, 'prime'), (10, False, False, [False, False]), (12, False, False, [False, False]), (17, False, False, [False, False, False]), (18, False, True, [False, False]), (23, True, False, 'prime')]
+C8 (a) twin image rows above smaller pairs' numbers: exceptions 0
+C9 (c) blockers of level images of twin pairs: 64, walking back to the base pair: 5; instances [(1, 5, 197, [197]), (1, 5, 199, [197]), (2, 11, 19, [17]), (3, 17, 109, [107])]

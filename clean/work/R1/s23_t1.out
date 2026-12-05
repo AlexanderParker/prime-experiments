@@ -1,0 +1,22 @@
+s = 7: home-open 15, zero strikers 4, mean strikers 1.067 (2 sum 1/k = 1.546), rows above s to 210: 42
+   strikers per column: {0: 4, 1: 7, 2: 3, 3: 1}
+   first striker, measured vs predicted: [(11, 2, 2.7), (13, 3, 1.9), (17, 0, 1.2), (19, 0, 1.0), (23, 1, 0.7)]
+   twins 4, struck neighbours 7; their first strikers: [(11, 2), (13, 1), (17, 0), (19, 0), (23, 1)] ; examples (twin i: left neighbour i first striker, right): [(-12, [(-17, 23), (-10, 47)]), (-2, [(-3, 13), (0, 11)]), (5, [(3, 157), (7, 11)])]
+s = 11: home-open 135, zero strikers 14, mean strikers 2.163 (2 sum 1/k = 2.088), rows above s to 2310: 338
+   strikers per column: {0: 14, 1: 34, 2: 42, 3: 19, 4: 18, 5: 4, 6: 3, 7: 1}
+   first striker, measured vs predicted: [(13, 20, 20.8), (17, 12, 13.4), (19, 12, 10.6), (23, 8, 7.8), (29, 3, 5.7)]
+   twins 14, struck neighbours 28; their first strikers: [(13, 4), (17, 3), (19, 2), (23, 3), (29, 1)] ; examples (twin i: left neighbour i first striker, right): [(-177, [(-180, 373), (-175, 443)]), (-138, [(-140, 1993), (-137, 67)]), (-133, [(-135, 13), (-128, 17)])]
+s = 13: home-open 1485, zero strikers 91, mean strikers 2.495 (2 sum 1/k = 2.502), rows above s to 30030: 3242
+   strikers per column: {0: 91, 1: 345, 2: 401, 3: 264, 4: 225, 5: 106, 6: 37, 7: 14, 8: 2}
+   first striker, measured vs predicted: [(17, 176, 174.7), (19, 139, 137.9), (23, 99, 101.9), (29, 73, 73.8), (31, 63, 64.3)]
+   twins 91, struck neighbours 172; their first strikers: [(17, 23), (19, 26), (23, 12), (29, 9), (31, 10)] ; examples (twin i: left neighbour i first striker, right): [(-2432, [(-2438, 3413), (-2427, 439)]), (-2315, [(-2317, 53), (-2313, 673)]), (-2272, [(-2278, 163), (-2270, 83)])]
+s = 17: home-open 22275, zero strikers 1002, mean strikers 2.858 (2 sum 1/k = 2.869), rows above s to 510510: 42324
+   strikers per column: {0: 1002, 1: 4025, 2: 5584, 3: 4294, 4: 3590, 5: 2212, 6: 985, 7: 430, 8: 134, 9: 17}
+   first striker, measured vs predicted: [(19, 2346, 2344.7), (23, 1737, 1733.1), (29, 1251, 1255.0), (31, 1099, 1093.0), (37, 854, 856.7)]
+   twins 1002, struck neighbours 1908; their first strikers: [(19, 214), (23, 166), (29, 121), (31, 107), (37, 85)] ; examples (twin i: left neighbour i first striker, right): [(-42485, [(-42487, 167), (-42483, 47)]), (-42448, [(-42450, 12241), (-42445, 31)]), (-42390, [(-42397, 859), (-42388, 1021)])]
+s = 19: home-open 378675, zero strikers 12338, mean strikers 3.166 (2 sum 1/k = 3.168), rows above s to 9699690: 646021
+   strikers per column: {0: 12338, 1: 54248, 2: 86306, 3: 76633, 4: 64635, 5: 45806, 6: 23031, 7: 10384, 8: 4077, 9: 1059}
+   first striker, measured vs predicted: [(23, 32932, 32928.3), (29, 23847, 23844.6), (31, 20743, 20767.9), (37, 16277, 16277.5), (41, 13913, 13895.5)]
+   twins 12338, struck neighbours 23920; their first strikers: [(23, 2336), (29, 1594), (31, 1405), (37, 1139), (41, 941)] ; examples (twin i: left neighbour i first striker, right): [(-808202, [(-808203, 43), (-808197, 29)]), (-808138, [(-808140, 641), (-808133, 47)]), (-808125, [(-808127, 23), (-808122, 113)])]
+summed over scales, first striker by rank above s (measured, predicted, z): [(1, 35476, 35471.2, 0.03), (2, 25738, 25730.9, 0.05), (3, 22105, 22136.6, -0.22), (4, 17457, 17453.2, 0.03), (5, 14834, 14822.9, 0.09)]
+neighbours of twins, first striker by rank (measured, predicted among struck, z): [(1, 2579, 2388.5, 4.09), (2, 1790, 1733.7, 1.4), (3, 1540, 1484.4, 1.49), (4, 1258, 1172.4, 2.56), (5, 1038, 993.8, 1.43)]

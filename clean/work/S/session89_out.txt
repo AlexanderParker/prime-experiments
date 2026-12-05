@@ -1,0 +1,13 @@
+C1 2 - r* = product of signed arrow rows; -k_r = k_(2 - r*): exceptions 0 ; rows 17982
+C2 arrows exist, go down except the twin arrow up: exceptions 0 ; upward arrows 2159, lower twins 2159
+C3 twin rows: one arrow each, to each other: exceptions 0
+C4 every row's closure holds a twin pair; twin pairs closed and minimal: exceptions 0
+C5 own columns shrink except on twin arrows: exceptions 0 ; twin arrows 4318
+C6 landing tooth = k_w, cofactor (r* - 2)/r'*, other arrows = rows of w: exceptions 0 ; arrows 11847
+C7 T(r'): tooth in T iff turn partner is an own column; strike classes: exceptions 0
+C8 step above S = signed-row values of 2 - u: exceptions 0 ; (5, 7): [23, 37, 47, 127, 173, 877, 1223, 2399, 4373, 8573, 12007]; (11, 13): [167, 1571, 1861, 14639, 24169, 28559, 161053, 190331]; (17, 19): [359, 6857, 104327]; (29, 31): [839, 24391, 29789]; (5, 7, 11, 13): [23, 37, 47, 53, 67, 79, 89, 127, 167, 173, 277, 383]
+C9 rows of 2 - u above q (u = all rows to q): exceptions 0 ; [(5, 7, 7), (7, 37, 37), (11, -383, 383), (13, -5003, 5003), (17, 85087, 85087), (19, 1616617, 1616617), (23, -37182143, 43)]
+C10 enter offset = D(r, r'), leave at 0: exceptions 0
+C11 (k_u, k_(2-u)) open iff no row divides u(2 - u): exceptions 0
+C12 ends(r) = union over arrows; q^2 - 2 reaches what q reaches: exceptions 0 ; q^2 - 2 rows [(3, 7), (5, 23), (7, 47), (13, 167), (19, 359), (29, 839), (37, 1367), (43, 1847), (47, 2207), (61, 3719), (71, 5039), (89, 7919), (103, 10607), (107, 11447), (127, 16127), (131, 17159), (139, 19319)]
+examples ends: 97 [5, 17], 1009 [5, 11, 17], 53 [5, 11]

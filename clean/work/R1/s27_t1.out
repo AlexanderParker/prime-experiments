@@ -1,0 +1,16 @@
+s = 7: P_s = 35; root 6 P_s + 1 = 211; island run: rows 11..13 (2 rows), ended by row 17; columns surviving to row 13: 1 (first [-2])
+   column i = -2: members' constants -(6i+1) = 11, -(6i-1) = 13; at row 17 the Legendre symbols are [-1, 1]; row 17 mod 4|6i+1| = 17, mod 4|6i-1| = 17
+   reciprocity against direct Legendre at the breaking row: mismatches 0
+s = 11: P_s = 385; root 6 P_s + 1 = 2311; island run: rows 13..19 (3 rows), ended by row 23; columns surviving to row 19: 2 (first [80, 103])
+   column i = 80: members' constants -(6i+1) = -481, -(6i-1) = -479; at row 23 the Legendre symbols are [1, 1]; row 23 mod 4|6i+1| = 23, mod 4|6i-1| = 23
+   column i = 103: members' constants -(6i+1) = -619, -(6i-1) = -617; at row 23 the Legendre symbols are [1, 1]; row 23 mod 4|6i+1| = 23, mod 4|6i-1| = 23
+   reciprocity against direct Legendre at the breaking row: mismatches 0
+s = 13: P_s = 5005; root 6 P_s + 1 = 30031; island run: rows 17..41 (7 rows), ended by row 43; columns surviving to row 41: 1 (first [2075])
+   column i = 2075: members' constants -(6i+1) = -12451, -(6i-1) = -12449; at row 43 the Legendre symbols are [-1, 1]; row 43 mod 4|6i+1| = 43, mod 4|6i-1| = 43
+   reciprocity against direct Legendre at the breaking row: mismatches 0
+s = 17: P_s = 85085; root 6 P_s + 1 = 510511; island run: rows 19..43 (7 rows), ended by row 47; columns surviving to row 43: 1 (first [-8927])
+   column i = -8927: members' constants -(6i+1) = 53561, -(6i-1) = 53563; at row 47 the Legendre symbols are [1, -1]; row 47 mod 4|6i+1| = 47, mod 4|6i-1| = 47
+   reciprocity against direct Legendre at the breaking row: mismatches 0
+s = 19: P_s = 1616615; root 6 P_s + 1 = 9699691; island run: rows 23..61 (10 rows), ended by row 67; columns surviving to row 61: 1 (first [-716177])
+   column i = -716177: members' constants -(6i+1) = 4297061, -(6i-1) = 4297063; at row 67 the Legendre symbols are [1, -1]; row 67 mod 4|6i+1| = 67, mod 4|6i-1| = 67
+   reciprocity against direct Legendre at the breaking row: mismatches 0
