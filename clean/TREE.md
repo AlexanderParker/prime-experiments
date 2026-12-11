@@ -2091,6 +2091,17 @@
                                                                   preserve closed/open). Stop object: the complement
                                                                   of the cell progressions. Next: the ray of a fixed
                                                                   w, gears blind to it (6w outside +-<3> mod p).
+                                                                  - Session 127 (`work/S/session127.md`): unstick
+                                                                    round on C15-C18 and the stop objects 124-126
+                                                                    (`unstick_S.md` Part 2); the ray selected.
+                                                                    PROVED (`LineSK88Ray`): `aligned_iff` (S1: twin
+                                                                    iff (M^2-1) | T^k(X) - M, one base carries both
+                                                                    members); `ray_cover` ({5, 7, 13, 73} blocks every
+                                                                    ray w = 401 mod 33215 at every scale).
+                                                                    FALSE AS STATED: rays 1, 3, 7 covered at L <= 360
+                                                                    (gears < 10^6); the session-126 bound ord <= 2j.
+                                                                    STRONG. Next: the dichotomy of rays (covered, or
+                                                                    open at some scale) for w <= 1000.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3089,6 +3100,23 @@
   Converging answer: the maps carry closed to closed and open to the fixed point; no law of them keeps a column
   clear. Stop object: the complement in 1..F_j - 2 of the tooth progressions of the cells' factors. Next: the ray
   of a fixed w across scales; a gear with 6w outside +-<3> mod p never strikes it.
+- 2026-12-12, session 127 (`work/S/session127.md`). Unstick round on the regime: C15-C18 and the stop objects of
+  sessions 124-126 (`unstick_S.md` Part 2, sections 4-6), each with object, approaches, reason, shadow, ideas,
+  realisations and the existence step each would need (E1 prime factor, E2 size, E3 roots of unity, E4 CRT).
+  Read together with section 3: the ray (fixed column, moving scale, read at a fixed gear) is population B carried
+  onto the window and is the idea most constraints point at.
+  PROVED in the kernel (`proofs/LineSK88Ray`, 2 theorems; audit 1110 lines, 0 errors):
+  - aligned_iff (S1): in the regime M - 1, M + 1 are both prime iff (M^2 - 1) | T^k(X) - M for some X; X = 6n, one
+    base with the two members on its two legs; another form of the box (K35 aligned_iff_twin is the gear-machine
+    analogue);
+  - ray_cover: {5, 7, 13, 73} (orders 4, 6, 3, 12) strikes a member of the ray of every w = 401 mod 33215 at every
+    scale.
+  MEASURED: 192 covered classes mod 33215; blind-gear law 0 exceptions.
+  FALSE AS STATED: R2, rays 1, 3, 7 covered at L <= 360 with gears < 10^6 (best 198/240, 198/240, 226/240); the
+  session-126 ray bound ord+-(3 mod p) <= 2j (53 of 575 closed points, first w = 1, j = 5, gear 31).
+  Records: L87.3/L87.4 items marked written or measured; prior art Proth (window form), Sierpinski/Riesel (rays),
+  Clement (S1).
+  Next: the dichotomy of rays for w <= 1000 (covered at L <= 720, gears < 10^7, or open at some scale <= 60).
 
 ## Law register
 

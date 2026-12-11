@@ -1,0 +1,33 @@
+# R1: S = [5, 7, 13, 73], orders [4, 6, 3, 12], 3^12 - 1 = 531440 = 16 * 33215
+# covered classes of w mod 33215: 192; least [401, 661, 694, 734, 799, 853, 1203, 1346, 1711, 1948, 1983, 2082, 2202, 2348, 2397, 2559, 2567, 2663, 2879, 3034]
+# the ray of w0 = 401, scales 0..11: gear and member struck
+j=0 | 2405, 2407 | 5L 13L
+j=1 | 7217, 7219 | 7L
+j=2 | 21653, 21655 | 5R
+j=3 | 64961, 64963 | 13L
+j=4 | 194885, 194887 | 5L 7R
+j=5 | 584657, 584659 | 73L
+j=6 | 1753973, 1753975 | 5R 13L
+j=7 | 5261921, 5261923 | 7L
+j=8 | 15785765, 15785767 | 5L
+j=9 | 47357297, 47357299 | 13L
+j=10 | 142071893, 142071895 | 5R 7R
+j=11 | 426215681, 426215683 | 73R
+# R2/R3: covering sets of the rays w = 1..15 (gears p < 10^6 with ord(3 mod p) | L, L <= 360)
+w=1 | no covering with L <= 360 | best coverage 198/240
+w=2 | no covering with L <= 360 | best coverage 272/300
+w=3 | no covering with L <= 360 | best coverage 198/240
+w=4 | no covering with L <= 360 | best coverage 216/240
+w=5 | no covering with L <= 360 | best coverage 66/90
+w=6 | no covering with L <= 360 | best coverage 272/300
+w=7 | no covering with L <= 360 | best coverage 226/240
+w=8 | no covering with L <= 360 | best coverage 272/300
+w=9 | no covering with L <= 360 | best coverage 198/240
+w=10 | no covering with L <= 360 | best coverage 198/270
+w=11 | no covering with L <= 360 | best coverage 98/108
+w=12 | no covering with L <= 360 | best coverage 216/240
+w=13 | no covering with L <= 360 | best coverage 140/180
+w=14 | no covering with L <= 360 | best coverage 134/180
+w=15 | no covering with L <= 360 | best coverage 66/90
+# R4: blind-gear law, w <= 15, gears 5 <= p < 1000
+# R4 exceptions: 0

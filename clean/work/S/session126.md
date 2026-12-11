@@ -306,9 +306,12 @@ There were no refutations this session; every prediction held.
   square columns 6 w^2 (scale 2j) and 2 w^2 (scale 2j + 1). Those lie in their windows iff w < 3^j, resp.
   w < 3^(j+1). Open iff the product is free of gears below F_j. PROVED.
 - L87.3, the maps: P1 to P4 generate the action +-x + N Z on each factor and the swap. An orbit is a class pair
-  {e, -e} of G_j = Z/3^j (generator 7; MEASURED for j <= 3, prior art Gauss). PROVED for the maps.
+  {e, -e} of G_j = Z/3^j (generator 7; MEASURED for j <= 3, prior art Gauss). PROVED for the maps; "the class group is
+  cyclic" is MEASURED (session 127 record).
 - L87.4, the Klein cell: one whole cell per nontrivial class pair, columns summing to N; every strike with cofactor
-  above N is cut through the origin and reduces to a cell strike. PROVED, `cell_whole`, `cut_origin`, `strike_p3`.
+  above N is cut through the origin and reduces to a cell strike. PROVED: `cell_whole`, `cut_origin`, `strike_p3`.
+  Written (not kernel): "exactly one cell per pair", "(3^j - 1)/2 cells" (MEASURED j <= 3), "every strike reduces to a
+  cell strike" (the bound on the reduced cofactor). Session 127 record.
 - L87.5, the fixed point: the identity class holds only trivial factorizations in the window. PROVED,
   `identity_trivial`.
 - L87.6, the floor: the floor's teeth bracket the window, and the cell over the identity at the next scale is the

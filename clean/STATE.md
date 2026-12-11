@@ -4,13 +4,13 @@ Updated: 2026-12-12. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 126).
+**S** (worked on the owner's go; records in `work/S/`, latest session 127).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK87`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C18.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK88`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C19.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1322,3 +1322,17 @@ now stands, the next test.)
     6w outside +-<3> mod p are blind to it. Pre-register: for w = 1..15, scales 1..40, the closed scales are
     exactly those covered by the sighted gears' scale classes, and the first striking gear at each closed point
     has ord+-(3 mod p) <= 2j (can fail); then read w -> coset of 6w in (Z/p)*/+-<3>.
+
+- 2026-12-12, session 127, line S (`work/S/session127.md`; `unstick_S.md` Part 2; kernel `proofs/LineSK88Ray`,
+  2 theorems, audit 1110 lines, 0 errors).
+  - Unstick round on C15-C18 and the stop objects of sessions 124-126. Read with section 3: the ray (a fixed column
+    across scales, read at a fixed gear) is the idea most constraints point at.
+  - S1 (PROVED, `aligned_iff`): in the regime both members are prime iff (M^2 - 1) | T^k(X) - M for some X; one
+    base carries both members on its two legs. Another form of the box.
+  - Covering set (PROVED, `ray_cover`): {5, 7, 13, 73} blocks every ray w = 401 mod 33215 at every scale; 192 of the
+    33215 classes are blocked by this set.
+  - FALSE AS STATED: rays 1, 3, 7 (closed to scale 40) covered at period <= 360 with gears < 10^6. Their closure is
+    not by construction at these caps.
+  - OPEN: windowFree; levelFree n for every base n >= 1.
+  - Next: the dichotomy of rays. Pre-register for w <= 1000: every ray is covered (L <= 720, gears < 10^7) or open at
+    some scale j <= 60; the rays in neither class are the next object.

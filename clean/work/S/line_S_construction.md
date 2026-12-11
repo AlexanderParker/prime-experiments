@@ -225,6 +225,7 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
 | C16 | Below the square of the floor F_k = 6 * 3^k - 1, a divisor of a level-k leg is prime; two such divisibilities certify a twin base; every divisor of a level-k leg is +-1 mod 3^(k+1), so a column member's depth is at most v_3(y); a prime reaches every level below v_3(p^2 - 1) | `prime_floor`, `regime_prime`, `twin_cert`, `leg_class`, `leg_column`, `deep_row`, `deep_member`, `regime_twin_iff`, `cert_level`, `cert_iff`, LineSK85Regime | in the regime a law may replace primality by leg divisibility; the two depths of a column share only the ceiling v_3(y), and the deficits come from disjoint teeth of the gears below F_k |
 | C17 | In the regime, a column is open under the gears 5 <= p < F_j iff both members divide level-j legs; the window is w = 1..F_j - 2 with F_(j+1) = 3 F_j + 2; an open column with 3 | w carries to the next scale and no joining gear strikes it; joining gears close exactly the members that are products of two primes >= F_j, as the smaller factor; a twin pair is open exactly on the scales [j0(y), v3(y)] | `bridge`, `window_eq`, `floor_succ`, `strike_step`, `open_mono`, `window_carry`, `three_free`, `tooth_return`, `offset_tooth`, LineSK86Window | a law that keeps one fixed column open at unboundedly many scales; the scale step reads only the gears below F_(j+1) on the two members |
 | C18 | The box has a window form with no tower in its statement (windowFree), between certFree and baseFree; the maps P1 to P4 carry a strike only inside its class pair {e, -e} of (Z/N_j)*/{+-1} = Z/3^j: one whole Klein cell per pair, every other strike cut through the origin, the identity class clear of nontrivial window factorizations, the floor's teeth at columns 1 and F_j - 1 bracket the window | `cert_window`, `window_base`, `double_member`, `double_window`, `double_open`, `strike_p1`, `strike_p2`, `strike_p3`, `cell_whole`, `cut_origin`, `identity_trivial`, `floor_strike`, `floor_teeth`, `floor_cell`, `small_factor`, LineSK87Cells | a law of the maps alone that keeps a column clear; the maps preserve closed and open |
+| C19 | In the regime both members are prime iff one congruence (M^2 - 1) | T^k(X) - M holds for some X, with one base carrying the two members on its two legs; a finite gear set can block a ray at every scale ({5, 7, 13, 73} blocks every w = 401 mod 33215) | `aligned_iff`, `ray_cover`, LineSK88Ray | a law that opens a ray must hold on the rays no finite gear set covers; a covering only blocks |
 
 ## 15. The shape of a law, and the missing object
 
@@ -298,3 +299,9 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
     strike leaves through the origin; the fixed point e = 0 holds only trivial factorizations; the floor's teeth
     bracket the window. The two-factor law L86.4 is complete in the kernel (`small_factor`).
   - Next object: the ray of a fixed w across scales, and the gears blind to it.
+- Session 127 (K88): the unstick round on C15-C18 selected the ray (C19).
+  - S1: in the regime, twin iff (M^2 - 1) | T^k(X) - M for some X: one base, both members on its two legs.
+  - A ray is blocked by construction when a finite gear set covers all its scales; the order of 3 mod each gear and
+    whether -1 lies in <3> fix how its two teeth sit in the period. {5, 7, 13, 73} is such a set.
+  - The rays 1, 3, 7 are closed to scale 40 but not covered at period <= 360 (gears < 10^6).
+  - Next object: the rays no finite gear set covers.

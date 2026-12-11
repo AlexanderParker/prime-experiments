@@ -88,6 +88,7 @@ import LineSK84Return
 import LineSK85Regime
 import LineSK86Window
 import LineSK87Cells
+import LineSK88Ray
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1287,3 +1288,6 @@ import LineSK87Cells
 #print axioms LineS.floor_teeth
 #print axioms LineS.floor_strike
 #print axioms LineS.floor_cell
+-- LineSK88Ray: 2 theorems
+#print axioms LineS.aligned_iff
+#print axioms LineS.ray_cover

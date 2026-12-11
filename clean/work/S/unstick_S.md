@@ -263,3 +263,223 @@ opened in session 123 part 3 (LineSK84Return).
 Constraints each new idea must respect: C1, C2 (a return law is a congruence at one modulus d; it must hold for
 every base, so it cannot select a target; it does, it is uniform in X); C7 (a prime is a row once); C9 (depth); C11
 (a statement at every base carries no twin strength by itself); C14 (every residue pattern of a row is realised).
+
+# Part 2 (session 127): the regime, C15-C18 and the stop objects of sessions 124-126
+
+The box stands in five forms, with the kernel holding the implications among them (session 122 onward): mirrorPrime,
+levelFree n, baseFree, certFree n, windowFree. Sessions 124 to 126 each proved an equivalence or an implication. None
+proved that an open column, a prime slot or a regime row exists.
+
+The existence steps the kernel has, by name:
+- (E1) a number above 1 has a prime factor (rows exist; `level_unbounded`);
+- (E2) size: below the floor squared a leg divisor or a gear-free number is prime (`regime_prime`, `gear_free_prime`);
+- (E3) roots of unity in a field (`deep_row`, `row_exists`);
+- (E4) the Chinese remainder step (`crt_free`, `edge_of_residue`).
+
+Notation: N_j = 6 * 3^j, F_j = N_j - 1, column w of scale j (y = 3^j w), members N_j w -+ 1. The ray of w is the
+column w followed across the scales j.
+
+## 4. Per constraint and stop object
+
+### C15. The return law (K84)
+
+- **Object**: the residues Y_k mod d of one tower along its levels.
+- **Approaches**:
+  - S123 (K84): `tower_return`, `tower_period`, `hand_return`, `return_no_row`. The residues are periodic from a
+    depth fixed by d. A prime is a row of no level at or above its depth. Measured on 428 primes: depth exact, least
+    period lcm(ord+-(3 mod A), ord+-(3 mod B)).
+  - S125: tooth return against the K84 period on 229 gears: 201 unrelated.
+- **Reason it stopped**: a return law is a congruence at one modulus. It is uniform in the base and says nothing about
+  size. Untouched: which rows of a level are small.
+- **Shadow**: the row set of one level read by size; the deep primes (= +-1 mod N_j) below F_j^2.
+- **Ideas**:
+  - 15a. *Different coordinate: the ray.* Fix the column w, not the base, and let the scale move; read each gear's
+    strike as a class of j mod ord(3 mod p) (`tooth_return`).
+    - (i) Prove a finite gear set whose scale classes cover every j for the rays of one class mod the product of the
+      set. Counts as a kernel theorem.
+    - (ii) For w <= 15, search for covering sets of each closed ray. Counts if the closed rays are exactly the
+      covered ones.
+    - If it held: no existence. It gives the exact set of rays that are blocked by construction. Existence of an
+      open column would need the complement, with E4 placing the teeth.
+  - 15b. *Inverse object: the deep primes by size.* Fix the level, take the identity class mod N_j, ask which of its
+    primes lie below F_j^2.
+    - (i) Prove that every leg pair of level j is a column of scale j whose members have only deep prime factors.
+    - (ii) Measure the least deep prime above F_j for j <= 30 against F_j^2.
+    - If it held: a regime row (one member), through E2 with E1. One member only, the Proth-type question.
+
+### C16. The certificate regime (K85)
+
+- **Object**: the divisors of a level-k leg below F_k^2, which are prime.
+- **Approaches**:
+  - S124 (K85): `regime_prime`, `twin_cert`, `leg_column`, `deep_row`, `regime_twin_iff`, `cert_iff`. Measured: 708
+    columns with 0 exceptions; regime prime-slot rows at levels 1, 2, 5, 6, 11 for n <= 3.
+- **Reason it stopped**: size is the only supplier of primality, and the tower supplies only divisibility.
+  Untouched: the leg divisors above F_k^2, and the sizes of the least prime factors of legs.
+- **Shadow**: the least prime factor of a leg; the monoid of numbers whose prime factors are all deep.
+- **Ideas**:
+  - 16a. *Different scale.* Replace F_k^2 by F_k^3. A gear-free number is then a prime or two deep primes
+    (`three_free`, `small_factor`); ask what separates them on the tower side.
+    - (i) Prove that a product of two deep primes divides a level-k leg of some base (E3 + E4). If it does, the tower
+      cannot separate.
+    - (ii) Measure, among the members below F_k^3, how many two-deep-prime members divide a leg of a given base.
+    - If it held: only another form of the box.
+  - 16b. *Return to the construction: the legs are fixed-point columns.* Every leg pair of level j is a column of
+    scale j whose members factor only in the identity class (`tower_three`, `six_tower`, `prime_floor`). So the tower
+    fills the fixed point at every scale.
+    - (i) Prove it in the kernel.
+    - (ii) Measure the least fixed-point column at scales 1..6 against the window bound.
+    - If it held, with the least fixed-point column in the window: an open column, through E2 (`identity_trivial`,
+      `bridge`). The legs give E1 existence of fixed-point columns. The gap is size.
+
+### C17. The bridge and the window (K86)
+
+- **Object**: the window W_j = 1..F_j - 2 and its open columns; open iff witnessed.
+- **Approaches**:
+  - S125 (K86): `bridge`, `window_eq`, `window_carry`, `three_free`, `tooth_return`, `offset_tooth`. Measured: fields
+    j = 1..5; open 6, 8, 14, 26, 61; the scale step with 0 exceptions.
+- **Reason it stopped**: the bridge is an equivalence. The strike side and the witness side are one condition, so
+  neither supplies existence to the other. Untouched: columns beyond the window, and the base of the witnesses.
+- **Shadow**: the fixed-point columns beyond the window; the witness base.
+- **Ideas**:
+  - 17a. *Different quantifier: one base for both members.* S1 below: twin iff one congruence
+    (M^2 - 1) | T^k(X) - M, with X = 6n for one base n whose left leg holds M - 1 and right leg holds M + 1.
+    - (i) Prove S1 in the kernel.
+    - (ii) For the twin columns of scales 1..5, find the bases n mod (M^2 - 1) that align both members. Ask whether a
+      fixed base aligns at two scales.
+    - If it held: certRow at one base, another form of the box. The existence step would be E4 (`crt_free` joins the
+      two legs) after E3 (`deep_member`).
+  - 17b. *Composition with C15: the carry along a ray.* An open column with 3 | w carries (`window_carry`), so the
+    ray of w and the ray of 3w are one sequence. Read windowFree as: at unboundedly many j, some ray w <= F_j - 2 is
+    open at j.
+    - (i) Prove that every fixed w lies in W_j for all j >= j0(w): the window grows past every ray.
+    - (ii) Measure for w <= 15 the open scales to j = 40.
+    - If it held, an open ray at each scale is windowFree itself (another form). Its content is which rays can be
+      blocked (15a).
+
+### C18. The maps on strikes (K87)
+
+- **Object**: the strikes p * m = N w - s and the maps P1 to P4 among them.
+- **Approaches**:
+  - S126 (K87): `strike_p1`..`p4`, `cell_whole`, `cut_origin`, `identity_trivial`, `floor_cell`, `cert_window`,
+    `window_base`. Measured: cells 1, 4, 13; whole orbits 8, 26, 70.
+- **Reason it stopped**: the maps preserve the class pair, so they carry closed members to closed members and open
+  members to the fixed point. They never decide a column. Untouched: the residue of w mod p, the coordinate of the
+  teeth.
+- **Shadow**: the two coprime coordinates (class mod N_j for the cells, residue mod p for the teeth); the fixed point
+  e = 0.
+- **Ideas**:
+  - 18a. *The other coordinate alone: the ray.* Read only the residue mod p and move the scale, as in 15a.
+    - (i) Covering sets.
+    - (ii) The blind gears: p never strikes the ray of w when 6w is not in +-<3> mod p.
+    - If it held: the blocked rays exactly; existence would need the complement (E4).
+  - 18b. *The fixed point as the object.* The identity class holds only trivial factorizations inside the window;
+    beyond it, the fixed-point columns are the twins of the monoid of deep numbers, and the tower legs are among
+    them (16b).
+    - (i) Prove that a column aligned at some X (`(M^2 - 1) | T^j(X) - M`) has only deep prime factors at every
+      size (K59 `gate_depth`).
+    - (ii) Measure the fixed-point columns in 1 <= w <= 9 F_j.
+    - If it held, with a small fixed-point column: an open column through E2.
+
+### Stop object of session 124: the tooth pairs of the gears below F_j on w = y / 3^j
+
+- **Object**: for each gear p, the two residues +-N_j^(-1) mod p on the column coordinate.
+- **Approaches**:
+  - S125: the fields j = 1..5, the tooth step by 3^(-1), the return after ord+-(3 mod p) scales.
+- **Reason it stopped**: the teeth describe the covering exactly. They do not say whether a segment is covered.
+  Untouched: the teeth of one column across scales.
+- **Shadow**: the ray; the scale classes of a gear on one column.
+- **Ideas**:
+  - 124a. *Different quantifier: fix w, move j (the ray).* Same as 15a.
+    - (i) Covering sets.
+    - (ii) Blind gears.
+    - If it held: the blocked rays.
+  - 124b. *Different scale: the doubled scale.* An open column at j makes the square column 6w^2 at scale 2j a
+    product of exactly two deep primes (`double_member`, `double_open`).
+    - (i) Prove the converse: a square column of scale 2j whose left member has exactly two prime factors, both
+      +-1 mod N_j, gives an open column at j.
+    - (ii) Measure the square columns of scales 2..8 by their factor count.
+    - If it held: an open column, through E2. The square column's factor count is again a covering question:
+      another form.
+
+### Stop object of session 125: the inverse-class pairing a <-> -+a^(-1) mod N_j
+
+- **Object**: a closed member is p m = -+1 mod N_j; the gear class pairs with the cofactor class.
+- **Approaches**:
+  - S126: the maps P1 to P4; the classes form Z/3^j with generator 7; cells (3^j - 1)/2; the floor cell.
+- **Reason it stopped**: the pairing is the multiplication table of (Z/N_j)*. It carries no size. Untouched: which
+  class pairs reach small members.
+- **Shadow**: the fixed point e = 0; the grade filtration (depth).
+- **Ideas**:
+  - 125a. *The fixed point by size* (16b, 18b).
+    - (i) Leg columns are fixed-point columns.
+    - (ii) The least fixed-point column per scale.
+    - If it held: an open column (E2).
+  - 125b. *Different scale: the grade filtration across scales.* The cell over the identity at j + 1 is the floor
+    cell. Ask whether the grades of the cells that close the new columns of scale j + 1 are forced.
+    - (i) Prove the grade of each cell lift.
+    - (ii) Measure the columns closed only by grade >= 1 at j = 4, 5.
+    - If it held: no existence (a closure description).
+
+### Stop object of session 126: the complement in 1..F_j - 2 of the tooth progressions of the cells' factors
+
+- **Object**: the columns of the window missed by every cell progression.
+- **Approaches**:
+  - S126: cells, cut orbits, the fixed point. Proved: no map of P1 to P4 decides a column.
+- **Reason it stopped**: the cells run mod N_j, the progressions mod p, and the maps never link the two. Untouched:
+  the residue coordinate on its own across scales.
+- **Shadow**: the ray; the covering set of a ray.
+- **Ideas**:
+  - 126a. *The ray and its covering sets* (15a, 18a, 124a).
+    - (i) Construct a covering set.
+    - (ii) Test whether every ray closed to scale 40 is covered.
+    - If it held: the exact blocked rays.
+  - 126b. *Complement: the uncovered rays.* A ray no finite gear set covers is one that cannot be blocked by
+    construction.
+    - (i) Characterize the uncovered rays by the subgroups +-<3> mod p (the blind gears).
+    - (ii) Measure, at each scale, whether the window holds an uncovered ray that is open.
+    - If it held, with an uncovered ray open at every large scale: windowFree. That is another form of the box
+      unless a step forces an uncovered ray open; the existence step would have to be new.
+
+## 5. S1: the one-congruence form of the regime (decided in session 127)
+
+- **Statement.** For y = 3^k w in the regime and M = 6 * 3^k * w, there is an integer X with
+  (M^2 - 1) | T^k(X) - M exactly when M - 1 and M + 1 are both prime.
+- **Decided: PROVED** (`aligned_iff`, LineSK88Ray).
+  - Forward: M - 1 | T^k(X) - 1 and M + 1 | T^k(X) + 1. With 6n = X mod each member, `tc_iter_dvd_sub` and
+    `regime_prime` give primality.
+  - Back: `deep_member` gives each member on a leg; the sign is fixed by `tc_iter_neg`; `crt_free` joins the two
+    into one X. Since M^2 - 1 is coprime to 6, X can be taken as 6n: one base n whose left leg holds M - 1 and whose
+    right leg holds M + 1.
+- **What it makes of windowFree.** windowFree is: at unboundedly many scales j, some M = N_j w with w <= F_j - 2 is a
+  value of T^j modulo M^2 - 1. Equivalently, at that scale one base has the two members on its two legs. It is
+  another form of the box: the existence step is still the open column. The new feature is that the alignment of
+  both members at one base costs nothing beyond twin primality in the regime.
+- **Prior art.** It is a congruence characterisation of a twin pair, in the family of Clement's theorem (1949), with
+  the tower in place of the factorial.
+
+## 6. Read together (C1-C18)
+
+The ideas fall into three groups.
+
+- **The ray (fixed column, moving scale), read at a fixed gear as a class of j mod ord(3 mod p).** In this part: 15a,
+  17b, 18a, 124a, 126a, 126b. It is population B of section 3 carried onto the window. Section 3 found twelve of
+  C1-C14 pointing at "one object fixed, the level moving, read at a fixed prime" (1a, 2a, 3a, 4a, 6a, 7a, 8a, 9a,
+  11a, 12a, 14a). The ray is that quantifier with the column fixed instead of the base. Count: twelve of C1-C14,
+  and C15, C17, C18 with the stop objects of 124 and 126.
+- **The fixed point filled by the tower** (the monoid of deep numbers and its twins; the legs as fixed-point
+  columns): 15b, 16b, 18b, 125a. Count: C15, C16, C18, stop object 125.
+- **Alignment at one base and the doubled scale**: 17a, 124b, 16a. Each gives another form of the box.
+
+**The one idea most constraints point at: the ray, with its covering sets and its blind gears.** It is opened in
+session 127 part 3.
+
+Constraints the ray must respect:
+- C1, C2: a congruence at one modulus is free; a covering is a finite set of congruences, so it can only block.
+- C7: a gear meets a tower at one level. A gear meets a ray at a periodic set of scales, so this is the other
+  quantifier.
+- C9 / C16: a gear below F_j is shallow, so it strikes, never witnesses.
+- C11: a statement at every base carries no twin strength.
+- C13 / C17: the ray enters the window at j0(w) and stays.
+- C18: the maps preserve closed and open, so a ray law must come from the residues mod p.
+- The prior art for covering sets (Sierpinski, Riesel) is a construction for one member. The twin form needs one of
+  two members per scale.
