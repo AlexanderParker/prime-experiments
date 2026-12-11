@@ -2035,6 +2035,24 @@
                                                             read mod a fixed prime (d | slot iff q* = 2 mod d).
                                                             Next: small rows of levels 1..10 of n = 1, 2, 3 and their
                                                             classes mod d = 5..47.
+                                                            - Session 124 (`work/S/session124.md`): the certificate
+                                                              regime. PROVED in the kernel (`LineSK85Regime`, 14
+                                                              theorems).
+                                                              - Below F_k^2 (F_k = 6 * 3^k - 1) leg divisibility is
+                                                                primality; twin certificate with no prime in its
+                                                                hypotheses; certFree n gives F2 and is F2 on rows
+                                                                below F_k^2.
+                                                              - Depth: at most v_3(y) for every member; a prime
+                                                                reaches it. D4 "depth = j" FALSE AS STATED at y = 18;
+                                                                D4' (depth >= j) PROVED.
+                                                              - MEASURED: 708 columns, 0 exceptions; 52 rows of
+                                                                n = 1, 2, 3 below 10^8, regime prime slots at levels
+                                                                1, 2, 5, 6, 11.
+                                                              STRONG. Stop object: the tooth pairs of the gears below
+                                                              F_j on w = y / 3^j (the two depths share only the
+                                                              ceiling v_3(y)).
+                                                              Next: the covering of the column window by those tooth
+                                                              pairs, scale by scale, as fields.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -2977,6 +2995,21 @@
   Unstick over C1-C14 (unstick_S.md): twelve constraints point at the level moving at a fixed base; opened as K84.
   Stop object: the row set of a level of one base read mod a fixed prime. Next: small rows of levels 1..10 of
   n = 1, 2, 3 and their classes mod d = 5..47.
+- 2026-12-12, session 124 (`work/S/session124.md`). The certificate regime, where the tower decides primality.
+  PROVED in the kernel (`proofs/LineSK85Regime`, 14 theorems, 2 defs; audit 1071 lines, 0 errors, 0 sorryAx):
+  - prime_floor, regime_prime: a divisor of a level-k leg below F_k^2 = (6 * 3^k - 1)^2 is prime;
+  - twin_cert: two leg divisibilities below the squares of their floors give a twin base, no prime assumed;
+  - unit_class, leg_class, leg_column: divisors of a level-k leg are +-1 mod 3^(k+1); member depth <= v_3(y);
+  - deep_row, deep_member: a prime with 3^(k+1) | p -+ 1 divides a level-k leg of some base;
+  - regime_twin_iff, certRow, certFree, cert_slot, cert_level, cert_iff: the box with no prime in its hypotheses
+    gives F2 and is F2 on rows below F_k^2.
+  MEASURED: 708 columns (j = 1..4), 0 exceptions to the depth laws; D3 formula exact on 1416 members; 52 rows of
+  n = 1, 2, 3 below 10^8 (levels 1..12), 10 prime slots, regime instances at levels 1, 2, 5, 6, 11.
+  FALSE AS STATED: D4 with "depth = j" (y = 18, j = 1: 107, 109 of depth 2); D4' with depth >= j PROVED.
+  Record: return_no_row is decided by K59 gate_depth; prior art for the return: Qureshi and Panario (arXiv
+  1803.06539).
+  Stop object: the tooth pairs +-(6 * 3^j)^(-1) mod p of the gears below F_j on w = y / 3^j. Next: their covering of
+  the column window, scale by scale.
 
 ## Law register
 

@@ -4,13 +4,13 @@ Updated: 2026-12-12. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 123).
+**S** (worked on the owner's go; records in `work/S/`, latest session 124).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK84`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C15.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK85`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C16.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1265,3 +1265,23 @@ now stands, the next test.)
     their classes q* mod d for d = 5..47 against the uniform share of the admissible classes, and the prime slots per
     level. Pre-register: the class 2 mod d at the uniform share at every level means the row set of a level is free
     mod d; an avoided class means the order condition ties q mod d to the level, and that tie is the next object.
+
+- 2026-12-12, session 124, line S (`work/S/session124.md`; kernel `proofs/LineSK85Regime`, 14 theorems, built clean,
+  audit 1071 lines, 0 errors).
+  - Certificate regime (PROVED): a divisor of a level-k leg below F_k^2 = (6 * 3^k - 1)^2 is prime
+    (`regime_prime`). Two such divisibilities certify a twin base with no prime assumed (`twin_cert`). Every divisor
+    of a level-k leg is +-1 mod 3^(k+1), so a column member has depth <= v_3(y) (`leg_column`). A prime reaches every
+    level below v_3(p^2 - 1) (`deep_row`). In the regime, twin iff both members divide legs of the level
+    (`regime_twin_iff`).
+  - Box with no prime: `certFree n`. It gives levelFree n (`cert_level`) and is F2 on rows below F_k^2 (`cert_iff`).
+  - D4 "both depths = j" FALSE AS STATED (y = 18, j = 1); D4' "both >= j" PROVED.
+  - MEASURED: 708 columns, 0 exceptions; D3 formula exact on 1416 members; rows of n = 1, 2, 3 below 10^8, levels
+    1..12: 52 rows, 10 prime slots. Regime prime-slot rows at levels 1, 2, 5, 6, 11 (n = 2, k = 11:
+    37200869, 37200871).
+  - Converging question: the two depths share only the ceiling v_3(y) and the mirror y -> -y. A deficit is a strike
+    by a gear below F_j.
+  - OPEN: levelFree n for every base n >= 1; in the regime, certFree n.
+  - Next: for j = 1..6, the covering of the column window w < W_j (w = y / 3^j) by the tooth pairs
+    +-(6 * 3^j)^(-1) mod p of the gears p < F_j, as fields (one row per gear). Read: the first strike per column, the
+    offsets from w = 0, the open columns carried from scale j to j + 1 by the tooth rotation x 3^(-1), and which
+    joining gears close them. Pre-register before computing.

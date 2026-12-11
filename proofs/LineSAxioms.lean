@@ -85,6 +85,7 @@ import LineSK81Dual
 import LineSK82Slot
 import LineSK83Free
 import LineSK84Return
+import LineSK85Regime
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1230,3 +1231,18 @@ import LineSK84Return
 #print axioms LineS.return_no_row
 #print axioms LineS.slot_return
 #print axioms LineS.slot_return'
+-- LineSK85Regime: 14 theorems
+#print axioms LineS.prime_five
+#print axioms LineS.prime_floor
+#print axioms LineS.regime_prime
+#print axioms LineS.member_gt
+#print axioms LineS.twin_cert
+#print axioms LineS.unit_class
+#print axioms LineS.leg_class
+#print axioms LineS.leg_column
+#print axioms LineS.deep_row
+#print axioms LineS.deep_member
+#print axioms LineS.regime_twin_iff
+#print axioms LineS.cert_slot
+#print axioms LineS.cert_level
+#print axioms LineS.cert_iff

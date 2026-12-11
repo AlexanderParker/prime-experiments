@@ -222,6 +222,7 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
 | C13 | Size floor: 3^k divides y and t; |q*| and a nonzero cofactor are at least 2 * 3^(k+1) - 1; an aligned slot needs q*^2 - 2|q*| <= |L| | `tower_three`, `cofactor_depth`, `col_floor`, `leg_floor`, `align_opp_size`, `align_same_size`, LineSK83Free | a prime slot of a row above sqrt(|L|) + 1 with t != 0 is private; a law on such rows must act on the private part |
 | C14 | Every prime 6n' -+ 1 with 3 dividing n' is a level-1 row of bases at every size, with legs at every size | `row_exists`, LineSK83Free | a size condition that holds for all large legs at a fixed row cannot select prime slots; it reduces to a condition on q* alone |
 | C15 | Along the levels of any tower the residues mod a prime d return with a period fixed by d from the depth v_3(d^2 - 1); d is a row of no level at or above its depth; a slot divisor holds the handed-down trace again every period | `tower_return`, `tower_period`, `hand_return`, `return_no_row`, `slot_return`, `slot_return'`, LineSK84Return | a law at one base cannot rest on Y_k mod d alone: that sequence is the same periodic word at every base; it must read the row q* mod d, which is not a function of Y_k mod d |
+| C16 | Below the square of the floor F_k = 6 * 3^k - 1, a divisor of a level-k leg is prime; two such divisibilities certify a twin base; every divisor of a level-k leg is +-1 mod 3^(k+1), so a column member's depth is at most v_3(y); a prime reaches every level below v_3(p^2 - 1) | `prime_floor`, `regime_prime`, `twin_cert`, `leg_class`, `leg_column`, `deep_row`, `deep_member`, `regime_twin_iff`, `cert_level`, `cert_iff`, LineSK85Regime | in the regime a law may replace primality by leg divisibility; the two depths of a column share only the ceiling v_3(y), and the deficits come from disjoint teeth of the gears below F_k |
 
 ## 15. The shape of a law, and the missing object
 
@@ -267,3 +268,15 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
     which primes divide it. d divides the slot of q* iff q* = 2 mod d. The missing object narrows to the row set of a
     level of one base read mod a fixed prime: the classes mod d of the primes q with ord(u_q) = 3^(k+1) or
     2 * 3^(k+1). Next test: the small rows of levels 1..10 of one base, their classes mod small d.
+  - Record (session 124): `return_no_row` is C9 read with the depth (decided by K59 `gate_depth`); C15 stands for the
+    return itself. Prior art for the return: Qureshi and Panario, the functional graph of Chebyshev polynomials over
+    finite fields (arXiv 1803.06539).
+- Session 124 (K85) built the certificate regime (C16).
+  - Every prime of a level-k leg is at least F_k = 6 * 3^k - 1, so below F_k^2 leg divisibility is primality. The box
+    has a form with no prime in its hypotheses, `certFree n`, which gives F2 and is F2 on rows below F_k^2
+    (`cert_level`, `cert_iff`).
+  - In the regime a column is twin iff both members divide level-j legs (`regime_twin_iff`). The two depths share only
+    the ceiling v_3(y) (`leg_column`) and are exchanged by the mirror y -> -y. A deficit is a strike by a gear below F_j,
+    with teeth +-(6 * 3^j)^(-1) mod p on w = y / 3^j.
+  - Measured: regime prime-slot rows of one base at levels 1, 2, 5, 6 and 11 (n = 1, 2, 3, rows below 10^8).
+  - Next object: the tooth pairs of the gears below F_j on the column window, scale by scale.
