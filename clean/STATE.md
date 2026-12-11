@@ -4,13 +4,13 @@ Updated: 2026-12-12. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 127).
+**S** (worked on the owner's go; records in `work/S/`, latest session 128).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK88`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C19.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK89`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C20.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1336,3 +1336,16 @@ now stands, the next test.)
   - OPEN: windowFree; levelFree n for every base n >= 1.
   - Next: the dichotomy of rays. Pre-register for w <= 1000: every ray is covered (L <= 720, gears < 10^7) or open at
     some scale j <= 60; the rays in neither class are the next object.
+
+- 2026-12-12, session 128, line S (`work/S/session128.md`; kernel `proofs/LineSK89Deep`, 20 theorems, audit 1130
+  lines, 0 errors). The fixed point filled by the tower.
+  - Every leg, and every T^j(X) with X in 3Z, j >= 1, is a deep twin of scale j and open below the floor (PROVED).
+  - windowFree iff deep twins below F_j^2 at unboundedly many scales (PROVED, `window_deep`).
+  - For 6 | M, (M^2 - 1) | T^j(X) - M gives a deep twin at every size (PROVED); without 6 | M it fails at M = 2.
+  - Exact tower values reach the window only at scale 1, centers 18 and 198 (PROVED, `window_tower`).
+  - Outside the window, twin primes are contained in the deep twins, which are contained in the columns open below
+    the floor; least strict instances 360 and 900.
+  - No depth-keeping map lowers size. The stop object is the fibre of a window center mod M^2 - 1.
+  - OPEN: windowFree; levelFree n.
+  - Next: F1, D_k (k in G_j) acts freely on the fibre (3^j orbits of 3^j points, relative phase in Z/3^j); F2, the
+    phase of the exact tower centers 18, 198, 5778.

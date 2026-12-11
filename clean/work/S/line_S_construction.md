@@ -226,6 +226,7 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
 | C17 | In the regime, a column is open under the gears 5 <= p < F_j iff both members divide level-j legs; the window is w = 1..F_j - 2 with F_(j+1) = 3 F_j + 2; an open column with 3 | w carries to the next scale and no joining gear strikes it; joining gears close exactly the members that are products of two primes >= F_j, as the smaller factor; a twin pair is open exactly on the scales [j0(y), v3(y)] | `bridge`, `window_eq`, `floor_succ`, `strike_step`, `open_mono`, `window_carry`, `three_free`, `tooth_return`, `offset_tooth`, LineSK86Window | a law that keeps one fixed column open at unboundedly many scales; the scale step reads only the gears below F_(j+1) on the two members |
 | C18 | The box has a window form with no tower in its statement (windowFree), between certFree and baseFree; the maps P1 to P4 carry a strike only inside its class pair {e, -e} of (Z/N_j)*/{+-1} = Z/3^j: one whole Klein cell per pair, every other strike cut through the origin, the identity class clear of nontrivial window factorizations, the floor's teeth at columns 1 and F_j - 1 bracket the window | `cert_window`, `window_base`, `double_member`, `double_window`, `double_open`, `strike_p1`, `strike_p2`, `strike_p3`, `cell_whole`, `cut_origin`, `identity_trivial`, `floor_strike`, `floor_teeth`, `floor_cell`, `small_factor`, LineSK87Cells | a law of the maps alone that keeps a column clear; the maps preserve closed and open |
 | C19 | In the regime both members are prime iff one congruence (M^2 - 1) | T^k(X) - M holds for some X, with one base carrying the two members on its two legs; a finite gear set can block a ray at every scale ({5, 7, 13, 73} blocks every w = 401 mod 33215) | `aligned_iff`, `ray_cover`, LineSK88Ray | a law that opens a ray must hold on the rays no finite gear set covers; a covering only blocks |
+| C20 | Every leg and every T^j(X), X in 3Z, is a deep twin open below the floor; windowFree is exactly deep twins below F_j^2 at unboundedly many scales; exact tower values reach the window only at scale 1 (18, 198) | `tower_deep`, `window_deep`, `window_tower`, LineSK89Deep | a law for the window from scale 2 on must use centers that are tower values only modulo M^2 - 1; depth is supplied at every prime, the coupling of the two members is not |
 
 ## 15. The shape of a law, and the missing object
 
@@ -305,3 +306,9 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
     whether -1 lies in <3> fix how its two teeth sit in the period. {5, 7, 13, 73} is such a set.
   - The rays 1, 3, 7 are closed to scale 40 but not covered at period <= 360 (gears < 10^6).
   - Next object: the rays no finite gear set covers.
+- Session 128 (K89): the fixed point filled by the tower (C20).
+  - A number is deep of scale j when its prime factors are >= 5 and +-1 mod N_j. The legs are deep at every level,
+    by the order of their point in the cyclic group (E3), and so is T^j(X) for every X in 3Z.
+  - windowFree is exactly: deep twins below F_j^2 at unboundedly many scales. Below F_j^2 deep means prime.
+  - The exact tower values reach the window only at scale 1. From scale 2 on, a window center is a tower value only
+    modulo M^2 - 1; its fibre is the next object.

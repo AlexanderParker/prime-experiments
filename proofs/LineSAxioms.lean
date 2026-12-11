@@ -89,6 +89,7 @@ import LineSK85Regime
 import LineSK86Window
 import LineSK87Cells
 import LineSK88Ray
+import LineSK89Deep
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1291,3 +1292,24 @@ import LineSK88Ray
 -- LineSK88Ray: 2 theorems
 #print axioms LineS.aligned_iff
 #print axioms LineS.ray_cover
+-- LineSK89Deep: 20 theorems
+#print axioms LineS.deep_five
+#print axioms LineS.tower_six
+#print axioms LineS.six_deep
+#print axioms LineS.leg_deep
+#print axioms LineS.tower_deep
+#print axioms LineS.deep_floor
+#print axioms LineS.deep_prime
+#print axioms LineS.deep_open
+#print axioms LineS.leg_open
+#print axioms LineS.member_deep
+#print axioms LineS.open_deep
+#print axioms LineS.window_deep
+#print axioms LineS.congr_deep
+#print axioms LineS.two_fixed
+#print axioms LineS.twin_congr
+#print axioms LineS.cube_ge
+#print axioms LineS.tc_nine
+#print axioms LineS.tower_big
+#print axioms LineS.window_tower
+#print axioms LineS.leg_window

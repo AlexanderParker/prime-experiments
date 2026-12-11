@@ -2102,6 +2102,17 @@
                                                                     (gears < 10^6); the session-126 bound ord <= 2j.
                                                                     STRONG. Next: the dichotomy of rays (covered, or
                                                                     open at some scale) for w <= 1000.
+                                                                    - Session 128 (`work/S/session128.md`): the fixed
+                                                                      point filled by the tower. PROVED (`LineSK89Deep`,
+                                                                      20 theorems): every T^j(X) with 6 | T^j(X) is a
+                                                                      deep twin (legs, and all X in 3Z); deep below
+                                                                      F_j^2 is prime; windowFree iff deep twins below
+                                                                      F_j^2 at unboundedly many scales; congruence gives
+                                                                      deep twin for 6 | M; exact tower values reach the
+                                                                      window only at scale 1 (18, 198). FALSE AS STATED:
+                                                                      G3b without 6 | M (M = 2). STRONG. Next: the
+                                                                      diagonal action of D_k on the fibre of a window
+                                                                      center (F1, F2).
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3117,6 +3128,18 @@
   Records: L87.3/L87.4 items marked written or measured; prior art Proth (window form), Sierpinski/Riesel (rays),
   Clement (S1).
   Next: the dichotomy of rays for w <= 1000 (covered at L <= 720, gears < 10^7, or open at some scale <= 60).
+- 2026-12-12, session 128 (`work/S/session128.md`). The fixed point filled by the tower. PROVED in the kernel
+  (`proofs/LineSK89Deep`, 20 theorems, 2 definitions; audit 1130 lines, 0 errors): six_deep / leg_deep /
+  tower_deep / leg_open (G1: every leg and every T^j(X), X in 3Z, j >= 1, is a deep twin, open below the floor);
+  deep_floor / deep_prime / deep_open / open_deep / window_deep (G2: deep below F_j^2 is prime; windowFree iff deep
+  twins below F_j^2 at unboundedly many scales); congr_deep / twin_congr (G3 with 6 | M); window_tower / leg_window
+  (G4: exact tower values in the window only at scale 1, centers 18 and 198). FALSE AS STATED: G3b without 6 | M
+  (two_fixed, M = 2); P2 value (least composite-member deep twin of scale 1 is 360, not 630). MEASURED: 668 and 6742
+  deep twins below F_j^4 at scales 1, 2 (window 6 and 8; exact tower values 14 and 2); open-but-not-deep 709 and
+  15617, least 900; G3a 0 exceptions. Mechanism: the order of the leg's point (E3) excludes every gear below the
+  floor; the same Lagrange step through small orders gives ray_cover. Converging answer: no depth-keeping map lowers
+  size; the stop object is the fibre of a window center mod M^2 - 1. Next: F1/F2, the diagonal D_k action on the
+  fibre and its relative phase. The dichotomy of rays is not run (prior art Sierpinski/Riesel); the ray stays C19.
 
 ## Law register
 
