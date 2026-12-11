@@ -1,10 +1,21 @@
 # State
 
-Updated: 2026-11-28. Updated by each working session before it ends.
+Updated: 2026-12-12. Updated by each working session before it ends.
 
 ## Current line
 
-**R, the RANGE statement** (the owner's most recent target, 2026-09-21).
+**S** (worked on the owner's go; records in `work/S/`, latest session 122).
+
+- Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
+  n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
+  whose mirror slot is prime. One base suffices for the twin statement. OPEN.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK83`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C14.
+- Next test: the last session note below.
+
+## Line R (the current line until line S was taken up)
+
+**R, the RANGE statement** (the owner's target of 2026-09-21).
 
 - Statement: for every machine q some copy (30j - 1, 30j + 1) in (q, q#] has both legs prime.
 - Where it stands: at K, "for every twin node s >= 29 the least twin node t above s exists and
@@ -1217,4 +1228,22 @@ now stands, the next test.)
   - OPEN: mirrorPrime n for every twin base n.
   - Next: the offsets t_i q_i* of one leg's rows as integers (row columns x_i = m - t_i q_i*). What does the tower fix
     about them beyond residues? Second: the row deficit under the exact null, split by levels and legs.
+- 2026-12-12, session 122 (`work/S/session122.md`). PROVED in the kernel (`proofs/LineSK83Free`, 20 theorems; audit
+  1047 blocks, 0 sorryAx).
+  - The base set free. F1 (mirrorPrime n for every n >= 1) is F2 (`levelFree n`: the base fixed, every bound K has a
+    level k >= K with a prime-slot row) at every base (`mirror_iff_level`). F2 at one base gives F3 (`level_base`),
+    and F3 is "twin bases n' with 3 | n' are unbounded" (`base_three`, `three_base`). Every prime 6n' -+ 1 with
+    3 | n' is a level-1 row of bases at every size (`row_exists`), so in F3 the tower adds only 3 | n'. None of this
+    uses succ_unbounded or a seed.
+  - The box is restated as F2 (construction section 13); one base suffices for the twin statement.
+  - Size coordinate: 3^k | t (`cofactor_depth`), the floor 2 * 3^(k+1) - 1 for rows and nonzero cofactors
+    (`col_floor`, `leg_floor`), and an aligned slot needs q*^2 - 2|q*| <= |L| (`align_opp_size`, `align_same_size`).
+  - MEASURED (`session122*.py`): n = 1..300, levels 1, 2, 2954 rows, complete factoring. Twin and other bases alike
+    (all |z| <= 1.53). Aligned twin pairs at the CRT product (47 against about 48). Every size bin holds composite
+    slots except the pair (17, 19).
+  - Converging question: FALSE AS STATED for a size condition forcing a prime slot beyond t = 0 (C14).
+  - OPEN: levelFree n for every base n >= 1 (one base suffices).
+  - Next: the level map on the private part of the slots. For each prime factor d of 2 - q* that is not a level-k row
+    of n, its level in the tower of n (by n mod d), against the exact null of session 121, split by level below k,
+    above k, or none. This also splits the session-121 row deficit (28 against 44.0).
 

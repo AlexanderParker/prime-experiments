@@ -1995,6 +1995,28 @@
                                                         STRONG. Stop object: the factorisation (q*, t) of a leg, i.e. the
                                                         primality of L_opp - 6tq* against the cofactor column t.
                                                         Next: the offsets t_i q_i* of one leg's rows as integers.
+                                                        - Session 122 (`work/S/session122.md`): the base set free and the
+                                                          size coordinate of one leg; a child of the session 121 node.
+                                                          PROVED in the kernel (`LineSK83Free`, 20 theorems).
+                                                          - Forms: F1 (mirrorPrime at every n >= 1) is F2 (`levelFree`,
+                                                            base fixed, level free) at every base; F2 at one base gives
+                                                            F3 (base free), which is "twin bases with 3 | n' unbounded";
+                                                            row_exists: in F3 the tower adds only 3 | n'.
+                                                          - Box restated as F2 (construction section 13).
+                                                          - Size floor (3^k | t, |q*| and |1 - 6t| >= 2 * 3^(k+1) - 1)
+                                                            and alignment sizes (an aligned slot needs
+                                                            q*^2 - 2|q*| <= |L|).
+                                                          - MEASURED, n = 1..300, 2954 rows: twin and other bases alike
+                                                            (all |z| <= 1.53); aligned twin pairs at the CRT product (47
+                                                            against about 48); every size bin holds composite slots
+                                                            except the pair (17, 19).
+                                                          - Converging question: no size condition forces a prime slot
+                                                            beyond t = 0 (C14).
+                                                          STRONG. Stop object: the private part of the slot (factors of
+                                                          2 - q* that are not level-k rows of n), at one base across
+                                                          the levels.
+                                                          Next: the level of each private factor in the tower of n,
+                                                          against the exact null.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -2907,6 +2929,20 @@
   MEASURED: 144 prime slots in the forced class, 0 exceptions.
   The selecting relation of S120 exists on the tower's own divisors (L82.2) and produces only at t = 0.
   Stop object: the factorisation (q*, t) of a leg. Next: the offsets t_i q_i* as integers.
+- 2026-12-12, session 122 (`work/S/session122.md`). The base set free and the size coordinate of one leg.
+  PROVED in the kernel (`proofs/LineSK83Free`, 20 theorems; audit 1047 blocks, 0 sorryAx):
+  - mirror_unbounded, mirror_iff_level, level_orbit, level_base, base_three, three_base, level_unbounded: F1 is F2
+    at every base; F2 at one base gives F3; F3 is "twin bases with 3 | n' unbounded"; no seed, no succ_unbounded;
+  - row_exists: every prime 6n' -+ 1 with 3 | n' is a level-1 row of bases at every size;
+  - tower_three, cofactor_depth, col_floor, leg_floor: the size floor 2 * 3^(k+1) - 1;
+  - align_opp_size, align_same_size: an aligned slot needs q*^2 - 2|q*| <= |L|.
+  Box restated as F2, the base fixed and the level free.
+  MEASURED: n = 1..300, levels 1, 2, 2954 rows, complete factoring; twin and other bases alike (all |z| <= 1.53);
+  0 exceptions to the size laws; least rows 17 and 19 by 6 residues each (106 and 95 bases).
+  FALSE AS STATED: P7 (aligned share 11.1% against < 10%); aligned pairs follow the CRT product (47 against about
+  48), 66 of the 94 aligned slots being the pair (17, 19).
+  FALSE AS STATED: a size condition forcing a prime slot beyond t = 0, apart from (17, 19) (size bins; row_exists).
+  Stop object: the private part of the slot. Next: the level of each private factor in the tower of n.
 
 ## Law register
 

@@ -83,6 +83,7 @@ import LineSK79Forest
 import LineSK80Split
 import LineSK81Dual
 import LineSK82Slot
+import LineSK83Free
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1196,3 +1197,24 @@ import LineSK82Slot
 #print axioms LineS.opposite_slot'
 #print axioms LineS.slot_prime_leg
 #print axioms LineS.slot_free
+-- LineSK83Free: 20 theorems
+#print axioms LineS.three_six
+#print axioms LineS.int_row_column
+#print axioms LineS.col_size
+#print axioms LineS.nat_lt_three_pow
+#print axioms LineS.tower_split
+#print axioms LineS.mirror_unbounded
+#print axioms LineS.mirror_iff_level
+#print axioms LineS.level_orbit
+#print axioms LineS.level_base
+#print axioms LineS.base_three
+#print axioms LineS.row_exists
+#print axioms LineS.three_base
+#print axioms LineS.level_unbounded
+#print axioms LineS.tower_three
+#print axioms LineS.cofactor_three
+#print axioms LineS.cofactor_depth
+#print axioms LineS.col_floor
+#print axioms LineS.leg_floor
+#print axioms LineS.align_opp_size
+#print axioms LineS.align_same_size

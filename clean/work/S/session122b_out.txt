@@ -1,0 +1,147 @@
+rows read: 2954
+gcd identity (gcd(slot, L_opp) = gcd(t, L_opp); gcd(slot, L) = gcd(slot, 1 - 6t)): exceptions 0
+slot split into the shared part (with the two legs) and the private part, rows by level:
+   (1, 'both parts') 37
+   (1, 'private part 1') 209
+   (1, 'private part = |slot|') 1041
+   (2, 'both parts') 17
+   (2, 'private part 1') 111
+   (2, 'private part = |slot|') 1539
+
+size bins, rows with t != 0: prime slots / rows
+level 1, by cofactor size (floor 17):
+   |c| = floor: 5/35  composite 30
+   10^0 <= |c|/floor < 10^1: 14/98  composite 84
+   10^1 <= |c|/floor < 10^2: 23/113  composite 90
+   10^2 <= |c|/floor < 10^3: 34/120  composite 86
+   10^3 <= |c|/floor < 10^4: 54/159  composite 105
+   10^4 <= |c|/floor < 10^5: 83/209  composite 126
+   10^5 <= |c|/floor < 10^6: 102/198  composite 96
+   10^6 <= |c|/floor < 10^7: 127/181  composite 54
+   10^7 <= |c|/floor < 10^8: 39/39  composite 0
+level 1, by digits of |q*|:
+   2 digits: 252/355  composite 103
+   3 digits: 106/229  composite 123
+   4 digits: 53/169  composite 116
+   5 digits: 34/145  composite 111
+   6 digits: 14/96  composite 82
+   7 digits: 15/79  composite 64
+   8 digits: 6/56  composite 50
+   9 digits: 1/23  composite 22
+level 2, by cofactor size (floor 53):
+   |c| = floor: 0/17  composite 17
+   10^0 <= |c|/floor < 10^1: 0/30  composite 30
+   10^1 <= |c|/floor < 10^2: 1/27  composite 26
+   10^10 <= |c|/floor < 10^11: 8/48  composite 40
+   10^11 <= |c|/floor < 10^12: 5/48  composite 43
+   10^12 <= |c|/floor < 10^13: 3/34  composite 31
+   10^13 <= |c|/floor < 10^14: 9/68  composite 59
+   10^14 <= |c|/floor < 10^15: 13/63  composite 50
+   10^15 <= |c|/floor < 10^16: 14/77  composite 63
+   10^16 <= |c|/floor < 10^17: 15/84  composite 69
+   10^17 <= |c|/floor < 10^18: 23/93  composite 70
+   10^18 <= |c|/floor < 10^19: 25/99  composite 74
+   10^19 <= |c|/floor < 10^20: 28/92  composite 64
+   10^2 <= |c|/floor < 10^3: 4/32  composite 28
+   10^20 <= |c|/floor < 10^21: 29/102  composite 73
+   10^21 <= |c|/floor < 10^22: 37/110  composite 73
+   10^22 <= |c|/floor < 10^23: 35/96  composite 61
+   10^23 <= |c|/floor < 10^24: 44/108  composite 64
+   10^24 <= |c|/floor < 10^25: 33/74  composite 41
+   10^25 <= |c|/floor < 10^26: 18/39  composite 21
+   10^3 <= |c|/floor < 10^4: 1/24  composite 23
+   10^4 <= |c|/floor < 10^5: 2/35  composite 33
+   10^5 <= |c|/floor < 10^6: 3/32  composite 29
+   10^6 <= |c|/floor < 10^7: 3/31  composite 28
+   10^7 <= |c|/floor < 10^8: 4/30  composite 26
+   10^8 <= |c|/floor < 10^9: 6/34  composite 28
+   10^9 <= |c|/floor < 10^10: 4/51  composite 47
+level 2, by digits of |q*|:
+   2 digits: 0/100  composite 100
+   3 digits: 180/298  composite 118
+   4 digits: 41/141  composite 100
+   5 digits: 37/142  composite 105
+   6 digits: 25/99  composite 74
+   7 digits: 14/83  composite 69
+   8 digits: 18/87  composite 69
+   9 digits: 7/73  composite 66
+   10 digits: 4/59  composite 55
+   11 digits: 4/49  composite 45
+   12 digits: 6/51  composite 45
+   13 digits: 4/41  composite 37
+   14 digits: 7/44  composite 37
+   15 digits: 5/36  composite 31
+   16 digits: 0/36  composite 36
+   17 digits: 5/43  composite 38
+   18 digits: 1/25  composite 24
+   19 digits: 2/29  composite 27
+   20 digits: 2/21  composite 19
+   21 digits: 2/22  composite 20
+   22 digits: 1/23  composite 22
+   23 digits: 1/18  composite 17
+   24 digits: 0/22  composite 22
+   25 digits: 0/10  composite 10
+   26 digits: 1/14  composite 13
+   27 digits: 0/9  composite 9
+   28 digits: 0/3  composite 3
+
+aligned twin pairs (both members rows of n at level k), observed against (#n with p a row)(#n with p+2 a row)/300
+level 1 (pairs p, p + 2 with p = -1 mod 9, both rows somewhere in the table):
+   (17, 19): rows of 106 and 95 bases; both 33; expected 33.57; table aligned pairs 33
+   (71, 73): rows of 26 and 25 bases; both 2; expected 2.17; table aligned pairs 2
+   (107, 109): rows of 16 and 15 bases; both 1; expected 0.80; table aligned pairs 1
+   (179, 181): rows of 10 and 11 bases; both 0; expected 0.37; table aligned pairs 0
+   (197, 199): rows of 9 and 9 bases; both 2; expected 0.27; table aligned pairs 1
+   (269, 271): rows of 6 and 6 bases; both 0; expected 0.12; table aligned pairs 0
+   (431, 433): rows of 3 and 4 bases; both 0; expected 0.04; table aligned pairs 0
+   (521, 523): rows of 3 and 3 bases; both 0; expected 0.03; table aligned pairs 0
+   (809, 811): rows of 3 and 2 bases; both 0; expected 0.02; table aligned pairs 0
+   (827, 829): rows of 2 and 2 bases; both 0; expected 0.01; table aligned pairs 0
+   (881, 883): rows of 1 and 3 bases; both 0; expected 0.01; table aligned pairs 0
+   (1061, 1063): rows of 1 and 1 bases; both 0; expected 0.00; table aligned pairs 0
+   (1151, 1153): rows of 1 and 1 bases; both 0; expected 0.00; table aligned pairs 0
+   (1277, 1279): rows of 2 and 2 bases; both 0; expected 0.01; table aligned pairs 0
+   (1619, 1621): rows of 1 and 1 bases; both 0; expected 0.00; table aligned pairs 0
+   (1871, 1873): rows of 1 and 2 bases; both 0; expected 0.01; table aligned pairs 0
+   (1997, 1999): rows of 1 and 1 bases; both 0; expected 0.00; table aligned pairs 0
+   (2087, 2089): rows of 1 and 1 bases; both 0; expected 0.00; table aligned pairs 0
+   (2141, 2143): rows of 1 and 1 bases; both 0; expected 0.00; table aligned pairs 0
+   (3671, 3673): rows of 1 and 1 bases; both 0; expected 0.00; table aligned pairs 0
+   (4049, 4051): rows of 1 and 1 bases; both 0; expected 0.00; table aligned pairs 0
+   (5651, 5653): rows of 1 and 1 bases; both 0; expected 0.00; table aligned pairs 0
+   (7307, 7309): rows of 1 and 1 bases; both 0; expected 0.00; table aligned pairs 0
+   (8819, 8821): rows of 1 and 1 bases; both 0; expected 0.00; table aligned pairs 0
+   (10007, 10009): rows of 1 and 1 bases; both 0; expected 0.00; table aligned pairs 0
+   (48779, 48781): rows of 1 and 1 bases; both 0; expected 0.00; table aligned pairs 0
+   (592451, 592453): rows of 1 and 1 bases; both 1; expected 0.00; table aligned pairs 0
+   (728729, 728731): rows of 1 and 1 bases; both 1; expected 0.00; table aligned pairs 0
+   (2985551, 2985553): rows of 1 and 1 bases; both 1; expected 0.00; table aligned pairs 0
+   (6434297, 6434299): rows of 1 and 1 bases; both 1; expected 0.00; table aligned pairs 0
+   (7077311, 7077313): rows of 1 and 1 bases; both 1; expected 0.00; table aligned pairs 0
+   (14886197, 14886199): rows of 1 and 1 bases; both 1; expected 0.00; table aligned pairs 0
+   (51477731, 51477733): rows of 1 and 1 bases; both 1; expected 0.00; table aligned pairs 0
+   (215998199, 215998201): rows of 1 and 1 bases; both 1; expected 0.00; table aligned pairs 0
+   (952760951, 952760953): rows of 1 and 1 bases; both 1; expected 0.00; table aligned pairs 0
+   (1888228547, 1888228549): rows of 1 and 1 bases; both 1; expected 0.00; table aligned pairs 0
+   (2000372219, 2000372221): rows of 1 and 1 bases; both 1; expected 0.00; table aligned pairs 0
+   (4640744627, 4640744629): rows of 1 and 1 bases; both 1; expected 0.00; table aligned pairs 0
+level 2 (pairs p, p + 2 with p = -1 mod 27, both rows somewhere in the table):
+   (107, 109): rows of 52 and 49 bases; both 9; expected 8.49; table aligned pairs 9
+   (269, 271): rows of 21 and 18 bases; both 0; expected 1.26; table aligned pairs 0
+   (431, 433): rows of 13 and 14 bases; both 1; expected 0.61; table aligned pairs 1
+   (809, 811): rows of 7 and 6 bases; both 0; expected 0.14; table aligned pairs 0
+   (1619, 1621): rows of 2 and 5 bases; both 0; expected 0.03; table aligned pairs 0
+   (1997, 1999): rows of 4 and 4 bases; both 0; expected 0.05; table aligned pairs 0
+   (2267, 2269): rows of 2 and 2 bases; both 0; expected 0.01; table aligned pairs 0
+   (2591, 2593): rows of 1 and 3 bases; both 0; expected 0.01; table aligned pairs 0
+   (2969, 2971): rows of 1 and 1 bases; both 0; expected 0.00; table aligned pairs 0
+   (4049, 4051): rows of 1 and 1 bases; both 0; expected 0.00; table aligned pairs 0
+   (4157, 4159): rows of 2 and 1 bases; both 0; expected 0.01; table aligned pairs 0
+   (4481, 4483): rows of 2 and 1 bases; both 0; expected 0.01; table aligned pairs 0
+   (5021, 5023): rows of 3 and 1 bases; both 0; expected 0.01; table aligned pairs 0
+   (10529, 10531): rows of 1 and 2 bases; both 0; expected 0.01; table aligned pairs 0
+   (11069, 11071): rows of 2 and 1 bases; both 0; expected 0.01; table aligned pairs 0
+   (41201, 41203): rows of 1 and 1 bases; both 0; expected 0.00; table aligned pairs 0
+   (7999976000017999997, 7999976000017999999): rows of 1 and 1 bases; both 1; expected 0.00; table aligned pairs 0
+   (26611779686383559951, 26611779686383559953): rows of 1 and 1 bases; both 1; expected 0.00; table aligned pairs 0
+total aligned pairs observed 62, expected 48.17

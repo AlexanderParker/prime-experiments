@@ -163,14 +163,29 @@ An edge n -> n' is a larger twin base n' one of whose members q = 6n' -+ 1 is a 
 ## 13. The open statement
 
 +----------------------------------------------------------------------------------------------------------------+
-| OPEN. For every twin base n there is a level k >= 1 and a column y with n < |y| such that                       |
+| OPEN (S122). For every base n >= 1 and every bound K there are a level k >= K and a column y such that           |
 |   1 - 6y and 1 + 6y are both prime, and                                                                         |
 |   1 - 6y divides a leg Y_k - 1 or Y_k + 1 of the tower of n.                                                     |
-| (`mirrorPrime n`, [KERNEL `mirrorPrime`, LineSK75Chain]. Leg-side form: some row of some leg of some level >= 1, |
-| above R, has a prime mirror slot.)                                                                               |
+| (`levelFree n`, [KERNEL `levelFree`, LineSK83Free]: the base fixed, the level free. One base suffices for the    |
+| twin statement.)                                                                                                 |
 +----------------------------------------------------------------------------------------------------------------+
 
-Readings proved equivalent to the box:
+The forms of the statement and how they relate (S122):
+- F1, `mirrorPrime n` for every n >= 1, is the box at every base [KERNEL `mirror_iff_level`, LineSK83Free]. It gives
+  unbounded twin bases with no seed [KERNEL `mirror_unbounded`, LineSK83Free].
+- Orbit form: the box at n holds iff every point m_j of the orbit of n (T^j(6n) = 6 m_j) has a prime-slot row at
+  some level >= 1, with no "above" clause [KERNEL `level_orbit`, LineSK83Free]. A row of level k has |y| >= 3^k
+  [KERNEL `col_size`, LineSK83Free], so at high levels every row lies above the base.
+- F3, the base free (for every N some base, level and prime-slot row with column above N), is the statement that
+  twin bases n' with 3 | n' are unbounded [KERNEL `base_three`, `three_base`, LineSK83Free]. Every prime
+  q = 6n' -+ 1 with 3 | n' is a level-1 row of bases above every bound [KERNEL `row_exists`, LineSK83Free], so in F3
+  the tower contributes 3 | n' and nothing else.
+- The box at one base gives F3 [KERNEL `level_base`, LineSK83Free], hence unbounded twin bases
+  [KERNEL `level_unbounded`, LineSK83Free].
+- The previous box, mirrorPrime n at every twin base n, is an instance of F1. Only `succ_unbounded` used the twin-base
+  hypothesis on the base, to start the chain. Its readings, kept below, hold for every integer n.
+
+Readings proved equivalent to mirrorPrime n (the previous box, for any integer n):
 1. rowTwinAbove n (a row above R that is a twin member) iff there is an edge n -> n' [KERNEL `chain_ab`,
    LineSK75Chain].
 2. There is an edge iff mirrorPrime n [KERNEL `chain_bd`, LineSK75Chain].
@@ -184,7 +199,9 @@ Readings proved equivalent to the box:
      every edge level k has 3^k | n', hence k <= j; and reading 1.
    - The assembly is [WRITTEN, S120 section 4].
 
-Strength: the box implies that twin bases are unbounded [KERNEL `succ_unbounded`, LineSK68Succ].
+Strength: the box at one base implies that twin bases with 3 | n' are unbounded, with no seed
+[KERNEL `level_unbounded`, LineSK83Free]. The previous box with a seed twin base implies that twin bases are unbounded
+[KERNEL `succ_unbounded`, LineSK68Succ].
 
 ## 14. The constraints any law on the split must respect
 
@@ -200,8 +217,10 @@ Strength: the box implies that twin bases are unbounded [KERNEL `succ_unbounded`
 | C8 | Lucas images off the tower are never twin | `image_not_twin`, LineSK74Legs | the twin pair cannot come from a transfer value itself |
 | C9 | Rows at level k have 3^(k+1) dividing q -+ 1, and edges have 3^k dividing n' | `gate_depth`, LineSK59Pair; `edge_three`, LineSK75Chain | use: the 3-depth of the target twin base bounds the level |
 | C10 | A prime leg pair is an edge | `leg_succ`, LineSK68Succ; `top_tree`, LineSK67Layer | a law may use prime legs, but cannot assume them |
-| C11 | The box implies unbounded twin bases | `succ_unbounded`, LineSK68Succ | carry at least that strength |
+| C11 | The box implies unbounded twin bases | `level_unbounded`, `mirror_unbounded`, LineSK83Free; `succ_unbounded`, LineSK68Succ | carry at least that strength |
 | C12 | The slot is the opposite leg at offset 6tq*; its divisors among the opposite leg are those of t; at a fixed row the base mod any other d is free | `slot_shift`, `slot_shift'`, `opposite_slot`, `opposite_slot'`, `slot_prime_leg`, `slot_free`, LineSK82Slot | use the offset; any selection beyond the tower's own divisors must act on the integers (q*, t), not on residues of the base |
+| C13 | Size floor: 3^k divides y and t; |q*| and a nonzero cofactor are at least 2 * 3^(k+1) - 1; an aligned slot needs q*^2 - 2|q*| <= |L| | `tower_three`, `cofactor_depth`, `col_floor`, `leg_floor`, `align_opp_size`, `align_same_size`, LineSK83Free | a prime slot of a row above sqrt(|L|) + 1 with t != 0 is private; a law on such rows must act on the private part |
+| C14 | Every prime 6n' -+ 1 with 3 dividing n' is a level-1 row of bases at every size, with legs at every size | `row_exists`, LineSK83Free | a size condition that holds for all large legs at a fixed row cannot select prime slots; it reduces to a condition on q* alone |
 
 ## 15. The shape of a law, and the missing object
 
@@ -230,3 +249,11 @@ Strength: the box implies that twin bases are unbounded [KERNEL `succ_unbounded`
   - Off the tower the slot's divisors follow the exact null (MEASURED, 991 factors).
   - The missing object narrows to a relation on the factorisation (q*, t) of a leg: between the cofactor column t
     and the primality of (Y +- 1) - 6tq*, over the rows of one leg.
+- Session 122 (K83) worked that factorisation as whole numbers.
+  - The tower fixes the size floor and the alignment sizes (C13); it fixes the shared part of the slot,
+    gcd(slot, L_opp) = gcd(t, L_opp) and gcd(slot, L) = gcd(slot, 1 - 6t) (WRITTEN; MEASURED on 2954 rows).
+  - No size condition on (q*, t) forces a prime slot beyond t = 0 and the pair (17, 19) (C14; MEASURED size bins).
+  - Aligned prime slots (both members of a twin pair rows of the same level) occur at the CRT product of the two
+    members' residue sets (MEASURED, 47 pairs against about 48).
+  - The missing object is a law on the private part of the slot, the factors of 2 - q* that are not level-k rows of n,
+    acting at one base across the levels (the box). Next test: the level of each private factor in the tower of n.
