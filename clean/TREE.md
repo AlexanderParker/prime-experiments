@@ -2017,6 +2017,24 @@
                                                           the levels.
                                                           Next: the level of each private factor in the tower of n,
                                                           against the exact null.
+                                                          - Session 123 (`work/S/session123.md`, `unstick_S.md`): the
+                                                            private part of the slot as an object; one prime along the
+                                                            levels of one tower. PROVED in the kernel
+                                                            (`LineSK84Return`, 10 theorems).
+                                                            - Level map of 5748 slot factors: at the sample null every
+                                                              bin within 2.30 sd; the S121 deficit is chance (other
+                                                              bases z +0.84, all z -0.43).
+                                                            - Unstick over C1-C14: twelve constraints point at the
+                                                              level moving at a fixed base.
+                                                            - Return law: residues mod d of any tower repeat from the
+                                                              depth v_3(d^2 - 1) with a period fixed by d; d is a row
+                                                              only below its depth; slot divisors recur (C15).
+                                                              MEASURED, 428 primes: depth exact, least period
+                                                              lcm(ord+-(3 mod A), ord+-(3 mod B)).
+                                                            STRONG. Stop object: the row set of a level of one base
+                                                            read mod a fixed prime (d | slot iff q* = 2 mod d).
+                                                            Next: small rows of levels 1..10 of n = 1, 2, 3 and their
+                                                            classes mod d = 5..47.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -2943,6 +2961,22 @@
   48), 66 of the 94 aligned slots being the pair (17, 19).
   FALSE AS STATED: a size condition forcing a prime slot beyond t = 0, apart from (17, 19) (size bins; row_exists).
   Stop object: the private part of the slot. Next: the level of each private factor in the tower of n.
+- 2026-12-12, session 123 (`work/S/session123.md`, `work/S/unstick_S.md`). The private part of the slot as an
+  object; one prime along the levels of one tower.
+  PROVED in the kernel (`proofs/LineSK84Return`, 10 theorems; audit 1057 blocks, 0 errors, 0 sorryAx):
+  - tower_return, tower_period: the residues mod a prime d >= 5 of any tower repeat with a period fixed by d from the
+    depth v_3(d^2 - 1), at every base;
+  - return_no_row: d is a row of no level at or above its depth;
+  - hand_return, slot_return, slot_return': a slot divisor holds the handed-down trace again every period.
+  MEASURED: 5748 slot factors (n = 1..300, levels 1, 2); the level map follows the sample null (max |z| 2.30);
+  the session-121 deficit is chance (other bases z +0.84, all z -0.43); 152 equal-k factors are the shared part,
+  0 exceptions; 428 primes below 3000, return 0 exceptions, least depth = v_3(d^2 - 1) at all, least period
+  lcm(ord+-(3 mod A), ord+-(3 mod B)) at all.
+  FALSE AS STATED: L1 at the uniform null (other bases, below bins z +3.02); adjudicated as the selection of the base
+  set (6n -+ 1 composite).
+  Unstick over C1-C14 (unstick_S.md): twelve constraints point at the level moving at a fixed base; opened as K84.
+  Stop object: the row set of a level of one base read mod a fixed prime. Next: small rows of levels 1..10 of
+  n = 1, 2, 3 and their classes mod d = 5..47.
 
 ## Law register
 

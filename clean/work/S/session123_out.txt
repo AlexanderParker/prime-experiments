@@ -1,0 +1,1066 @@
+rows read 2954; slot factors tested 5748; skipped: rows with c = 1 (561 factors), d = 6n -+ 1 at twin bases (10)
+L2: equal-k factors 152; exceptions to (opposite leg iff d | t, same leg iff d | 1 - 6t): 0
+
+# The level map, against the population-A null (bins relative to the row's level k; leg same/opp as the row)
+G: twin bases (55), levels 1, 2 (gate against S121: 28 against 44.0): 991 factors
+   pin         obs   163  exp    161.13  z +0.20
+   below/same  obs     3  exp      6.91  z -1.61
+   below/opp   obs     3  exp      6.91  z -1.61
+   equal/same  obs     8  exp     13.85  z -1.71
+   equal/opp   obs    12  exp     13.85  z -0.54
+   above/same  obs     0  exp      1.24  z -1.18
+   above/opp   obs     2  exp      1.24  z +0.72
+   none        obs   800  exp    785.87  z +1.37
+   S121 row bin (a level >= 1): obs 28  exp 44.00  z -2.92
+other bases (245), levels 1, 2: 4757 factors
+   pin         obs   460  exp    502.45  z -2.24
+   below/same  obs   331  exp    284.16  z +3.02
+   below/opp   obs   331  exp    284.16  z +3.02
+   equal/same  obs    74  exp     61.70  z +1.68
+   equal/opp   obs    58  exp     61.70  z -0.51
+   above/same  obs    13  exp     10.25  z +0.92
+   above/opp   obs     7  exp     10.25  z -1.08
+   none        obs  3483  exp   3542.33  z -2.61
+   S121 row bin (a level >= 1): obs 220  exp 209.77  z +0.84
+all bases (300), levels 1, 2: 5748 factors
+   pin         obs   623  exp    663.57  z -1.93
+   below/same  obs   334  exp    291.07  z +2.73
+   below/opp   obs   334  exp    291.07  z +2.73
+   equal/same  obs    82  exp     75.54  z +0.80
+   equal/opp   obs    70  exp     75.54  z -0.69
+   above/same  obs    13  exp     11.49  z +0.47
+   above/opp   obs     9  exp     11.49  z -0.78
+   none        obs  4283  exp   4328.21  z -1.81
+   S121 row bin (a level >= 1): obs 248  exp 253.77  z -0.43
+all bases, level 1: 2036 factors
+   pin         obs   258  exp    280.82  z -1.66
+   below/same  obs   125  exp    108.15  z +1.75
+   below/opp   obs   126  exp    108.15  z +1.85
+   equal/same  obs    59  exp     56.82  z +0.31
+   equal/opp   obs    52  exp     56.82  z -0.69
+   above/same  obs     9  exp      7.70  z +0.50
+   above/opp   obs     7  exp      7.70  z -0.27
+   none        obs  1400  exp   1409.83  z -0.60
+   S121 row bin (a level >= 1): obs 127  exp 129.03  z -0.22
+twin bases, level 1: 332 factors
+   pin         obs    71  exp     64.51  z +1.11
+   below/same  obs     0  exp      0.00  z +0.00
+   below/opp   obs     0  exp      0.00  z +0.00
+   equal/same  obs     7  exp     10.90  z -1.30
+   equal/opp   obs    10  exp     10.90  z -0.30
+   above/same  obs     0  exp      0.79  z -0.93
+   above/opp   obs     2  exp      0.79  z +1.44
+   none        obs   242  exp    244.12  z -0.32
+   S121 row bin (a level >= 1): obs 19  exp 23.37  z -1.11
+other bases, level 1: 1704 factors
+   pin         obs   187  exp    216.31  z -2.35
+   below/same  obs   125  exp    108.15  z +1.75
+   below/opp   obs   126  exp    108.15  z +1.85
+   equal/same  obs    52  exp     45.91  z +0.97
+   equal/opp   obs    42  exp     45.91  z -0.63
+   above/same  obs     9  exp      6.92  z +0.84
+   above/opp   obs     5  exp      6.92  z -0.77
+   none        obs  1158  exp   1165.72  z -0.51
+   S121 row bin (a level >= 1): obs 108  exp 105.66  z +0.27
+all bases, level 2: 3712 factors
+   pin         obs   365  exp    382.75  z -1.12
+   below/same  obs   209  exp    182.92  z +2.10
+   below/opp   obs   208  exp    182.92  z +2.02
+   equal/same  obs    23  exp     18.73  z +1.04
+   equal/opp   obs    18  exp     18.73  z -0.18
+   above/same  obs     4  exp      3.79  z +0.12
+   above/opp   obs     2  exp      3.79  z -0.99
+   none        obs  2883  exp   2918.38  z -1.89
+   S121 row bin (a level >= 1): obs 121  exp 124.73  z -0.40
+twin bases, level 2: 659 factors
+   pin         obs    92  exp     96.62  z -0.65
+   below/same  obs     3  exp      6.91  z -1.61
+   below/opp   obs     3  exp      6.91  z -1.61
+   equal/same  obs     1  exp      2.94  z -1.19
+   equal/opp   obs     2  exp      2.94  z -0.58
+   above/same  obs     0  exp      0.46  z -0.72
+   above/opp   obs     0  exp      0.46  z -0.72
+   none        obs   558  exp    541.76  z +2.07
+   S121 row bin (a level >= 1): obs 9  exp 20.63  z -3.05
+other bases, level 2: 3053 factors
+   pin         obs   273  exp    286.14  z -0.92
+   below/same  obs   206  exp    176.01  z +2.46
+   below/opp   obs   205  exp    176.01  z +2.38
+   equal/same  obs    22  exp     15.78  z +1.64
+   equal/opp   obs    16  exp     15.78  z +0.06
+   above/same  obs     4  exp      3.33  z +0.39
+   above/opp   obs     2  exp      3.33  z -0.79
+   none        obs  2325  exp   2376.62  z -3.03
+   S121 row bin (a level >= 1): obs 112  exp 104.11  z +0.92
+all bases, d < 1000: 4071 factors
+   pin         obs   623  exp    663.15  z -1.91
+   below/same  obs   333  exp    290.74  z +2.69
+   below/opp   obs   334  exp    290.74  z +2.75
+   equal/same  obs    82  exp     75.15  z +0.85
+   equal/opp   obs    70  exp     75.15  z -0.64
+   above/same  obs    13  exp     10.53  z +0.81
+   above/opp   obs     9  exp     10.53  z -0.50
+   none        obs  2607  exp   2655.00  z -1.93
+   S121 row bin (a level >= 1): obs 248  exp 250.74  z -0.21
+all bases, d >= 1000: 1677 factors
+   pin         obs     0  exp      0.42  z -0.65
+   below/same  obs     1  exp      0.33  z +1.16
+   below/opp   obs     0  exp      0.33  z -0.58
+   equal/same  obs     0  exp      0.40  z -0.63
+   equal/opp   obs     0  exp      0.40  z -0.63
+   above/same  obs     0  exp      0.96  z -1.01
+   above/opp   obs     0  exp      0.96  z -1.01
+   none        obs  1676  exp   1673.21  z +1.50
+   S121 row bin (a level >= 1): obs 0  exp 3.03  z -1.84
+
+# Counterpoint check: the sample null. For each factor, the bin probabilities are the frequencies of its place over
+# the bases n <= 300 of the same set (twin: 55, other: 245), i.e. population A restricted to the bases actually
+# in the table. This removes the selection of the set (an other base has 6n - 1 or 6n + 1 composite, so small d
+# divide 6n -+ 1 there more often than 1/d). Below is split into level 0 and levels 1..k-1.
+sample null, twin bases: 991 factors
+   pin           obs   163  exp    165.29  z -0.25
+   below0/same   obs     0  exp      0.00  z +0.00
+   below0/opp    obs     0  exp      0.00  z +0.00
+   below1+/same  obs     3  exp      6.43  z -1.46
+   below1+/opp   obs     3  exp      6.80  z -1.56
+   equal/same    obs     8  exp     13.32  z -1.58
+   equal/opp     obs    12  exp     12.58  z -0.18
+   above/same    obs     0  exp      0.97  z -1.07
+   above/opp     obs     2  exp      1.25  z +0.72
+   none          obs   800  exp    784.36  z +1.53
+sample null, twin bases, level 1: 332 factors
+   pin           obs    71  exp     65.86  z +0.89
+   below0/same   obs     0  exp      0.00  z +0.00
+   below0/opp    obs     0  exp      0.00  z +0.00
+   below1+/same  obs     0  exp      0.00  z +0.00
+   below1+/opp   obs     0  exp      0.00  z +0.00
+   equal/same    obs     7  exp     10.39  z -1.14
+   equal/opp     obs    10  exp     10.02  z -0.01
+   above/same    obs     0  exp      0.53  z -0.76
+   above/opp     obs     2  exp      0.90  z +1.23
+   none          obs   242  exp    244.29  z -0.34
+sample null, twin bases, level 2: 659 factors
+   pin           obs    92  exp     99.43  z -1.06
+   below0/same   obs     0  exp      0.00  z +0.00
+   below0/opp    obs     0  exp      0.00  z +0.00
+   below1+/same  obs     3  exp      6.43  z -1.46
+   below1+/opp   obs     3  exp      6.80  z -1.56
+   equal/same    obs     1  exp      2.93  z -1.19
+   equal/opp     obs     2  exp      2.56  z -0.37
+   above/same    obs     0  exp      0.44  z -0.75
+   above/opp     obs     0  exp      0.35  z -0.64
+   none          obs   558  exp    540.07  z +2.30
+sample null, other bases: 4757 factors
+   pin           obs   460  exp    452.19  z +0.42
+   below0/same   obs   301  exp    302.02  z -0.06
+   below0/opp    obs   293  exp    301.99  z -0.57
+   below1+/same  obs    30  exp     32.65  z -0.50
+   below1+/opp   obs    38  exp     32.57  z +1.02
+   equal/same    obs    74  exp     61.58  z +1.70
+   equal/opp     obs    58  exp     61.92  z -0.54
+   above/same    obs    13  exp     10.40  z +0.86
+   above/opp     obs     7  exp     10.61  z -1.18
+   none          obs  3483  exp   3491.07  z -0.36
+sample null, other bases, level 1: 1704 factors
+   pin           obs   187  exp    195.50  z -0.70
+   below0/same   obs   125  exp    129.98  z -0.48
+   below0/opp    obs   126  exp    129.88  z -0.37
+   below1+/same  obs     0  exp      0.00  z +0.00
+   below1+/opp   obs     0  exp      0.00  z +0.00
+   equal/same    obs    52  exp     45.54  z +1.04
+   equal/opp     obs    42  exp     45.76  z -0.60
+   above/same    obs     9  exp      7.04  z +0.78
+   above/opp     obs     5  exp      7.09  z -0.83
+   none          obs  1158  exp   1143.20  z +0.99
+sample null, other bases, level 2: 3053 factors
+   pin           obs   273  exp    256.69  z +1.17
+   below0/same   obs   176  exp    172.04  z +0.33
+   below0/opp    obs   167  exp    172.11  z -0.43
+   below1+/same  obs    30  exp     32.65  z -0.50
+   below1+/opp   obs    38  exp     32.57  z +1.02
+   equal/same    obs    22  exp     16.04  z +1.56
+   equal/opp     obs    16  exp     16.16  z -0.04
+   above/same    obs     4  exp      3.36  z +0.38
+   above/opp     obs     2  exp      3.52  z -0.87
+   none          obs  2325  exp   2347.87  z -1.35
+sample null, all bases: 5748 factors
+   pin           obs   623  exp    617.48  z +0.27
+   below0/same   obs   301  exp    302.02  z -0.06
+   below0/opp    obs   293  exp    301.99  z -0.57
+   below1+/same  obs    33  exp     39.08  z -1.04
+   below1+/opp   obs    41  exp     39.37  z +0.28
+   equal/same    obs    82  exp     74.91  z +0.88
+   equal/opp     obs    70  exp     74.50  z -0.56
+   above/same    obs    13  exp     11.37  z +0.52
+   above/opp     obs     9  exp     11.86  z -0.89
+   none          obs  4283  exp   4275.43  z +0.30
+sample null, all bases, level 1: 2036 factors
+   pin           obs   258  exp    261.37  z -0.25
+   below0/same   obs   125  exp    129.98  z -0.48
+   below0/opp    obs   126  exp    129.88  z -0.37
+   below1+/same  obs     0  exp      0.00  z +0.00
+   below1+/opp   obs     0  exp      0.00  z +0.00
+   equal/same    obs    59  exp     55.93  z +0.44
+   equal/opp     obs    52  exp     55.78  z -0.55
+   above/same    obs     9  exp      7.58  z +0.55
+   above/opp     obs     7  exp      7.99  z -0.37
+   none          obs  1400  exp   1387.49  z +0.76
+sample null, all bases, level 2: 3712 factors
+   pin           obs   365  exp    356.11  z +0.57
+   below0/same   obs   176  exp    172.04  z +0.33
+   below0/opp    obs   167  exp    172.11  z -0.43
+   below1+/same  obs    33  exp     39.08  z -1.04
+   below1+/opp   obs    41  exp     39.37  z +0.28
+   equal/same    obs    23  exp     18.97  z +0.97
+   equal/opp     obs    18  exp     18.72  z -0.17
+   above/same    obs     4  exp      3.79  z +0.12
+   above/opp     obs     2  exp      3.86  z -1.03
+   none          obs  2883  exp   2887.94  z -0.27
+
+L3 decision inputs: S121 row bin z on the other bases +0.84, on all bases -0.43, on the twin bases -2.92
+
+# Every slot factor at a level >= 1 (the S121 row bin), in full: n tw k leg(row) q-row-t d level leg(d) bin
+8 . 1 - 969 17 1 + equal/opp
+8 . 1 + 1083 19 1 - equal/opp
+8 . 2 - 94469830452 19 1 - below/same
+9 . 1 - 1380 17 1 - equal/same
+9 . 1 - -1542 19 1 - equal/same
+14 . 2 + 1329002613 53 2 - equal/opp
+16 . 2 - -184912309836 71 1 - below/same
+19 . 1 - 2265 107 1 - equal/same
+19 . 1 - -2307 109 1 - equal/same
+20 . 2 - -377631 37 1 + below/opp
+21 . 1 - 17544 17 1 + equal/opp
+21 . 1 + 19608 19 1 - equal/opp
+22 . 2 - 937853532614862 17 1 + below/opp
+26 . 1 - 3 53 2 + above/opp
+29 . 1 - -51642 19 1 + equal/opp
+29 . 1 + -46206 17 1 - equal/opp
+30 T 1 - -57171 19 1 + equal/opp
+30 T 1 + -51153 17 1 - equal/opp
+34 . 2 + -935405315114240736 107 2 + equal/same
+34 . 2 + 952889526611703180 109 2 + equal/same
+36 . 2 - 3517380477 19 1 + below/opp
+36 . 2 + 3096440110920672 19 1 + below/same
+36 . 2 + 61950172491609039 19 1 + below/same
+39 . 1 + 3 17 1 + equal/same
+43 . 2 + -93347055 17 1 - below/opp
+44 . 2 - -23501239983945630 163 1 - below/same
+46 . 1 - 184419 17 1 - equal/same
+46 . 1 - -206115 19 1 - equal/same
+47 T 1 - 196710 17 1 - equal/same
+47 T 1 - -219852 19 1 - equal/same
+48 . 2 - 32889965828441877 19 1 + below/opp
+48 . 2 - -113699948439511242 53 2 + equal/opp
+49 . 2 + -163360895703424047 19 1 + below/same
+50 . 2 - -18 109 2 - equal/same
+55 . 1 - 798 19 1 + equal/opp
+55 . 1 + -315228 17 1 + equal/same
+55 . 1 + 352314 19 1 + equal/same
+55 . 2 - 70959707718271487757 107 2 - equal/same
+55 . 2 - -72286057395248524911 109 2 - equal/same
+59 . 1 - 389130 17 1 + equal/opp
+59 . 1 + 434910 19 1 - equal/opp
+59 . 2 + 14079992234184837 17 1 + below/same
+59 . 2 + -133481297387607906861 107 2 + equal/same
+59 . 2 + 135976274908871606055 109 2 + equal/same
+63 . 2 + -5995186893 53 2 + equal/same
+63 . 2 + 17377333183242191565 17 1 - below/opp
+64 . 2 + -3650497029770526 17 1 - below/opp
+64 . 2 + 43160378383954328409 37 1 - below/opp
+65 . 1 - -231 19 1 - equal/same
+67 . 1 + -3537 19 1 + equal/same
+74 . 2 - 2842755228317632338 19 1 + below/opp
+76 . 2 - 18 487 4 - above/same
+78 . 2 - -1037137257 19 1 - below/same
+79 . 2 + -23295520720682137647 53 2 + equal/same
+79 . 2 + -23295520720682137647 163 2 + equal/same
+80 . 2 + -469999598693938758 269 2 + equal/same
+81 . 1 - -252 17 1 - equal/same
+81 . 2 - 5415621066496690659 89 1 - below/same
+87 T 2 + 684149342749968875004 19 1 + below/same
+89 . 2 + 44312458165702947 17 1 + below/same
+90 . 1 - -153 17 1 + equal/opp
+90 . 2 - -1097297754436252467927 17 1 + below/opp
+90 . 2 + -526734354816 971 4 - above/opp
+92 . 2 + -7275471159510216298386 107 2 + equal/same
+92 . 2 + 7411461274641248378730 109 2 + equal/same
+93 . 1 + -1524030 17 1 + equal/same
+93 . 1 + 1703328 19 1 + equal/same
+94 . 1 - 3 53 2 + above/opp
+97 . 1 - 1729260 17 1 - equal/same
+97 . 1 - -1932702 19 1 - equal/same
+101 . 1 - -6 37 1 - equal/same
+103 T 1 + 2394 19 1 - equal/opp
+103 T 1 + -145158 269 2 - above/opp
+103 T 2 - -8146714771154772256482 271 1 + below/opp
+105 . 2 + -14340968262 53 2 + equal/same
+106 . 1 - 30 179 1 - equal/same
+106 . 1 + -2256645 17 1 + equal/same
+106 . 1 + 2522133 19 1 + equal/same
+108 . 2 + 4150170818425473465627 811 3 + above/same
+111 . 1 - 3 17 1 - equal/same
+111 . 1 + -30 181 1 + equal/same
+111 . 2 + -1988168703648637839543 17 1 - below/opp
+112 . 2 - 253348875498291408 19 1 + below/opp
+112 . 2 - 1959450830245502907804 19 1 + below/opp
+115 . 2 - -4923 17 1 - below/same
+121 . 2 + -40477636458 71 1 - below/opp
+122 . 1 - 2277 19 1 - equal/same
+123 . 1 - 3525834 17 1 + equal/opp
+123 . 1 + -5301 19 1 - equal/opp
+123 . 1 + 3940638 19 1 - equal/opp
+123 . 2 - -22997922231048820632 17 1 + below/opp
+123 . 2 - -22997922231048820632 19 1 - below/same
+123 . 2 - -15439413956107923579006 19 1 - below/same
+124 . 1 + -3612531 17 1 + equal/same
+124 . 1 + 4037535 19 1 + equal/same
+126 . 1 - -673020 109 2 - above/same
+126 . 2 - 123342166441650815187264 107 1 - below/same
+127 . 2 + 24343446604201031898882 17 1 + below/same
+128 . 2 + -72 17 1 - below/opp
+131 . 1 - -4760640 19 1 + equal/opp
+131 . 1 + -4259520 17 1 - equal/opp
+137 T 2 + -448512897731961735378 107 2 + equal/same
+141 . 1 - 5311344 17 1 + equal/opp
+141 . 1 + 5936208 19 1 - equal/opp
+141 . 2 + 21754188 19 1 - below/opp
+143 T 2 - 107182733388020883 19 1 + below/opp
+144 . 1 + -106536 19 1 + equal/same
+144 . 1 + -5657631 17 1 + equal/same
+144 . 1 + 6323235 19 1 + equal/same
+145 . 1 - 3 53 2 + above/opp
+148 . 2 + 37870062378678239979600 17 1 - below/opp
+150 . 1 + -3 19 1 + equal/same
+151 . 2 - -1185975 773 1 + below/opp
+154 . 1 - -1941 19 1 - equal/same
+157 . 2 - -225852654761175390146235 433 2 + equal/opp
+157 . 2 + -224809455432024464556645 431 2 - equal/opp
+159 . 2 - 1000813901893187982255765 107 2 + equal/opp
+159 . 2 + 1019520703797733552017555 109 2 - equal/opp
+161 . 1 - 7907244 17 1 + equal/opp
+161 . 1 + 8837508 19 1 - equal/opp
+161 . 2 - -219657452634027698715 19 1 - below/same
+162 . 1 - -40695 53 1 - equal/same
+162 . 1 - -9003207 19 1 + equal/opp
+162 . 1 + -8055501 17 1 - equal/opp
+162 . 2 - -1790252939605851 19 1 + below/opp
+165 . 2 - -44350158213282548808 163 2 + equal/opp
+166 . 1 + -175746 17 1 - equal/opp
+168 . 2 - 2663300193899601580083 37 1 + below/opp
+168 . 2 - -1673423694729571157294850 109 2 + equal/opp
+168 . 2 + -1642718672807927649821550 107 2 - equal/opp
+171 . 1 + -1746 53 2 - above/opp
+174 . 1 - -234423 811 3 - above/same
+174 . 2 - 9778801791883291218657 17 1 + below/opp
+175 T 2 + -1776965931 37 1 - below/opp
+178 . 1 + -7800 17 1 + equal/same
+179 . 1 - 10866930 17 1 - equal/same
+179 . 1 - -12145392 19 1 - equal/same
+181 . 2 - 205193476777923 19 1 + below/opp
+181 . 2 - -9372215429693708202 19 1 + below/opp
+182 T 1 - -12766347 19 1 + equal/opp
+182 T 1 + -11422521 17 1 - equal/opp
+183 . 2 + 143616320435503683 107 2 - equal/opp
+184 . 2 - 1944 107 2 - equal/same
+184 . 2 - 3725123754612708431371890 107 2 - equal/same
+184 . 2 - -3794752236007338495509682 109 2 - equal/same
+192 T 1 - 13410705 17 1 + equal/opp
+192 T 1 + 14988435 19 1 - equal/opp
+192 T 2 + -5218895641395082617 17 1 + below/same
+195 . 1 + 2494719 109 2 - above/opp
+195 . 2 - -85203939807 17 1 + below/opp
+195 . 2 - 6281916393834869752821897 107 1 + below/opp
+196 . 2 - 12136497920135761037202 17 1 - below/same
+197 . 1 - 3770313 71 1 + equal/opp
+197 . 1 + 3876519 73 1 - equal/opp
+197 . 2 + -58398102138026732696235 71 1 + below/same
+198 . 1 - 1404249 197 1 - equal/same
+198 . 1 - -1418505 199 1 - equal/same
+199 . 1 - 14931630 17 1 - equal/same
+199 . 1 - -16688292 19 1 - equal/same
+199 . 1 + -2602761 107 2 + above/same
+199 . 2 + 7682475277945529202108555 109 1 + below/same
+200 . 1 - -17898 19 1 + equal/opp
+200 . 1 - -16941141 19 1 + equal/opp
+200 . 1 + -630 53 2 + above/same
+200 . 1 + -15157863 17 1 - equal/opp
+200 . 2 - 541830042 17 1 - below/same
+201 . 1 + 8433 937 1 - equal/opp
+207 . 2 - -736665151472674626240 19 1 + below/opp
+211 . 2 + -903318256792352722131 19 1 - below/opp
+214 . 1 + 170523 109 2 + above/same
+215 T 1 - 327 109 1 + equal/opp
+217 T 1 - 19360980 17 1 - equal/same
+217 T 1 - -21638742 19 1 - equal/same
+220 T 1 + -379908 19 1 + equal/same
+220 T 1 + -379908 53 2 - above/opp
+224 . 1 - -3781482 109 2 - above/same
+224 . 2 - 21878296629843859373728890 107 1 - below/same
+225 . 2 + -37043851761 17 1 + below/same
+226 . 1 + -21871245 17 1 + equal/same
+226 . 1 + 24444333 19 1 + equal/same
+226 . 2 - -186107458139984322 53 2 - equal/same
+229 . 1 + 105 37 1 + equal/same
+229 . 2 + -40909488013470933 53 1 - below/opp
+230 . 1 - 23053227 17 1 - equal/same
+230 . 1 - -25765371 19 1 - equal/same
+230 . 2 - -903863319886499932896696 17 1 - below/same
+232 . 2 + -32806221275067516 53 1 + below/same
+233 . 1 + -38097 17 1 - equal/opp
+234 . 2 - 16779938844924059562 163 3 - above/same
+234 . 2 - 268123074662444789962494 17 1 - below/same
+241 . 2 + -2868891718241930427 73 1 + below/same
+242 T 2 + -27 17 1 + below/same
+244 . 2 + -47237849537935702216429386 107 2 + equal/same
+244 . 2 + 48120799996588705996175730 109 2 + equal/same
+245 . 1 + 738 19 1 + equal/same
+245 . 2 - -1116042554903328 487 3 - above/same
+246 . 1 - 345984 17 1 + equal/opp
+247 T 1 + -1071 17 1 - equal/opp
+249 . 1 - -1548123 19 1 - equal/same
+256 . 1 - 36078 19 1 - equal/same
+258 . 1 + 624 487 4 + above/same
+260 . 1 - -37638 17 1 + equal/opp
+260 . 2 - -6035372286840719442010008 17 1 + below/opp
+263 . 2 - 252009418360133621034450 53 2 + equal/opp
+263 . 2 - 12467785317957634126714218 809 3 + above/opp
+264 . 1 - -38964117 19 1 + equal/opp
+264 . 1 + -34862631 17 1 - equal/opp
+264 . 2 - -333435680884359675 19 1 + below/opp
+266 . 2 - 557422993839309848548254 53 2 - equal/same
+266 . 2 - 557422993839309848548254 379 2 - equal/same
+266 . 2 + -121642781778 53 2 - equal/opp
+267 . 1 - -140502 17 1 - equal/same
+267 . 1 - 234909 53 2 - above/same
+267 . 1 + -39042 109 2 + above/same
+268 T 1 - 36471429 17 1 - equal/same
+268 T 1 - -40762185 19 1 - equal/same
+270 T 2 + 280036548570142797756669 53 2 - equal/opp
+273 . 2 - 129791386463425455095088399 107 2 + equal/opp
+273 . 2 + 132217393687040884162286313 109 2 - equal/opp
+275 . 2 - -2391618669515262409303566 89 1 + below/opp
+275 . 2 + -6355849867617969137387727 19 1 - below/opp
+276 . 1 + -39835995 17 1 + equal/same
+276 . 1 + 44522583 19 1 + equal/same
+276 . 2 - 399878892 17 1 + below/opp
+276 . 2 - -5783455945947105588600342 37 1 - below/same
+276 . 2 + -4512717 19 1 + below/same
+277 . 1 + -40270566 17 1 + equal/same
+277 . 1 + 45008280 19 1 + equal/same
+277 . 2 + 5796699594262048818 53 2 - equal/opp
+280 . 1 + 36927 17 1 + equal/same
+280 . 2 - 449244598752 17 1 + below/opp
+280 . 2 + -2611144080 17 1 + below/same
+280 . 2 + -1134093375154983240 163 2 - equal/opp
+281 . 2 + -981317484950871537837 17 1 - below/opp
+284 . 1 + -102 17 1 - equal/opp
+287 T 1 + 2370573 19 1 - equal/opp
+287 T 2 + 10598567408644363767 107 2 - equal/opp
+293 . 1 - 47659704 17 1 + equal/opp
+293 . 1 + 53266728 19 1 - equal/opp
+294 . 1 - 48149355 17 1 + equal/opp
+294 . 1 + 513 19 1 - equal/opp
+294 . 1 + 53813985 19 1 - equal/opp
+297 . 1 - -51 17 1 + equal/opp
+297 . 2 - -1898823941966756414511 17 1 + below/opp
+300 . 1 - -13690128 73 1 + equal/opp
+300 . 1 + -13315056 71 1 - equal/opp
+300 . 2 + -588072960 71 1 - below/opp
+300 . 2 + 1091334298190348612908593 73 1 + below/same
+
+# Every slot factor at level 0 (d | 6n -+ 1, other bases), in full: n k leg(row) d leg(d)
+6 1 - 7 -
+6 2 - 5 -
+6 2 + 7 -
+6 2 + 5 -
+8 1 + 7 +
+9 1 - 5 +
+11 1 + 13 -
+13 2 - 11 -
+13 2 + 7 -
+14 2 - 5 +
+14 2 - 5 +
+14 2 - 5 +
+16 1 - 5 -
+16 2 - 5 -
+19 1 - 5 +
+19 1 + 5 +
+19 2 + 5 +
+20 1 + 11 +
+20 1 + 7 -
+20 2 - 17 -
+21 1 - 5 -
+21 1 + 5 -
+22 1 + 19 +
+26 2 + 5 -
+26 2 + 5 -
+27 1 - 23 -
+27 1 - 7 -
+28 1 - 13 +
+31 2 - 5 -
+31 2 - 5 -
+31 2 - 37 -
+31 2 - 5 -
+31 2 + 5 -
+34 1 - 5 +
+34 1 - 7 -
+34 1 - 5 +
+34 2 - 29 -
+34 2 + 41 +
+35 1 + 11 -
+35 2 + 19 -
+36 1 + 5 -
+36 2 - 5 -
+36 2 - 7 +
+36 2 + 5 -
+36 2 + 7 +
+36 2 + 7 +
+37 1 - 13 -
+37 2 - 17 -
+37 2 + 17 -
+39 2 + 5 +
+41 2 - 5 -
+41 2 - 7 -
+41 2 - 19 +
+41 2 - 13 +
+41 2 + 13 +
+41 2 + 5 -
+42 1 - 11 +
+43 1 - 7 +
+43 2 - 37 +
+44 1 + 5 +
+46 1 - 11 -
+46 2 - 5 -
+46 2 + 11 -
+48 1 + 17 +
+48 2 + 7 -
+49 1 + 5 +
+49 2 - 5 +
+49 2 - 5 +
+49 2 + 5 +
+51 2 - 5 -
+51 2 + 5 -
+51 2 + 5 -
+53 2 + 11 +
+54 1 - 5 +
+54 1 - 5 +
+54 1 + 5 +
+54 2 - 5 +
+54 2 - 5 +
+54 2 + 5 +
+56 1 - 5 -
+56 2 - 67 -
+57 1 - 31 -
+57 1 - 7 +
+57 1 + 7 +
+59 2 + 5 +
+59 2 + 5 +
+59 2 + 5 +
+60 1 - 19 +
+61 2 - 5 -
+64 1 - 5 +
+64 1 - 7 +
+64 2 + 11 +
+65 1 - 17 +
+65 2 + 23 +
+66 2 + 5 -
+66 2 + 5 -
+67 2 + 13 +
+68 2 + 11 -
+69 1 - 5 +
+69 1 - 5 +
+69 2 - 7 -
+69 2 + 5 +
+73 1 + 19 -
+74 2 - 5 +
+75 1 - 11 +
+76 1 - 5 -
+76 2 - 7 -
+78 1 + 7 +
+78 2 + 7 +
+79 1 + 5 +
+79 2 - 5 +
+79 2 + 11 -
+79 2 + 5 +
+79 2 + 11 -
+81 1 + 5 -
+81 2 - 5 -
+83 1 + 7 -
+83 2 - 7 -
+83 2 - 7 -
+84 1 - 5 +
+84 1 + 5 +
+84 2 - 5 +
+84 2 + 5 +
+85 2 - 7 +
+86 1 - 5 -
+86 1 - 11 +
+86 2 - 5 -
+86 2 + 11 +
+88 2 + 17 -
+88 2 + 23 +
+89 1 + 5 +
+89 2 - 5 +
+89 2 + 5 +
+90 1 - 7 -
+90 2 - 7 -
+90 2 + 7 -
+91 1 - 5 -
+92 1 - 7 +
+94 1 + 5 +
+94 2 + 5 +
+96 1 - 5 -
+96 2 - 5 -
+97 1 + 7 -
+97 1 + 7 -
+97 2 - 11 +
+98 1 - 19 +
+99 1 - 5 +
+99 2 - 7 +
+99 2 + 17 +
+99 2 + 5 +
+101 1 - 5 -
+101 1 + 11 -
+101 2 - 5 -
+101 2 - 5 -
+101 2 + 5 -
+101 2 + 11 -
+104 1 - 5 +
+104 1 - 7 -
+104 1 + 5 +
+104 2 - 5 +
+104 2 - 5 +
+104 2 + 7 -
+104 2 + 5 +
+105 1 + 17 -
+106 1 - 7 +
+108 2 - 11 +
+108 2 + 11 +
+108 2 + 11 +
+109 1 - 131 +
+109 1 - 5 +
+109 2 - 131 +
+111 1 - 19 -
+111 2 - 7 -
+111 2 - 5 -
+111 2 + 19 -
+112 2 + 11 -
+114 2 - 5 +
+114 2 + 5 +
+116 1 - 5 -
+116 1 - 17 +
+116 2 - 5 -
+116 2 + 5 -
+116 2 + 5 -
+116 2 + 5 -
+118 1 + 7 -
+119 1 + 23 -
+119 2 + 5 +
+120 2 - 7 +
+121 1 - 5 -
+121 1 - 29 -
+121 1 + 5 -
+121 1 + 5 -
+121 2 + 5 -
+122 1 - 17 -
+123 1 - 11 -
+123 2 - 11 -
+124 2 - 5 +
+124 2 - 5 +
+125 1 + 7 -
+125 1 + 7 -
+125 2 + 7 -
+126 1 + 5 -
+126 1 + 5 -
+127 2 - 109 +
+127 2 - 7 +
+127 2 + 7 +
+127 2 + 7 +
+129 1 + 5 +
+129 2 + 5 +
+130 1 + 19 -
+130 2 - 11 +
+130 2 + 41 -
+131 1 - 5 -
+131 1 + 5 -
+131 1 + 5 -
+132 1 - 7 -
+132 2 - 13 +
+132 2 + 7 -
+133 1 + 17 +
+134 1 - 73 -
+134 1 + 7 +
+134 1 + 5 +
+134 2 - 5 +
+134 2 - 5 +
+134 2 - 11 -
+136 2 + 5 -
+139 1 - 7 -
+139 1 - 5 +
+139 2 - 5 +
+139 2 + 5 +
+139 2 + 17 -
+141 1 - 7 +
+141 1 - 5 -
+141 1 - 7 +
+145 2 + 11 -
+145 2 + 13 +
+145 2 + 11 -
+146 1 - 5 -
+146 1 - 7 -
+146 1 - 5 -
+146 1 - 5 -
+146 2 - 5 -
+149 1 - 19 -
+149 1 + 5 +
+149 2 - 19 -
+149 2 - 5 +
+149 2 + 5 +
+149 2 + 19 -
+150 1 + 17 +
+151 1 + 5 -
+151 1 + 5 -
+151 2 + 5 -
+152 1 + 11 +
+153 2 - 7 -
+153 2 - 7 -
+153 2 - 7 -
+154 1 - 5 +
+154 1 - 13 -
+154 1 + 71 -
+154 2 + 13 -
+154 2 + 5 +
+154 2 + 5 +
+155 1 + 7 +
+155 2 - 19 +
+155 2 + 7 +
+156 1 + 5 -
+156 1 + 5 -
+156 1 + 11 -
+157 1 + 23 +
+157 2 - 23 +
+157 2 + 23 +
+158 1 - 73 +
+158 1 + 13 +
+160 1 - 7 -
+161 1 - 5 -
+161 1 + 5 -
+161 2 - 5 -
+163 2 + 11 +
+164 2 - 5 +
+164 2 + 5 +
+165 2 + 23 -
+166 1 - 5 -
+166 1 + 5 -
+166 1 + 5 -
+166 2 + 5 -
+167 1 - 7 -
+167 2 - 11 -
+167 2 + 7 -
+167 2 + 17 +
+168 2 - 53 -
+169 1 + 7 +
+169 2 - 5 +
+169 2 + 5 +
+169 2 + 7 +
+169 2 + 5 +
+171 1 + 5 -
+171 1 + 5 -
+171 2 - 5 -
+171 2 - 5 -
+171 2 - 5 -
+171 2 + 41 -
+173 1 - 17 -
+173 2 - 17 -
+173 2 + 17 -
+174 1 - 11 +
+174 1 + 19 +
+174 2 - 11 +
+174 2 - 7 -
+174 2 + 11 +
+176 1 - 5 -
+176 1 + 5 -
+176 1 + 5 -
+176 1 + 7 +
+176 2 - 7 +
+176 2 + 5 -
+176 2 + 7 +
+178 2 + 97 -
+179 1 + 5 +
+179 2 - 29 -
+180 1 - 23 +
+180 1 - 13 -
+181 2 - 7 -
+181 2 - 31 -
+183 2 + 7 +
+183 2 + 7 +
+184 1 - 13 +
+184 2 - 5 +
+184 2 + 17 +
+184 2 + 13 +
+184 2 + 13 +
+185 2 + 11 +
+186 1 + 5 -
+186 1 + 5 -
+186 2 - 5 -
+186 2 - 5 -
+186 2 + 5 -
+188 2 + 7 -
+188 2 + 23 -
+188 2 + 7 -
+189 1 + 5 +
+189 1 + 11 -
+189 2 + 11 -
+189 2 + 5 +
+190 2 - 7 +
+190 2 - 67 -
+191 1 + 5 -
+191 2 - 5 -
+191 2 + 5 -
+191 2 + 5 -
+193 2 - 61 +
+193 2 - 19 +
+193 2 + 19 +
+195 1 - 7 -
+195 1 + 7 -
+195 2 - 7 -
+195 2 + 7 -
+196 1 - 107 +
+196 2 - 11 +
+196 2 - 5 -
+197 1 - 7 +
+197 2 - 7 +
+197 2 - 13 +
+199 2 + 5 +
+200 1 - 11 -
+200 2 - 109 -
+200 2 + 11 -
+201 1 - 5 -
+201 1 - 17 +
+201 1 + 5 -
+201 1 + 17 +
+202 1 - 7 -
+203 2 - 23 +
+204 1 - 7 +
+204 1 + 7 +
+204 2 + 5 +
+206 2 - 5 -
+207 1 + 17 -
+207 2 + 17 -
+207 2 + 11 +
+209 1 + 5 +
+209 1 + 5 +
+209 2 - 5 +
+209 2 + 7 -
+210 2 - 97 +
+210 2 + 13 +
+211 1 - 5 -
+211 1 - 5 -
+211 1 - 7 +
+211 1 + 11 -
+211 2 + 23 -
+211 2 + 5 -
+211 2 + 11 -
+211 2 + 5 -
+211 2 + 5 -
+211 2 + 11 -
+212 1 + 19 +
+212 2 + 31 -
+214 2 - 5 +
+214 2 + 5 +
+216 1 - 7 -
+216 2 - 7 -
+216 2 + 5 -
+216 2 + 7 -
+218 1 - 7 +
+218 1 - 17 +
+218 2 - 11 +
+218 2 - 11 +
+218 2 + 11 +
+218 2 + 11 +
+219 1 - 5 +
+219 1 - 13 -
+219 1 - 5 +
+219 1 + 5 +
+219 1 + 13 -
+219 2 + 5 +
+219 2 + 5 +
+221 1 - 5 -
+221 2 - 5 -
+221 2 + 5 -
+222 2 + 11 -
+223 2 - 7 -
+223 2 - 13 +
+223 2 - 7 -
+223 2 + 13 +
+224 1 + 17 -
+224 1 + 5 +
+224 2 - 5 +
+224 2 - 5 +
+224 2 - 17 -
+224 2 - 5 +
+225 1 - 7 +
+225 1 + 19 -
+225 2 - 19 -
+225 2 - 7 +
+225 2 + 7 +
+225 2 + 19 -
+226 1 + 5 -
+226 2 - 5 -
+227 2 + 29 +
+228 1 - 37 +
+229 1 - 5 +
+229 1 - 11 +
+229 1 + 5 +
+229 2 + 5 +
+229 2 + 11 +
+230 2 - 197 -
+231 1 + 19 +
+231 2 + 5 -
+232 1 + 7 +
+232 2 + 7 +
+232 2 + 13 -
+232 2 + 13 -
+234 1 - 5 +
+234 1 + 5 +
+234 2 - 5 +
+234 2 + 23 -
+236 1 - 5 -
+236 1 - 13 +
+236 1 + 5 -
+236 1 + 5 -
+236 2 - 5 -
+237 2 - 7 -
+237 2 - 29 -
+239 1 - 5 +
+239 1 - 7 +
+239 1 + 5 +
+239 1 + 7 +
+239 2 - 7 +
+239 2 - 5 +
+239 2 - 5 +
+239 2 + 7 +
+239 2 + 5 +
+240 1 + 11 +
+241 1 - 5 -
+241 2 - 5 -
+241 2 + 5 -
+241 2 + 5 -
+244 1 - 7 -
+244 1 - 19 -
+244 2 - 7 -
+245 1 + 13 -
+245 2 + 13 -
+246 1 - 5 -
+246 1 - 7 +
+246 2 - 5 -
+249 1 - 5 +
+249 2 - 23 +
+249 2 - 5 +
+249 2 - 5 +
+249 2 - 13 +
+249 2 + 5 +
+250 1 - 19 +
+251 2 + 11 +
+251 2 + 7 -
+251 2 + 5 -
+251 2 + 11 +
+252 2 - 17 +
+253 1 - 31 +
+254 2 + 5 +
+255 2 - 11 -
+255 2 - 11 -
+256 1 - 5 -
+256 1 - 53 +
+257 2 - 23 -
+258 1 + 17 -
+259 2 - 5 +
+259 2 + 5 +
+260 1 - 7 +
+260 1 + 7 +
+262 1 + 11 +
+262 2 - 11 +
+262 2 - 1571 -
+263 1 + 19 -
+263 2 + 19 -
+264 1 + 5 +
+264 2 + 5 +
+265 1 + 7 -
+266 1 - 11 -
+266 1 - 5 -
+266 1 + 11 -
+266 1 + 5 -
+266 2 - 5 -
+266 2 - 29 -
+266 2 - 5 -
+266 2 - 11 -
+267 1 - 7 +
+267 1 + 7 +
+267 1 + 7 +
+269 1 - 17 +
+269 1 + 5 +
+271 1 - 5 -
+271 1 - 13 -
+271 1 + 5 -
+271 2 + 5 -
+271 2 + 13 -
+271 2 + 5 -
+271 2 + 13 -
+271 2 + 5 -
+272 2 - 7 -
+273 2 - 11 +
+274 1 - 7 +
+274 2 + 5 +
+274 2 + 31 -
+275 1 - 13 +
+275 1 - 17 -
+275 1 + 13 +
+276 1 - 5 -
+276 1 - 5 -
+276 1 - 5 -
+276 2 - 5 -
+277 2 - 11 -
+277 2 - 11 -
+279 1 + 5 +
+279 1 + 7 -
+279 2 - 7 -
+279 2 - 5 +
+279 2 - 7 -
+279 2 - 5 +
+279 2 - 5 +
+279 2 + 5 +
+280 2 - 23 -
+281 1 - 5 -
+281 2 - 7 +
+281 2 + 7 +
+281 2 + 7 +
+284 1 - 5 +
+284 1 + 13 -
+286 1 - 5 -
+286 1 - 5 -
+286 1 - 5 -
+286 1 - 7 -
+286 2 - 7 -
+286 2 - 5 -
+286 2 - 7 -
+286 2 - 17 +
+288 1 + 7 +
+288 2 - 13 +
+288 2 + 7 +
+289 1 - 5 +
+289 1 - 5 +
+291 2 + 5 -
+291 2 + 5 -
+293 1 - 7 -
+293 2 + 7 -
+294 2 + 5 +
+294 2 + 5 +
+295 2 - 7 +
+295 2 + 7 +
+296 2 - 5 -
+296 2 + 5 -
+297 1 - 13 -
+299 1 + 5 +
+299 1 + 11 -
+300 1 + 7 -

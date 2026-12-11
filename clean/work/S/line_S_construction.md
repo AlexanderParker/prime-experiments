@@ -221,6 +221,7 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
 | C12 | The slot is the opposite leg at offset 6tq*; its divisors among the opposite leg are those of t; at a fixed row the base mod any other d is free | `slot_shift`, `slot_shift'`, `opposite_slot`, `opposite_slot'`, `slot_prime_leg`, `slot_free`, LineSK82Slot | use the offset; any selection beyond the tower's own divisors must act on the integers (q*, t), not on residues of the base |
 | C13 | Size floor: 3^k divides y and t; |q*| and a nonzero cofactor are at least 2 * 3^(k+1) - 1; an aligned slot needs q*^2 - 2|q*| <= |L| | `tower_three`, `cofactor_depth`, `col_floor`, `leg_floor`, `align_opp_size`, `align_same_size`, LineSK83Free | a prime slot of a row above sqrt(|L|) + 1 with t != 0 is private; a law on such rows must act on the private part |
 | C14 | Every prime 6n' -+ 1 with 3 dividing n' is a level-1 row of bases at every size, with legs at every size | `row_exists`, LineSK83Free | a size condition that holds for all large legs at a fixed row cannot select prime slots; it reduces to a condition on q* alone |
+| C15 | Along the levels of any tower the residues mod a prime d return with a period fixed by d from the depth v_3(d^2 - 1); d is a row of no level at or above its depth; a slot divisor holds the handed-down trace again every period | `tower_return`, `tower_period`, `hand_return`, `return_no_row`, `slot_return`, `slot_return'`, LineSK84Return | a law at one base cannot rest on Y_k mod d alone: that sequence is the same periodic word at every base; it must read the row q* mod d, which is not a function of Y_k mod d |
 
 ## 15. The shape of a law, and the missing object
 
@@ -257,3 +258,12 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
     members' residue sets (MEASURED, 47 pairs against about 48).
   - The missing object is a law on the private part of the slot, the factors of 2 - q* that are not level-k rows of n,
     acting at one base across the levels (the box). Next test: the level of each private factor in the tower of n.
+- Session 123 (K84) read one prime along the levels of one tower.
+  - The level map of the slot factors follows the residue null of the bases at a fixed row (MEASURED, 5748 factors;
+    the session-121 deficit is chance).
+  - The orbit of a prime d along any tower returns with a period fixed by d from its depth v_3(d^2 - 1); d is a row
+    only below its depth; slot divisors recur every period (C15).
+  - The return is the same at every base, so it places a slot factor once it divides the slot and does not choose
+    which primes divide it. d divides the slot of q* iff q* = 2 mod d. The missing object narrows to the row set of a
+    level of one base read mod a fixed prime: the classes mod d of the primes q with ord(u_q) = 3^(k+1) or
+    2 * 3^(k+1). Next test: the small rows of levels 1..10 of one base, their classes mod small d.

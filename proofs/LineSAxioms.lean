@@ -84,6 +84,7 @@ import LineSK80Split
 import LineSK81Dual
 import LineSK82Slot
 import LineSK83Free
+import LineSK84Return
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1218,3 +1219,14 @@ import LineSK83Free
 #print axioms LineS.leg_floor
 #print axioms LineS.align_opp_size
 #print axioms LineS.align_same_size
+-- LineSK84Return: 10 theorems
+#print axioms LineS.tower_return
+#print axioms LineS.tower_period
+#print axioms LineS.hand_return
+#print axioms LineS.tc_iter_neg_two
+#print axioms LineS.tc_iter_two
+#print axioms LineS.tc_iter_one
+#print axioms LineS.tc_iter_neg_one
+#print axioms LineS.return_no_row
+#print axioms LineS.slot_return
+#print axioms LineS.slot_return'

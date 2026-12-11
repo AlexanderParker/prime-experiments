@@ -4,13 +4,13 @@ Updated: 2026-12-12. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 122).
+**S** (worked on the owner's go; records in `work/S/`, latest session 123).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK83`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C14.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK84`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C15.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1247,3 +1247,21 @@ now stands, the next test.)
     of n, its level in the tower of n (by n mod d), against the exact null of session 121, split by level below k,
     above k, or none. This also splits the session-121 row deficit (28 against 44.0).
 
+
+- 2026-12-12, session 123, line S (`work/S/session123.md`, `work/S/unstick_S.md`; kernel `proofs/LineSK84Return`,
+  10 theorems, built clean, audit 1057 blocks, 0 errors).
+  - Level map of 5748 slot factors (n = 1..300, levels 1, 2): at the sample null every bin within 2.30 sd. The
+    session-121 row deficit is chance: other bases 220 against 209.77 (z +0.84), all bases 248 against 253.77
+    (z -0.43). The uniform null reads +3.02 on the other bases' below bins; that is the selection of the base set.
+  - Unstick over C1-C14: twelve constraints point at the level moving at a fixed base.
+  - Return law (PROVED, C15): the residues mod a prime d >= 5 of any tower repeat from the depth v_3(d^2 - 1) with a
+    period fixed by d (`tower_return`, `tower_period`); d is a row of no level at or above its depth
+    (`return_no_row`); a slot divisor holds the handed-down trace again every period (`slot_return`). MEASURED on
+    428 primes below 3000: depth exact, least period lcm(ord+-(3 mod A), ord+-(3 mod B)), 0 exceptions.
+  - Converging question: the return law is a relation along the levels, the same at every base; it places a slot
+    factor and does not choose which primes divide the slot. d | slot iff q* = 2 mod d.
+  - OPEN: levelFree n for every base n >= 1. Stop object: the row set of a level of one base read mod a fixed prime.
+  - Next: for n = 1, 2, 3 and levels k = 1..10, the rows q < 10^8 (scan q = +-1 mod 3^(k+1), test T^k(6n) mod q),
+    their classes q* mod d for d = 5..47 against the uniform share of the admissible classes, and the prime slots per
+    level. Pre-register: the class 2 mod d at the uniform share at every level means the row set of a level is free
+    mod d; an avoided class means the order condition ties q mod d to the level, and that tie is the next object.
