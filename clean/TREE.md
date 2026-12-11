@@ -2122,6 +2122,15 @@
                                                                         gap is exactly the quantifier exchange. STRONG.
                                                                         Next: D1, the small deep factor of the legs of
                                                                         one base (W_j(n) nonempty).
+                                                                        - Session 130 (`work/S/session130.md`): the
+                                                                          located part at one base. D1 FALSE AS STATED
+                                                                          (base 14, level 1). PROVED (`LineSK91Floor`, 7
+                                                                          theorems): window row iff ord(u) in
+                                                                          {3^(j+1), 2*3^(j+1)} and p < F_j^2; floor primes
+                                                                          6*3^j -+ 1 rows only at levels <= j, on one side,
+                                                                          window iff j <= 2k+1; certFree gives locFree.
+                                                                          STRONG. Next: FC, completeness at the floor in
+                                                                          the kernel.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3157,6 +3166,14 @@
   the CRT construction returns 3 and 26. Converging answer: no law in K50-K90 ties one base to twin columns at
   unboundedly many scales; the stop object is the window part W_j(n) of the legs of one base. Next: D1, the small
   deep factor. Records: the F^4 bound convention; the five-map scope of session 128; F1/F2 not run as posed.
+- 2026-12-12, session 130 (`work/S/session130.md`). The located part alone. PROVED in the kernel
+  (`proofs/LineSK91Floor`, 7 theorems, 2 definitions; audit 1147 lines, 0 errors): window_order (N1), floor_cap /
+  floor_side / floor_window (N3), cert_row_win / cert_loc (N4), finite_rows_pos (record). Written and MEASURED: N2,
+  2 * 3^j classes at level exactly j (0 exceptions in 3371); floor completeness (0 exceptions at 11 floor primes).
+  FALSE AS STATED: D1 (base 14, level 1; 80 of 320 leg pairs without a factor below F_j^2). Table: bases 1..12,
+  levels 1..8, 21 pairs with no window row; floor primes are the least row in all 34 cases they serve. Converging
+  answer: no law in K50-K91 puts window rows at unboundedly many levels of one base; the stop object is the small
+  primitive divisor of the Lucas sequence of eps_n = 3n + sqrt(9n^2 - 1) along the indices 3^e, 2 * 3^e. Next: FC.
 
 ## Law register
 

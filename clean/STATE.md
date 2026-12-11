@@ -4,13 +4,13 @@ Updated: 2026-12-12. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 129).
+**S** (worked on the owner's go; records in `work/S/`, latest session 130).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK90`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C21.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK91`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C22.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1361,3 +1361,15 @@ now stands, the next test.)
   - OPEN: windowFree; levelFree n; certFree at some base.
   - Next: D1, every leg pair T^j(6n) -+ 1 (n >= 1, j >= 1) has a prime factor below F_j^2; write the K50-K90 status
     first.
+
+- 2026-12-12, session 130, line S (`work/S/session130.md`; kernel `proofs/LineSK91Floor`, 7 theorems, audit 1147
+  lines, 0 errors). The located part alone at one base.
+  - D1 FALSE AS STATED (base 14, level 1). The located statement is Loc(n) unbounded.
+  - A window row at level j is a prime p < F_j^2 at which the point of 6n has order 3^(j+1) or 2 * 3^(j+1) (PROVED);
+    2 * 3^j base classes per prime (written, MEASURED).
+  - Floor primes 6 * 3^j -+ 1 are rows only at levels <= j, on one side only, and window rows exactly at levels k
+    with j <= 2k + 1 (PROVED).
+  - certFree n gives Loc(n) unbounded (PROVED). Loc(n) unbounded for every n: OPEN.
+  - No law in K50-K91 places window rows at unboundedly many levels of one base. The stop object is the small
+    primitive divisor of the Lucas sequence of 3n + sqrt(9n^2 - 1) at the indices 3^e, 2 * 3^e.
+  - Next: FC, completeness at the floor in the kernel.

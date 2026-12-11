@@ -91,6 +91,7 @@ import LineSK87Cells
 import LineSK88Ray
 import LineSK89Deep
 import LineSK90Base
+import LineSK91Floor
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1325,3 +1326,11 @@ import LineSK90Base
 #print axioms LineS.cert_win
 #print axioms LineS.window_finite
 #print axioms LineS.cert_finite
+-- LineSK91Floor: 7 theorems
+#print axioms LineS.window_order
+#print axioms LineS.floor_cap
+#print axioms LineS.floor_side
+#print axioms LineS.floor_window
+#print axioms LineS.cert_row_win
+#print axioms LineS.cert_loc
+#print axioms LineS.finite_rows_pos
