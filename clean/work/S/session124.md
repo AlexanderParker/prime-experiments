@@ -234,12 +234,13 @@ No prime appears.
 - `cert_iff`: certRow n k is exactly a prime-slot row of level k of n with both members below F_k^2. So certFree n is F2
   restricted to rows inside the square of the floor. The base n' of the second member is never a constraint: it
   exists whenever the member is prime (`deep_member`).
-- F2 does not give it: an F2 row can lie above F_k^2 (n = 1, k = 6: 21944359 > F_6^2).
+- Whether F2 gives it is OPEN in both directions (corrected in session 125). An F2 row can lie above F_k^2 (n = 1,
+  k = 6: 21944359 > F_6^2), but that row shows only that it is not a regime row.
 - Quantifier: for all K, there exist k >= K, y and n'. The base is fixed for the row and free for the slot.
 - The base-free form (WRITTEN): "for every N a column |y| > N, a level k >= 1 and bases n, n' with both members
   dividing level-k legs below F_k^2". This is equivalent to "twin bases y with 3^k | y and 6|y| + 1 < F_k^2, k >= 1, are
-  unbounded" (`twin_cert`, `regime_twin_iff`). It gives F3 (k >= 1 gives 3 | y). F3 does not give it, since F3 puts no
-  bound on y against its 3-part.
+  unbounded" (`twin_cert`, `regime_twin_iff`). It gives F3 (k >= 1 gives 3 | y). Whether F3 gives it is OPEN in both directions
+  (corrected in session 125): F3 puts no bound on y against its 3-part, but no proof separates the two.
 
 Prior art: the N -+ 1 primality certificates with a factored part F of N -+ 1 and F^2 > N (Pocklington 1914; Lehmer
 1927; Brillhart, Lehmer and Selfridge 1975, the Lucas-sequence side for N + 1). Here F = 2 * 3^(k+1) is supplied by the

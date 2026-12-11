@@ -86,6 +86,7 @@ import LineSK82Slot
 import LineSK83Free
 import LineSK84Return
 import LineSK85Regime
+import LineSK86Window
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1246,3 +1247,21 @@ import LineSK85Regime
 #print axioms LineS.cert_slot
 #print axioms LineS.cert_level
 #print axioms LineS.cert_iff
+-- LineSK86Window: 17 theorems
+#print axioms LineS.gear_free_prime
+#print axioms LineS.member_floor
+#print axioms LineS.small_not_dvd
+#print axioms LineS.bridge
+#print axioms LineS.prime_big_not_dvd
+#print axioms LineS.open_mono
+#print axioms LineS.window_carry
+#print axioms LineS.offset_tooth
+#print axioms LineS.window_eq
+#print axioms LineS.floor_succ
+#print axioms LineS.strike_step
+#print axioms LineS.three_free
+#print axioms LineS.tooth_return
+#print axioms LineS.square_column
+#print axioms LineS.square_column_not_prime
+#print axioms LineS.floor_column
+#print axioms LineS.tooth_fermat

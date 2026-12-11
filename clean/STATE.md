@@ -4,13 +4,13 @@ Updated: 2026-12-12. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 124).
+**S** (worked on the owner's go; records in `work/S/`, latest session 125).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK85`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C16.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK86`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C17.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1285,3 +1285,22 @@ now stands, the next test.)
     +-(6 * 3^j)^(-1) mod p of the gears p < F_j, as fields (one row per gear). Read: the first strike per column, the
     offsets from w = 0, the open columns carried from scale j to j + 1 by the tooth rotation x 3^(-1), and which
     joining gears close them. Pre-register before computing.
+
+- 2026-12-12, session 125, line S (`work/S/session125.md`; kernel `proofs/LineSK86Window`, 17 theorems, 1 def,
+  audit 1088 lines, 0 errors).
+  - Bridge (PROVED, `bridge`): in the regime a column is open under the gears 5 <= p < F_j iff both members divide
+    level-j legs of some bases. The strike side and the witness side are one condition.
+  - Window and step (PROVED): W_j = 1..F_j - 2 (`window_eq`); F_(j+1) = 3 F_j + 2; column w of scale j + 1 is
+    column 3w of scale j; open columns with 3 | w carry, and no joining gear can strike them (`window_carry`);
+    joining gears close exactly the members that are products of two primes >= F_j, as the smaller factor
+    (`three_free`); teeth +-N_j^(-1) mod p, times 3^(-1) per scale, return within p - 1 scales; gear N - c strikes
+    where p | c w -+ 1 (`offset_tooth`).
+  - MEASURED: fields j = 1..5 in full, open columns 6, 8, 14, 26, 61; carried 2, 4, 2, 9; new 6, 10, 24, 52; 0
+    exceptions to the step rule and the two-factor law.
+  - Converging question: a twin pair is open exactly on scales [j0(y), v3(y)] (PROVED), so no fixed column persists.
+    The statement is an open column at every scale j: a twin pair with 3^j | y below F_j^2.
+  - Record: "F2 does not give certFree" and "F3 does not give the base-free form" are OPEN in both directions.
+  - OPEN: levelFree n for every base n >= 1; an open column at every scale; the witness base is free in `bridge`.
+  - Next: the inverse-class pairing a <-> -+a^(-1) mod N_j (a closed member is p m = -+1 mod N_j). Pre-register: the
+    pairs that close columns at scale j + 1 are lifts mod 3 N_j of pairs closing the nine-fold window at scale j,
+    new pairs only with a joining-gear member; test on j = 1..4, then read the lifts on the mirror classes -1, +1.

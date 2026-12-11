@@ -2053,6 +2053,26 @@
                                                               ceiling v_3(y)).
                                                               Next: the covering of the column window by those tooth
                                                               pairs, scale by scale, as fields.
+                                                              - Session 125 (`work/S/session125.md`): the window of
+                                                                the regime as fields. PROVED in the kernel
+                                                                (`LineSK86Window`, 17 theorems, 1 def).
+                                                                - Bridge: open (no gear 5 <= p < F_j strikes) iff
+                                                                  both members divide level-j legs (`bridge`).
+                                                                - Window W_j = 1..F_j - 2; F_(j+1) = 3 F_j + 2;
+                                                                  carry of open columns with 3 | w; joining gears
+                                                                  close only two-prime members, as the smaller
+                                                                  factor; tooth pair +-N_j^(-1) mod p, divided by 3
+                                                                  per scale, return ord+-(3 mod p) <= p - 1;
+                                                                  offset law; square and floor columns closed.
+                                                                - A twin pair is open exactly on scales
+                                                                  [j0(y), v3(y)]: no fixed column persists.
+                                                                - MEASURED: open 6, 8, 14, 26, 61 (j = 1..5); scale
+                                                                  step 0 exceptions; tooth return vs K84 period:
+                                                                  201 of 229 gears neither divides the other.
+                                                                STRONG. Stop object: the inverse-class pairing
+                                                                a <-> -+a^(-1) mod N_j of gear and cofactor classes.
+                                                                Next: its lift from N_j to 3 N_j, on the mirror
+                                                                classes -1, +1.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3010,6 +3030,25 @@
   1803.06539).
   Stop object: the tooth pairs +-(6 * 3^j)^(-1) mod p of the gears below F_j on w = y / 3^j. Next: their covering of
   the column window, scale by scale.
+  Record (session 125): "F2 does not give certFree" and "F3 does not give the base-free form" are not proved in
+  either direction (corrected on the peer's check).
+- 2026-12-12, session 125 (`work/S/session125.md`). The window of the regime as the machine's fields.
+  PROVED in the kernel (`proofs/LineSK86Window`, 17 theorems, 1 def; audit 1088 lines, 0 errors, 0 sorryAx):
+  - gear_free_prime, member_floor, colOpen, bridge: in the regime a column is open under the gears below F_j iff both
+    members divide level-j legs of some bases;
+  - window_eq, floor_succ, strike_step, open_mono, window_carry: W_j = 1..F_j - 2, F_(j+1) = 3 F_j + 2, column w of
+    scale j + 1 is column 3w of scale j, open columns with 3 | w carry and the joining gears cannot strike them;
+  - three_free: below F_(j+1)^2 an old-open member is a prime or a product of two primes >= F_j, the smaller a
+    joining gear; so joining gears close exactly the two-prime members;
+  - tooth_return, tooth_fermat, offset_tooth: teeth +-N_j^(-1) mod p, multiplied by 3^(-1) per scale, return after
+    ord+-(3 mod p) <= p - 1 scales; gear N - c strikes where p | c w -+ 1;
+  - square_column_not_prime, floor_column: square columns and the floor column 2 * 3^j are closed by construction.
+  MEASURED: fields j = 1..5 in full; open 6, 8, 14, 26, 61; scale-step rule, carry, two-factor law 0 exceptions;
+  tooth return against K84 period on 229 gears: 2 equal, 26 dividing, 201 neither.
+  PROVED: a twin pair is open exactly on the scales [j0(y), v3(y)], so no fixed column persists; the converging
+  statement is an open column at every scale.
+  Stop object: the inverse-class pairing a <-> -+a^(-1) mod N_j (gear class and cofactor class). Next: its lift
+  from N_j to N_(j+1) = 3 N_j, read on the mirror classes -1 and +1.
 
 ## Law register
 

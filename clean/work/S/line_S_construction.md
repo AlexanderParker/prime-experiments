@@ -223,6 +223,7 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
 | C14 | Every prime 6n' -+ 1 with 3 dividing n' is a level-1 row of bases at every size, with legs at every size | `row_exists`, LineSK83Free | a size condition that holds for all large legs at a fixed row cannot select prime slots; it reduces to a condition on q* alone |
 | C15 | Along the levels of any tower the residues mod a prime d return with a period fixed by d from the depth v_3(d^2 - 1); d is a row of no level at or above its depth; a slot divisor holds the handed-down trace again every period | `tower_return`, `tower_period`, `hand_return`, `return_no_row`, `slot_return`, `slot_return'`, LineSK84Return | a law at one base cannot rest on Y_k mod d alone: that sequence is the same periodic word at every base; it must read the row q* mod d, which is not a function of Y_k mod d |
 | C16 | Below the square of the floor F_k = 6 * 3^k - 1, a divisor of a level-k leg is prime; two such divisibilities certify a twin base; every divisor of a level-k leg is +-1 mod 3^(k+1), so a column member's depth is at most v_3(y); a prime reaches every level below v_3(p^2 - 1) | `prime_floor`, `regime_prime`, `twin_cert`, `leg_class`, `leg_column`, `deep_row`, `deep_member`, `regime_twin_iff`, `cert_level`, `cert_iff`, LineSK85Regime | in the regime a law may replace primality by leg divisibility; the two depths of a column share only the ceiling v_3(y), and the deficits come from disjoint teeth of the gears below F_k |
+| C17 | In the regime, a column is open under the gears 5 <= p < F_j iff both members divide level-j legs; the window is w = 1..F_j - 2 with F_(j+1) = 3 F_j + 2; an open column with 3 | w carries to the next scale and no joining gear strikes it; joining gears close exactly the members that are products of two primes >= F_j, as the smaller factor; a twin pair is open exactly on the scales [j0(y), v3(y)] | `bridge`, `window_eq`, `floor_succ`, `strike_step`, `open_mono`, `window_carry`, `three_free`, `tooth_return`, `offset_tooth`, LineSK86Window | a law that keeps one fixed column open at unboundedly many scales; the scale step reads only the gears below F_(j+1) on the two members |
 
 ## 15. The shape of a law, and the missing object
 
@@ -280,3 +281,11 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
     with teeth +-(6 * 3^j)^(-1) mod p on w = y / 3^j.
   - Measured: regime prime-slot rows of one base at levels 1, 2, 5, 6 and 11 (n = 1, 2, 3, rows below 10^8).
   - Next object: the tooth pairs of the gears below F_j on the column window, scale by scale.
+- Session 125 (K86) built the window of the regime as fields (C17).
+  - The strike side and the witness side are one condition (`bridge`). The window is the segment 1..F_j - 2, sieved
+    by the gears up to its own length. Gear p strikes at the tooth pair +-N_j^(-1) mod p (N_j = 6 * 3^j); the gear
+    N - c strikes where p | c w -+ 1.
+  - The scale step: column w of scale j + 1 is column 3w of scale j; open columns with 3 | w carry; joining gears act
+    only as the smaller factor of a two-prime member.
+  - A twin pair is open exactly on [j0(y), v3(y)]. The converging statement is an open column at every scale.
+  - Next object: the inverse-class pairing a <-> -+a^(-1) mod N_j and its lift to 3 N_j.
