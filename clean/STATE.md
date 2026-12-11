@@ -4,13 +4,13 @@ Updated: 2026-12-12. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 125).
+**S** (worked on the owner's go; records in `work/S/`, latest session 126).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK86`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C17.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK87`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C18.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1304,3 +1304,21 @@ now stands, the next test.)
   - Next: the inverse-class pairing a <-> -+a^(-1) mod N_j (a closed member is p m = -+1 mod N_j). Pre-register: the
     pairs that close columns at scale j + 1 are lifts mod 3 N_j of pairs closing the nine-fold window at scale j,
     new pairs only with a joining-gear member; test on j = 1..4, then read the lifts on the mirror classes -1, +1.
+
+- 2026-12-12, session 126, line S (`work/S/session126.md`; kernel `proofs/LineSK87Cells`, 20 theorems, 1 def,
+  audit 1108 lines, 0 errors).
+  - Window form (PROVED): `windowFree` (an open column of W_j at unboundedly many scales, no tower in the statement);
+    certFree n gives it (`cert_window`); it gives baseFree (`window_base`). Converses OPEN in both directions.
+  - Doubled scale (PROVED): the two members multiply to the left member of the square columns 6 w^2 (scale 2j) and
+    2 w^2 (scale 2j + 1); open iff that product is free of gears below F_j.
+  - Maps (PROVED): P1 to P4 act as +-x + N Z on each factor and swap; an orbit is a class pair {e, -e} of
+    G_j = Z/3^j; one whole Klein cell per pair (columns sum to N); other strikes cut through the origin; the
+    identity class holds only trivial factorizations in the window; the floor's teeth (1, F_j - 1) bracket the
+    window; the floor cell lies over the identity at the next scale. `small_factor` closes L86.4.
+  - MEASURED j = 1..3: cells 1, 4, 13; whole orbits 8, 26, 70; 0 exceptions.
+  - Record: the fixed-w statement is OPEN in both directions.
+  - OPEN: windowFree; levelFree n for every base n >= 1.
+  - Next: the ray of a fixed w across scales. Gear p strikes it at scale j iff 3^j = +-(6w)^(-1) mod p; gears with
+    6w outside +-<3> mod p are blind to it. Pre-register: for w = 1..15, scales 1..40, the closed scales are
+    exactly those covered by the sighted gears' scale classes, and the first striking gear at each closed point
+    has ord+-(3 mod p) <= 2j (can fail); then read w -> coset of 6w in (Z/p)*/+-<3>.

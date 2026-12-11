@@ -263,7 +263,7 @@ Take a twin pair y. By `bridge` it is open at scale j iff 3^j | y and 6y + 1 < F
 longest measured interval is 5 scales (y = 4 * 3^9).
 
 A law that keeps one column open at unboundedly many scales does not exist in the fixed-y coordinate. In the fixed-w
-coordinate the column is a different pair at each scale (6 * 3^j w -+ 1). Neither coordinate gives persistence.
+coordinate the column is a different pair at each scale (6 * 3^j w -+ 1). For a fixed w nothing is proved in either direction (corrected in session 126; the peer's scan to scale 40 finds w = 5 open at scales 2, 3 and 21).
 
 ### 4.2 What the question becomes
 
@@ -314,7 +314,7 @@ There were no refutations this session. Every pre-registered prediction held. Tw
 - L86.3, the carry: open with 3 | w implies open at the next scale; inside the old window the new open columns are
   exactly the carried ones. PROVED, `window_carry`, `open_mono`.
 - L86.4, the two-factor law: old-open members are primes or products of two primes >= F_j, the smaller one a joining
-  gear. PROVED, `three_free` plus 3.2 item 5; 0 exceptions on 175 columns.
+  gear. PROVED, `three_free` (K86) with the last step `small_factor` (K87, session 126); 0 exceptions on 175 columns.
 - L86.5, the tooth law: the teeth are +-N_j^(-1) mod p; they divide by 3 at each scale; the pair returns after
   ord+-(3 mod p) scales, at most p - 1. PROVED, `tooth_return`, `tooth_fermat`.
 - L86.6, the offset law: gear N - c strikes where p | c w -+ 1. PROVED, `offset_tooth`.

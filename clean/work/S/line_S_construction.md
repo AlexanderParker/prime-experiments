@@ -224,6 +224,7 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
 | C15 | Along the levels of any tower the residues mod a prime d return with a period fixed by d from the depth v_3(d^2 - 1); d is a row of no level at or above its depth; a slot divisor holds the handed-down trace again every period | `tower_return`, `tower_period`, `hand_return`, `return_no_row`, `slot_return`, `slot_return'`, LineSK84Return | a law at one base cannot rest on Y_k mod d alone: that sequence is the same periodic word at every base; it must read the row q* mod d, which is not a function of Y_k mod d |
 | C16 | Below the square of the floor F_k = 6 * 3^k - 1, a divisor of a level-k leg is prime; two such divisibilities certify a twin base; every divisor of a level-k leg is +-1 mod 3^(k+1), so a column member's depth is at most v_3(y); a prime reaches every level below v_3(p^2 - 1) | `prime_floor`, `regime_prime`, `twin_cert`, `leg_class`, `leg_column`, `deep_row`, `deep_member`, `regime_twin_iff`, `cert_level`, `cert_iff`, LineSK85Regime | in the regime a law may replace primality by leg divisibility; the two depths of a column share only the ceiling v_3(y), and the deficits come from disjoint teeth of the gears below F_k |
 | C17 | In the regime, a column is open under the gears 5 <= p < F_j iff both members divide level-j legs; the window is w = 1..F_j - 2 with F_(j+1) = 3 F_j + 2; an open column with 3 | w carries to the next scale and no joining gear strikes it; joining gears close exactly the members that are products of two primes >= F_j, as the smaller factor; a twin pair is open exactly on the scales [j0(y), v3(y)] | `bridge`, `window_eq`, `floor_succ`, `strike_step`, `open_mono`, `window_carry`, `three_free`, `tooth_return`, `offset_tooth`, LineSK86Window | a law that keeps one fixed column open at unboundedly many scales; the scale step reads only the gears below F_(j+1) on the two members |
+| C18 | The box has a window form with no tower in its statement (windowFree), between certFree and baseFree; the maps P1 to P4 carry a strike only inside its class pair {e, -e} of (Z/N_j)*/{+-1} = Z/3^j: one whole Klein cell per pair, every other strike cut through the origin, the identity class clear of nontrivial window factorizations, the floor's teeth at columns 1 and F_j - 1 bracket the window | `cert_window`, `window_base`, `double_member`, `double_window`, `double_open`, `strike_p1`, `strike_p2`, `strike_p3`, `cell_whole`, `cut_origin`, `identity_trivial`, `floor_strike`, `floor_teeth`, `floor_cell`, `small_factor`, LineSK87Cells | a law of the maps alone that keeps a column clear; the maps preserve closed and open |
 
 ## 15. The shape of a law, and the missing object
 
@@ -289,3 +290,11 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
     only as the smaller factor of a two-prime member.
   - A twin pair is open exactly on [j0(y), v3(y)]. The converging statement is an open column at every scale.
   - Next object: the inverse-class pairing a <-> -+a^(-1) mod N_j and its lift to 3 N_j.
+- Session 126 (K87) built the window form and the pairing as maps (C18).
+  - windowFree: the box with no tower in its statement; certFree gives it and it gives baseFree.
+  - The two members of column w are an inverse pair at the doubled scale: their product is the left member of the
+    square columns 6 w^2 and 2 w^2. The floor cell is its w = 1 case.
+  - The maps P1 to P4 move a strike inside its class pair of Z/3^j. Each pair has one whole Klein cell; every other
+    strike leaves through the origin; the fixed point e = 0 holds only trivial factorizations; the floor's teeth
+    bracket the window. The two-factor law L86.4 is complete in the kernel (`small_factor`).
+  - Next object: the ray of a fixed w across scales, and the gears blind to it.

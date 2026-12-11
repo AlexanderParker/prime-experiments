@@ -2073,6 +2073,24 @@
                                                                 a <-> -+a^(-1) mod N_j of gear and cofactor classes.
                                                                 Next: its lift from N_j to 3 N_j, on the mirror
                                                                 classes -1, +1.
+                                                                - Session 126 (`work/S/session126.md`): the box in
+                                                                  window form and the pairing as maps on strikes.
+                                                                  PROVED (`LineSK87Cells`, 20 theorems, 1 def):
+                                                                  - windowFree (no tower): certFree gives it, it
+                                                                    gives baseFree; converses OPEN both ways.
+                                                                  - V2: the members' product is the left member of
+                                                                    the square columns 6w^2 (2j), 2w^2 (2j+1).
+                                                                  - P1-P4: orbit = class pair {e, -e} of Z/3^j; one
+                                                                    whole Klein cell per pair, columns sum to N;
+                                                                    other strikes cut through the origin; identity
+                                                                    class clear; floor teeth bracket the window;
+                                                                    floor cell over the identity at j + 1.
+                                                                  - MEASURED j = 1..3: cells 1, 4, 13; whole 8, 26,
+                                                                    70; 0 exceptions.
+                                                                  STRONG. No law of the maps keeps a column clear (they
+                                                                  preserve closed/open). Stop object: the complement
+                                                                  of the cell progressions. Next: the ray of a fixed
+                                                                  w, gears blind to it (6w outside +-<3> mod p).
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3049,6 +3067,28 @@
   statement is an open column at every scale.
   Stop object: the inverse-class pairing a <-> -+a^(-1) mod N_j (gear class and cofactor class). Next: its lift
   from N_j to N_(j+1) = 3 N_j, read on the mirror classes -1 and +1.
+  Record (session 126): the fixed-w statement is not proved in either direction (peer scan: w = 5 open at scales
+  2, 3, 21); the 4.3 lift test was decided by strike_step and three_free and is not a test.
+- 2026-12-12, session 126 (`work/S/session126.md`). The box in window form and the inverse-class pairing as maps on
+  strikes. PROVED in the kernel (`proofs/LineSK87Cells`, 20 theorems, 1 def; audit 1108 lines, 0 errors):
+  - windowFree, cert_window, window_base: the box with no tower in its statement; certFree gives it, it gives
+    baseFree; the converses OPEN in both directions;
+  - small_factor: the last step of the two-factor law L86.4;
+  - double_member, double_window, double_open: the members of column w multiply to the left member of the square
+    columns 6 w^2 (scale 2j, inside iff w < 3^j) and 2 w^2 (scale 2j + 1, inside iff w < 3^(j+1)); open iff that
+    product is free of gears below F_j;
+  - strike_p1, strike_p2, strike_p12, strike_p3, strike_p4: the maps; an orbit is a class pair {e, -e} of
+    G_j = Z/3^j (generator 7);
+  - cell_col, cell_whole, cell_sum, cut_origin: one whole Klein cell per class pair, columns summing to N; strikes
+    with cofactor above N cut through the origin and reduce to cell strikes;
+  - unit_ge, identity_trivial: the fixed point e = 0 holds only trivial factorizations in the window;
+  - floor_teeth, floor_strike, floor_cell: the floor's teeth (columns 1 and F_j - 1) bracket the window; the cell
+    over the identity at scale j + 1 has columns 2*3^j, 4*3^j -+ 1, 8*3^j.
+  MEASURED (j = 1..3, 0 exceptions in 10 checks): cells 1, 4, 13; whole orbits 8, 26, 70; cut 7, 60, 273; columns
+  closed only by depth >= 1 factors 0, 4, 13.
+  Converging answer: the maps carry closed to closed and open to the fixed point; no law of them keeps a column
+  clear. Stop object: the complement in 1..F_j - 2 of the tooth progressions of the cells' factors. Next: the ray
+  of a fixed w across scales; a gear with 6w outside +-<3> mod p never strikes it.
 
 ## Law register
 

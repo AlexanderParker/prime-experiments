@@ -87,6 +87,7 @@ import LineSK83Free
 import LineSK84Return
 import LineSK85Regime
 import LineSK86Window
+import LineSK87Cells
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1265,3 +1266,24 @@ import LineSK86Window
 #print axioms LineS.square_column_not_prime
 #print axioms LineS.floor_column
 #print axioms LineS.tooth_fermat
+-- LineSK87Cells: 20 theorems
+#print axioms LineS.cert_window
+#print axioms LineS.window_base
+#print axioms LineS.small_factor
+#print axioms LineS.double_member
+#print axioms LineS.double_window
+#print axioms LineS.double_open
+#print axioms LineS.strike_p1
+#print axioms LineS.strike_p2
+#print axioms LineS.strike_p12
+#print axioms LineS.strike_p3
+#print axioms LineS.strike_p4
+#print axioms LineS.cell_col
+#print axioms LineS.cell_whole
+#print axioms LineS.cell_sum
+#print axioms LineS.cut_origin
+#print axioms LineS.unit_ge
+#print axioms LineS.identity_trivial
+#print axioms LineS.floor_teeth
+#print axioms LineS.floor_strike
+#print axioms LineS.floor_cell

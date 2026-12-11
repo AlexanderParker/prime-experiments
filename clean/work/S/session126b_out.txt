@@ -1,0 +1,572 @@
+## scale j = 1: N = 18, F = 17, W = 1..15, gears 5..13 (4), |G_j| = 3
+# classes: e | grade v_3(e) | representatives in (0, N)
+e=0 | - | [1, 17]
+e=1 | 0 | [7, 11]
+e=2 | 0 | [5, 13]
+# cells: class pair {e, -e} | grade | four reduced strikes x*y = member, column, side | column sum
+{1, 2} | 0 | 7*5 = 35 at w=2 L; 7*13 = 91 at w=5 R; 11*5 = 55 at w=3 R; 11*13 = 143 at w=8 L | sum 18
+# cells: 1 (predicted 1)
+# strikes: p side w | cofactor m (class of p) | P1 col loc | P2 col loc | P12 col loc | P3 least tooth w0, reduced cofactor | orbit
+5 L 2 | 7 (e=2) | 5 W | 3 W | 8 W | 2, 7 | whole
+5 R 3 | 11 (e=2) | 8 W | 2 W | 5 W | 3, 11 | whole
+5 L 7 | 25 (e=2) | 18 beyond | -2 origin | -5 origin | 2, 7 | cut
+5 R 8 | 29 (e=2) | 21 beyond | -3 origin | -8 origin | 3, 11 | cut
+5 L 12 | 43 (e=2) | 31 beyond | -7 origin | -18 origin | 2, 7 | cut
+5 R 13 | 47 (e=2) | 34 beyond | -8 origin | -21 origin | 3, 11 | cut
+7 L 2 | 5 (e=1) | 3 W | 5 W | 8 W | 2, 5 | whole
+7 R 5 | 13 (e=1) | 8 W | 2 W | 3 W | 5, 13 | whole
+7 L 9 | 23 (e=1) | 14 W | -2 origin | -3 origin | 2, 5 | cut
+7 R 12 | 31 (e=1) | 19 beyond | -5 origin | -8 origin | 5, 13 | cut
+11 R 3 | 5 (e=1) | 2 W | 8 W | 5 W | 3, 5 | whole
+11 L 8 | 13 (e=1) | 5 W | 3 W | 2 W | 8, 13 | whole
+11 R 14 | 23 (e=1) | 9 W | -3 origin | -2 origin | 3, 5 | cut
+13 R 5 | 7 (e=2) | 2 W | 8 W | 3 W | 5, 7 | whole
+13 L 8 | 11 (e=2) | 3 W | 5 W | 2 W | 8, 11 | whole
+# orbits whole: 8 (predicted 8); cut: 7
+# columns closed only by gears of grade >= 1 (every striking prime has depth >= 1): 0: []
+# grade of each closed column (least grade among its striking primes), all 9: 2:0 3:0 5:0 7:0 8:0 9:0 12:0 13:0 14:0
+# open columns: 6: [1, 4, 6, 10, 11, 15]
+# V2: open w | L, R | scale 2j: column 6w^2, in W_(2j)?, L, R < F_(2j)? | scale 2j+1: column 2w^2, in W_(2j+1)?, L, R < F_(2j+1)? | doubled left member = L * R
+1 | 17, 19 | 6, in, gears | 2, in, gears | 323
+4 | 71, 73 | 96, out, - | 32, in, gears | 5183
+6 | 107, 109 | 216, out, - | 72, in, gears | 11663
+10 | 179, 181 | 600, out, - | 200, out, - | 32399
+11 | 197, 199 | 726, out, - | 242, out, - | 39203
+15 | 269, 271 | 1350, out, - | 450, out, - | 72899
+# V2 images inside: scale 2j 1, scale 2j+1 3
+# floor F = 17 = 17: left teeth [1, 18, 35] (members [17, 323, 629]), right teeth [16, 33, 50] (members [289, 595, 901]); window bound 15
+# floor cell at scale 2: classes [19, 35] and [17, 37]; columns [(6, '19*17'), (11, '35*17'), (13, '19*37'), (24, '35*37')]; predicted [6, 11, 13, 24]
+
+## scale j = 2: N = 54, F = 53, W = 1..51, gears 5..47 (13), |G_j| = 9
+# classes: e | grade v_3(e) | representatives in (0, N)
+e=0 | - | [1, 53]
+e=1 | 0 | [7, 47]
+e=2 | 0 | [5, 49]
+e=3 | 1 | [19, 35]
+e=4 | 0 | [25, 29]
+e=5 | 0 | [13, 41]
+e=6 | 1 | [17, 37]
+e=7 | 0 | [11, 43]
+e=8 | 0 | [23, 31]
+# cells: class pair {e, -e} | grade | four reduced strikes x*y = member, column, side | column sum
+{1, 8} | 0 | 7*23 = 161 at w=3 L; 7*31 = 217 at w=4 R; 47*23 = 1081 at w=20 R; 47*31 = 1457 at w=27 L | sum 54
+{2, 7} | 0 | 5*11 = 55 at w=1 R; 5*43 = 215 at w=4 L; 49*11 = 539 at w=10 L; 49*43 = 2107 at w=39 R | sum 54
+{3, 6} | 1 | 19*17 = 323 at w=6 L; 19*37 = 703 at w=13 R; 35*17 = 595 at w=11 R; 35*37 = 1295 at w=24 L | sum 54
+{4, 5} | 0 | 25*13 = 325 at w=6 R; 25*41 = 1025 at w=19 L; 29*13 = 377 at w=7 L; 29*41 = 1189 at w=22 R | sum 54
+# cells: 4 (predicted 4)
+# strikes: p side w | cofactor m (class of p) | P1 col loc | P2 col loc | P12 col loc | P3 least tooth w0, reduced cofactor | orbit
+5 R 1 | 11 (e=2) | 10 W | 4 W | 39 W | 1, 11 | whole
+5 L 4 | 43 (e=2) | 39 W | 1 W | 10 W | 4, 43 | whole
+5 R 6 | 65 (e=2) | 59 beyond | -1 origin | -10 origin | 1, 11 | cut
+5 L 9 | 97 (e=2) | 88 beyond | -4 origin | -39 origin | 4, 43 | cut
+5 R 11 | 119 (e=2) | 108 beyond | -6 origin | -59 origin | 1, 11 | cut
+5 L 14 | 151 (e=2) | 137 beyond | -9 origin | -88 origin | 4, 43 | cut
+5 R 16 | 173 (e=2) | 157 beyond | -11 origin | -108 origin | 1, 11 | cut
+5 L 19 | 205 (e=2) | 186 beyond | -14 origin | -137 origin | 4, 43 | cut
+5 R 21 | 227 (e=2) | 206 beyond | -16 origin | -157 origin | 1, 11 | cut
+5 L 24 | 259 (e=2) | 235 beyond | -19 origin | -186 origin | 4, 43 | cut
+5 R 26 | 281 (e=2) | 255 beyond | -21 origin | -206 origin | 1, 11 | cut
+5 L 29 | 313 (e=2) | 284 beyond | -24 origin | -235 origin | 4, 43 | cut
+5 R 31 | 335 (e=2) | 304 beyond | -26 origin | -255 origin | 1, 11 | cut
+5 L 34 | 367 (e=2) | 333 beyond | -29 origin | -284 origin | 4, 43 | cut
+5 R 36 | 389 (e=2) | 353 beyond | -31 origin | -304 origin | 1, 11 | cut
+5 L 39 | 421 (e=2) | 382 beyond | -34 origin | -333 origin | 4, 43 | cut
+5 R 41 | 443 (e=2) | 402 beyond | -36 origin | -353 origin | 1, 11 | cut
+5 L 44 | 475 (e=2) | 431 beyond | -39 origin | -382 origin | 4, 43 | cut
+5 R 46 | 497 (e=2) | 451 beyond | -41 origin | -402 origin | 1, 11 | cut
+5 L 49 | 529 (e=2) | 480 beyond | -44 origin | -431 origin | 4, 43 | cut
+5 R 51 | 551 (e=2) | 500 beyond | -46 origin | -451 origin | 1, 11 | cut
+7 L 3 | 23 (e=1) | 20 W | 4 W | 27 W | 3, 23 | whole
+7 R 4 | 31 (e=1) | 27 W | 3 W | 20 W | 4, 31 | whole
+7 L 10 | 77 (e=1) | 67 beyond | -3 origin | -20 origin | 3, 23 | cut
+7 R 11 | 85 (e=1) | 74 beyond | -4 origin | -27 origin | 4, 31 | cut
+7 L 17 | 131 (e=1) | 114 beyond | -10 origin | -67 origin | 3, 23 | cut
+7 R 18 | 139 (e=1) | 121 beyond | -11 origin | -74 origin | 4, 31 | cut
+7 L 24 | 185 (e=1) | 161 beyond | -17 origin | -114 origin | 3, 23 | cut
+7 R 25 | 193 (e=1) | 168 beyond | -18 origin | -121 origin | 4, 31 | cut
+7 L 31 | 239 (e=1) | 208 beyond | -24 origin | -161 origin | 3, 23 | cut
+7 R 32 | 247 (e=1) | 215 beyond | -25 origin | -168 origin | 4, 31 | cut
+7 L 38 | 293 (e=1) | 255 beyond | -31 origin | -208 origin | 3, 23 | cut
+7 R 39 | 301 (e=1) | 262 beyond | -32 origin | -215 origin | 4, 31 | cut
+7 L 45 | 347 (e=1) | 302 beyond | -38 origin | -255 origin | 3, 23 | cut
+7 R 46 | 355 (e=1) | 309 beyond | -39 origin | -262 origin | 4, 31 | cut
+11 R 1 | 5 (e=7) | 4 W | 10 W | 39 W | 1, 5 | whole
+11 L 10 | 49 (e=7) | 39 W | 1 W | 4 W | 10, 49 | whole
+11 R 12 | 59 (e=7) | 47 W | -1 origin | -4 origin | 1, 5 | cut
+11 L 21 | 103 (e=7) | 82 beyond | -10 origin | -39 origin | 10, 49 | cut
+11 R 23 | 113 (e=7) | 90 beyond | -12 origin | -47 origin | 1, 5 | cut
+11 L 32 | 157 (e=7) | 125 beyond | -21 origin | -82 origin | 10, 49 | cut
+11 R 34 | 167 (e=7) | 133 beyond | -23 origin | -90 origin | 1, 5 | cut
+11 L 43 | 211 (e=7) | 168 beyond | -32 origin | -125 origin | 10, 49 | cut
+11 R 45 | 221 (e=7) | 176 beyond | -34 origin | -133 origin | 1, 5 | cut
+13 R 6 | 25 (e=5) | 19 W | 7 W | 22 W | 6, 25 | whole
+13 L 7 | 29 (e=5) | 22 W | 6 W | 19 W | 7, 29 | whole
+13 R 19 | 79 (e=5) | 60 beyond | -6 origin | -19 origin | 6, 25 | cut
+13 L 20 | 83 (e=5) | 63 beyond | -7 origin | -22 origin | 7, 29 | cut
+13 R 32 | 133 (e=5) | 101 beyond | -19 origin | -60 origin | 6, 25 | cut
+13 L 33 | 137 (e=5) | 104 beyond | -20 origin | -63 origin | 7, 29 | cut
+13 R 45 | 187 (e=5) | 142 beyond | -32 origin | -101 origin | 6, 25 | cut
+13 L 46 | 191 (e=5) | 145 beyond | -33 origin | -104 origin | 7, 29 | cut
+17 L 6 | 19 (e=6) | 13 W | 11 W | 24 W | 6, 19 | whole
+17 R 11 | 35 (e=6) | 24 W | 6 W | 13 W | 11, 35 | whole
+17 L 23 | 73 (e=6) | 50 W | -6 origin | -13 origin | 6, 19 | cut
+17 R 28 | 89 (e=6) | 61 beyond | -11 origin | -24 origin | 11, 35 | cut
+17 L 40 | 127 (e=6) | 87 beyond | -23 origin | -50 origin | 6, 19 | cut
+17 R 45 | 143 (e=6) | 98 beyond | -28 origin | -61 origin | 11, 35 | cut
+19 L 6 | 17 (e=3) | 11 W | 13 W | 24 W | 6, 17 | whole
+19 R 13 | 37 (e=3) | 24 W | 6 W | 11 W | 13, 37 | whole
+19 L 25 | 71 (e=3) | 46 W | -6 origin | -11 origin | 6, 17 | cut
+19 R 32 | 91 (e=3) | 59 beyond | -13 origin | -24 origin | 13, 37 | cut
+19 L 44 | 125 (e=3) | 81 beyond | -25 origin | -46 origin | 6, 17 | cut
+19 R 51 | 145 (e=3) | 94 beyond | -32 origin | -59 origin | 13, 37 | cut
+23 L 3 | 7 (e=8) | 4 W | 20 W | 27 W | 3, 7 | whole
+23 R 20 | 47 (e=8) | 27 W | 3 W | 4 W | 20, 47 | whole
+23 L 26 | 61 (e=8) | 35 W | -3 origin | -4 origin | 3, 7 | cut
+23 R 43 | 101 (e=8) | 58 beyond | -20 origin | -27 origin | 20, 47 | cut
+23 L 49 | 115 (e=8) | 66 beyond | -26 origin | -35 origin | 3, 7 | cut
+29 L 7 | 13 (e=4) | 6 W | 22 W | 19 W | 7, 13 | whole
+29 R 22 | 41 (e=4) | 19 W | 7 W | 6 W | 22, 41 | whole
+29 L 36 | 67 (e=4) | 31 W | -7 origin | -6 origin | 7, 13 | cut
+29 R 51 | 95 (e=4) | 44 W | -22 origin | -19 origin | 22, 41 | cut
+31 R 4 | 7 (e=8) | 3 W | 27 W | 20 W | 4, 7 | whole
+31 L 27 | 47 (e=8) | 20 W | 4 W | 3 W | 27, 47 | whole
+31 R 35 | 61 (e=8) | 26 W | -4 origin | -3 origin | 4, 7 | cut
+37 R 13 | 19 (e=6) | 6 W | 24 W | 11 W | 13, 19 | whole
+37 L 24 | 35 (e=6) | 11 W | 13 W | 6 W | 24, 35 | whole
+37 R 50 | 73 (e=6) | 23 W | -13 origin | -6 origin | 13, 19 | cut
+41 L 19 | 25 (e=5) | 6 W | 22 W | 7 W | 19, 25 | whole
+41 R 22 | 29 (e=5) | 7 W | 19 W | 6 W | 22, 29 | whole
+43 L 4 | 5 (e=7) | 1 W | 39 W | 10 W | 4, 5 | whole
+43 R 39 | 49 (e=7) | 10 W | 4 W | 1 W | 39, 49 | whole
+43 L 47 | 59 (e=7) | 12 W | -4 origin | -1 origin | 4, 5 | cut
+47 R 20 | 23 (e=1) | 3 W | 27 W | 4 W | 20, 23 | whole
+47 L 27 | 31 (e=1) | 4 W | 20 W | 3 W | 27, 31 | whole
+# orbits whole: 26 (predicted 26); cut: 60
+# columns closed only by gears of grade >= 1 (every striking prime has depth >= 1): 4: [13, 28, 40, 50]
+# grade of each closed column (least grade among its striking primes), all 43: 1:0 3:0 4:0 6:0 7:0 9:0 10:0 11:0 12:0 13:1 14:0 16:0 17:0 18:0 19:0 20:0 21:0 22:0 23:0 24:0 25:0 26:0 27:0 28:1 29:0 31:0 32:0 33:0 34:0 35:0 36:0 38:0 39:0 40:1 41:0 43:0 44:0 45:0 46:0 47:0 49:0 50:1 51:0
+# open columns: 8: [2, 5, 8, 15, 30, 37, 42, 48]
+# V2: open w | L, R | scale 2j: column 6w^2, in W_(2j)?, L, R < F_(2j)? | scale 2j+1: column 2w^2, in W_(2j+1)?, L, R < F_(2j+1)? | doubled left member = L * R
+2 | 107, 109 | 24, in, gears | 8, in, gears | 11663
+5 | 269, 271 | 150, in, gears | 50, in, gears | 72899
+8 | 431, 433 | 384, in, gears | 128, in, gears | 186623
+15 | 809, 811 | 1350, out, - | 450, in, gears | 656099
+30 | 1619, 1621 | 5400, out, - | 1800, out, - | 2624399
+37 | 1997, 1999 | 8214, out, - | 2738, out, - | 3992003
+42 | 2267, 2269 | 10584, out, - | 3528, out, - | 5143823
+48 | 2591, 2593 | 13824, out, - | 4608, out, - | 6718463
+# V2 images inside: scale 2j 3, scale 2j+1 4
+# floor F = 53 = 53: left teeth [1, 54, 107] (members [53, 2915, 5777]), right teeth [52, 105, 158] (members [2809, 5671, 8533]); window bound 51
+# floor cell at scale 3: classes [55, 107] and [53, 109]; columns [(18, '55*53'), (35, '107*53'), (37, '55*109'), (72, '107*109')]; predicted [18, 35, 37, 72]
+
+## scale j = 3: N = 162, F = 161, W = 1..159, gears 5..157 (35), |G_j| = 27
+# classes: e | grade v_3(e) | representatives in (0, N)
+e=0 | - | [1, 161]
+e=1 | 0 | [7, 155]
+e=2 | 0 | [49, 113]
+e=3 | 1 | [19, 143]
+e=4 | 0 | [29, 133]
+e=5 | 0 | [41, 121]
+e=6 | 1 | [37, 125]
+e=7 | 0 | [65, 97]
+e=8 | 0 | [31, 131]
+e=9 | 2 | [55, 107]
+e=10 | 0 | [61, 101]
+e=11 | 0 | [59, 103]
+e=12 | 1 | [73, 89]
+e=13 | 0 | [25, 137]
+e=14 | 0 | [13, 149]
+e=15 | 1 | [71, 91]
+e=16 | 0 | [11, 151]
+e=17 | 0 | [77, 85]
+e=18 | 2 | [53, 109]
+e=19 | 0 | [47, 115]
+e=20 | 0 | [5, 157]
+e=21 | 1 | [35, 127]
+e=22 | 0 | [79, 83]
+e=23 | 0 | [67, 95]
+e=24 | 1 | [17, 145]
+e=25 | 0 | [43, 119]
+e=26 | 0 | [23, 139]
+# cells: class pair {e, -e} | grade | four reduced strikes x*y = member, column, side | column sum
+{1, 26} | 0 | 7*23 = 161 at w=1 L; 7*139 = 973 at w=6 R; 155*23 = 3565 at w=22 R; 155*139 = 21545 at w=133 L | sum 162
+{2, 25} | 0 | 49*43 = 2107 at w=13 R; 49*119 = 5831 at w=36 L; 113*43 = 4859 at w=30 L; 113*119 = 13447 at w=83 R | sum 162
+{3, 24} | 1 | 19*17 = 323 at w=2 L; 19*145 = 2755 at w=17 R; 143*17 = 2431 at w=15 R; 143*145 = 20735 at w=128 L | sum 162
+{4, 23} | 0 | 29*67 = 1943 at w=12 L; 29*95 = 2755 at w=17 R; 133*67 = 8911 at w=55 R; 133*95 = 12635 at w=78 L | sum 162
+{5, 22} | 0 | 41*79 = 3239 at w=20 L; 41*83 = 3403 at w=21 R; 121*79 = 9559 at w=59 R; 121*83 = 10043 at w=62 L | sum 162
+{6, 21} | 1 | 37*35 = 1295 at w=8 L; 37*127 = 4699 at w=29 R; 125*35 = 4375 at w=27 R; 125*127 = 15875 at w=98 L | sum 162
+{7, 20} | 0 | 65*5 = 325 at w=2 R; 65*157 = 10205 at w=63 L; 97*5 = 485 at w=3 L; 97*157 = 15229 at w=94 R | sum 162
+{8, 19} | 0 | 31*47 = 1457 at w=9 L; 31*115 = 3565 at w=22 R; 131*47 = 6157 at w=38 R; 131*115 = 15065 at w=93 L | sum 162
+{9, 18} | 2 | 55*53 = 2915 at w=18 L; 55*109 = 5995 at w=37 R; 107*53 = 5671 at w=35 R; 107*109 = 11663 at w=72 L | sum 162
+{10, 17} | 0 | 61*77 = 4697 at w=29 L; 61*85 = 5185 at w=32 R; 101*77 = 7777 at w=48 R; 101*85 = 8585 at w=53 L | sum 162
+{11, 16} | 0 | 59*11 = 649 at w=4 R; 59*151 = 8909 at w=55 L; 103*11 = 1133 at w=7 L; 103*151 = 15553 at w=96 R | sum 162
+{12, 15} | 1 | 73*71 = 5183 at w=32 L; 73*91 = 6643 at w=41 R; 89*71 = 6319 at w=39 R; 89*91 = 8099 at w=50 L | sum 162
+{13, 14} | 0 | 25*13 = 325 at w=2 R; 25*149 = 3725 at w=23 L; 137*13 = 1781 at w=11 L; 137*149 = 20413 at w=126 R | sum 162
+# cells: 13 (predicted 13)
+# strikes: p side w | cofactor m (class of p) | P1 col loc | P2 col loc | P12 col loc | P3 least tooth w0, reduced cofactor | orbit
+5 R 2 | 65 (e=20) | 63 W | 3 W | 94 W | 2, 65 | whole
+5 L 3 | 97 (e=20) | 94 W | 2 W | 63 W | 3, 97 | whole
+5 R 7 | 227 (e=20) | 220 beyond | -2 origin | -63 origin | 2, 65 | cut
+5 L 8 | 259 (e=20) | 251 beyond | -3 origin | -94 origin | 3, 97 | cut
+5 R 12 | 389 (e=20) | 377 beyond | -7 origin | -220 origin | 2, 65 | cut
+5 L 13 | 421 (e=20) | 408 beyond | -8 origin | -251 origin | 3, 97 | cut
+5 R 17 | 551 (e=20) | 534 beyond | -12 origin | -377 origin | 2, 65 | cut
+5 L 18 | 583 (e=20) | 565 beyond | -13 origin | -408 origin | 3, 97 | cut
+5 R 22 | 713 (e=20) | 691 beyond | -17 origin | -534 origin | 2, 65 | cut
+5 L 23 | 745 (e=20) | 722 beyond | -18 origin | -565 origin | 3, 97 | cut
+5 R 27 | 875 (e=20) | 848 beyond | -22 origin | -691 origin | 2, 65 | cut
+5 L 28 | 907 (e=20) | 879 beyond | -23 origin | -722 origin | 3, 97 | cut
+5 R 32 | 1037 (e=20) | 1005 beyond | -27 origin | -848 origin | 2, 65 | cut
+5 L 33 | 1069 (e=20) | 1036 beyond | -28 origin | -879 origin | 3, 97 | cut
+5 R 37 | 1199 (e=20) | 1162 beyond | -32 origin | -1005 origin | 2, 65 | cut
+5 L 38 | 1231 (e=20) | 1193 beyond | -33 origin | -1036 origin | 3, 97 | cut
+5 R 42 | 1361 (e=20) | 1319 beyond | -37 origin | -1162 origin | 2, 65 | cut
+5 L 43 | 1393 (e=20) | 1350 beyond | -38 origin | -1193 origin | 3, 97 | cut
+5 R 47 | 1523 (e=20) | 1476 beyond | -42 origin | -1319 origin | 2, 65 | cut
+5 L 48 | 1555 (e=20) | 1507 beyond | -43 origin | -1350 origin | 3, 97 | cut
+5 R 52 | 1685 (e=20) | 1633 beyond | -47 origin | -1476 origin | 2, 65 | cut
+5 L 53 | 1717 (e=20) | 1664 beyond | -48 origin | -1507 origin | 3, 97 | cut
+5 R 57 | 1847 (e=20) | 1790 beyond | -52 origin | -1633 origin | 2, 65 | cut
+5 L 58 | 1879 (e=20) | 1821 beyond | -53 origin | -1664 origin | 3, 97 | cut
+5 R 62 | 2009 (e=20) | 1947 beyond | -57 origin | -1790 origin | 2, 65 | cut
+5 L 63 | 2041 (e=20) | 1978 beyond | -58 origin | -1821 origin | 3, 97 | cut
+5 R 67 | 2171 (e=20) | 2104 beyond | -62 origin | -1947 origin | 2, 65 | cut
+5 L 68 | 2203 (e=20) | 2135 beyond | -63 origin | -1978 origin | 3, 97 | cut
+5 R 72 | 2333 (e=20) | 2261 beyond | -67 origin | -2104 origin | 2, 65 | cut
+5 L 73 | 2365 (e=20) | 2292 beyond | -68 origin | -2135 origin | 3, 97 | cut
+5 R 77 | 2495 (e=20) | 2418 beyond | -72 origin | -2261 origin | 2, 65 | cut
+5 L 78 | 2527 (e=20) | 2449 beyond | -73 origin | -2292 origin | 3, 97 | cut
+5 R 82 | 2657 (e=20) | 2575 beyond | -77 origin | -2418 origin | 2, 65 | cut
+5 L 83 | 2689 (e=20) | 2606 beyond | -78 origin | -2449 origin | 3, 97 | cut
+5 R 87 | 2819 (e=20) | 2732 beyond | -82 origin | -2575 origin | 2, 65 | cut
+5 L 88 | 2851 (e=20) | 2763 beyond | -83 origin | -2606 origin | 3, 97 | cut
+5 R 92 | 2981 (e=20) | 2889 beyond | -87 origin | -2732 origin | 2, 65 | cut
+5 L 93 | 3013 (e=20) | 2920 beyond | -88 origin | -2763 origin | 3, 97 | cut
+5 R 97 | 3143 (e=20) | 3046 beyond | -92 origin | -2889 origin | 2, 65 | cut
+5 L 98 | 3175 (e=20) | 3077 beyond | -93 origin | -2920 origin | 3, 97 | cut
+5 R 102 | 3305 (e=20) | 3203 beyond | -97 origin | -3046 origin | 2, 65 | cut
+5 L 103 | 3337 (e=20) | 3234 beyond | -98 origin | -3077 origin | 3, 97 | cut
+5 R 107 | 3467 (e=20) | 3360 beyond | -102 origin | -3203 origin | 2, 65 | cut
+5 L 108 | 3499 (e=20) | 3391 beyond | -103 origin | -3234 origin | 3, 97 | cut
+5 R 112 | 3629 (e=20) | 3517 beyond | -107 origin | -3360 origin | 2, 65 | cut
+5 L 113 | 3661 (e=20) | 3548 beyond | -108 origin | -3391 origin | 3, 97 | cut
+5 R 117 | 3791 (e=20) | 3674 beyond | -112 origin | -3517 origin | 2, 65 | cut
+5 L 118 | 3823 (e=20) | 3705 beyond | -113 origin | -3548 origin | 3, 97 | cut
+5 R 122 | 3953 (e=20) | 3831 beyond | -117 origin | -3674 origin | 2, 65 | cut
+5 L 123 | 3985 (e=20) | 3862 beyond | -118 origin | -3705 origin | 3, 97 | cut
+5 R 127 | 4115 (e=20) | 3988 beyond | -122 origin | -3831 origin | 2, 65 | cut
+5 L 128 | 4147 (e=20) | 4019 beyond | -123 origin | -3862 origin | 3, 97 | cut
+5 R 132 | 4277 (e=20) | 4145 beyond | -127 origin | -3988 origin | 2, 65 | cut
+5 L 133 | 4309 (e=20) | 4176 beyond | -128 origin | -4019 origin | 3, 97 | cut
+5 R 137 | 4439 (e=20) | 4302 beyond | -132 origin | -4145 origin | 2, 65 | cut
+5 L 138 | 4471 (e=20) | 4333 beyond | -133 origin | -4176 origin | 3, 97 | cut
+5 R 142 | 4601 (e=20) | 4459 beyond | -137 origin | -4302 origin | 2, 65 | cut
+5 L 143 | 4633 (e=20) | 4490 beyond | -138 origin | -4333 origin | 3, 97 | cut
+5 R 147 | 4763 (e=20) | 4616 beyond | -142 origin | -4459 origin | 2, 65 | cut
+5 L 148 | 4795 (e=20) | 4647 beyond | -143 origin | -4490 origin | 3, 97 | cut
+5 R 152 | 4925 (e=20) | 4773 beyond | -147 origin | -4616 origin | 2, 65 | cut
+5 L 153 | 4957 (e=20) | 4804 beyond | -148 origin | -4647 origin | 3, 97 | cut
+5 R 157 | 5087 (e=20) | 4930 beyond | -152 origin | -4773 origin | 2, 65 | cut
+5 L 158 | 5119 (e=20) | 4961 beyond | -153 origin | -4804 origin | 3, 97 | cut
+7 L 1 | 23 (e=1) | 22 W | 6 W | 133 W | 1, 23 | whole
+7 R 6 | 139 (e=1) | 133 W | 1 W | 22 W | 6, 139 | whole
+7 L 8 | 185 (e=1) | 177 beyond | -1 origin | -22 origin | 1, 23 | cut
+7 R 13 | 301 (e=1) | 288 beyond | -6 origin | -133 origin | 6, 139 | cut
+7 L 15 | 347 (e=1) | 332 beyond | -8 origin | -177 origin | 1, 23 | cut
+7 R 20 | 463 (e=1) | 443 beyond | -13 origin | -288 origin | 6, 139 | cut
+7 L 22 | 509 (e=1) | 487 beyond | -15 origin | -332 origin | 1, 23 | cut
+7 R 27 | 625 (e=1) | 598 beyond | -20 origin | -443 origin | 6, 139 | cut
+7 L 29 | 671 (e=1) | 642 beyond | -22 origin | -487 origin | 1, 23 | cut
+7 R 34 | 787 (e=1) | 753 beyond | -27 origin | -598 origin | 6, 139 | cut
+7 L 36 | 833 (e=1) | 797 beyond | -29 origin | -642 origin | 1, 23 | cut
+7 R 41 | 949 (e=1) | 908 beyond | -34 origin | -753 origin | 6, 139 | cut
+7 L 43 | 995 (e=1) | 952 beyond | -36 origin | -797 origin | 1, 23 | cut
+7 R 48 | 1111 (e=1) | 1063 beyond | -41 origin | -908 origin | 6, 139 | cut
+7 L 50 | 1157 (e=1) | 1107 beyond | -43 origin | -952 origin | 1, 23 | cut
+7 R 55 | 1273 (e=1) | 1218 beyond | -48 origin | -1063 origin | 6, 139 | cut
+7 L 57 | 1319 (e=1) | 1262 beyond | -50 origin | -1107 origin | 1, 23 | cut
+7 R 62 | 1435 (e=1) | 1373 beyond | -55 origin | -1218 origin | 6, 139 | cut
+7 L 64 | 1481 (e=1) | 1417 beyond | -57 origin | -1262 origin | 1, 23 | cut
+7 R 69 | 1597 (e=1) | 1528 beyond | -62 origin | -1373 origin | 6, 139 | cut
+7 L 71 | 1643 (e=1) | 1572 beyond | -64 origin | -1417 origin | 1, 23 | cut
+7 R 76 | 1759 (e=1) | 1683 beyond | -69 origin | -1528 origin | 6, 139 | cut
+7 L 78 | 1805 (e=1) | 1727 beyond | -71 origin | -1572 origin | 1, 23 | cut
+7 R 83 | 1921 (e=1) | 1838 beyond | -76 origin | -1683 origin | 6, 139 | cut
+7 L 85 | 1967 (e=1) | 1882 beyond | -78 origin | -1727 origin | 1, 23 | cut
+7 R 90 | 2083 (e=1) | 1993 beyond | -83 origin | -1838 origin | 6, 139 | cut
+7 L 92 | 2129 (e=1) | 2037 beyond | -85 origin | -1882 origin | 1, 23 | cut
+7 R 97 | 2245 (e=1) | 2148 beyond | -90 origin | -1993 origin | 6, 139 | cut
+7 L 99 | 2291 (e=1) | 2192 beyond | -92 origin | -2037 origin | 1, 23 | cut
+7 R 104 | 2407 (e=1) | 2303 beyond | -97 origin | -2148 origin | 6, 139 | cut
+7 L 106 | 2453 (e=1) | 2347 beyond | -99 origin | -2192 origin | 1, 23 | cut
+7 R 111 | 2569 (e=1) | 2458 beyond | -104 origin | -2303 origin | 6, 139 | cut
+7 L 113 | 2615 (e=1) | 2502 beyond | -106 origin | -2347 origin | 1, 23 | cut
+7 R 118 | 2731 (e=1) | 2613 beyond | -111 origin | -2458 origin | 6, 139 | cut
+7 L 120 | 2777 (e=1) | 2657 beyond | -113 origin | -2502 origin | 1, 23 | cut
+7 R 125 | 2893 (e=1) | 2768 beyond | -118 origin | -2613 origin | 6, 139 | cut
+7 L 127 | 2939 (e=1) | 2812 beyond | -120 origin | -2657 origin | 1, 23 | cut
+7 R 132 | 3055 (e=1) | 2923 beyond | -125 origin | -2768 origin | 6, 139 | cut
+7 L 134 | 3101 (e=1) | 2967 beyond | -127 origin | -2812 origin | 1, 23 | cut
+7 R 139 | 3217 (e=1) | 3078 beyond | -132 origin | -2923 origin | 6, 139 | cut
+7 L 141 | 3263 (e=1) | 3122 beyond | -134 origin | -2967 origin | 1, 23 | cut
+7 R 146 | 3379 (e=1) | 3233 beyond | -139 origin | -3078 origin | 6, 139 | cut
+7 L 148 | 3425 (e=1) | 3277 beyond | -141 origin | -3122 origin | 1, 23 | cut
+7 R 153 | 3541 (e=1) | 3388 beyond | -146 origin | -3233 origin | 6, 139 | cut
+7 L 155 | 3587 (e=1) | 3432 beyond | -148 origin | -3277 origin | 1, 23 | cut
+11 R 4 | 59 (e=16) | 55 W | 7 W | 96 W | 4, 59 | whole
+11 L 7 | 103 (e=16) | 96 W | 4 W | 55 W | 7, 103 | whole
+11 R 15 | 221 (e=16) | 206 beyond | -4 origin | -55 origin | 4, 59 | cut
+11 L 18 | 265 (e=16) | 247 beyond | -7 origin | -96 origin | 7, 103 | cut
+11 R 26 | 383 (e=16) | 357 beyond | -15 origin | -206 origin | 4, 59 | cut
+11 L 29 | 427 (e=16) | 398 beyond | -18 origin | -247 origin | 7, 103 | cut
+11 R 37 | 545 (e=16) | 508 beyond | -26 origin | -357 origin | 4, 59 | cut
+11 L 40 | 589 (e=16) | 549 beyond | -29 origin | -398 origin | 7, 103 | cut
+11 R 48 | 707 (e=16) | 659 beyond | -37 origin | -508 origin | 4, 59 | cut
+11 L 51 | 751 (e=16) | 700 beyond | -40 origin | -549 origin | 7, 103 | cut
+11 R 59 | 869 (e=16) | 810 beyond | -48 origin | -659 origin | 4, 59 | cut
+11 L 62 | 913 (e=16) | 851 beyond | -51 origin | -700 origin | 7, 103 | cut
+11 R 70 | 1031 (e=16) | 961 beyond | -59 origin | -810 origin | 4, 59 | cut
+11 L 73 | 1075 (e=16) | 1002 beyond | -62 origin | -851 origin | 7, 103 | cut
+11 R 81 | 1193 (e=16) | 1112 beyond | -70 origin | -961 origin | 4, 59 | cut
+11 L 84 | 1237 (e=16) | 1153 beyond | -73 origin | -1002 origin | 7, 103 | cut
+11 R 92 | 1355 (e=16) | 1263 beyond | -81 origin | -1112 origin | 4, 59 | cut
+11 L 95 | 1399 (e=16) | 1304 beyond | -84 origin | -1153 origin | 7, 103 | cut
+11 R 103 | 1517 (e=16) | 1414 beyond | -92 origin | -1263 origin | 4, 59 | cut
+11 L 106 | 1561 (e=16) | 1455 beyond | -95 origin | -1304 origin | 7, 103 | cut
+11 R 114 | 1679 (e=16) | 1565 beyond | -103 origin | -1414 origin | 4, 59 | cut
+11 L 117 | 1723 (e=16) | 1606 beyond | -106 origin | -1455 origin | 7, 103 | cut
+11 R 125 | 1841 (e=16) | 1716 beyond | -114 origin | -1565 origin | 4, 59 | cut
+11 L 128 | 1885 (e=16) | 1757 beyond | -117 origin | -1606 origin | 7, 103 | cut
+11 R 136 | 2003 (e=16) | 1867 beyond | -125 origin | -1716 origin | 4, 59 | cut
+11 L 139 | 2047 (e=16) | 1908 beyond | -128 origin | -1757 origin | 7, 103 | cut
+11 R 147 | 2165 (e=16) | 2018 beyond | -136 origin | -1867 origin | 4, 59 | cut
+11 L 150 | 2209 (e=16) | 2059 beyond | -139 origin | -1908 origin | 7, 103 | cut
+11 R 158 | 2327 (e=16) | 2169 beyond | -147 origin | -2018 origin | 4, 59 | cut
+13 R 2 | 25 (e=14) | 23 W | 11 W | 126 W | 2, 25 | whole
+13 L 11 | 137 (e=14) | 126 W | 2 W | 23 W | 11, 137 | whole
+13 R 15 | 187 (e=14) | 172 beyond | -2 origin | -23 origin | 2, 25 | cut
+13 L 24 | 299 (e=14) | 275 beyond | -11 origin | -126 origin | 11, 137 | cut
+13 R 28 | 349 (e=14) | 321 beyond | -15 origin | -172 origin | 2, 25 | cut
+13 L 37 | 461 (e=14) | 424 beyond | -24 origin | -275 origin | 11, 137 | cut
+13 R 41 | 511 (e=14) | 470 beyond | -28 origin | -321 origin | 2, 25 | cut
+13 L 50 | 623 (e=14) | 573 beyond | -37 origin | -424 origin | 11, 137 | cut
+13 R 54 | 673 (e=14) | 619 beyond | -41 origin | -470 origin | 2, 25 | cut
+13 L 63 | 785 (e=14) | 722 beyond | -50 origin | -573 origin | 11, 137 | cut
+13 R 67 | 835 (e=14) | 768 beyond | -54 origin | -619 origin | 2, 25 | cut
+13 L 76 | 947 (e=14) | 871 beyond | -63 origin | -722 origin | 11, 137 | cut
+13 R 80 | 997 (e=14) | 917 beyond | -67 origin | -768 origin | 2, 25 | cut
+13 L 89 | 1109 (e=14) | 1020 beyond | -76 origin | -871 origin | 11, 137 | cut
+13 R 93 | 1159 (e=14) | 1066 beyond | -80 origin | -917 origin | 2, 25 | cut
+13 L 102 | 1271 (e=14) | 1169 beyond | -89 origin | -1020 origin | 11, 137 | cut
+13 R 106 | 1321 (e=14) | 1215 beyond | -93 origin | -1066 origin | 2, 25 | cut
+13 L 115 | 1433 (e=14) | 1318 beyond | -102 origin | -1169 origin | 11, 137 | cut
+13 R 119 | 1483 (e=14) | 1364 beyond | -106 origin | -1215 origin | 2, 25 | cut
+13 L 128 | 1595 (e=14) | 1467 beyond | -115 origin | -1318 origin | 11, 137 | cut
+13 R 132 | 1645 (e=14) | 1513 beyond | -119 origin | -1364 origin | 2, 25 | cut
+13 L 141 | 1757 (e=14) | 1616 beyond | -128 origin | -1467 origin | 11, 137 | cut
+13 R 145 | 1807 (e=14) | 1662 beyond | -132 origin | -1513 origin | 2, 25 | cut
+13 L 154 | 1919 (e=14) | 1765 beyond | -141 origin | -1616 origin | 11, 137 | cut
+13 R 158 | 1969 (e=14) | 1811 beyond | -145 origin | -1662 origin | 2, 25 | cut
+17 L 2 | 19 (e=24) | 17 W | 15 W | 128 W | 2, 19 | whole
+17 R 15 | 143 (e=24) | 128 W | 2 W | 17 W | 15, 143 | whole
+17 L 19 | 181 (e=24) | 162 beyond | -2 origin | -17 origin | 2, 19 | cut
+17 R 32 | 305 (e=24) | 273 beyond | -15 origin | -128 origin | 15, 143 | cut
+17 L 36 | 343 (e=24) | 307 beyond | -19 origin | -162 origin | 2, 19 | cut
+17 R 49 | 467 (e=24) | 418 beyond | -32 origin | -273 origin | 15, 143 | cut
+17 L 53 | 505 (e=24) | 452 beyond | -36 origin | -307 origin | 2, 19 | cut
+17 R 66 | 629 (e=24) | 563 beyond | -49 origin | -418 origin | 15, 143 | cut
+17 L 70 | 667 (e=24) | 597 beyond | -53 origin | -452 origin | 2, 19 | cut
+17 R 83 | 791 (e=24) | 708 beyond | -66 origin | -563 origin | 15, 143 | cut
+17 L 87 | 829 (e=24) | 742 beyond | -70 origin | -597 origin | 2, 19 | cut
+17 R 100 | 953 (e=24) | 853 beyond | -83 origin | -708 origin | 15, 143 | cut
+17 L 104 | 991 (e=24) | 887 beyond | -87 origin | -742 origin | 2, 19 | cut
+17 R 117 | 1115 (e=24) | 998 beyond | -100 origin | -853 origin | 15, 143 | cut
+17 L 121 | 1153 (e=24) | 1032 beyond | -104 origin | -887 origin | 2, 19 | cut
+17 R 134 | 1277 (e=24) | 1143 beyond | -117 origin | -998 origin | 15, 143 | cut
+17 L 138 | 1315 (e=24) | 1177 beyond | -121 origin | -1032 origin | 2, 19 | cut
+17 R 151 | 1439 (e=24) | 1288 beyond | -134 origin | -1143 origin | 15, 143 | cut
+17 L 155 | 1477 (e=24) | 1322 beyond | -138 origin | -1177 origin | 2, 19 | cut
+19 L 2 | 17 (e=3) | 15 W | 17 W | 128 W | 2, 17 | whole
+19 R 17 | 145 (e=3) | 128 W | 2 W | 15 W | 17, 145 | whole
+19 L 21 | 179 (e=3) | 158 W | -2 origin | -15 origin | 2, 17 | cut
+19 R 36 | 307 (e=3) | 271 beyond | -17 origin | -128 origin | 17, 145 | cut
+19 L 40 | 341 (e=3) | 301 beyond | -21 origin | -158 origin | 2, 17 | cut
+19 R 55 | 469 (e=3) | 414 beyond | -36 origin | -271 origin | 17, 145 | cut
+19 L 59 | 503 (e=3) | 444 beyond | -40 origin | -301 origin | 2, 17 | cut
+19 R 74 | 631 (e=3) | 557 beyond | -55 origin | -414 origin | 17, 145 | cut
+19 L 78 | 665 (e=3) | 587 beyond | -59 origin | -444 origin | 2, 17 | cut
+19 R 93 | 793 (e=3) | 700 beyond | -74 origin | -557 origin | 17, 145 | cut
+19 L 97 | 827 (e=3) | 730 beyond | -78 origin | -587 origin | 2, 17 | cut
+19 R 112 | 955 (e=3) | 843 beyond | -93 origin | -700 origin | 17, 145 | cut
+19 L 116 | 989 (e=3) | 873 beyond | -97 origin | -730 origin | 2, 17 | cut
+19 R 131 | 1117 (e=3) | 986 beyond | -112 origin | -843 origin | 17, 145 | cut
+19 L 135 | 1151 (e=3) | 1016 beyond | -116 origin | -873 origin | 2, 17 | cut
+19 R 150 | 1279 (e=3) | 1129 beyond | -131 origin | -986 origin | 17, 145 | cut
+19 L 154 | 1313 (e=3) | 1159 beyond | -135 origin | -1016 origin | 2, 17 | cut
+23 L 1 | 7 (e=26) | 6 W | 22 W | 133 W | 1, 7 | whole
+23 R 22 | 155 (e=26) | 133 W | 1 W | 6 W | 22, 155 | whole
+23 L 24 | 169 (e=26) | 145 W | -1 origin | -6 origin | 1, 7 | cut
+23 R 45 | 317 (e=26) | 272 beyond | -22 origin | -133 origin | 22, 155 | cut
+23 L 47 | 331 (e=26) | 284 beyond | -24 origin | -145 origin | 1, 7 | cut
+23 R 68 | 479 (e=26) | 411 beyond | -45 origin | -272 origin | 22, 155 | cut
+23 L 70 | 493 (e=26) | 423 beyond | -47 origin | -284 origin | 1, 7 | cut
+23 R 91 | 641 (e=26) | 550 beyond | -68 origin | -411 origin | 22, 155 | cut
+23 L 93 | 655 (e=26) | 562 beyond | -70 origin | -423 origin | 1, 7 | cut
+23 R 114 | 803 (e=26) | 689 beyond | -91 origin | -550 origin | 22, 155 | cut
+23 L 116 | 817 (e=26) | 701 beyond | -93 origin | -562 origin | 1, 7 | cut
+23 R 137 | 965 (e=26) | 828 beyond | -114 origin | -689 origin | 22, 155 | cut
+23 L 139 | 979 (e=26) | 840 beyond | -116 origin | -701 origin | 1, 7 | cut
+29 L 12 | 67 (e=4) | 55 W | 17 W | 78 W | 12, 67 | whole
+29 R 17 | 95 (e=4) | 78 W | 12 W | 55 W | 17, 95 | whole
+29 L 41 | 229 (e=4) | 188 beyond | -12 origin | -55 origin | 12, 67 | cut
+29 R 46 | 257 (e=4) | 211 beyond | -17 origin | -78 origin | 17, 95 | cut
+29 L 70 | 391 (e=4) | 321 beyond | -41 origin | -188 origin | 12, 67 | cut
+29 R 75 | 419 (e=4) | 344 beyond | -46 origin | -211 origin | 17, 95 | cut
+29 L 99 | 553 (e=4) | 454 beyond | -70 origin | -321 origin | 12, 67 | cut
+29 R 104 | 581 (e=4) | 477 beyond | -75 origin | -344 origin | 17, 95 | cut
+29 L 128 | 715 (e=4) | 587 beyond | -99 origin | -454 origin | 12, 67 | cut
+29 R 133 | 743 (e=4) | 610 beyond | -104 origin | -477 origin | 17, 95 | cut
+29 L 157 | 877 (e=4) | 720 beyond | -128 origin | -587 origin | 12, 67 | cut
+31 L 9 | 47 (e=8) | 38 W | 22 W | 93 W | 9, 47 | whole
+31 R 22 | 115 (e=8) | 93 W | 9 W | 38 W | 22, 115 | whole
+31 L 40 | 209 (e=8) | 169 beyond | -9 origin | -38 origin | 9, 47 | cut
+31 R 53 | 277 (e=8) | 224 beyond | -22 origin | -93 origin | 22, 115 | cut
+31 L 71 | 371 (e=8) | 300 beyond | -40 origin | -169 origin | 9, 47 | cut
+31 R 84 | 439 (e=8) | 355 beyond | -53 origin | -224 origin | 22, 115 | cut
+31 L 102 | 533 (e=8) | 431 beyond | -71 origin | -300 origin | 9, 47 | cut
+31 R 115 | 601 (e=8) | 486 beyond | -84 origin | -355 origin | 22, 115 | cut
+31 L 133 | 695 (e=8) | 562 beyond | -102 origin | -431 origin | 9, 47 | cut
+31 R 146 | 763 (e=8) | 617 beyond | -115 origin | -486 origin | 22, 115 | cut
+37 L 8 | 35 (e=6) | 27 W | 29 W | 98 W | 8, 35 | whole
+37 R 29 | 127 (e=6) | 98 W | 8 W | 27 W | 29, 127 | whole
+37 L 45 | 197 (e=6) | 152 W | -8 origin | -27 origin | 8, 35 | cut
+37 R 66 | 289 (e=6) | 223 beyond | -29 origin | -98 origin | 29, 127 | cut
+37 L 82 | 359 (e=6) | 277 beyond | -45 origin | -152 origin | 8, 35 | cut
+37 R 103 | 451 (e=6) | 348 beyond | -66 origin | -223 origin | 29, 127 | cut
+37 L 119 | 521 (e=6) | 402 beyond | -82 origin | -277 origin | 8, 35 | cut
+37 R 140 | 613 (e=6) | 473 beyond | -103 origin | -348 origin | 29, 127 | cut
+37 L 156 | 683 (e=6) | 527 beyond | -119 origin | -402 origin | 8, 35 | cut
+41 L 20 | 79 (e=5) | 59 W | 21 W | 62 W | 20, 79 | whole
+41 R 21 | 83 (e=5) | 62 W | 20 W | 59 W | 21, 83 | whole
+41 L 61 | 241 (e=5) | 180 beyond | -20 origin | -59 origin | 20, 79 | cut
+41 R 62 | 245 (e=5) | 183 beyond | -21 origin | -62 origin | 21, 83 | cut
+41 L 102 | 403 (e=5) | 301 beyond | -61 origin | -180 origin | 20, 79 | cut
+41 R 103 | 407 (e=5) | 304 beyond | -62 origin | -183 origin | 21, 83 | cut
+41 L 143 | 565 (e=5) | 422 beyond | -102 origin | -301 origin | 20, 79 | cut
+41 R 144 | 569 (e=5) | 425 beyond | -103 origin | -304 origin | 21, 83 | cut
+43 R 13 | 49 (e=25) | 36 W | 30 W | 83 W | 13, 49 | whole
+43 L 30 | 113 (e=25) | 83 W | 13 W | 36 W | 30, 113 | whole
+43 R 56 | 211 (e=25) | 155 W | -13 origin | -36 origin | 13, 49 | cut
+43 L 73 | 275 (e=25) | 202 beyond | -30 origin | -83 origin | 30, 113 | cut
+43 R 99 | 373 (e=25) | 274 beyond | -56 origin | -155 origin | 13, 49 | cut
+43 L 116 | 437 (e=25) | 321 beyond | -73 origin | -202 origin | 30, 113 | cut
+43 R 142 | 535 (e=25) | 393 beyond | -99 origin | -274 origin | 13, 49 | cut
+43 L 159 | 599 (e=25) | 440 beyond | -116 origin | -321 origin | 30, 113 | cut
+47 L 9 | 31 (e=19) | 22 W | 38 W | 93 W | 9, 31 | whole
+47 R 38 | 131 (e=19) | 93 W | 9 W | 22 W | 38, 131 | whole
+47 L 56 | 193 (e=19) | 137 W | -9 origin | -22 origin | 9, 31 | cut
+47 R 85 | 293 (e=19) | 208 beyond | -38 origin | -93 origin | 38, 131 | cut
+47 L 103 | 355 (e=19) | 252 beyond | -56 origin | -137 origin | 9, 31 | cut
+47 R 132 | 455 (e=19) | 323 beyond | -85 origin | -208 origin | 38, 131 | cut
+47 L 150 | 517 (e=19) | 367 beyond | -103 origin | -252 origin | 9, 31 | cut
+53 L 18 | 55 (e=18) | 37 W | 35 W | 72 W | 18, 55 | whole
+53 R 35 | 107 (e=18) | 72 W | 18 W | 37 W | 35, 107 | whole
+53 L 71 | 217 (e=18) | 146 W | -18 origin | -37 origin | 18, 55 | cut
+53 R 88 | 269 (e=18) | 181 beyond | -35 origin | -72 origin | 35, 107 | cut
+53 L 124 | 379 (e=18) | 255 beyond | -71 origin | -146 origin | 18, 55 | cut
+53 R 141 | 431 (e=18) | 290 beyond | -88 origin | -181 origin | 35, 107 | cut
+59 R 4 | 11 (e=11) | 7 W | 55 W | 96 W | 4, 11 | whole
+59 L 55 | 151 (e=11) | 96 W | 4 W | 7 W | 55, 151 | whole
+59 R 63 | 173 (e=11) | 110 W | -4 origin | -7 origin | 4, 11 | cut
+59 L 114 | 313 (e=11) | 199 beyond | -55 origin | -96 origin | 55, 151 | cut
+59 R 122 | 335 (e=11) | 213 beyond | -63 origin | -110 origin | 4, 11 | cut
+61 L 29 | 77 (e=10) | 48 W | 32 W | 53 W | 29, 77 | whole
+61 R 32 | 85 (e=10) | 53 W | 29 W | 48 W | 32, 85 | whole
+61 L 90 | 239 (e=10) | 149 W | -29 origin | -48 origin | 29, 77 | cut
+61 R 93 | 247 (e=10) | 154 W | -32 origin | -53 origin | 32, 85 | cut
+61 L 151 | 401 (e=10) | 250 beyond | -90 origin | -149 origin | 29, 77 | cut
+61 R 154 | 409 (e=10) | 255 beyond | -93 origin | -154 origin | 32, 85 | cut
+67 L 12 | 29 (e=23) | 17 W | 55 W | 78 W | 12, 29 | whole
+67 R 55 | 133 (e=23) | 78 W | 12 W | 17 W | 55, 133 | whole
+67 L 79 | 191 (e=23) | 112 W | -12 origin | -17 origin | 12, 29 | cut
+67 R 122 | 295 (e=23) | 173 beyond | -55 origin | -78 origin | 55, 133 | cut
+67 L 146 | 353 (e=23) | 207 beyond | -79 origin | -112 origin | 12, 29 | cut
+71 L 32 | 73 (e=15) | 41 W | 39 W | 50 W | 32, 73 | whole
+71 R 39 | 89 (e=15) | 50 W | 32 W | 41 W | 39, 89 | whole
+71 L 103 | 235 (e=15) | 132 W | -32 origin | -41 origin | 32, 73 | cut
+71 R 110 | 251 (e=15) | 141 W | -39 origin | -50 origin | 39, 89 | cut
+73 L 32 | 71 (e=12) | 39 W | 41 W | 50 W | 32, 71 | whole
+73 R 41 | 91 (e=12) | 50 W | 32 W | 39 W | 41, 91 | whole
+73 L 105 | 233 (e=12) | 128 W | -32 origin | -39 origin | 32, 71 | cut
+73 R 114 | 253 (e=12) | 139 W | -41 origin | -50 origin | 41, 91 | cut
+79 L 20 | 41 (e=22) | 21 W | 59 W | 62 W | 20, 41 | whole
+79 R 59 | 121 (e=22) | 62 W | 20 W | 21 W | 59, 121 | whole
+79 L 99 | 203 (e=22) | 104 W | -20 origin | -21 origin | 20, 41 | cut
+79 R 138 | 283 (e=22) | 145 W | -59 origin | -62 origin | 59, 121 | cut
+83 R 21 | 41 (e=22) | 20 W | 62 W | 59 W | 21, 41 | whole
+83 L 62 | 121 (e=22) | 59 W | 21 W | 20 W | 62, 121 | whole
+83 R 104 | 203 (e=22) | 99 W | -21 origin | -20 origin | 21, 41 | cut
+83 L 145 | 283 (e=22) | 138 W | -62 origin | -59 origin | 62, 121 | cut
+89 R 39 | 71 (e=12) | 32 W | 50 W | 41 W | 39, 71 | whole
+89 L 50 | 91 (e=12) | 41 W | 39 W | 32 W | 50, 91 | whole
+89 R 128 | 233 (e=12) | 105 W | -39 origin | -32 origin | 39, 71 | cut
+89 L 139 | 253 (e=12) | 114 W | -50 origin | -41 origin | 50, 91 | cut
+97 L 3 | 5 (e=7) | 2 W | 94 W | 63 W | 3, 5 | whole
+97 R 94 | 157 (e=7) | 63 W | 3 W | 2 W | 94, 157 | whole
+97 L 100 | 167 (e=7) | 67 W | -3 origin | -2 origin | 3, 5 | cut
+101 R 48 | 77 (e=10) | 29 W | 53 W | 32 W | 48, 77 | whole
+101 L 53 | 85 (e=10) | 32 W | 48 W | 29 W | 53, 85 | whole
+101 R 149 | 239 (e=10) | 90 W | -48 origin | -29 origin | 48, 77 | cut
+101 L 154 | 247 (e=10) | 93 W | -53 origin | -32 origin | 53, 85 | cut
+103 L 7 | 11 (e=11) | 4 W | 96 W | 55 W | 7, 11 | whole
+103 R 96 | 151 (e=11) | 55 W | 7 W | 4 W | 96, 151 | whole
+103 L 110 | 173 (e=11) | 63 W | -7 origin | -4 origin | 7, 11 | cut
+107 R 35 | 53 (e=9) | 18 W | 72 W | 37 W | 35, 53 | whole
+107 L 72 | 109 (e=9) | 37 W | 35 W | 18 W | 72, 109 | whole
+107 R 142 | 215 (e=9) | 73 W | -35 origin | -18 origin | 35, 53 | cut
+109 R 37 | 55 (e=18) | 18 W | 72 W | 35 W | 37, 55 | whole
+109 L 72 | 107 (e=18) | 35 W | 37 W | 18 W | 72, 107 | whole
+109 R 146 | 217 (e=18) | 71 W | -37 origin | -18 origin | 37, 55 | cut
+113 L 30 | 43 (e=2) | 13 W | 83 W | 36 W | 30, 43 | whole
+113 R 83 | 119 (e=2) | 36 W | 30 W | 13 W | 83, 119 | whole
+113 L 143 | 205 (e=2) | 62 W | -30 origin | -13 origin | 30, 43 | cut
+127 R 29 | 37 (e=21) | 8 W | 98 W | 27 W | 29, 37 | whole
+127 L 98 | 125 (e=21) | 27 W | 29 W | 8 W | 98, 125 | whole
+127 R 156 | 199 (e=21) | 43 W | -29 origin | -8 origin | 29, 37 | cut
+131 R 38 | 47 (e=8) | 9 W | 93 W | 22 W | 38, 47 | whole
+131 L 93 | 115 (e=8) | 22 W | 38 W | 9 W | 93, 115 | whole
+137 L 11 | 13 (e=13) | 2 W | 126 W | 23 W | 11, 13 | whole
+137 R 126 | 149 (e=13) | 23 W | 11 W | 2 W | 126, 149 | whole
+137 L 148 | 175 (e=13) | 27 W | -11 origin | -2 origin | 11, 13 | cut
+139 R 6 | 7 (e=26) | 1 W | 133 W | 22 W | 6, 7 | whole
+139 L 133 | 155 (e=26) | 22 W | 6 W | 1 W | 133, 155 | whole
+139 R 145 | 169 (e=26) | 24 W | -6 origin | -1 origin | 6, 7 | cut
+149 L 23 | 25 (e=14) | 2 W | 126 W | 11 W | 23, 25 | whole
+149 R 126 | 137 (e=14) | 11 W | 23 W | 2 W | 126, 137 | whole
+151 L 55 | 59 (e=16) | 4 W | 96 W | 7 W | 55, 59 | whole
+151 R 96 | 103 (e=16) | 7 W | 55 W | 4 W | 96, 103 | whole
+157 L 63 | 65 (e=20) | 2 W | 94 W | 3 W | 63, 65 | whole
+157 R 94 | 97 (e=20) | 3 W | 63 W | 2 W | 94, 97 | whole
+# orbits whole: 70 (predicted 70); cut: 273
+# columns closed only by gears of grade >= 1 (every striking prime has depth >= 1): 13: [19, 35, 39, 49, 66, 74, 105, 121, 124, 131, 135, 140, 156]
+# grade of each closed column (least grade among its striking primes), all 145: 1:0 2:0 3:0 4:0 6:0 7:0 8:0 9:0 11:0 12:0 13:0 15:0 17:0 18:0 19:1 20:0 21:0 22:0 23:0 24:0 26:0 27:0 28:0 29:0 30:0 32:0 33:0 34:0 35:2 36:0 37:0 38:0 39:1 40:0 41:0 42:0 43:0 45:0 46:0 47:0 48:0 49:1 50:0 51:0 52:0 53:0 54:0 55:0 56:0 57:0 58:0 59:0 61:0 62:0 63:0 64:0 66:1 67:0 68:0 69:0 70:0 71:0 72:0 73:0 74:1 75:0 76:0 77:0 78:0 79:0 80:0 81:0 82:0 83:0 84:0 85:0 87:0 88:0 89:0 90:0 91:0 92:0 93:0 94:0 95:0 96:0 97:0 98:0 99:0 100:0 102:0 103:0 104:0 105:1 106:0 107:0 108:0 110:0 111:0 112:0 113:0 114:0 115:0 116:0 117:0 118:0 119:0 120:0 121:1 122:0 123:0 124:2 125:0 126:0 127:0 128:0 131:1 132:0 133:0 134:0 135:1 136:0 137:0 138:0 139:0 140:1 141:0 142:0 143:0 144:0 145:0 146:0 147:0 148:0 149:0 150:0 151:0 152:0 153:0 154:0 155:0 156:1 157:0 158:0 159:0
+# open columns: 14: [5, 10, 14, 16, 25, 31, 44, 60, 65, 86, 101, 109, 129, 130]
+# V2: open w | L, R | scale 2j: column 6w^2, in W_(2j)?, L, R < F_(2j)? | scale 2j+1: column 2w^2, in W_(2j+1)?, L, R < F_(2j+1)? | doubled left member = L * R
+5 | 809, 811 | 150, in, gears | 50, in, gears | 656099
+10 | 1619, 1621 | 600, in, gears | 200, in, gears | 2624399
+14 | 2267, 2269 | 1176, in, gears | 392, in, gears | 5143823
+16 | 2591, 2593 | 1536, in, gears | 512, in, gears | 6718463
+25 | 4049, 4051 | 3750, in, gears | 1250, in, gears | 16402499
+31 | 5021, 5023 | 5766, out, - | 1922, in, gears | 25220483
+44 | 7127, 7129 | 11616, out, - | 3872, in, gears | 50808383
+60 | 9719, 9721 | 21600, out, - | 7200, in, gears | 94478399
+65 | 10529, 10531 | 25350, out, - | 8450, in, gears | 110880899
+86 | 13931, 13933 | 44376, out, - | 14792, out, - | 194100623
+101 | 16361, 16363 | 61206, out, - | 20402, out, - | 267715043
+109 | 17657, 17659 | 71286, out, - | 23762, out, - | 311804963
+129 | 20897, 20899 | 99846, out, - | 33282, out, - | 436726403
+130 | 21059, 21061 | 101400, out, - | 33800, out, - | 443523599
+# V2 images inside: scale 2j 5, scale 2j+1 9
+# floor F = 161 = 7*23: left teeth [1, 162, 323] (members [161, 26243, 52325]), right teeth [160, 321, 482] (members [25921, 52003, 78085]); window bound 159
+# floor cell at scale 4: classes [163, 323] and [161, 325]; columns [(54, '163*161'), (107, '323*161'), (109, '163*325'), (216, '323*325')]; predicted [54, 107, 109, 216]
+
+# exceptions: {'generator': 0, 'cell size/side': 0, 'cell column outside W': 0, 'cell sum': 0, 'whole iff m < N': 0, 'cut not through origin': 0, 'identity nontrivial': 0, 'V2': 0, 'floor cell': 0, 'floor teeth': 0}
