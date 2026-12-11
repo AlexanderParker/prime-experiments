@@ -134,6 +134,8 @@ The file imports LineSK88Ray. It has 303 lines, 2 definitions and 20 theorems. T
 
 ### 2.3 The deep twins of scales 1 and 2 below F_j^4 (session128b_out.txt, printed in full with factorizations)
 
+Bound convention (session 129 record): the counts use M + 1 < F_j^4. Under M < F_j^4 the one extra center M = F_j^4 - 1 gives 6743 deep twins (1426 with a composite member) at scale 2 (7890479 prime, 7890481 = 53^4), and 710 open-but-not-deep centers at scale 1 (83519 = 47 * 1777, 83521 = 17^4).
+
 | scale | F_j^4 | deep twins | in the window | composite member | exact tower values T^j(X) |
 |---|---|---|---|---|---|
 | 1 | 83521 | 668 | 6: 18, 72, 108, 180, 198, 270 | 320 | 14: T(3t), t = 1..14 |
@@ -224,7 +226,7 @@ Cyclotomic reading (with x = v + 1/v):
   D_k(1) = 1 and D_k(-1) = -1. They raise the size.
 - Moving X within its class mod M^2 - 1 keeps M.
 
-None of these lowers the size. There is no map in the construction that lowers the size and keeps the depth.
+None of these lowers the size. There is no map in the construction that lowers the size and keeps the depth. (Session 129 record: this is a statement about these five maps.)
 
 **The exact object that stops it: the fibre of a window center.** For a deep twin M of scale j with prime members:
 - The fibre is Phi(M) = {X mod M^2 - 1 : T^j(X) = M}.

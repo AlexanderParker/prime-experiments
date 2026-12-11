@@ -227,6 +227,7 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
 | C18 | The box has a window form with no tower in its statement (windowFree), between certFree and baseFree; the maps P1 to P4 carry a strike only inside its class pair {e, -e} of (Z/N_j)*/{+-1} = Z/3^j: one whole Klein cell per pair, every other strike cut through the origin, the identity class clear of nontrivial window factorizations, the floor's teeth at columns 1 and F_j - 1 bracket the window | `cert_window`, `window_base`, `double_member`, `double_window`, `double_open`, `strike_p1`, `strike_p2`, `strike_p3`, `cell_whole`, `cut_origin`, `identity_trivial`, `floor_strike`, `floor_teeth`, `floor_cell`, `small_factor`, LineSK87Cells | a law of the maps alone that keeps a column clear; the maps preserve closed and open |
 | C19 | In the regime both members are prime iff one congruence (M^2 - 1) | T^k(X) - M holds for some X, with one base carrying the two members on its two legs; a finite gear set can block a ray at every scale ({5, 7, 13, 73} blocks every w = 401 mod 33215) | `aligned_iff`, `ray_cover`, LineSK88Ray | a law that opens a ray must hold on the rays no finite gear set covers; a covering only blocks |
 | C20 | Every leg and every T^j(X), X in 3Z, is a deep twin open below the floor; windowFree is exactly deep twins below F_j^2 at unboundedly many scales; exact tower values reach the window only at scale 1 (18, 198) | `tower_deep`, `window_deep`, `window_tower`, LineSK89Deep | a law for the window from scale 2 on must use centers that are tower values only modulo M^2 - 1; depth is supplied at every prime, the coupling of the two members is not |
+| C21 | A prime is a row of one base at one level at most; every finite set of distinct twin columns is carried by one base; windowFree and certFree at some base differ exactly in the order of "for every r" and "there is a base" | `row_once`, `finite_rows`, `window_finite`, `cert_finite`, LineSK90Base | the Chinese remainder step decides every finite stage and no infinite one; a law for one base must locate the window part W_j(n) of its own legs |
 
 ## 15. The shape of a law, and the missing object
 
@@ -312,3 +313,9 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
   - windowFree is exactly: deep twins below F_j^2 at unboundedly many scales. Below F_j^2 deep means prime.
   - The exact tower values reach the window only at scale 1. From scale 2 on, a window center is a tower value only
     modulo M^2 - 1; its fibre is the next object.
+- Session 129 (K90): one base (C21).
+  - A row of base n at level j through a member p depends only on n mod p (2 * 3^j classes). Distinct members join
+    freely by the Chinese remainder step, so every finite set of scales is carried by one base.
+  - windowFree is the finite form (for every r, a base); certFree at some base is the infinite form (a base for every
+    r). The step from one to the other is the open part.
+  - The object for one base: W_j(n), the prime factors of its leg pair at level j in [F_j, F_j^2).

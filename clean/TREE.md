@@ -2113,6 +2113,15 @@
                                                                       G3b without 6 | M (M = 2). STRONG. Next: the
                                                                       diagonal action of D_k on the fibre of a window
                                                                       center (F1, F2).
+                                                                      - Session 129 (`work/S/session129.md`): one base.
+                                                                        PROVED (`LineSK90Base`, 10 theorems): a prime is a
+                                                                        row of one base at one level at most; every finite
+                                                                        set of distinct twin columns is carried by one
+                                                                        base (CRT); windowFree iff for all J, r some base
+                                                                        has r rows >= J; certFree n iff n itself does. The
+                                                                        gap is exactly the quantifier exchange. STRONG.
+                                                                        Next: D1, the small deep factor of the legs of
+                                                                        one base (W_j(n) nonempty).
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3140,6 +3149,14 @@
   floor; the same Lagrange step through small orders gives ray_cover. Converging answer: no depth-keeping map lowers
   size; the stop object is the fibre of a window center mod M^2 - 1. Next: F1/F2, the diagonal D_k action on the
   fibre and its relative phase. The dichotomy of rays is not run (prior art Sierpinski/Riesel); the ray stays C19.
+- 2026-12-12, session 129 (`work/S/session129.md`). One base and the Chinese remainder step. PROVED in the kernel
+  (`proofs/LineSK90Base`, 10 theorems, 1 definition; audit 1140 lines, 0 errors): row_once (H1), rows_crt /
+  finite_rows (H2: every finite set of distinct twin columns at one base), window_finite / cert_finite (H3: windowFree
+  and certFree n differ only in the order of 'for every r' and 'there is a base'), row_square (H4). MEASURED: row
+  residues 2 * 3^j at every member of W_1..W_4; least bases with rows at scales {1,2}, {1,2,3}, {1,2,3,4}: 3, 26, 27;
+  the CRT construction returns 3 and 26. Converging answer: no law in K50-K90 ties one base to twin columns at
+  unboundedly many scales; the stop object is the window part W_j(n) of the legs of one base. Next: D1, the small
+  deep factor. Records: the F^4 bound convention; the five-map scope of session 128; F1/F2 not run as posed.
 
 ## Law register
 

@@ -4,13 +4,13 @@ Updated: 2026-12-12. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 128).
+**S** (worked on the owner's go; records in `work/S/`, latest session 129).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK89`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C20.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK90`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C21.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1349,3 +1349,15 @@ now stands, the next test.)
   - OPEN: windowFree; levelFree n.
   - Next: F1, D_k (k in G_j) acts freely on the fibre (3^j orbits of 3^j points, relative phase in Z/3^j); F2, the
     phase of the exact tower centers 18, 198, 5778.
+
+- 2026-12-12, session 129, line S (`work/S/session129.md`; kernel `proofs/LineSK90Base`, 10 theorems, audit 1140
+  lines, 0 errors). One base.
+  - A prime is a row of one base at one level at most (PROVED).
+  - Every finite set of distinct twin columns is carried by one base, by the Chinese remainder step (PROVED).
+  - windowFree iff for all J, r some base has r rows at levels >= J; certFree n iff n itself has them (PROVED). The
+    gap between windowFree and certFree at some base is exactly the exchange of quantifiers.
+  - No law in K50-K90 ties one base to twin columns at unboundedly many scales. The stop object is W_j(n), the prime
+    factors of the leg pair of base n at level j in [F_j, F_j^2).
+  - OPEN: windowFree; levelFree n; certFree at some base.
+  - Next: D1, every leg pair T^j(6n) -+ 1 (n >= 1, j >= 1) has a prime factor below F_j^2; write the K50-K90 status
+    first.
