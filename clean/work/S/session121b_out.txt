@@ -1,0 +1,28 @@
+twin bases 55; rows with cofactor c = 1 (the leg is the row): 44
+
+OPPOSITE-LEG LAW: pairs (row q, row d of the other leg, same level) checked 1264, exceptions 0; pairs with d | slot(q): 116
+
+DECOMPOSITION of slot factors by position of d (and whether q's cofactor column t is 0):
+  not a row                                t!=0  800
+  pin                                      t!=0  163
+  row at level 0 (q at level 1)            t!=0  3
+  row at level 0 (q at level 2)            t!=0  7
+  row at level 1 (q at level 2)            t!=0  6
+  row at level 2 (q at level 1)            t!=0  2
+  same level, opposite leg                 t!=0  12
+  same level, opposite leg                 t=0   104
+  same level, same leg                     t!=0  8
+
+ROW EXCESS after removing the mechanism (non-prime-slot factors and all factors):
+  non-prime-slot, all: factors 805, rows of n obs 120 exp 62.91 z +11.91
+  non-prime-slot, t != 0: factors 709, rows of n obs 24 exp 35.64 z -2.71
+  non-prime-slot, opposite-leg rows removed: factors 703, rows of n obs 18 exp 31.05 z -3.11
+  all factors, t != 0: factors 838, rows of n obs 38 exp 53.53 z -3.15
+  all factors, t != 0, opposite-leg rows removed: factors 826, rows of n obs 26 exp 43.60 z -3.69
+
+GROUP DEPTH e, non-row, non-pin, non-prime-slot factors: 685; [0] obs 433 exp 342.5 z +6.92  [1] obs 202 exp 228.3 z -2.13  [2] obs 38 exp 76.1 z -4.63  [>=3] obs 12 exp 38.1 z -4.35
+GROUP DEPTH e,   level 1: 183; [0] obs 128 exp 91.5 z +5.40  [1] obs 43 exp 61.0 z -2.82  [2] obs 11 exp 20.3 z -2.20  [>=3] obs 1 exp 10.2 z -2.96
+GROUP DEPTH e,   level 2: 502; [0] obs 305 exp 251.0 z +4.82  [1] obs 159 exp 167.3 z -0.79  [2] obs 27 exp 55.8 z -4.09  [>=3] obs 11 exp 27.9 z -3.29
+
+SMALL d among non-row non-pin slot factors (d <= 200): count, and the d mod 3 split
+  5:43, 7:57, 11:52, 13:26, 17:26, 19:22, 23:14, 29:11, 31:8, 37:16, 41:7, 43:11, 47:10, 53:3, 59:8, 61:5, 67:5, 71:8, 73:6, 79:1, 83:6, 97:5, 101:5, 103:2, 107:11, 109:11, 113:2, 127:4, 131:2, 137:2, 139:6, 149:5, 151:3, 157:1, 167:2, 173:4, 179:3, 181:3, 193:1, 197:2, 199:1

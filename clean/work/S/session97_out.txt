@@ -1,0 +1,33 @@
+1a: T_k(6n) = V_(3^k) exactly, n = 1..10, k = 0..3: exceptions 0
+1d: order law on n = 1..40, 5 <= q < 3000 (q not dividing 36n^2 - 4), k = 0..7: 136280 triples; exceptions N 0, N' 0
+1b: V_m = 2 mod q iff ord(u) | m, n = 1..10, q < 400, m < 200: exceptions 0
+2b: primes that are level rows twice (two levels or two sides), same range: 0
+3a: twin bases n <= 3000: 314; with a level-1 twin row (any size, from factoring T(6n) -+ 1): 126
+3a: order-form passes (twin member r, 6n + 1 < r < 200000, ord(u_n mod r) = 3^j or 2*3^j): bases with a pass 170; j = 2 passes equal the level-1 twin rows below 200000 at every base: True
+3a: passes at j >= 3 (twin rows at level >= 2): 191; bases whose only passes are at j >= 3 and which have no level-1 twin row: 79
+   base 3: r = 2269, ord = 2*3^3, level 2 side N
+   base 3: r = 183709, ord = 3^7, level 6 side N'
+   base 7: r = 91369, ord = 2*3^5, level 4 side N
+   base 10: r = 32833, ord = 2*3^3, level 2 side N
+   base 12: r = 27541, ord = 2*3^3, level 2 side N
+   base 17: r = 109, ord = 2*3^3, level 2 side N
+   base 17: r = 42283, ord = 3^6, level 5 side N'
+   base 17: r = 57349, ord = 3^4, level 3 side N'
+   base 18: r = 4051, ord = 3^4, level 3 side N'
+   base 18: r = 72253, ord = 2*3^4, level 3 side N
+   base 23: r = 1621, ord = 3^3, level 2 side N'
+   base 23: r = 183709, ord = 3^5, level 4 side N'
+3a: bases with no level-1 twin row: 188; of them with a pass at j >= 3 below 200000: 79
+3b: landings depth 0 152, depth >= 1 147
+3b: depth >= 1 start rows with ord(u_n) = 18 (leg N) or 9 (leg N'): 147 of 147
+3b: depth >= 1 twin ends that are level rows (ord = 3^j or 2*3^j): 25
+   base 2 leg N' walk [1693, 19] end order 18
+   base 3 leg N' walk [5779, 109] end order 18
+   base 7 leg N walk [73961, 1999] end order 9
+   base 45 leg N' walk [19682191, 4049] end order 18
+   base 107 leg N walk [264607361, 2089] end order 9
+3b: breakdown (leg, (j, side of the end)): {("N'", (2, 'N')): 15, ('N', (2, "N'")): 10}; ends that are level-1 rows of the other leg: 25; of the same leg: 0
+3b: cross_arrow on the one-step landings (end r | other level number iff r | t): 100 walks, exceptions 0
+3b: walk lengths (rows) of these 25 walks: {2: 25}
+3a: passes at j = 2: 68; at j >= 3: 191; by j: {2: 68, 3: 58, 4: 61, 5: 33, 6: 20, 7: 12, 8: 7}
+3c: v3(ord(u_n mod r)) at the 147 ends: {0: 83, 1: 28, 2: 33, 3: 1, 4: 1, 5: 1}; ends with 3 | ord: 64

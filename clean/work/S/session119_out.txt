@@ -1,0 +1,55 @@
+P2 rows of levels 1, 2: 522; class law q* = 1 mod 2 * 3^(k+1): exceptions 0
+P2 per gear d: rows prime to d, distinct unit residues of q* mod d (of d - 1), missing residues
+  d = 5: rows 522, residues 4 of 4, missing []
+  d = 7: rows 522, residues 6 of 6, missing []
+  d = 11: rows 522, residues 10 of 10, missing []
+  d = 13: rows 522, residues 12 of 12, missing []
+  d = 17: rows 503, residues 16 of 16, missing []
+  d = 19: rows 504, residues 18 of 18, missing []
+  d = 23: rows 522, residues 22 of 22, missing []
+  d = 29: rows 522, residues 28 of 28, missing []
+  d = 31: rows 522, residues 30 of 30, missing []
+  d = 37: rows 511, residues 36 of 36, missing []
+  d = 41: rows 522, residues 40 of 40, missing []
+  d = 43: rows 522, residues 42 of 42, missing []
+  d = 47: rows 522, residues 46 of 46, missing []
+  d = 53: rows 495, residues 52 of 52, missing []
+  d = 59: rows 522, residues 58 of 58, missing []
+  d = 61: rows 522, residues 60 of 60, missing []
+  d = 67: rows 522, residues 66 of 66, missing []
+  d = 71: rows 516, residues 69 of 70, missing [12]
+  d = 73: rows 517, residues 72 of 72, missing []
+  d = 79: rows 522, residues 78 of 78, missing []
+  d = 83: rows 522, residues 81 of 82, missing [57]
+  d = 89: rows 517, residues 88 of 88, missing []
+  d = 97: rows 522, residues 94 of 96, missing [10, 24]
+P2 gears missing a unit residue: [71, 83, 97]
+P3 legs with at least 3 rows prime to d; rate of q* = 2 mod d among those rows, by L* mod d
+  d = 5 (1/(d-1) = 0.2500):
+    L* = 1 mod 5: rows 98, q* = 2: 30, rate 0.3061
+    L* = 3 mod 5: rows 108, q* = 2: 30, rate 0.2778
+    L* = 4 mod 5: rows 98, q* = 2: 26, rate 0.2653
+  d = 7 (1/(d-1) = 0.1667):
+    L* = 1 mod 7: rows 43, q* = 2: 5, rate 0.1163
+    L* = 3 mod 7: rows 74, q* = 2: 11, rate 0.1486
+    L* = 4 mod 7: rows 63, q* = 2: 16, rate 0.2540
+    L* = 5 mod 7: rows 57, q* = 2: 14, rate 0.2456
+    L* = 6 mod 7: rows 67, q* = 2: 10, rate 0.1493
+  d = 11 (1/(d-1) = 0.1000):
+    L* = 1 mod 11: rows 92, q* = 2: 15, rate 0.1630
+    L* = 3 mod 11: rows 22, q* = 2: 4, rate 0.1818 (fewer than 30 rows)
+    L* = 4 mod 11: rows 31, q* = 2: 4, rate 0.1290
+    L* = 5 mod 11: rows 51, q* = 2: 10, rate 0.1961
+    L* = 8 mod 11: rows 32, q* = 2: 4, rate 0.1250
+    L* = 9 mod 11: rows 29, q* = 2: 4, rate 0.1379 (fewer than 30 rows)
+    L* = 10 mod 11: rows 47, q* = 2: 10, rate 0.2128
+  d = 13 (1/(d-1) = 0.0833):
+    L* = 1 mod 13: rows 87, q* = 2: 6, rate 0.0690
+    L* = 3 mod 13: rows 23, q* = 2: 2, rate 0.0870 (fewer than 30 rows)
+    L* = 4 mod 13: rows 26, q* = 2: 4, rate 0.1538 (fewer than 30 rows)
+    L* = 6 mod 13: rows 39, q* = 2: 1, rate 0.0256
+    L* = 7 mod 13: rows 33, q* = 2: 3, rate 0.0909
+    L* = 8 mod 13: rows 17, q* = 2: 2, rate 0.1176 (fewer than 30 rows)
+    L* = 9 mod 13: rows 28, q* = 2: 2, rate 0.0714 (fewer than 30 rows)
+    L* = 11 mod 13: rows 28, q* = 2: 0, rate 0.0000 (fewer than 30 rows)
+    L* = 12 mod 13: rows 23, q* = 2: 0, rate 0.0000 (fewer than 30 rows)

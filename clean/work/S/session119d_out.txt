@@ -1,0 +1,32 @@
+power law: 10262510 (base, member) checks with n < n' <= 10000000; Lucas test vs T-iteration exceptions 0  [25 s]
+edges by the 3-free part c of n' (c <= 40; the c-th power has index c in a group of order c * 2 * 3^(j+1)):
+  c = 1: 1 edges
+  c = 2: 26 edges
+  c = 4: 10 edges
+  c = 5: 5 edges
+  c = 10: 3 edges
+  c = 11: 2 edges
+  c = 14: 7 edges
+  c = 16: 5 edges
+  c = 20: 3 edges
+  c = 22: 2 edges
+  c = 25: 4 edges
+  c = 29: 3 edges
+  c = 31: 2 edges
+  c = 32: 5 edges
+  c = 35: 2 edges
+  c = 37: 3 edges
+  c > 40: 88 edges
+the 12 twin bases n' <= 10^7 carrying the most edges from the 55 bases (n', 3-free part c, v3, bases below n' covered / bases below n')
+  n' = 9565938: c = 2, v3 = 14, covered 21 / 55
+  n' = 78732: c = 4, v3 = 9, covered 8 / 55
+  n' = 432: c = 16, v3 = 3, covered 5 / 55
+  n' = 23328: c = 32, v3 = 6, covered 5 / 55
+  n' = 135: c = 5, v3 = 3, covered 4 / 29
+  n' = 675: c = 25, v3 = 3, covered 4 / 55
+  n' = 30618: c = 14, v3 = 7, covered 4 / 55
+  n' = 18: c = 2, v3 = 2, covered 3 / 8
+  n' = 270: c = 10, v3 = 3, covered 3 / 50
+  n' = 333: c = 37, v3 = 2, covered 3 / 55
+  n' = 378: c = 14, v3 = 3, covered 3 / 55
+  n' = 1620: c = 20, v3 = 4, covered 3 / 55

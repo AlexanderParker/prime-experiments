@@ -1,0 +1,4 @@
+P2: twin bases n <= 10^5: 5330; non-square: 5295
+P2: least good b (b >= 2), full table: {2: 1496, 3: 1526, 4: 440, 5: 658, 6: 331, 7: 359, 8: 66, 9: 203, 10: 42, 11: 45, 12: 36, 13: 32, 14: 15, 15: 20, 16: 9, 17: 7, 18: 2, 19: 4, 22: 1, 23: 1, 27: 1, 30: 1}; total 5295
+P2: n = 17372 least good b = 30; bases with least b >= 24: [(17372, 30), (56128, 27)]
+P3: bases checked (P <= 4000): 177; mismatches reduced vs small-member form (full A, B): 0; kernel form with the square-part classes removed vs small-member form: 0; class 0 good at: 0; kernels with alpha != 1 mod 3 or gamma != 2 mod 3: 0

@@ -1,0 +1,6 @@
+twin square bases n < 3000: [1, 5, 33, 40, 385, 560, 705, 800, 1045, 1160, 1925, 2408]
+  disagreement: n=560 q=23 (b=1, eps=-1) edge=True pred=False above base: False q | B: True q | w: False
+  disagreement: n=560 q=73 (b=2, eps=1) edge=True pred=False above base: False q | B: True q | w: False
+  disagreement: n=1160 q=71 (b=2, eps=-1) edge=True pred=False above base: False q | B: True q | w: False
+gears above the base: agree 129, disagree 0
+collected (b, eps): {5: [(2, -1), (17, -1), (50, -1)], 40: [(8, 1), (10, 1), (10, -1), (58, 1)], 385: [(7, 1), (10, -1), (22, 1), (76, 1)], 560: [(8, 1)], 705: [(8, 1), (17, -1), (22, 1), (50, -1), (58, 1)], 800: [(10, -1), (52, 1)], 1045: [(7, 1), (8, 1), (10, -1), (22, 1), (52, 1), (58, 1)], 1160: [(10, 1), (17, -1)], 1925: [(7, 1), (10, 1), (17, -1)], 2408: [(7, 1), (22, 1), (76, 1)]}

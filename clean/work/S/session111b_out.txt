@@ -1,0 +1,5 @@
+n=1 AB=8: classes of q' mod 480 holding primes: 8; with >= 20 primes: 8; one-valued: 0 []; 5th power yes / no totals [8274, 33182], share yes 0.1996
+n=2 AB=35: classes of q' mod 2100 holding primes: 30; with >= 20 primes: 30; one-valued: 0 []; 5th power yes / no totals [8100, 33251], share yes 0.1959
+n=3 AB=80: classes of q' mod 4800 holding primes: 160; with >= 20 primes: 160; one-valued: 0 []; 5th power yes / no totals [16515, 66488], share yes 0.1990
+n=5 AB=224: classes of q' mod 13440 holding primes: 192; with >= 20 primes: 192; one-valued: 0 []; 5th power yes / no totals [8266, 33115], share yes 0.1998
+n=7 AB=440: classes of q' mod 26400 holding primes: 400; with >= 20 primes: 400; one-valued: 0 []; 5th power yes / no totals [8376, 33084], share yes 0.2020

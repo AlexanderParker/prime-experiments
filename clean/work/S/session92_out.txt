@@ -1,0 +1,32 @@
+K3/S1: bases 314, not climbing 117, stuck rows met there 278, exceptions 0
+K1 one-step invariant (rows < 20000, L = 5 mod 6 below 300): exceptions 0
+column 2, L = 11, levels <= 1: stuck rows [13]; twin members above L in the trees [17, 19]
+   level 1 row 19: tree above L [17, 19]
+   level 1 row 89: tree above L [13, 89]
+   level 1 row 1693: tree above L [13, 17, 19, 89, 1693]
+column 23, L = 137, levels <= 2: stuck rows [257, 487, 541, 1459, 1499, 2011, 2411]; twin members above L in the trees [1301, 1303, 1619, 1621, 59219, 59221]
+   level 1 row 2627657: tree above L [257, 1459, 1801, 2627657]
+   level 1 row 1459: tree above L [1459]
+   level 1 row 1801: tree above L [257, 1801]
+   level 2 row 541: tree above L [541]
+   level 2 row 17-digit: tree above L [-17, 1301, 1303, 1499, 59219, 59221, 187373]
+   level 2 row 1621: tree above L [1619, 1621]
+   level 2 row 15-digit: tree above L [-15, -10, 487, 2011, 2411, 22123]
+column 87, L = 521, levels <= 2: stuck rows [701, 1553, 18379, 28843, 626723]; twin members above L in the trees []
+   level 1 row 18379: tree above L [18379]
+   level 2 row 25-digit: tree above L [-25, -16, 701, 1553, 28843, 626723, 8751157]
+   level 2 row 701: tree above L [701]
+   level 2 row 626723: tree above L [626723]
+   level 2 row 16-digit: tree above L [-16, 1553, 28843, 8751157]
+row 1459 (L = 137): own column -243, turn column 243 holds 1457 = {31: 1, 47: 1}; 2 - r* = -1457; stuck True
+     arrow 31: a_q = 26, -k_r mod q = 26, tooth k_w = 8 (w = -47), -k_r = k_q + q* k_w: True, offset of k_q from home -5
+     arrow 47: a_q = 8, -k_r mod q = 8, tooth k_w = -5 (w = 31), -k_r = k_q + q* k_w: True, offset of k_q from home 8
+row 257 (L = 137): own column 43, turn column -43 holds -259 = {7: 1, 37: 1}; 2 - r* = 259; stuck True
+     arrow 7: a_q = 6, -k_r mod q = 6, tooth k_w = -6 (w = 37), -k_r = k_q + q* k_w: True, offset of k_q from home -1
+     arrow 37: a_q = 31, -k_r mod q = 31, tooth k_w = -1 (w = 7), -k_r = k_q + q* k_w: True, offset of k_q from home -6
+row 18379 (L = 521): own column -3063, turn column 3063 holds 18377 = {17: 1, 23: 1, 47: 1}; 2 - r* = -18377; stuck True
+     arrow 17: a_q = 3, -k_r mod q = 3, tooth k_w = -180 (w = 1081), -k_r = k_q + q* k_w: True, offset of k_q from home 3
+     arrow 23: a_q = 4, -k_r mod q = 4, tooth k_w = -133 (w = 799), -k_r = k_q + q* k_w: True, offset of k_q from home 4
+     arrow 47: a_q = 8, -k_r mod q = 8, tooth k_w = -65 (w = 391), -k_r = k_q + q* k_w: True, offset of k_q from home 8
+M1 level rows >= 2*3^(k+1) - 1: exceptions 0; M2 prime level number's arrows = partner's rows: exceptions 0; M3 extended step-one law (rows < 400): exceptions 0
+M4: 1459 stuck True, p* mod 18 = 1, arrows [31, 47] (mod 18: [13, 11]); 1801 stuck False, p* mod 18 = 1, arrows [7, 257]

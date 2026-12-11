@@ -1,0 +1,3 @@
+targets of composite mirror slots that divide the other leg of the same level: 102
+targets that are another row of the same leg: 2
+other leg: d | t (K58 cross_arrow_N); same leg: d | c. Exceptions: 0

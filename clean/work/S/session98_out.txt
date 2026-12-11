@@ -1,0 +1,17 @@
+A: primes 5 <= r < 3000: 428; layer range not 1..e(r): 0; layer size not 2*3^(j-1): 0; T not onto layer j-1 three to one, or side changed: 0; x -> -x not a side swap in the layer: 0
+A: orbit definition of the layers against the order definition (K58), r < 600, all classes: exceptions 0
+A: gate column law (a gate at level k = j - 1 has 3^(k+1) | r -+ 1 and 3^k | k_r), r < 3000: exceptions 0
+B: twin pairs m < 500: 80; e(6m-1) = e(6m+1) = 1 + v3(m) fails: 0; 3-part not in the torus (lower) and Z/r* (upper): 0; pairs with 3 | m: 24
+C1: pair form on -60 <= n <= 300, 1 <= m <= 400 (6m -+ 1 prime or not), k = 0..3: 1155200 cases; exceptions 0
+C3: F_1(n, m) = G_1(m, n + m) = -G_1(n + m, n) on |n|, |m| <= 30: exceptions 0
+C3: primes r < 3000 with 9 | r^2 - 1: 142; layer-2 side-N classes one 3-cycle of y -> -1/(1+y): 142; side-N' classes one 3-cycle of y -> 1/(1-y): 142
+C3: primes with 27 | r^2 - 1: 47; of them where y -> -1/(1+y) keeps layer 3: 0
+C4: twin bases n <= 3000: 314; twin pairs m (both members prime, 6m + 1 < 200000): 2159, with 3 | m: 717
+C4: one-leg holds by (member, level, side): {('lower', 1, 'N'): 19, ('lower', 1, "N'"): 16, ('lower', 2, 'N'): 10, ('lower', 2, "N'"): 15, ('lower', 3, 'N'): 11, ('lower', 3, "N'"): 16, ('lower', 4, 'N'): 8, ('lower', 4, "N'"): 5, ('lower', 5, 'N'): 4, ('lower', 5, "N'"): 5, ('lower', 6, 'N'): 1, ('lower', 6, "N'"): 3, ('lower', 7, "N'"): 3, ('upper', 1, 'N'): 20, ('upper', 1, "N'"): 13, ('upper', 2, 'N'): 17, ('upper', 2, "N'"): 16, ('upper', 3, 'N'): 18, ('upper', 3, "N'"): 16, ('upper', 4, 'N'): 10, ('upper', 4, "N'"): 10, ('upper', 5, 'N'): 4, ('upper', 5, "N'"): 7, ('upper', 6, 'N'): 5, ('upper', 6, "N'"): 3, ('upper', 7, 'N'): 2, ('upper', 7, "N'"): 2}
+C4: bases with a one-leg hold by a twin pair m > n: 170
+C4: both-leg holds (both members of one pair hold the same base): 1
+   base 1 pair m = 33 (197, 199): lower level 1 side N, upper level 1 side N'
+C4: both-leg holds by (lower, upper): {((1, 'N'), (1, "N'")): 1}
+C4: both-leg holds at one level on opposite sides (36m^2 - 1 divides F_k or G_k): 1
+   base 1 pair 33 level 1: (36m^2 - 1) | F_k: True, | G_k: False
+C4: both-leg holds with the pair below the base (m < n): 63; first: [(30, 3, (1, 'N'), (1, "N'")), (47, 3, (1, 'N'), (1, 'N')), (103, 45, (2, 'N'), (1, "N'")), (182, 3, (1, 'N'), (1, "N'")), (192, 3, (1, "N'"), (1, 'N'))]

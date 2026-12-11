@@ -1,0 +1,29 @@
+P1 step-one law: twin bases 314, rows 1535, exceptions 0
+P2 own columns: level 1 exceptions 0; level 2 rows 98, exceptions 0
+P3 root orbits: cubics 1494, exceptions 0
+P4 row 19: k_19 = -3; left roots [10, 12, 16] -> base n = [8, 2, 9]; right roots [3, 7, 9] -> base n = [10, 17, 11]; excluded n = +-k_p = [3, 16]; arrows [17]
+climb at column 2 (L = 11)
+  col 2 level 1 N row 19 (p* = 1 mod 2*3^2: True) k_p = -3, arrows [17], ends [17], climb path [19]
+  col 2 level 1 N row 89 (p* = 1 mod 2*3^2: True) k_p = 15, arrows [7, 13], ends [5, 11], climb path None
+  col 2 level 1 N' row 1693 (p* = 1 mod 2*3^2: True) k_p = -282, arrows [19, 89], ends [5, 11, 17], climb path [1693, 19]
+climb at column 23 (L = 137)
+  col 23 level 1 N row 2627657 (p* = 1 mod 2*3^2: True) k_p = 437943, arrows [1459, 1801], ends [5, 29], climb path None
+  col 23 level 1 N' row 1459 (p* = 1 mod 2*3^2: True) k_p = -243, arrows [31, 47], ends [5, 29], climb path None
+  col 23 level 1 N' row 1801 (p* = 1 mod 2*3^2: True) k_p = -300, arrows [7, 257], ends [5], climb path None
+  col 23 level 2 N row 541 (p* = 1 mod 2*3^3: True) k_p = -90, arrows [7, 11], ends [5, 11], climb path None
+  col 23 level 2 N row 33535844961390557 (p* = 1 mod 2*3^3: True) k_p = 5589307493565093, arrows [23, 101, 1301, 59221, 187373], ends [5, 11, 17, 101, 1301, 59219], climb path [33535844961390557, 1301]
+  col 23 level 2 N' row 109 (p* = 1 mod 2*3^3: True) k_p = -18, arrows [107], ends [107], climb path None
+  col 23 level 2 N' row 1621 (p* = 1 mod 2*3^3: True) k_p = -270, arrows [1619], ends [1619], climb path [1621]
+  col 23 level 2 N' row 102682635161851 (p* = 1 mod 2*3^3: True) k_p = -17113772526975, arrows [59, 487, 3573683053], ends [5, 11, 17, 41, 59], climb path None
+climb at column 87 (L = 521)
+  col 87 level 1 N row 71 (p* = 1 mod 2*3^2: True) k_p = 12, arrows [73], ends [71], climb path None
+  col 87 level 1 N row 109 (p* = 1 mod 2*3^2: True) k_p = -18, arrows [107], ends [107], climb path None
+  col 87 level 1 N row 18379 (p* = 1 mod 2*3^2: True) k_p = -3063, arrows [17, 23, 47], ends [5, 17], climb path None
+  col 87 level 1 N' row 19 (p* = 1 mod 2*3^2: True) k_p = -3, arrows [17], ends [17], climb path None
+  col 87 level 1 N' row 89 (p* = 1 mod 2*3^2: True) k_p = 15, arrows [7, 13], ends [5, 11], climb path None
+  col 87 level 1 N' row 233 (p* = 1 mod 2*3^2: True) k_p = 39, arrows [5, 47], ends [5], climb path None
+  col 87 level 2 N row 2877532135606369088266121 (p* = 1 mod 2*3^3: True) k_p = 479588689267728181377687, arrows [701, 626723, 6549777264437101], ends [5, 11, 17, 41, 149, 191, 311], climb path None
+  col 87 level 2 N' row 701 (p* = 1 mod 2*3^3: True) k_p = 117, arrows [19, 37], ends [5, 17], climb path None
+  col 87 level 2 N' row 626723 (p* = 1 mod 2*3^3: True) k_p = 104454, arrows [5, 11, 43, 53], ends [5, 11, 41], climb path None
+  col 87 level 2 N' row 6549777264437101 (p* = 1 mod 2*3^3: True) k_p = -1091629544072850, arrows [7, 11, 337, 28843, 8751157], ends [5, 11, 149, 191, 311], climb path None
+F3 level 1: bases 314, climbing 197, shortest walk lengths {0: 126, 1: 54, 2: 15, 3: 1, 4: 1}

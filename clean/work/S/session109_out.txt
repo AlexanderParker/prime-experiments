@@ -1,0 +1,7 @@
+twin bases n <= 10^5: 5330
+bases with 3n + 1 a square: 35: [1, 5, 33, 40, 385, 560, 705, 800, 1045, 1160, 1925, 2408, 3008, 5208, 8533, 10920, 11408, 12805, 13333, 14145, 16133, 20008, 23585, 26133, 29008, 30200, 30805, 39905, 44408, 47880, 49665, 50960, 64533, 73633, 85008]
+non-square bases: 5295; period scanned in full: 177
+P2 exceptions (period scanned in full, no good b): 0 []
+P2 undecided (P > 4000, no good b up to 4000): 0 []
+least good b, distribution: {2: 1496, 3: 1526, 4: 440, 5: 658, 6: 331, 7: 359, 8: 66, 9: 203, 10: 42, 11: 45, 12: 36, 13: 32, 14: 15, 15: 20, 16: 9, 17: 7, 18: 2, 19: 4, 22: 1, 23: 1}
+square bases: no good b in 2..199 at every one (square_block)

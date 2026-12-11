@@ -1,0 +1,7 @@
+column 7 level 1: N = 73961 is prime (5 digits); arrows [37, 1999]; partner rows [37, 1999]; equal True
+   partner row 37: above L False, r* = 1 mod 2*3^2: True, 2 - r* L-smooth (in G(L,1)): True, twin member False, 2 - r* = {5: 1, 7: 1}
+   partner row 1999: above L True, r* = 1 mod 2*3^2: True, 2 - r* L-smooth (in G(L,1)): False, twin member True, 2 - r* = {1997: 1}
+column 87 level 2: N = 2877532135606369088266121 is prime (25 digits); arrows [701, 626723, -16]; partner rows [701, 626723, -16]; equal True
+   partner row 701: above L True, r* = 1 mod 2*3^3: True, 2 - r* L-smooth (in G(L,2)): True, twin member False, 2 - r* = {19: 1, 37: 1}
+   partner row 626723: above L True, r* = 1 mod 2*3^3: True, 2 - r* L-smooth (in G(L,2)): True, twin member False, 2 - r* = {5: 2, 11: 1, 43: 1, 53: 1}
+   partner row 16-digit: above L True, r* = 1 mod 2*3^3: True, 2 - r* L-smooth (in G(L,2)): False, twin member False, 2 - r* = {7: 1, 11: 1, 337: 1, 28843: 1, 8751157: 1}

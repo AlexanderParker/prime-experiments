@@ -1,0 +1,98 @@
+twin bases n <= 300: 55
+n=1 done (0.0s); level-2 legs N: [53, 146449], N': [7761799]
+n=2 done (0.0s); level-2 legs N: [53, 1889, 48383], N': [163, 29717551]
+n=3 done (0.0s); level-2 legs N: [2269, 4373, 19441], N': [3079, 62650261]
+n=5 done (0.0s); level-2 legs N: [53, 12959, 28372247], N': [10639, 1831640689]
+n=7 done (0.0s); level-2 legs N: [487, 830800936943], N': [404600056291243]
+n=10 done (0.0s); level-2 legs N: [757, 32833, 404453519], N': [53, 163, 1163621107619]
+n=12 done (0.0s); level-2 legs N: [53, 27541, 35561714527], N': [51908474528769673]
+n=17 done (0.0s); level-2 legs N: [109, 10954670179737689], N': [19333, 61762739853691]
+n=18 done (0.0s); level-2 legs N: [192781, 10361304184247], N': [1997462581943320909]
+n=23 done (0.0s); level-2 legs N: [541, 33535844961390557], N': [109, 1621, 102682635161851]
+n=25 done (0.0s); level-2 legs N: [38427984081461251349], N': [809, 2699, 17599332482461]
+n=30 done (0.0s); level-2 legs N: [541, 3187, 122957, 935404201], N': [107, 1853310239876435903]
+n=32 done (0.0s); level-2 legs N: [76519, 4632716660662889], N': [4751, 74613943623924143]
+n=33 done (0.0s); level-2 legs N: [10853, 244781, 176018980229], N': [487, 32887, 47791, 610924681]
+n=38 done (0.0s); level-2 legs N: [163, 2053, 277407937, 17932589], N': [1664709398102668394629]
+n=40 done (0.0s); level-2 legs N: [3457, 764071385390370287], N': [271, 1999, 6047, 806327109647]
+n=45 done (0.0s); level-2 legs N: [7624656091940188412429], N': [53, 687311, 13117249, 15956893]
+n=47 done (0.0s); level-2 legs N: [53, 811, 1023409, 256357995823], N': [11276980341967983350683]
+n=52 done (0.0s); level-2 legs N: [5265539, 5319959900628349], N': [53, 107, 811, 15905321, 382937813]
+n=58 done (0.0s); level-2 legs N: [53, 1997, 110863, 6378820171109], N': [647, 115684890354534055067]
+n=70 done (0.2s); level-2 legs N: [406650635662343783763779], N': [107, 109195240321, 34804385423]
+n=72 done (0.2s); level-2 legs N: [47737, 95257, 3152251, 36556109], N': [524001798006763948502833]
+n=77 done (0.2s); level-2 legs N: [107, 271, 33067883507854119913], N': [1177739, 814161217449066317]
+n=87 done (0.2s); level-2 legs N: [2877532135606369088266121], N': [701, 626723, 6549777264437101]
+n=95 done (0.2s); level-2 legs N: [271, 84131, 278571272951729629], N': [757, 9973853, 910711, 923681501]
+n=100 done (0.3s); level-2 legs N: [53, 190140453956594594717083], N': [6272938081, 1606495063329721]
+n=103 done (0.3s); level-2 legs N: [269, 8369, 608147, 24407, 393493193], N': [109, 673811, 219857489, 814292029]
+n=107 done (0.3s); level-2 legs N: [53, 42281, 8267698854731287637], N': [163, 67132369, 7522847, 225062927]
+n=110 done (0.4s); level-2 legs N: [10151, 24348817, 96139033858117], N': [12494093671, 1901873771594371]
+n=135 done (0.4s); level-2 legs N: [19763, 100547, 318165571, 237401819], N': [109, 10531, 5563, 23504663704008583]
+n=137 done (0.4s); level-2 legs N: [335622907, 510492044452153103], N': [107, 63667, 25150255947586639367]
+n=138 done (0.4s); level-2 legs N: [142379317, 116127217, 11063343743], N': [107, 40177, 42550635148624319111]
+n=143 done (0.4s); level-2 legs N: [1297, 909253, 391835881, 545319917], N': [109, 72739, 27647, 1149578001564947]
+n=147 done (0.4s); level-2 legs N: [323007228725767483055559281], N': [53, 6094476013693726095387911]
+n=170 done (0.4s); level-2 legs N: [1195082230481112218330169179], N': [541, 2161, 1022223255716240272081]
+n=172 done (0.6s); level-2 legs N: [235357012207, 5641394404449833], N': [40979681, 66272093, 488893592701]
+n=175 done (0.9s); level-2 legs N: [43793, 603397533493, 58707274501], N': [10661795587, 145502278621876873]
+n=177 done (0.9s); level-2 legs N: [1718371990665194073844925861], N': [107, 809, 523437877, 37924489193113]
+n=182 done (1.0s); level-2 legs N: [467511867397, 4722889971215303], N': [379, 5825876279560501010747167]
+n=192 done (1.1s); level-2 legs N: [109, 32782560290389007803642139], N': [114114151, 31313373848370495703]
+n=205 done (1.1s); level-2 legs N: [437077, 5254091, 2806001348893867], N': [271, 23777934617227378462804801]
+n=213 done (1.1s); level-2 legs N: [53, 4730347, 16535879, 2193709600493], N': [9094425953107546945519719679]
+n=215 done (1.2s); level-2 legs N: [48221, 205148729366709706419229], N': [2591, 2241982261, 1702963967083361]
+n=217 done (1.9s); level-2 legs N: [53, 23761, 72446386717, 117852619141], N': [298919271910087, 35970182113969]
+n=220 done (2.0s); level-2 legs N: [53, 13153012064577071, 17452676933], N': [2593, 4692028277563629977804617]
+n=238 done (2.0s); level-2 legs N: [269, 91790908897373691680955583], N': [53, 647, 720065162678064887643319]
+n=242 done (2.0s); level-2 legs N: [269, 5939, 17956929933235712508461], N': [163, 175998954901644019522114831]
+n=247 done (2.1s); level-2 legs N: [163, 1511192038717, 139998954297311], N': [541, 63743335936296945421961863]
+n=248 done (2.2s); level-2 legs N: [163, 170101, 49519241, 26046907331689], N': [107, 701, 11417526503, 41759067446009]
+n=268 done (2.2s); level-2 legs N: [109, 213461, 14302331, 215983724356853], N': [71874177536260584898245942409]
+n=270 done (2.2s); level-2 legs N: [53, 3106781, 466710026871748074803], N': [163, 48301163, 45737, 213412952652877]
+n=278 done (2.2s); level-2 legs N: [109, 541, 4643, 5399, 210437, 321295864627], N': [10529, 7723, 117883, 10426502979304829]
+n=283 done (2.2s); level-2 legs N: [971, 14089897, 8576513375591496331], N': [1619, 3175363, 22824306399391771067]
+n=287 done (2.4s); level-2 legs N: [107, 1297, 5456053, 44942311, 3912364153], N': [3511, 4967, 2093623523, 3646476568873]
+n=298 done (2.4s); level-2 legs N: [11060821, 16885699001641966718447], N': [15767, 17387, 681291053209153679041]
+
+C1: cross-level arrow tests (gate, prime row of a later leg, gate coprime to cofactor): 2266; exceptions: 0; by form: {'same 12t=-1': 1138, 'crossed 4t=1': 1128}
+C2: gates that are arrows of a whole later leg: 0
+C3 level 1: bases with a one-sided cross-level arrow (a gate arrow of a prime row of one leg): 3 of 55
+C3 level 1: bases with a cross-level bridge (a gate arrow of a prime row of each leg): 0: []
+C3 level 1: bridges whose gate tree reaches a twin pair above R: 0: []
+C3 level 2: bases with a one-sided cross-level arrow (a gate arrow of a prime row of one leg): 12 of 55
+C3 level 2: bases with a cross-level bridge (a gate arrow of a prime row of each leg): 0: []
+C3 level 2: bridges whose gate tree reaches a twin pair above R: 0: []
+C4 level 2: bases with some leg reaching a twin pair above R: 53 of 55
+C4 level 2: of the 16 bases stopped at level 1, reaching above R at level 2: [23, 25, 33, 52, 70, 95, 103, 137, 138, 172, 182, 213, 238, 268] (14)
+C4 level 2: bases where both legs meet above R: 15: [1, 7, 12, 18, 25, 38, 45, 47, 70, 72, 147, 170, 177, 213, 268]
+C4 meet: (1, "N' prime", 146449, ['row of a level-2 leg'], [(11, 13), (59, 61)])
+C4 meet: (7, "N' prime", 830800936943, ['row of a level-2 leg'], [(4241, 4243)])
+C4 meet: (12, "N' prime", 35561714527, ['row of a level-2 leg'], [(149, 151), (311, 313), (27539, 27541)])
+C4 meet: (18, "N' prime", 10361304184247, ['row of a level-2 leg'], [(269, 271), (12539, 12541)])
+C4 meet: (25, 'N prime', 809, ['row of a level-2 leg'], [(809, 811)])
+C4 meet: (38, "N' prime", 277407937, ['row of a level-2 leg'], [(2381, 2383), (44279, 44281)])
+C4 meet: (45, 'N prime', 15956893, ['row of a level-2 leg'], [(431, 433), (1697, 1699)])
+C4 meet: (47, "N' prime", 256357995823, ['row of a level-2 leg'], [(809, 811), (5454425441, 5454425443)])
+C4 meet: (70, 'N prime', 109195240321, ['row of a level-2 leg'], [(51347, 51349)])
+C4 meet: (72, "N' prime", 3152251, ['row of a level-2 leg'], [(3152249, 3152251)])
+C4 meet: (147, 'N prime', 6094476013693726095387911, ['row of a level-2 leg'], [(4157, 4159), (8219, 8221)])
+C4 meet: (170, 'N prime', 1022223255716240272081, ['row of a level-2 leg'], [(2421052937, 2421052939)])
+C4 meet: (177, 'N prime', 37924489193113, ['row of a level-2 leg'], [(3212087, 3212089), (4187501, 4187503)])
+C4 meet: (213, "N' prime", 2193709600493, ['row of a level-2 leg'], [(24917, 24919)])
+C4 meet: (268, "N' prime", 215983724356853, ['row of a level-2 leg'], [(9281, 9283), (585911, 585913), (14302331, 14302333)])
+C4 level 2: bases with a prime leg: 16: [1, 7, 12, 18, 25, 38, 45, 47, 70, 72, 87, 147, 170, 177, 213, 268]
+C4 level 2: prime-leg bases with reach and no meet: []
+C4 level 2: meets with both legs composite: 0
+C5: level-1 meets: 17; level 1 or 2: 27 of 55
+C5: level-1 meets: [1, 2, 3, 7, 18, 32, 40, 45, 100, 107, 135, 143, 177, 242, 278, 283, 298]; overlap with level 2: [1, 7, 18, 45, 177]
+C5: bases with no meet above R at level 1 or 2: [5, 10, 17, 23, 30, 33, 52, 58, 77, 87, 95, 103, 110, 137, 138, 172, 175, 182, 192, 205, 215, 217, 220, 238, 247, 248, 270, 287]
+C5: bases with no prime leg at level 1 or 2: [5, 10, 17, 30, 58, 77, 95, 103, 110, 137, 138, 172, 175, 182, 192, 205, 215, 217, 220, 247, 248, 270, 287]
+C5: both-composite level-1 bases (31) meeting at level 2: [12, 38, 47, 72, 147, 170, 268]
+C6: base-levels (levels 1, 2) with both legs composite: 70; trees sharing a twin pair at any height: 69
+C6: category of the highest shared row: {'other': 52, 'gate': 3, 'no shared row (opposite members of the pair)': 2, 'row of a leg': 12}
+C6: highest shared pair (upper member: count): {7: 12, 13: 13, 19: 24, 31: 5, 43: 1, 61: 4, 103: 3, 109: 3, 199: 1, 229: 1, 271: 1, 571: 1}
+C7 level 1: bases whose N or N' tree reaches the base pair: 3; both trees: 2; (n, N, N'): [(2, True, True), (5, True, True), (10, False, True)]
+C7 level 2: bases whose N or N' tree reaches the base pair: 6; both trees: 2; (n, N, N'): [(1, True, True), (2, True, False), (3, False, True), (30, True, False), (45, True, True), (52, True, False)]
+C7 level 1: one-sided cross-level arrows (n, leg, row, gate, gate level, gate leg): [(2, 'L', 89, 13, 0, "N'"), (5, 'L', 379, 29, 0, 'N'), (10, 'R', 307, 61, 0, "N'")]
+C7 level 2: one-sided cross-level arrows (n, leg, row, gate, gate level, gate leg): [(1, 'L', 53, 5, 0, 'N'), (1, 'L', 146449, 7, 0, "N'"), (2, 'L', 53, 11, 0, 'N'), (3, 'R', 3079, 17, 0, 'N'), (30, 'L', 935404201, 181, 0, "N'"), (45, 'R', 13117249, 269, 0, 'N'), (52, 'L', 5265539, 311, 0, 'N'), (87, 'R', 701, 19, 1, "N'"), (103, 'L', 269, 271, 1, "N'"), (143, 'L', 391835881, 19, 1, "N'"), (175, 'R', 145502278621876873, 37, 1, 'N'), (192, 'R', 114114151, 17, 1, "N'"), (242, 'R', 175998954901644019522114831, 17, 1, "N'")]

@@ -1,0 +1,81 @@
+twin bases n <= 300: 55
+A level 1: above-R twin columns held: 107; with a leg as step row: 26 (24.3%) at 24 bases: [1, 2, 3, 5, 7, 10, 32, 45, 47, 58, 72, 77, 100, 107, 135, 147, 175, 177, 205, 220, 242, 248, 278, 298]
+A level 1: examples (n, pair) with a leg as step row: [(1, (197, 199)), (2, (17, 19)), (3, (107, 109)), (5, (71, 73)), (7, (1997, 1999)), (10, (107, 109)), (32, (7077311, 7077313)), (45, (4049, 4051)), (47, (606077, 606079)), (58, (4157, 4159)), (72, (23831, 23833)), (77, (62927, 62929))]
+A level 1: step rows (not legs) equal to a construction value: 0 of 81
+A level 1: depth of the step row: {0: 26, 1: 40, 2: 25, 3: 13, 4: 3}; median 1
+A level 1: step rows at depth <= 1 with signed residue 1 mod 18: 66 of 66; depth >= 2: 7 of 41 (17.1%); all tree rows at depth >= 2: 27.9%
+A level 1: leg-step twin columns with 3^1 not dividing y: 0
+A level 1: step rows with a gate among their steps: 0 of 107
+A level 1: trees stopped at the cap (20000 rows or 30 s): 0 (0.0s)
+A level 2: above-R twin columns held: 26618; with a leg as step row: 34 (0.1%) at 26 bases: [3, 5, 10, 12, 17, 23, 25, 33, 40, 47, 52, 58, 72, 77, 95, 107, 135, 215, 220, 248, 268, 270, 278, 283, 287, 298]
+A level 2: examples (n, pair) with a leg as step row: [(3, (2267, 2269)), (5, (28372247, 28372249)), (10, (32831, 32833)), (12, (27539, 27541)), (17, (107, 109)), (23, (1619, 1621)), (25, (809, 811)), (33, (610924679, 610924681)), (33, (176018980229, 176018980231)), (40, (1997, 1999)), (40, (269, 271)), (47, (809, 811))]
+A level 2: step rows (not legs) equal to a construction value: 0 of 26584
+A level 2: depth of the step row: {0: 34, 1: 203, 2: 1167, 3: 4388, 4: 8077, 5: 7112, 6: 2726, 7: 1670, 8: 684, 9: 329, 10: 167, 11: 56, 12: 4, 14: 1}; median 4
+A level 2: step rows at depth <= 1 with signed residue 1 mod 54: 237 of 237; depth >= 2: 3022 of 26381 (11.5%); all tree rows at depth >= 2: 11.0%
+A level 2: leg-step twin columns with 3^2 not dividing y: 0
+A level 2: step rows with a gate among their steps: 1507 of 26618
+A level 2: trees stopped at the cap (20000 rows or 30 s): 36 (104.3s)
+B: twin pairs with p + 2 <= 1000000: 8168
+B: twin members with 9 | q -+ 1 (possible rows of some level >= 1): 5458
+B1: base-levels (levels 1, 2) where the iteration and the factorizations disagree: 0
+B n=1: twin-member rows (level, q, leg, pair): [(1, 197, 'N', (197, 199)), (1, 199, "N'", (197, 199))] (2; above R 2; k0 = 2)
+B n=2: twin-member rows (level, q, leg, pair): [(1, 19, 'N', (17, 19))] (1; above R 1; k0 = 2)
+B n=3: twin-member rows (level, q, leg, pair): [(1, 109, 'N', (107, 109)), (2, 2269, 'N', (2267, 2269)), (6, 183709, "N'", (183707, 183709))] (3; above R 3; k0 = 2)
+B n=5: twin-member rows (level, q, leg, pair): [(1, 17, "N'", (17, 19)), (1, 71, 'N', (71, 73)), (4, 394633, 'N', (394631, 394633))] (3; above R 2; k0 = 3)
+B n=7: twin-member rows (level, q, leg, pair): [(1, 1999, "N'", (1997, 1999)), (4, 91369, 'N', (91367, 91369))] (2; above R 2; k0 = 3)
+B n=10: twin-member rows (level, q, leg, pair): [(1, 19, "N'", (17, 19)), (1, 107, 'N', (107, 109)), (2, 32833, 'N', (32831, 32833))] (3; above R 2; k0 = 3)
+B n=12: twin-member rows (level, q, leg, pair): [(1, 17, 'N', (17, 19)), (2, 27541, 'N', (27539, 27541))] (2; above R 1; k0 = 3)
+B n=17: twin-member rows (level, q, leg, pair): [(1, 19, "N'", (17, 19)), (2, 109, 'N', (107, 109)), (5, 42283, "N'", (42281, 42283)), (3, 57349, "N'", (57347, 57349))] (4; above R 3; k0 = 4)
+B n=18: twin-member rows (level, q, leg, pair): [(3, 4051, "N'", (4049, 4051)), (3, 72253, 'N', (72251, 72253)), (6, 231823, "N'", (231821, 231823))] (3; above R 3; k0 = 4)
+B n=23: twin-member rows (level, q, leg, pair): [(2, 109, "N'", (107, 109)), (2, 1621, "N'", (1619, 1621)), (4, 183709, "N'", (183707, 183709)), (9, 472391, "N'", (472391, 472393))] (4; above R 3; k0 = 4)
+B n=25: twin-member rows (level, q, leg, pair): [(1, 17, "N'", (17, 19)), (2, 809, "N'", (809, 811)), (3, 60103, 'N', (60101, 60103))] (3; above R 2; k0 = 4)
+B n=30: twin-member rows (level, q, leg, pair): [(1, 17, 'N', (17, 19)), (1, 19, "N'", (17, 19)), (1, 73, 'N', (71, 73)), (2, 107, "N'", (107, 109))] (4; above R 0; k0 = 4)
+B n=32: twin-member rows (level, q, leg, pair): [(3, 811, 'N', (809, 811)), (3, 7129, 'N', (7127, 7129)), (4, 26729, "N'", (26729, 26731)), (9, 472393, "N'", (472391, 472393)), (3, 843209, "N'", (843209, 843211))] (5; above R 5; k0 = 4)
+B n=33: twin-member rows (level, q, leg, pair): [] (0; above R 0; k0 = 4)
+B n=38: twin-member rows (level, q, leg, pair): [(1, 17, "N'", (17, 19)), (9, 472393, "N'", (472391, 472393))] (2; above R 1; k0 = 4)
+B n=40: twin-member rows (level, q, leg, pair): [(1, 19, 'N', (17, 19)), (2, 271, "N'", (269, 271)), (2, 1999, "N'", (1997, 1999)), (6, 139969, 'N', (139967, 139969)), (9, 472391, "N'", (472391, 472393)), (8, 472393, "N'", (472391, 472393))] (6; above R 5; k0 = 5)
+B n=45: twin-member rows (level, q, leg, pair): [(3, 2593, "N'", (2591, 2593)), (1, 4049, 'N', (4049, 4051)), (3, 49411, "N'", (49409, 49411)), (6, 139969, 'N', (139967, 139969))] (4; above R 4; k0 = 5)
+B n=47: twin-member rows (level, q, leg, pair): [(1, 17, 'N', (17, 19)), (1, 19, 'N', (17, 19)), (2, 811, 'N', (809, 811)), (6, 358669, "N'", (358667, 358669)), (1, 606079, "N'", (606077, 606079))] (5; above R 3; k0 = 5)
+B n=52: twin-member rows (level, q, leg, pair): [(2, 107, "N'", (107, 109)), (1, 179, "N'", (179, 181)), (2, 811, "N'", (809, 811))] (3; above R 1; k0 = 5)
+B n=58: twin-member rows (level, q, leg, pair): [(2, 1997, 'N', (1997, 1999)), (1, 4159, 'N', (4157, 4159))] (2; above R 2; k0 = 5)
+B n=70: twin-member rows (level, q, leg, pair): [(2, 107, "N'", (107, 109)), (1, 181, 'N', (179, 181)), (4, 251261, 'N', (251261, 251263))] (3; above R 1; k0 = 5)
+B n=72: twin-member rows (level, q, leg, pair): [(1, 17, "N'", (17, 19)), (1, 199, "N'", (197, 199)), (3, 2267, "N'", (2267, 2269)), (1, 23831, "N'", (23831, 23833)), (6, 183707, "N'", (183707, 183709))] (5; above R 3; k0 = 5)
+B n=77: twin-member rows (level, q, leg, pair): [(1, 17, 'N', (17, 19)), (2, 107, 'N', (107, 109)), (2, 271, 'N', (269, 271)), (3, 21061, 'N', (21059, 21061)), (1, 62929, "N'", (62927, 62929)), (4, 289169, 'N', (289169, 289171))] (6; above R 3; k0 = 5)
+B n=87: twin-member rows (level, q, leg, pair): [(1, 19, "N'", (17, 19)), (1, 71, 'N', (71, 73)), (1, 109, 'N', (107, 109)), (4, 9721, 'N', (9719, 9721))] (4; above R 1; k0 = 5)
+B n=95: twin-member rows (level, q, leg, pair): [(1, 73, "N'", (71, 73)), (2, 271, 'N', (269, 271)), (3, 2593, "N'", (2591, 2593)), (3, 57349, 'N', (57347, 57349)), (2, 910711, "N'", (910709, 910711))] (5; above R 3; k0 = 5)
+B n=100: twin-member rows (level, q, leg, pair): [] (0; above R 0; k0 = 5)
+B n=103: twin-member rows (level, q, leg, pair): [(1, 19, 'N', (17, 19)), (1, 73, 'N', (71, 73)), (2, 109, "N'", (107, 109)), (2, 269, 'N', (269, 271)), (1, 271, "N'", (269, 271))] (5; above R 0; k0 = 5)
+B n=107: twin-member rows (level, q, leg, pair): [(1, 17, "N'", (17, 19)), (1, 2089, "N'", (2087, 2089)), (2, 42281, 'N', (42281, 42283))] (3; above R 2; k0 = 5)
+B n=110: twin-member rows (level, q, leg, pair): [(1, 17, "N'", (17, 19)), (1, 269, 'N', (269, 271)), (6, 139969, 'N', (139967, 139969)), (8, 472393, 'N', (472391, 472393))] (4; above R 2; k0 = 5)
+B n=135: twin-member rows (level, q, leg, pair): [(1, 19, 'N', (17, 19)), (2, 109, "N'", (107, 109)), (1, 1151, 'N', (1151, 1153)), (1, 1279, 'N', (1277, 1279)), (3, 5023, 'N', (5021, 5023)), (2, 10531, "N'", (10529, 10531)), (3, 32561, "N'", (32561, 32563)), (2, 100547, 'N', (100547, 100549))] (8; above R 6; k0 = 6)
+B n=137: twin-member rows (level, q, leg, pair): [(1, 71, "N'", (71, 73)), (2, 107, "N'", (107, 109)), (1, 197, "N'", (197, 199))] (3; above R 0; k0 = 6)
+B n=138: twin-member rows (level, q, leg, pair): [(1, 73, 'N', (71, 73)), (2, 107, "N'", (107, 109)), (1, 181, "N'", (179, 181)), (5, 139969, 'N', (139967, 139969)), (8, 866051, 'N', (866051, 866053))] (5; above R 2; k0 = 6)
+B n=143: twin-member rows (level, q, leg, pair): [(1, 19, "N'", (17, 19)), (2, 109, "N'", (107, 109))] (2; above R 0; k0 = 6)
+B n=147: twin-member rows (level, q, leg, pair): [(1, 71, 'N', (71, 73)), (1, 20717, "N'", (20717, 20719)), (3, 32561, 'N', (32561, 32563)), (4, 127817, 'N', (127817, 127819))] (4; above R 3; k0 = 6)
+B n=170: twin-member rows (level, q, leg, pair): [(1, 809, "N'", (809, 811))] (1; above R 0; k0 = 6)
+B n=172: twin-member rows (level, q, leg, pair): [] (0; above R 0; k0 = 6)
+B n=175: twin-member rows (level, q, leg, pair): [(1, 17, "N'", (17, 19)), (3, 2591, 'N', (2591, 2593)), (1, 6661, "N'", (6659, 6661))] (3; above R 2; k0 = 6)
+B n=177: twin-member rows (level, q, leg, pair): [(2, 107, "N'", (107, 109)), (2, 809, "N'", (809, 811)), (4, 9719, "N'", (9719, 9721)), (1, 18541, 'N', (18539, 18541)), (8, 472391, "N'", (472391, 472393)), (8, 866051, 'N', (866051, 866053))] (6; above R 4; k0 = 6)
+B n=182: twin-member rows (level, q, leg, pair): [(1, 17, 'N', (17, 19)), (1, 19, "N'", (17, 19)), (3, 5021, "N'", (5021, 5023))] (3; above R 1; k0 = 6)
+B n=192: twin-member rows (level, q, leg, pair): [(1, 17, "N'", (17, 19)), (1, 19, 'N', (17, 19)), (1, 71, 'N', (71, 73)), (2, 109, 'N', (107, 109)), (3, 1621, "N'", (1619, 1621)), (3, 2269, 'N', (2267, 2269))] (6; above R 2; k0 = 6)
+B n=205: twin-member rows (level, q, leg, pair): [(2, 271, "N'", (269, 271)), (1, 4051, 'N', (4049, 4051)), (5, 386369, "N'", (386369, 386371))] (3; above R 2; k0 = 6)
+B n=213: twin-member rows (level, q, leg, pair): [(1, 17, 'N', (17, 19)), (9, 472391, 'N', (472391, 472393))] (2; above R 1; k0 = 6)
+B n=215: twin-member rows (level, q, leg, pair): [(1, 109, "N'", (107, 109)), (2, 2591, "N'", (2591, 2593))] (2; above R 1; k0 = 6)
+B n=217: twin-member rows (level, q, leg, pair): [(1, 17, 'N', (17, 19)), (1, 19, 'N', (17, 19)), (3, 1619, "N'", (1619, 1621)), (5, 42281, "N'", (42281, 42283))] (4; above R 2; k0 = 6)
+B n=220: twin-member rows (level, q, leg, pair): [(1, 19, "N'", (17, 19)), (2, 2593, "N'", (2591, 2593)), (3, 7127, 'N', (7127, 7129)), (1, 57223, 'N', (57221, 57223)), (4, 69497, 'N', (69497, 69499))] (5; above R 4; k0 = 6)
+B n=238: twin-member rows (level, q, leg, pair): [(1, 19, "N'", (17, 19)), (2, 269, 'N', (269, 271)), (3, 21061, 'N', (21059, 21061))] (3; above R 1; k0 = 6)
+B n=242: twin-member rows (level, q, leg, pair): [(1, 17, "N'", (17, 19)), (2, 269, 'N', (269, 271))] (2; above R 0; k0 = 6)
+B n=247: twin-member rows (level, q, leg, pair): [(1, 17, 'N', (17, 19))] (1; above R 0; k0 = 6)
+B n=248: twin-member rows (level, q, leg, pair): [(2, 107, "N'", (107, 109)), (1, 4481, 'N', (4481, 4483)), (2, 170101, 'N', (170099, 170101))] (3; above R 2; k0 = 6)
+B n=268: twin-member rows (level, q, leg, pair): [(1, 17, 'N', (17, 19)), (1, 19, 'N', (17, 19)), (1, 71, "N'", (71, 73)), (2, 109, 'N', (107, 109)), (3, 809, "N'", (809, 811)), (3, 4051, "N'", (4049, 4051)), (3, 17657, "N'", (17657, 17659))] (7; above R 2; k0 = 6)
+B n=270: twin-member rows (level, q, leg, pair): [(1, 73, 'N', (71, 73)), (5, 64151, 'N', (64151, 64153)), (9, 472393, 'N', (472391, 472393))] (3; above R 2; k0 = 6)
+B n=278: twin-member rows (level, q, leg, pair): [(2, 109, 'N', (107, 109)), (2, 10529, "N'", (10529, 10531)), (2, 117883, "N'", (117881, 117883)), (5, 139967, 'N', (139967, 139969))] (4; above R 3; k0 = 6)
+B n=283: twin-member rows (level, q, leg, pair): [(1, 19, "N'", (17, 19)), (2, 1619, "N'", (1619, 1621)), (4, 81647, 'N', (81647, 81649))] (3; above R 1; k0 = 6)
+B n=287: twin-member rows (level, q, leg, pair): [(1, 19, 'N', (17, 19)), (2, 107, 'N', (107, 109)), (2, 4967, "N'", (4967, 4969)), (7, 183707, "N'", (183707, 183709))] (4; above R 2; k0 = 6)
+B n=298: twin-member rows (level, q, leg, pair): [(1, 17, 'N', (17, 19)), (4, 9719, "N'", (9719, 9721)), (2, 17387, "N'", (17387, 17389))] (3; above R 2; k0 = 6)
+B2: bases with a twin member above R that is a row of some level >= 1: 45 of 55; without: [30, 33, 100, 103, 137, 143, 170, 172, 242, 247]
+B3: double teeth above R (both members rows of one level): 1: [(1, [(1, (197, 199), [(197, 'N'), (199, "N'")])])]
+B4: (n, least level with an above-R twin-member row, k0, least >= k0): [(1, 1, 2, False), (2, 1, 2, False), (3, 1, 2, False), (5, 1, 3, False), (7, 1, 3, False), (10, 1, 3, False), (12, 2, 3, False), (17, 2, 4, False), (18, 3, 4, False), (23, 2, 4, False), (25, 2, 4, False), (32, 3, 4, False), (38, 9, 4, True), (40, 2, 5, False), (45, 1, 5, False), (47, 1, 5, False), (52, 2, 5, False), (58, 1, 5, False), (70, 4, 5, False), (72, 1, 5, False), (77, 1, 5, False), (87, 4, 5, False), (95, 2, 5, False), (107, 1, 5, False), (110, 6, 5, True), (135, 1, 6, False), (138, 5, 6, False), (147, 1, 6, False), (175, 1, 6, False), (177, 1, 6, False), (182, 3, 6, False), (192, 3, 6, False), (205, 1, 6, False), (213, 9, 6, True), (215, 2, 6, False), (217, 3, 6, False), (220, 1, 6, False), (238, 3, 6, False), (248, 1, 6, False), (268, 3, 6, False), (270, 5, 6, False), (278, 2, 6, False), (283, 4, 6, False), (287, 2, 6, False), (298, 2, 6, False)]
+B4: bases whose least level is at or beyond k0: 3 of 45
+B: twin-member rows by level (all bases): {1: 77, 2: 46, 3: 26, 4: 12, 5: 6, 6: 7, 7: 1, 8: 5, 9: 6}
+(all done, 107.9s)

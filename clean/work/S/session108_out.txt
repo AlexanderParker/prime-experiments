@@ -1,0 +1,22 @@
+twin members q <= 10^6: 16336; twin bases n <= 300: 55
+edges recounted: 105
+P2 neighbor law on the edges (r even: (R|q) = 1 and (L|q) = eps; r odd: (LR|q) = eps): exceptions 0
+P3 r = 2 gears: pairs 16, edge iff (R|q) = 1 and (L|q) = eps: mismatches 0
+    r = 1 gears: pairs 4, edge iff (LR|q) = eps: mismatches 0
+P6 the 10 bases: candidates 27071, failing at the neighbors (r even, (R|q) = -1) 6903, share 0.255
+    among r-even candidates, share with (R|q) = +1: 0.502
+    n=30: candidates 2663, r even 1385, (R|q) = -1 there 684
+    n=33: candidates 2709, r even 1385, (R|q) = -1 there 694
+    n=100: candidates 2726, r even 1407, (R|q) = -1 there 703
+    n=103: candidates 2690, r even 1384, (R|q) = -1 there 696
+    n=137: candidates 2700, r even 1382, (R|q) = -1 there 674
+    n=143: candidates 2669, r even 1367, (R|q) = -1 there 678
+    n=170: candidates 2736, r even 1361, (R|q) = -1 there 694
+    n=172: candidates 2710, r even 1377, (R|q) = -1 there 679
+    n=242: candidates 2753, r even 1422, (R|q) = -1 there 726
+    n=247: candidates 2715, r even 1394, (R|q) = -1 there 675
+P4/P5 twin pairs c * 3^b -+ 1, b = 2..500
+  P4 r = 1: [(17, 19)]
+  P5 r = 2: [(107, 109), ('b', 15)]
+P7 twin pairs with both members <= 3000 and a >= 1: basin sizes
+  pairs 24, exceptions 0; [(3, 17, 19, 1, [10, 10]), (12, 71, 73, 1, [10, 10]), (18, 107, 109, 2, [28, 28]), (30, 179, 181, 1, [10, 10]), (33, 197, 199, 1, [10, 10]), (45, 269, 271, 2, [28, 28]), (72, 431, 433, 2, [28, 28]), (87, 521, 523, 1, [10, 10]), (135, 809, 811, 3, [82, 82]), (138, 827, 829, 1, [10, 10]), (147, 881, 883, 1, [10, 10]), (177, 1061, 1063, 1, [10, 10]), (192, 1151, 1153, 1, [10, 10]), (213, 1277, 1279, 1, [10, 10]), (270, 1619, 1621, 3, [82, 82]), (312, 1871, 1873, 1, [10, 10]), (333, 1997, 1999, 2, [28, 28]), (348, 2087, 2089, 1, [10, 10]), (357, 2141, 2143, 1, [10, 10]), (378, 2267, 2269, 3, [82, 82]), (390, 2339, 2341, 1, [10, 10]), (432, 2591, 2593, 3, [82, 82]), (465, 2789, 2791, 1, [10, 10]), (495, 2969, 2971, 2, [28, 28])]

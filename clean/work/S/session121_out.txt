@@ -1,0 +1,1828 @@
+twin bases n <= 300: 55
+rows (levels 1, 2): 522; slot prime factors (with the row): 1105
+
+TABLE: n, level k, leg, row q, slot s = 2 - q*, prime factor d^mult, group (F = F_d*, T = torus, P = pin u = +-1), e = v3(N), order o: v3(o) and index N/o, class
+n=1 k=1 leg- q=197 s=199  (slot prime)
+    d=199^1  F  e=2  v3(o)=2  index=22  class leg
+n=1 k=1 leg+ q=199 s=-197  (slot prime)
+    d=197^1  T  e=2  v3(o)=2  index=11  class leg
+n=1 k=2 leg- q=53 s=55
+    d=5^1  T  e=1  v3(o)=1  index=1  class leg
+    d=11^1  T  e=1  v3(o)=1  index=1  class private
+n=1 k=2 leg- q=146449 s=-146447
+    d=7^1  F  e=1  v3(o)=1  index=2  class leg
+    d=20921^1  F  e=0  v3(o)=0  index=2  class private
+n=1 k=2 leg+ q=7761799 s=-7761797
+    d=53^1  T  e=3  v3(o)=3  index=1  class leg
+    d=146449^1  F  e=4  v3(o)=3  index=2712  class leg
+n=2 k=1 leg- q=19 s=-17  (slot prime)
+    d=17^1  F  e=0  v3(o)=0  index=1  class private
+n=2 k=1 leg- q=89 s=91
+    d=7^1  P  order 2  class pin
+    d=13^1  F  e=1  v3(o)=1  index=4  class leg
+n=2 k=1 leg+ q=1693 s=-1691
+    d=19^1  F  e=2  v3(o)=2  index=1  class leg
+    d=89^1  T  e=2  v3(o)=2  index=5  class leg
+n=2 k=2 leg- q=53 s=55
+    d=5^1  P  order 1  class pin
+    d=11^1  T  e=1  v3(o)=1  index=2  class leg
+n=2 k=2 leg- q=1889 s=1891
+    d=31^1  F  e=1  v3(o)=0  index=6  class private
+    d=61^1  T  e=0  v3(o)=0  index=2  class private
+n=2 k=2 leg- q=48383 s=48385
+    d=5^1  P  order 1  class pin
+    d=9677^1  F  e=0  v3(o)=0  index=2  class private
+n=2 k=2 leg+ q=163 s=-161
+    d=7^1  P  order 2  class pin
+    d=23^1  F  e=0  v3(o)=0  index=1  class private
+n=2 k=2 leg+ q=29717551 s=-29717549
+    d=37^1  T  e=0  v3(o)=0  index=1  class private
+    d=757^1  T  e=0  v3(o)=0  index=1  class private
+    d=1061^1  F  e=0  v3(o)=0  index=1  class private
+n=3 k=1 leg- q=53 s=55
+    d=5^1  P  order 2  class pin
+    d=11^1  F  e=0  v3(o)=0  index=2  class private
+n=3 k=1 leg- q=109 s=-107  (slot prime)
+    d=107^1  T  e=3  v3(o)=1  index=9  class private
+n=3 k=1 leg+ q=5779 s=-5777
+    d=53^1  T  e=3  v3(o)=2  index=3  class leg
+    d=109^1  F  e=3  v3(o)=2  index=6  class leg
+n=3 k=2 leg- q=2269 s=-2267  (slot prime)
+    d=2267^1  T  e=4  v3(o)=2  index=9  class private
+n=3 k=2 leg- q=4373 s=4375
+    d=5^4  P  order 2  class pin
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+n=3 k=2 leg- q=19441 s=-19439
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=2777^1  T  e=1  v3(o)=0  index=3  class private
+n=3 k=2 leg+ q=3079 s=-3077
+    d=17^1  T  e=2  v3(o)=1  index=3  class leg
+    d=181^1  F  e=2  v3(o)=1  index=12  class private
+n=3 k=2 leg+ q=62650261 s=-62650259
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=8950037^1  T  e=1  v3(o)=0  index=3  class private
+n=5 k=1 leg- q=71 s=73  (slot prime)
+    d=73^1  T  e=0  v3(o)=0  index=2  class private
+n=5 k=1 leg- q=379 s=-377
+    d=13^1  F  e=1  v3(o)=1  index=1  class slot
+    d=29^1  T  e=1  v3(o)=1  index=5  class leg
+n=5 k=1 leg+ q=17 s=19  (slot prime)
+    d=19^1  T  e=0  v3(o)=0  index=1  class private
+n=5 k=1 leg+ q=1583 s=1585
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=317^1  T  e=1  v3(o)=0  index=3  class private
+n=5 k=2 leg- q=53 s=55
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=11^1  F  e=0  v3(o)=0  index=1  class slot
+n=5 k=2 leg- q=12959 s=12961
+    d=13^1  F  e=1  v3(o)=1  index=1  class slot
+    d=997^1  F  e=1  v3(o)=1  index=1  class private
+n=5 k=2 leg- q=28372247 s=28372249  (slot prime)
+    d=28372249^1  T  e=0  v3(o)=0  index=2  class private
+n=5 k=2 leg+ q=10639 s=-10637
+    d=11^1  F  e=0  v3(o)=0  index=1  class slot
+    d=967^1  T  e=0  v3(o)=0  index=2  class private
+n=5 k=2 leg+ q=1831640689 s=-1831640687
+    d=109^1  T  e=0  v3(o)=0  index=1  class private
+    d=1277^1  F  e=0  v3(o)=0  index=1  class private
+    d=13159^1  F  e=2  v3(o)=1  index=6  class private
+n=7 k=1 leg- q=73961 s=73963
+    d=37^1  F  e=2  v3(o)=2  index=4  class leg
+    d=1999^1  F  e=3  v3(o)=2  index=222  class leg
+n=7 k=1 leg+ q=37 s=-35
+    d=5^1  P  order 1  class pin
+    d=7^1  T  e=0  v3(o)=0  index=2  class slot
+n=7 k=1 leg+ q=1999 s=-1997  (slot prime)
+    d=1997^1  T  e=3  v3(o)=2  index=3  class private
+n=7 k=2 leg- q=487 s=-485
+    d=5^1  P  order 1  class pin
+    d=97^1  T  e=0  v3(o)=0  index=2  class private
+n=7 k=2 leg- q=830800936943 s=830800936945
+    d=5^1  P  order 1  class pin
+    d=7^1  T  e=0  v3(o)=0  index=2  class slot
+    d=23737169627^1  F  e=0  v3(o)=0  index=2  class private
+n=7 k=2 leg+ q=404600056291243 s=-404600056291241
+    d=487^1  F  e=5  v3(o)=3  index=9  class leg
+    d=830800936943^1  T  e=3  v3(o)=3  index=15385202536  class leg
+n=10 k=1 leg- q=107 s=109  (slot prime)
+    d=109^1  F  e=3  v3(o)=1  index=9  class private
+n=10 k=1 leg- q=2017 s=-2015
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=13^1  T  e=0  v3(o)=0  index=2  class private
+    d=31^1  P  order 2  class pin
+n=10 k=1 leg+ q=19 s=-17  (slot prime)
+    d=17^1  F  e=0  v3(o)=0  index=1  class private
+n=10 k=1 leg+ q=37 s=-35
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+n=10 k=1 leg+ q=307 s=-305
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=61^1  F  e=1  v3(o)=1  index=20  class leg
+n=10 k=2 leg- q=757 s=-755
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=151^1  F  e=1  v3(o)=1  index=2  class private
+n=10 k=2 leg- q=32833 s=-32831  (slot prime)
+    d=32831^1  F  e=0  v3(o)=0  index=1  class private
+n=10 k=2 leg- q=404453519 s=404453521
+    d=9829^1  T  e=0  v3(o)=0  index=1  class private
+    d=41149^1  F  e=4  v3(o)=1  index=54  class private
+n=10 k=2 leg+ q=53 s=55
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=11^1  T  e=1  v3(o)=1  index=1  class private
+n=10 k=2 leg+ q=163 s=-161
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=23^1  F  e=0  v3(o)=0  index=2  class private
+n=10 k=2 leg+ q=1163621107619 s=1163621107621
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=97^1  T  e=0  v3(o)=0  index=2  class private
+    d=103^1  T  e=0  v3(o)=0  index=1  class private
+    d=3467^1  F  e=0  v3(o)=0  index=1  class private
+    d=4799^1  F  e=0  v3(o)=0  index=1  class private
+n=12 k=1 leg- q=17 s=19  (slot prime)
+    d=19^1  T  e=0  v3(o)=0  index=2  class private
+n=12 k=1 leg- q=21943 s=-21941
+    d=37^1  P  order 2  class pin
+    d=593^1  F  e=0  v3(o)=0  index=2  class private
+n=12 k=1 leg+ q=233 s=235
+    d=5^1  P  order 1  class pin
+    d=47^1  T  e=1  v3(o)=1  index=2  class private
+n=12 k=1 leg+ q=1601 s=1603
+    d=7^1  P  order 1  class pin
+    d=229^1  T  e=0  v3(o)=0  index=5  class private
+n=12 k=2 leg- q=53 s=55
+    d=5^1  P  order 1  class pin
+    d=11^1  T  e=1  v3(o)=1  index=1  class private
+n=12 k=2 leg- q=27541 s=-27539  (slot prime)
+    d=27539^1  T  e=4  v3(o)=4  index=1  class private
+n=12 k=2 leg- q=35561714527 s=-35561714525
+    d=5^2  P  order 1  class pin
+    d=149^1  F  e=0  v3(o)=0  index=1  class private
+    d=9546769^1  T  e=0  v3(o)=0  index=5  class private
+n=12 k=2 leg+ q=51908474528769673 s=-51908474528769671
+    d=53^1  T  e=3  v3(o)=3  index=1  class leg
+    d=27541^1  F  e=4  v3(o)=3  index=510  class leg
+    d=35561714527^1  F  e=3  v3(o)=3  index=658550269  class leg
+n=17 k=1 leg- q=37 s=-35
+    d=5^1  P  order 1  class pin
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+n=17 k=1 leg- q=53 s=55
+    d=5^1  P  order 1  class pin
+    d=11^1  F  e=0  v3(o)=0  index=2  class slot
+n=17 k=1 leg- q=541 s=-539
+    d=7^2  T  e=0  v3(o)=0  index=1  class slot
+    d=11^1  F  e=0  v3(o)=0  index=2  class slot
+n=17 k=1 leg+ q=19 s=-17  (slot prime)
+    d=17^1  F  e=0  v3(o)=0  index=4  class private
+n=17 k=1 leg+ q=55837 s=-55835
+    d=5^1  P  order 1  class pin
+    d=13^1  P  order 2  class pin
+    d=859^1  T  e=0  v3(o)=0  index=1  class private
+n=17 k=2 leg- q=109 s=-107  (slot prime)
+    d=107^1  T  e=3  v3(o)=3  index=1  class private
+n=17 k=2 leg- q=10954670179737689 s=10954670179737691
+    d=11^1  F  e=0  v3(o)=0  index=2  class slot
+    d=887^1  F  e=0  v3(o)=0  index=2  class private
+    d=51239^1  T  e=1  v3(o)=1  index=1  class private
+    d=21912017^1  F  e=0  v3(o)=0  index=8  class private
+n=17 k=2 leg+ q=19333 s=-19331
+    d=13^1  P  order 2  class pin
+    d=1487^1  T  e=1  v3(o)=1  index=1  class private
+n=17 k=2 leg+ q=61762739853691 s=-61762739853689
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=79^1  F  e=1  v3(o)=1  index=2  class private
+    d=5507^1  F  e=0  v3(o)=0  index=2  class private
+    d=20280859^1  T  e=0  v3(o)=0  index=1  class private
+n=18 k=1 leg- q=971 s=973
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=139^1  T  e=0  v3(o)=0  index=1  class private
+n=18 k=1 leg- q=1297 s=-1295
+    d=5^1  P  order 2  class pin
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=37^1  T  e=0  v3(o)=0  index=2  class private
+n=18 k=1 leg+ q=1259389 s=-1259387
+    d=971^1  T  e=5  v3(o)=2  index=54  class leg
+    d=1297^1  F  e=4  v3(o)=2  index=72  class leg
+n=18 k=2 leg- q=192781 s=-192779
+    d=263^1  F  e=0  v3(o)=0  index=1  class private
+    d=733^1  F  e=1  v3(o)=1  index=1  class private
+n=18 k=2 leg- q=10361304184247 s=10361304184249
+    d=19^1  T  e=0  v3(o)=0  index=1  class private
+    d=29^1  T  e=1  v3(o)=1  index=2  class private
+    d=223^1  F  e=1  v3(o)=1  index=2  class private
+    d=269^1  F  e=0  v3(o)=0  index=1  class private
+    d=313477^1  T  e=0  v3(o)=0  index=1  class private
+n=18 k=2 leg+ q=1997462581943320909 s=-1997462581943320907
+    d=192781^1  F  e=4  v3(o)=3  index=3570  class leg
+    d=10361304184247^1  T  e=4  v3(o)=3  index=191876003412  class leg
+n=23 k=1 leg- q=2627657 s=2627659
+    d=1459^1  F  e=6  v3(o)=2  index=162  class leg
+    d=1801^1  F  e=2  v3(o)=2  index=200  class leg
+n=23 k=1 leg+ q=1459 s=-1457
+    d=31^1  T  e=0  v3(o)=0  index=2  class private
+    d=47^1  T  e=1  v3(o)=0  index=3  class private
+n=23 k=1 leg+ q=1801 s=-1799
+    d=7^1  P  order 2  class pin
+    d=257^1  F  e=0  v3(o)=0  index=8  class private
+n=23 k=2 leg- q=541 s=-539
+    d=7^2  P  order 2  class pin
+    d=11^1  T  e=1  v3(o)=1  index=1  class private
+n=23 k=2 leg- q=33535844961390557 s=33535844961390559
+    d=23^1  T  e=1  v3(o)=0  index=6  class private
+    d=101^1  F  e=0  v3(o)=0  index=1  class private
+    d=1301^1  F  e=0  v3(o)=0  index=1  class private
+    d=59221^1  F  e=2  v3(o)=2  index=4  class private
+    d=187373^1  F  e=0  v3(o)=0  index=1  class private
+n=23 k=2 leg+ q=109 s=-107  (slot prime)
+    d=107^1  F  e=0  v3(o)=0  index=2  class private
+n=23 k=2 leg+ q=1621 s=-1619  (slot prime)
+    d=1619^1  F  e=0  v3(o)=0  index=1  class private
+n=23 k=2 leg+ q=102682635161851 s=-102682635161849
+    d=59^1  T  e=1  v3(o)=1  index=2  class private
+    d=487^1  T  e=0  v3(o)=0  index=8  class private
+    d=3573683053^1  F  e=1  v3(o)=1  index=2  class private
+n=25 k=1 leg- q=3374549 s=3374551
+    d=17^1  T  e=2  v3(o)=2  index=2  class leg
+    d=198503^1  T  e=3  v3(o)=2  index=22056  class leg
+n=25 k=1 leg+ q=17 s=19  (slot prime)
+    d=19^1  P  order 2  class pin
+n=25 k=1 leg+ q=198503 s=198505
+    d=5^1  F  e=0  v3(o)=0  index=1  class private
+    d=29^1  T  e=1  v3(o)=0  index=6  class private
+    d=37^2  P  order 1  class pin
+n=25 k=2 leg- q=38427984081461251349 s=38427984081461251351
+    d=809^1  T  e=4  v3(o)=3  index=30  class leg
+    d=2699^1  T  e=3  v3(o)=3  index=100  class leg
+    d=17599332482461^1  F  e=4  v3(o)=3  index=651827128980  class leg
+n=25 k=2 leg+ q=809 s=811  (slot prime)
+    d=811^1  T  e=0  v3(o)=0  index=1  class private
+n=25 k=2 leg+ q=2699 s=2701
+    d=37^1  P  order 1  class pin
+    d=73^1  F  e=2  v3(o)=2  index=2  class private
+n=25 k=2 leg+ q=17599332482461 s=-17599332482459
+    d=7^1  T  e=0  v3(o)=0  index=1  class private
+    d=13^1  T  e=0  v3(o)=0  index=2  class private
+    d=587^1  T  e=1  v3(o)=0  index=6  class private
+    d=329470627^1  T  e=0  v3(o)=0  index=4  class private
+n=30 k=1 leg- q=17 s=19  (slot prime)
+    d=19^1  F  e=2  v3(o)=2  index=2  class leg
+n=30 k=1 leg- q=37 s=-35
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=7^1  P  order 2  class pin
+n=30 k=1 leg- q=73 s=-71  (slot prime)
+    d=71^1  F  e=0  v3(o)=0  index=2  class private
+n=30 k=1 leg- q=127 s=-125
+    d=5^3  F  e=0  v3(o)=0  index=1  class slot
+n=30 k=1 leg+ q=19 s=-17  (slot prime)
+    d=17^1  T  e=2  v3(o)=2  index=1  class leg
+n=30 k=1 leg+ q=306919 s=-306917
+    d=13^1  P  order 2  class pin
+    d=23609^1  F  e=0  v3(o)=0  index=1  class private
+n=30 k=2 leg- q=541 s=-539
+    d=7^2  P  order 2  class pin
+    d=11^1  F  e=0  v3(o)=0  index=1  class private
+n=30 k=2 leg- q=3187 s=-3185
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=7^2  P  order 2  class pin
+    d=13^1  P  order 2  class pin
+n=30 k=2 leg- q=122957 s=122959
+    d=41^1  T  e=1  v3(o)=1  index=2  class private
+    d=2999^1  T  e=1  v3(o)=0  index=30  class private
+n=30 k=2 leg- q=935404201 s=-935404199
+    d=31^1  F  e=1  v3(o)=1  index=1  class private
+    d=47^1  T  e=1  v3(o)=1  index=1  class private
+    d=181^1  F  e=2  v3(o)=1  index=60  class leg
+    d=3547^1  F  e=2  v3(o)=2  index=2  class private
+n=30 k=2 leg+ q=107 s=109  (slot prime)
+    d=109^1  T  e=0  v3(o)=0  index=2  class private
+n=30 k=2 leg+ q=1853310239876435903 s=1853310239876435905
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=199811^1  T  e=1  v3(o)=0  index=3  class private
+    d=1855063274671^1  T  e=0  v3(o)=0  index=2  class private
+n=32 k=1 leg- q=7077311 s=7077313  (slot prime)
+    d=7077313^1  F  e=2  v3(o)=2  index=786368  class leg
+n=32 k=1 leg+ q=7077313 s=-7077311  (slot prime)
+    d=7077311^1  T  e=2  v3(o)=2  index=393184  class leg
+n=32 k=2 leg- q=76519 s=-76517
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=17^1  F  e=0  v3(o)=0  index=1  class private
+    d=643^1  F  e=1  v3(o)=0  index=3  class private
+n=32 k=2 leg- q=4632716660662889 s=4632716660662891
+    d=10543823^1  T  e=3  v3(o)=3  index=1  class private
+    d=439377317^1  F  e=0  v3(o)=0  index=1  class private
+n=32 k=2 leg+ q=4751 s=4753
+    d=7^2  T  e=0  v3(o)=0  index=1  class slot
+    d=97^1  P  order 2  class pin
+n=32 k=2 leg+ q=74613943623924143 s=74613943623924145
+    d=5^1  P  order 1  class pin
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=41^1  F  e=0  v3(o)=0  index=1  class private
+    d=15413^1  F  e=0  v3(o)=0  index=4  class private
+    d=3373501559^1  T  e=1  v3(o)=1  index=1  class private
+n=33 k=1 leg- q=53 s=55
+    d=5^1  P  order 2  class pin
+    d=11^1  T  e=1  v3(o)=0  index=3  class slot
+n=33 k=1 leg- q=146449 s=-146447
+    d=7^1  P  order 1  class pin
+    d=20921^1  F  e=0  v3(o)=0  index=2  class private
+n=33 k=1 leg+ q=7761799 s=-7761797
+    d=53^1  T  e=3  v3(o)=2  index=3  class leg
+    d=146449^1  F  e=4  v3(o)=2  index=8136  class leg
+n=33 k=2 leg- q=10853 s=10855
+    d=5^1  P  order 2  class pin
+    d=13^1  T  e=0  v3(o)=0  index=1  class private
+    d=167^1  F  e=0  v3(o)=0  index=2  class private
+n=33 k=2 leg- q=244781 s=244783
+    d=7^1  P  order 1  class pin
+    d=11^2  T  e=1  v3(o)=0  index=3  class slot
+    d=17^2  F  e=0  v3(o)=0  index=2  class private
+n=33 k=2 leg- q=176018980229 s=176018980231  (slot prime)
+    d=176018980231^1  F  e=4  v3(o)=3  index=6  class private
+n=33 k=2 leg+ q=487 s=-485
+    d=5^1  P  order 2  class pin
+    d=97^1  F  e=1  v3(o)=0  index=6  class private
+n=33 k=2 leg+ q=32887 s=-32885
+    d=5^1  P  order 2  class pin
+    d=6577^1  F  e=1  v3(o)=0  index=6  class private
+n=33 k=2 leg+ q=47791 s=-47789
+    d=7^1  P  order 1  class pin
+    d=6827^1  T  e=1  v3(o)=0  index=3  class private
+n=33 k=2 leg+ q=610924681 s=-610924679  (slot prime)
+    d=610924679^1  F  e=0  v3(o)=0  index=2  class private
+n=38 k=1 leg- q=359 s=361
+    d=19^2  T  e=0  v3(o)=0  index=5  class slot
+n=38 k=1 leg- q=33013 s=-33011
+    d=11^1  F  e=0  v3(o)=0  index=1  class private
+    d=3001^1  T  e=0  v3(o)=0  index=1  class private
+n=38 k=1 leg+ q=17 s=19  (slot prime)
+    d=19^1  T  e=0  v3(o)=0  index=5  class slot
+n=38 k=1 leg+ q=697157 s=697159
+    d=31^1  T  e=0  v3(o)=0  index=1  class private
+    d=43^1  F  e=1  v3(o)=1  index=2  class slot
+    d=523^1  F  e=2  v3(o)=2  index=2  class private
+n=38 k=2 leg- q=163 s=-161
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=23^1  P  order 2  class pin
+n=38 k=2 leg- q=2053 s=-2051
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=293^1  T  e=1  v3(o)=0  index=3  class private
+n=38 k=2 leg- q=17932589 s=17932591
+    d=43^1  F  e=1  v3(o)=1  index=2  class slot
+    d=417037^1  F  e=1  v3(o)=1  index=4  class private
+n=38 k=2 leg- q=277407937 s=-277407935
+    d=5^1  P  order 2  class pin
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=179^1  F  e=0  v3(o)=0  index=2  class private
+    d=44279^1  F  e=0  v3(o)=0  index=1  class private
+n=38 k=2 leg+ q=1664709398102668394629 s=-1664709398102668394627
+    d=163^1  F  e=4  v3(o)=3  index=3  class leg
+    d=2053^1  F  e=3  v3(o)=3  index=38  class leg
+    d=17932589^1  T  e=4  v3(o)=3  index=332085  class leg
+    d=277407937^1  F  e=3  v3(o)=3  index=5137184  class leg
+n=40 k=1 leg- q=19 s=-17  (slot prime)
+    d=17^1  P  order 1  class pin
+n=40 k=1 leg- q=727541 s=727543
+    d=631^1  T  e=0  v3(o)=0  index=8  class private
+    d=1153^1  F  e=2  v3(o)=1  index=6  class private
+n=40 k=1 leg+ q=13823281 s=-13823279
+    d=19^1  F  e=2  v3(o)=2  index=1  class leg
+    d=727541^1  T  e=6  v3(o)=2  index=40419  class leg
+n=40 k=2 leg- q=3457 s=-3455
+    d=5^1  F  e=0  v3(o)=0  index=1  class private
+    d=691^1  T  e=0  v3(o)=0  index=1  class private
+n=40 k=2 leg- q=764071385390370287 s=764071385390370289
+    d=592121^1  F  e=0  v3(o)=0  index=2  class private
+    d=1290397377209^1  T  e=1  v3(o)=1  index=2  class private
+n=40 k=2 leg+ q=271 s=-269  (slot prime)
+    d=269^1  F  e=0  v3(o)=0  index=1  class private
+n=40 k=2 leg+ q=1999 s=-1997  (slot prime)
+    d=1997^1  F  e=0  v3(o)=0  index=1  class private
+n=40 k=2 leg+ q=6047 s=6049
+    d=23^1  F  e=0  v3(o)=0  index=2  class private
+    d=263^1  T  e=1  v3(o)=1  index=22  class private
+n=40 k=2 leg+ q=806327109647 s=806327109649
+    d=161971^1  T  e=0  v3(o)=0  index=1  class private
+    d=4978219^1  F  e=1  v3(o)=0  index=3  class private
+n=45 k=1 leg- q=4049 s=4051  (slot prime)
+    d=4051^1  T  e=0  v3(o)=0  index=1  class private
+n=45 k=1 leg- q=4861 s=-4859
+    d=43^1  F  e=1  v3(o)=1  index=2  class private
+    d=113^1  F  e=0  v3(o)=0  index=1  class private
+n=45 k=1 leg+ q=19682191 s=-19682189
+    d=4049^1  T  e=4  v3(o)=2  index=225  class leg
+    d=4861^1  F  e=5  v3(o)=2  index=270  class leg
+n=45 k=2 leg- q=7624656091940188412429 s=7624656091940188412431
+    d=53^1  T  e=3  v3(o)=3  index=2  class leg
+    d=687311^1  T  e=3  v3(o)=3  index=25456  class leg
+    d=13117249^1  F  e=3  v3(o)=3  index=485824  class leg
+    d=15956893^1  F  e=3  v3(o)=3  index=590996  class leg
+n=45 k=2 leg+ q=53 s=55
+    d=5^1  F  e=0  v3(o)=0  index=1  class private
+    d=11^1  T  e=1  v3(o)=1  index=1  class slot
+n=45 k=2 leg+ q=687311 s=687313
+    d=11^1  T  e=1  v3(o)=1  index=1  class slot
+    d=62483^1  T  e=1  v3(o)=0  index=12  class private
+n=45 k=2 leg+ q=13117249 s=-13117247
+    d=11^2  T  e=1  v3(o)=1  index=1  class slot
+    d=13^1  T  e=0  v3(o)=0  index=2  class private
+    d=31^1  T  e=0  v3(o)=0  index=1  class private
+    d=269^1  T  e=3  v3(o)=1  index=45  class leg
+n=45 k=2 leg+ q=15956893 s=-15956891
+    d=1697^1  T  e=1  v3(o)=1  index=1  class private
+    d=9403^1  T  e=0  v3(o)=0  index=4  class private
+n=47 k=1 leg- q=17 s=19  (slot prime)
+    d=19^1  F  e=2  v3(o)=2  index=1  class leg
+n=47 k=1 leg- q=19 s=-17  (slot prime)
+    d=17^1  T  e=2  v3(o)=2  index=1  class leg
+n=47 k=1 leg- q=69427 s=-69425
+    d=5^2  P  order 1  class pin
+    d=2777^1  F  e=0  v3(o)=0  index=2  class private
+n=47 k=1 leg+ q=37 s=-35
+    d=5^1  P  order 1  class pin
+    d=7^1  P  order 1  class pin
+n=47 k=1 leg+ q=606079 s=-606077  (slot prime)
+    d=606077^1  F  e=0  v3(o)=0  index=1  class private
+n=47 k=2 leg- q=53 s=55
+    d=5^1  P  order 1  class pin
+    d=11^1  F  e=0  v3(o)=0  index=2  class slot
+n=47 k=2 leg- q=811 s=-809  (slot prime)
+    d=809^1  T  e=4  v3(o)=4  index=1  class private
+n=47 k=2 leg- q=1023409 s=-1023407
+    d=7^1  P  order 1  class pin
+    d=11^1  F  e=0  v3(o)=0  index=2  class slot
+    d=13291^1  T  e=0  v3(o)=0  index=4  class private
+n=47 k=2 leg- q=256357995823 s=-256357995821
+    d=47^1  T  e=1  v3(o)=0  index=12  class private
+    d=5454425443^1  T  e=0  v3(o)=0  index=1  class private
+n=47 k=2 leg+ q=11276980341967983350683 s=-11276980341967983350681
+    d=53^1  T  e=3  v3(o)=3  index=1  class leg
+    d=811^1  F  e=4  v3(o)=3  index=15  class leg
+    d=1023409^1  F  e=3  v3(o)=3  index=18952  class leg
+    d=256357995823^1  F  e=3  v3(o)=3  index=4747370293  class leg
+n=52 k=1 leg- q=30370391 s=30370393
+    d=179^1  T  e=2  v3(o)=2  index=20  class leg
+    d=169667^1  T  e=3  v3(o)=2  index=18852  class leg
+n=52 k=1 leg+ q=179 s=181  (slot prime)
+    d=181^1  F  e=2  v3(o)=2  index=2  class private
+n=52 k=1 leg+ q=169667 s=169669
+    d=383^1  F  e=0  v3(o)=0  index=1  class private
+    d=443^1  T  e=1  v3(o)=1  index=4  class private
+n=52 k=2 leg- q=5265539 s=5265541
+    d=311^1  T  e=1  v3(o)=1  index=52  class leg
+    d=16931^1  T  e=1  v3(o)=1  index=1  class private
+n=52 k=2 leg- q=5319959900628349 s=-5319959900628347
+    d=13^1  F  e=1  v3(o)=0  index=3  class slot
+    d=83^1  F  e=0  v3(o)=0  index=2  class private
+    d=310091^1  F  e=0  v3(o)=0  index=1  class private
+    d=15900023^1  F  e=0  v3(o)=0  index=1  class private
+n=52 k=2 leg+ q=53 s=55
+    d=5^1  P  order 1  class pin
+    d=11^1  F  e=0  v3(o)=0  index=1  class private
+n=52 k=2 leg+ q=107 s=109  (slot prime)
+    d=109^1  F  e=3  v3(o)=2  index=3  class private
+n=52 k=2 leg+ q=811 s=-809  (slot prime)
+    d=809^1  F  e=0  v3(o)=0  index=1  class private
+n=52 k=2 leg+ q=15905321 s=15905323
+    d=7^1  T  e=0  v3(o)=0  index=1  class private
+    d=61^1  F  e=1  v3(o)=1  index=4  class private
+    d=193^2  T  e=0  v3(o)=0  index=2  class private
+n=52 k=2 leg+ q=382937813 s=382937815
+    d=5^1  P  order 1  class pin
+    d=13^1  F  e=1  v3(o)=0  index=3  class slot
+    d=293^1  F  e=0  v3(o)=0  index=2  class private
+    d=20107^1  F  e=2  v3(o)=2  index=1  class private
+n=58 k=1 leg- q=4159 s=-4157  (slot prime)
+    d=4157^1  F  e=0  v3(o)=0  index=4  class private
+n=58 k=1 leg- q=10133 s=10135
+    d=5^1  P  order 2  class pin
+    d=2027^1  T  e=1  v3(o)=1  index=4  class private
+n=58 k=1 leg+ q=683 s=685
+    d=5^1  P  order 2  class pin
+    d=137^1  F  e=0  v3(o)=0  index=8  class private
+n=58 k=1 leg+ q=61703 s=61705
+    d=5^1  P  order 2  class pin
+    d=7^1  P  order 2  class pin
+    d=41^1  T  e=1  v3(o)=1  index=1  class private
+    d=43^1  T  e=0  v3(o)=0  index=4  class private
+n=58 k=2 leg- q=53 s=55
+    d=5^1  P  order 2  class pin
+    d=11^1  F  e=0  v3(o)=0  index=2  class slot
+n=58 k=2 leg- q=1997 s=1999  (slot prime)
+    d=1999^1  T  e=0  v3(o)=0  index=1  class private
+n=58 k=2 leg- q=110863 s=-110861
+    d=59^1  T  e=1  v3(o)=0  index=3  class slot
+    d=1879^1  F  e=1  v3(o)=1  index=2  class private
+n=58 k=2 leg- q=6378820171109 s=6378820171111
+    d=449^1  T  e=2  v3(o)=1  index=6  class private
+    d=14206726439^1  F  e=0  v3(o)=0  index=2  class private
+n=58 k=2 leg+ q=647 s=649
+    d=11^1  F  e=0  v3(o)=0  index=2  class slot
+    d=59^1  T  e=1  v3(o)=0  index=3  class slot
+n=58 k=2 leg+ q=115684890354534055067 s=115684890354534055069
+    d=37^1  F  e=2  v3(o)=1  index=3  class private
+    d=71^1  F  e=0  v3(o)=0  index=1  class private
+    d=47137^1  T  e=0  v3(o)=0  index=1  class private
+    d=934231760831^1  T  e=1  v3(o)=0  index=6  class private
+n=70 k=1 leg- q=53 s=55
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=11^1  P  order 1  class pin
+n=70 k=1 leg- q=181 s=-179  (slot prime)
+    d=179^1  F  e=0  v3(o)=0  index=2  class private
+n=70 k=1 leg- q=7723 s=-7721
+    d=7^1  T  e=0  v3(o)=0  index=2  class private
+    d=1103^1  F  e=0  v3(o)=0  index=2  class private
+n=70 k=1 leg+ q=74086741 s=-74086739
+    d=53^1  T  e=3  v3(o)=2  index=3  class leg
+    d=181^1  F  e=2  v3(o)=2  index=10  class leg
+    d=7723^1  F  e=3  v3(o)=2  index=429  class leg
+n=70 k=2 leg- q=406650635662343783763779 s=406650635662343783763781
+    d=107^1  T  e=3  v3(o)=3  index=4  class leg
+    d=34804385423^1  T  e=3  v3(o)=3  index=1289051312  class leg
+    d=109195240321^1  F  e=3  v3(o)=3  index=4044268160  class leg
+n=70 k=2 leg+ q=107 s=109  (slot prime)
+    d=109^1  F  e=3  v3(o)=3  index=1  class private
+n=70 k=2 leg+ q=34804385423 s=34804385425
+    d=5^2  F  e=0  v3(o)=0  index=1  class slot
+    d=1392175417^1  F  e=1  v3(o)=0  index=3  class private
+n=70 k=2 leg+ q=109195240321 s=-109195240319
+    d=11^1  P  order 1  class pin
+    d=97^1  F  e=1  v3(o)=0  index=3  class private
+    d=1993^1  F  e=1  v3(o)=1  index=1  class private
+    d=51349^1  F  e=1  v3(o)=1  index=11  class private
+n=72 k=1 leg- q=359 s=361
+    d=19^2  T  e=0  v3(o)=0  index=4  class slot
+n=72 k=1 leg- q=224569 s=-224567
+    d=7^2  P  order 2  class pin
+    d=4583^1  F  e=0  v3(o)=0  index=2  class private
+n=72 k=1 leg+ q=17 s=19  (slot prime)
+    d=19^1  T  e=0  v3(o)=0  index=4  class slot
+n=72 k=1 leg+ q=199 s=-197  (slot prime)
+    d=197^1  F  e=0  v3(o)=0  index=4  class private
+n=72 k=1 leg+ q=23831 s=23833  (slot prime)
+    d=23833^1  F  e=2  v3(o)=2  index=1  class private
+n=72 k=2 leg- q=47737 s=-47735
+    d=5^1  P  order 1  class pin
+    d=9547^1  F  e=1  v3(o)=1  index=1  class private
+n=72 k=2 leg- q=95257 s=-95255
+    d=5^1  P  order 1  class pin
+    d=19051^1  T  e=0  v3(o)=0  index=4  class private
+n=72 k=2 leg- q=3152251 s=-3152249  (slot prime)
+    d=3152249^1  T  e=3  v3(o)=3  index=10  class private
+n=72 k=2 leg- q=36556109 s=36556111
+    d=37^1  T  e=0  v3(o)=0  index=2  class private
+    d=173^1  F  e=0  v3(o)=0  index=2  class private
+    d=5711^1  F  e=0  v3(o)=0  index=1  class private
+n=72 k=2 leg+ q=524001798006763948502833 s=-524001798006763948502831
+    d=47737^1  F  e=3  v3(o)=3  index=884  class leg
+    d=95257^1  F  e=5  v3(o)=3  index=1764  class leg
+    d=3152251^1  F  e=3  v3(o)=3  index=58375  class leg
+    d=36556109^1  T  e=4  v3(o)=3  index=676965  class leg
+n=77 k=1 leg- q=17 s=19  (slot prime)
+    d=19^1  T  e=0  v3(o)=0  index=1  class private
+n=77 k=1 leg- q=5800573 s=-5800571
+    d=7^2  T  e=0  v3(o)=0  index=2  class slot
+    d=43^1  F  e=1  v3(o)=1  index=1  class private
+    d=2753^1  F  e=0  v3(o)=0  index=1  class private
+n=77 k=1 leg+ q=1567 s=-1565
+    d=5^1  P  order 1  class pin
+    d=313^1  F  e=1  v3(o)=0  index=6  class private
+n=77 k=1 leg+ q=62929 s=-62927  (slot prime)
+    d=62927^1  F  e=0  v3(o)=0  index=1  class private
+n=77 k=2 leg- q=107 s=109  (slot prime)
+    d=109^1  T  e=0  v3(o)=0  index=2  class private
+n=77 k=2 leg- q=271 s=-269  (slot prime)
+    d=269^1  T  e=3  v3(o)=3  index=1  class private
+n=77 k=2 leg- q=33067883507854119913 s=-33067883507854119911
+    d=7^1  T  e=0  v3(o)=0  index=2  class slot
+    d=53^1  F  e=0  v3(o)=0  index=4  class private
+    d=1747^1  T  e=0  v3(o)=0  index=46  class private
+    d=51019897811503^1  F  e=1  v3(o)=0  index=6  class private
+n=77 k=2 leg+ q=1177739 s=1177741  (slot prime)
+    d=1177741^1  F  e=4  v3(o)=4  index=4  class private
+n=77 k=2 leg+ q=814161217449066317 s=814161217449066319
+    d=7^1  T  e=0  v3(o)=0  index=2  class slot
+    d=116308745349866617^1  F  e=1  v3(o)=1  index=1  class private
+n=87 k=1 leg- q=71 s=73  (slot prime)
+    d=73^1  T  e=0  v3(o)=0  index=1  class private
+n=87 k=1 leg- q=109 s=-107  (slot prime)
+    d=107^1  T  e=3  v3(o)=2  index=3  class private
+n=87 k=1 leg- q=18379 s=-18377
+    d=17^1  F  e=0  v3(o)=0  index=1  class slot
+    d=23^1  T  e=1  v3(o)=1  index=2  class private
+    d=47^1  F  e=0  v3(o)=0  index=2  class slot
+n=87 k=1 leg+ q=19 s=-17  (slot prime)
+    d=17^1  F  e=0  v3(o)=0  index=1  class slot
+n=87 k=1 leg+ q=89 s=91
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=13^1  P  order 1  class pin
+n=87 k=1 leg+ q=233 s=235
+    d=5^1  P  order 1  class pin
+    d=47^1  F  e=0  v3(o)=0  index=2  class slot
+n=87 k=2 leg- q=2877532135606369088266121 s=2877532135606369088266123
+    d=701^1  T  e=3  v3(o)=3  index=26  class leg
+    d=626723^1  T  e=3  v3(o)=3  index=23212  class leg
+    d=6549777264437101^1  F  e=4  v3(o)=3  index=242584343127300  class leg
+n=87 k=2 leg+ q=701 s=703
+    d=19^1  F  e=2  v3(o)=2  index=2  class leg
+    d=37^1  F  e=2  v3(o)=2  index=1  class private
+n=87 k=2 leg+ q=626723 s=626725
+    d=5^2  P  order 1  class pin
+    d=11^1  T  e=1  v3(o)=1  index=1  class slot
+    d=43^1  T  e=0  v3(o)=0  index=1  class private
+    d=53^1  F  e=0  v3(o)=0  index=2  class private
+n=87 k=2 leg+ q=6549777264437101 s=-6549777264437099
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=11^1  T  e=1  v3(o)=1  index=1  class slot
+    d=337^1  T  e=0  v3(o)=0  index=2  class private
+    d=28843^1  F  e=1  v3(o)=1  index=38  class private
+    d=8751157^1  T  e=0  v3(o)=0  index=13  class private
+n=95 k=1 leg- q=89 s=91
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=13^1  P  order 2  class pin
+n=95 k=1 leg- q=2080801 s=-2080799
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=297257^1  T  e=1  v3(o)=1  index=2  class private
+n=95 k=1 leg+ q=73 s=-71  (slot prime)
+    d=71^1  P  order 1  class pin
+n=95 k=1 leg+ q=1531 s=-1529
+    d=11^1  P  order 2  class pin
+    d=139^1  T  e=0  v3(o)=0  index=4  class private
+n=95 k=1 leg+ q=1657 s=-1655
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=331^1  T  e=0  v3(o)=0  index=2  class private
+n=95 k=2 leg- q=271 s=-269  (slot prime)
+    d=269^1  F  e=0  v3(o)=0  index=2  class private
+n=95 k=2 leg- q=84131 s=84133
+    d=7^2  T  e=0  v3(o)=0  index=1  class slot
+    d=17^1  F  e=0  v3(o)=0  index=1  class private
+    d=101^1  F  e=0  v3(o)=0  index=1  class private
+n=95 k=2 leg- q=278571272951729629 s=-278571272951729627
+    d=5417^1  T  e=2  v3(o)=1  index=42  class private
+    d=802181^1  T  e=1  v3(o)=1  index=1  class private
+    d=64106951^1  T  e=1  v3(o)=1  index=2  class private
+n=95 k=2 leg+ q=757 s=-755
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=151^1  F  e=1  v3(o)=1  index=1  class private
+n=95 k=2 leg+ q=910711 s=-910709  (slot prime)
+    d=910709^1  F  e=0  v3(o)=0  index=2  class private
+n=95 k=2 leg+ q=9973853 s=9973855
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=509^1  F  e=0  v3(o)=0  index=1  class private
+    d=3919^1  F  e=1  v3(o)=1  index=2  class private
+n=95 k=2 leg+ q=923681501 s=923681503  (slot prime)
+    d=923681503^1  T  e=0  v3(o)=0  index=2  class private
+n=100 k=1 leg- q=215998199 s=215998201  (slot prime)
+    d=215998201^1  F  e=2  v3(o)=2  index=23999800  class leg
+n=100 k=1 leg+ q=215998201 s=-215998199  (slot prime)
+    d=215998199^1  T  e=2  v3(o)=2  index=11999900  class leg
+n=100 k=2 leg- q=53 s=55
+    d=5^1  F  e=0  v3(o)=0  index=1  class private
+    d=11^1  T  e=1  v3(o)=1  index=1  class private
+n=100 k=2 leg- q=190140453956594594717083 s=-190140453956594594717081
+    d=173^1  T  e=1  v3(o)=1  index=2  class private
+    d=509^1  F  e=0  v3(o)=0  index=2  class private
+    d=5441^1  T  e=1  v3(o)=0  index=6  class private
+    d=18307^1  T  e=0  v3(o)=0  index=4  class private
+    d=21677776459^1  T  e=0  v3(o)=0  index=4  class private
+n=100 k=2 leg+ q=6272938081 s=-6272938079
+    d=37^1  T  e=0  v3(o)=0  index=2  class private
+    d=169538867^1  T  e=2  v3(o)=2  index=1  class private
+n=100 k=2 leg+ q=1606495063329721 s=-1606495063329719
+    d=139^1  F  e=1  v3(o)=0  index=6  class private
+    d=11557518441221^1  F  e=0  v3(o)=0  index=2  class private
+n=103 k=1 leg- q=19 s=-17  (slot prime)
+    d=17^1  F  e=0  v3(o)=0  index=2  class slot
+n=103 k=1 leg- q=73 s=-71  (slot prime)
+    d=71^1  T  e=2  v3(o)=2  index=1  class private
+n=103 k=1 leg- q=379 s=-377
+    d=13^1  T  e=0  v3(o)=0  index=2  class private
+    d=29^1  T  e=1  v3(o)=1  index=1  class private
+n=103 k=1 leg- q=449 s=451
+    d=11^1  P  order 1  class pin
+    d=41^1  F  e=0  v3(o)=0  index=2  class slot
+n=103 k=1 leg+ q=53 s=55
+    d=5^1  P  order 2  class pin
+    d=11^1  P  order 1  class pin
+n=103 k=1 leg+ q=271 s=-269  (slot prime)
+    d=269^1  T  e=3  v3(o)=3  index=5  class leg
+n=103 k=1 leg+ q=16433 s=16435
+    d=5^1  P  order 2  class pin
+    d=19^1  F  e=2  v3(o)=2  index=1  class leg
+    d=173^1  F  e=0  v3(o)=0  index=1  class private
+n=103 k=2 leg- q=269 s=271  (slot prime)
+    d=271^1  F  e=3  v3(o)=2  index=30  class leg
+n=103 k=2 leg- q=8369 s=8371
+    d=11^1  P  order 1  class pin
+    d=761^1  T  e=1  v3(o)=1  index=1  class private
+n=103 k=2 leg- q=24407 s=24409
+    d=7^1  P  order 1  class pin
+    d=11^1  P  order 1  class pin
+    d=317^1  F  e=0  v3(o)=0  index=1  class private
+n=103 k=2 leg- q=608147 s=608149
+    d=43^1  T  e=0  v3(o)=0  index=1  class private
+    d=14143^1  F  e=1  v3(o)=0  index=6  class private
+n=103 k=2 leg- q=393493193 s=393493195
+    d=5^1  P  order 2  class pin
+    d=41^1  F  e=0  v3(o)=0  index=2  class slot
+    d=1919479^1  F  e=1  v3(o)=1  index=22  class private
+n=103 k=2 leg+ q=109 s=-107  (slot prime)
+    d=107^1  F  e=0  v3(o)=0  index=2  class private
+n=103 k=2 leg+ q=673811 s=673813
+    d=7^1  P  order 1  class pin
+    d=96259^1  F  e=1  v3(o)=1  index=1  class private
+n=103 k=2 leg+ q=219857489 s=219857491
+    d=7^1  P  order 1  class pin
+    d=281^1  T  e=1  v3(o)=1  index=2  class private
+    d=111773^1  T  e=1  v3(o)=1  index=1  class private
+n=103 k=2 leg+ q=814292029 s=-814292027
+    d=17^1  F  e=0  v3(o)=0  index=2  class slot
+    d=751^1  T  e=0  v3(o)=0  index=1  class private
+    d=63781^1  T  e=0  v3(o)=0  index=2  class private
+n=107 k=1 leg- q=264607361 s=264607363
+    d=17^1  T  e=2  v3(o)=2  index=2  class leg
+    d=2089^1  F  e=2  v3(o)=2  index=232  class leg
+    d=7451^1  T  e=4  v3(o)=2  index=828  class leg
+n=107 k=1 leg+ q=17 s=19  (slot prime)
+    d=19^1  T  e=0  v3(o)=0  index=2  class private
+n=107 k=1 leg+ q=2089 s=-2087  (slot prime)
+    d=2087^1  F  e=0  v3(o)=0  index=1  class private
+n=107 k=1 leg+ q=7451 s=7453
+    d=29^1  T  e=1  v3(o)=1  index=2  class private
+    d=257^1  F  e=0  v3(o)=0  index=1  class private
+n=107 k=2 leg- q=53 s=55
+    d=5^1  P  order 1  class pin
+    d=11^1  F  e=0  v3(o)=0  index=1  class private
+n=107 k=2 leg- q=42281 s=42283  (slot prime)
+    d=42283^1  T  e=0  v3(o)=0  index=1  class private
+n=107 k=2 leg- q=8267698854731287637 s=8267698854731287639
+    d=408019^1  T  e=0  v3(o)=0  index=2  class private
+    d=20263024159981^1  F  e=1  v3(o)=1  index=1  class private
+n=107 k=2 leg+ q=163 s=-161
+    d=7^1  P  order 2  class pin
+    d=23^1  P  order 2  class pin
+n=107 k=2 leg+ q=7522847 s=7522849
+    d=107^1  T  e=3  v3(o)=0  index=27  class private
+    d=167^1  F  e=0  v3(o)=0  index=1  class private
+    d=421^1  F  e=1  v3(o)=1  index=5  class private
+n=107 k=2 leg+ q=67132369 s=-67132367
+    d=5011^1  T  e=0  v3(o)=0  index=2  class private
+    d=13397^1  F  e=0  v3(o)=0  index=4  class private
+n=107 k=2 leg+ q=225062927 s=225062929
+    d=7^2  P  order 2  class pin
+    d=13^1  T  e=0  v3(o)=0  index=1  class private
+    d=353317^1  F  e=1  v3(o)=0  index=6  class private
+n=110 k=1 leg- q=269 s=271  (slot prime)
+    d=271^1  F  e=3  v3(o)=3  index=1  class private
+n=110 k=1 leg- q=1068751 s=-1068749
+    d=11^1  T  e=1  v3(o)=0  index=3  class slot
+    d=97159^1  F  e=1  v3(o)=1  index=2  class private
+n=110 k=1 leg+ q=17 s=19  (slot prime)
+    d=19^1  T  e=0  v3(o)=0  index=4  class slot
+n=110 k=1 leg+ q=163 s=-161
+    d=7^1  P  order 1  class pin
+    d=23^1  T  e=1  v3(o)=1  index=2  class private
+n=110 k=1 leg+ q=359 s=361
+    d=19^2  T  e=0  v3(o)=0  index=4  class slot
+n=110 k=2 leg- q=10151 s=10153
+    d=11^1  T  e=1  v3(o)=0  index=3  class slot
+    d=13^1  T  e=0  v3(o)=0  index=2  class private
+    d=71^1  T  e=2  v3(o)=2  index=1  class private
+n=110 k=2 leg- q=24348817 s=-24348815
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=4869763^1  T  e=0  v3(o)=0  index=2  class private
+n=110 k=2 leg- q=96139033858117 s=-96139033858115
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=197^1  F  e=0  v3(o)=0  index=1  class private
+    d=937^1  T  e=0  v3(o)=0  index=1  class private
+    d=104165507^1  T  e=1  v3(o)=1  index=1  class private
+n=110 k=2 leg+ q=12494093671 s=-12494093669
+    d=229^1  T  e=0  v3(o)=0  index=2  class private
+    d=2309^1  T  e=1  v3(o)=1  index=1  class private
+    d=23629^1  F  e=1  v3(o)=1  index=22  class private
+n=110 k=2 leg+ q=1901873771594371 s=-1901873771594369
+    d=59^1  T  e=1  v3(o)=1  index=5  class private
+    d=1725967^1  F  e=2  v3(o)=2  index=2  class private
+    d=18676573^1  F  e=1  v3(o)=1  index=4  class private
+n=135 k=1 leg- q=19 s=-17  (slot prime)
+    d=17^1  F  e=0  v3(o)=0  index=2  class slot
+n=135 k=1 leg- q=1151 s=1153  (slot prime)
+    d=1153^1  F  e=2  v3(o)=1  index=3  class private
+n=135 k=1 leg- q=1279 s=-1277  (slot prime)
+    d=1277^1  F  e=0  v3(o)=0  index=1  class private
+n=135 k=1 leg+ q=531438571 s=-531438569
+    d=19^2  F  e=2  v3(o)=2  index=1  class leg
+    d=1151^1  T  e=2  v3(o)=2  index=64  class leg
+    d=1279^1  F  e=2  v3(o)=2  index=71  class leg
+n=135 k=2 leg- q=19763 s=19765
+    d=5^1  F  e=0  v3(o)=0  index=1  class private
+    d=59^1  F  e=0  v3(o)=0  index=2  class private
+    d=67^1  T  e=0  v3(o)=0  index=1  class slot
+n=135 k=2 leg- q=100547 s=100549  (slot prime)
+    d=100549^1  T  e=0  v3(o)=0  index=2  class private
+n=135 k=2 leg- q=237401819 s=237401821
+    d=17^1  F  e=0  v3(o)=0  index=2  class slot
+    d=227^1  T  e=1  v3(o)=1  index=2  class private
+    d=61519^1  F  e=1  v3(o)=1  index=1  class private
+n=135 k=2 leg- q=318165571 s=-318165569
+    d=61^1  F  e=1  v3(o)=0  index=12  class private
+    d=1031^1  T  e=1  v3(o)=1  index=1  class private
+    d=5059^1  T  e=0  v3(o)=0  index=2  class private
+n=135 k=2 leg+ q=109 s=-107  (slot prime)
+    d=107^1  F  e=0  v3(o)=0  index=1  class private
+n=135 k=2 leg+ q=5563 s=-5561
+    d=67^1  T  e=0  v3(o)=0  index=1  class slot
+    d=83^1  F  e=0  v3(o)=0  index=2  class private
+n=135 k=2 leg+ q=10531 s=-10529  (slot prime)
+    d=10529^1  T  e=4  v3(o)=2  index=9  class private
+n=135 k=2 leg+ q=23504663704008583 s=-23504663704008581  (slot prime)
+    d=23504663704008581^1  T  e=4  v3(o)=4  index=1  class private
+n=137 k=1 leg- q=12959 s=12961
+    d=13^1  T  e=0  v3(o)=0  index=1  class private
+    d=997^1  F  e=1  v3(o)=0  index=12  class private
+n=137 k=1 leg- q=42859 s=-42857
+    d=17^1  F  e=0  v3(o)=0  index=2  class slot
+    d=2521^1  F  e=2  v3(o)=2  index=2  class private
+n=137 k=1 leg+ q=71 s=73  (slot prime)
+    d=73^1  F  e=2  v3(o)=2  index=1  class private
+n=137 k=1 leg+ q=197 s=199  (slot prime)
+    d=199^1  T  e=0  v3(o)=0  index=2  class private
+n=137 k=1 leg+ q=39709 s=-39707
+    d=59^1  F  e=0  v3(o)=0  index=2  class private
+    d=673^1  F  e=1  v3(o)=0  index=6  class private
+n=137 k=2 leg- q=335622907 s=-335622905
+    d=5^1  P  order 1  class pin
+    d=227^1  T  e=1  v3(o)=1  index=1  class private
+    d=295703^1  T  e=3  v3(o)=3  index=1  class private
+n=137 k=2 leg- q=510492044452153103 s=510492044452153105
+    d=5^1  P  order 1  class pin
+    d=102098408890430621^1  F  e=0  v3(o)=0  index=1  class private
+n=137 k=2 leg+ q=107 s=109  (slot prime)
+    d=109^1  T  e=0  v3(o)=0  index=2  class private
+n=137 k=2 leg+ q=63667 s=-63665
+    d=5^1  P  order 1  class pin
+    d=7^1  T  e=0  v3(o)=0  index=1  class private
+    d=17^1  F  e=0  v3(o)=0  index=2  class slot
+    d=107^1  T  e=3  v3(o)=3  index=4  class leg
+n=137 k=2 leg+ q=25150255947586639367 s=25150255947586639369
+    d=29^1  F  e=0  v3(o)=0  index=1  class private
+    d=103^1  P  order 2  class pin
+    d=157^1  F  e=1  v3(o)=1  index=4  class private
+    d=307^1  F  e=2  v3(o)=0  index=9  class private
+    d=174690448013^1  F  e=0  v3(o)=0  index=4  class private
+n=138 k=1 leg- q=37 s=-35
+    d=5^1  P  order 2  class pin
+    d=7^1  P  order 1  class pin
+n=138 k=1 leg- q=73 s=-71  (slot prime)
+    d=71^1  F  e=0  v3(o)=0  index=2  class private
+n=138 k=1 leg- q=2879 s=2881
+    d=43^1  F  e=1  v3(o)=1  index=2  class private
+    d=67^1  F  e=1  v3(o)=0  index=6  class private
+n=138 k=1 leg+ q=181 s=-179  (slot prime)
+    d=179^1  T  e=2  v3(o)=2  index=1  class private
+n=138 k=1 leg+ q=3136249 s=-3136247
+    d=103^1  T  e=0  v3(o)=0  index=1  class private
+    d=30449^1  F  e=0  v3(o)=0  index=1  class private
+n=138 k=2 leg- q=116127217 s=-116127215
+    d=5^1  P  order 2  class pin
+    d=23225443^1  F  e=1  v3(o)=0  index=3  class private
+n=138 k=2 leg- q=142379317 s=-142379315
+    d=5^1  P  order 2  class pin
+    d=13^1  F  e=1  v3(o)=1  index=1  class private
+    d=23^1  T  e=1  v3(o)=0  index=6  class private
+    d=131^1  T  e=1  v3(o)=1  index=4  class private
+    d=727^1  T  e=0  v3(o)=0  index=4  class private
+n=138 k=2 leg- q=11063343743 s=11063343745
+    d=5^1  P  order 2  class pin
+    d=347^1  F  e=0  v3(o)=0  index=2  class private
+    d=383^1  T  e=1  v3(o)=0  index=6  class private
+    d=16649^1  F  e=0  v3(o)=0  index=8  class private
+n=138 k=2 leg+ q=107 s=109  (slot prime)
+    d=109^1  T  e=0  v3(o)=0  index=5  class private
+n=138 k=2 leg+ q=40177 s=-40175
+    d=5^2  P  order 2  class pin
+    d=1607^1  T  e=1  v3(o)=0  index=6  class private
+n=138 k=2 leg+ q=42550635148624319111 s=42550635148624319113
+    d=223^1  F  e=1  v3(o)=1  index=1  class private
+    d=13513^1  F  e=1  v3(o)=0  index=12  class private
+    d=14120478286687^1  F  e=2  v3(o)=1  index=3  class private
+n=143 k=1 leg- q=631626137 s=631626139
+    d=19^1  F  e=2  v3(o)=2  index=2  class leg
+    d=33243481^1  F  e=3  v3(o)=2  index=3693720  class leg
+n=143 k=1 leg+ q=19 s=-17  (slot prime)
+    d=17^1  F  e=0  v3(o)=0  index=1  class private
+n=143 k=1 leg+ q=33243481 s=-33243479
+    d=3761^1  T  e=2  v3(o)=2  index=1  class private
+    d=8839^1  T  e=0  v3(o)=0  index=5  class private
+n=143 k=2 leg- q=1297 s=-1295
+    d=5^1  P  order 2  class pin
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=37^1  T  e=0  v3(o)=0  index=2  class private
+n=143 k=2 leg- q=909253 s=-909251
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=129893^1  T  e=1  v3(o)=0  index=6  class private
+n=143 k=2 leg- q=391835881 s=-391835879
+    d=19^1  F  e=2  v3(o)=2  index=2  class leg
+    d=61^1  F  e=1  v3(o)=1  index=1  class private
+    d=149^1  F  e=0  v3(o)=0  index=1  class private
+    d=2269^1  T  e=0  v3(o)=0  index=1  class private
+n=143 k=2 leg- q=545319917 s=545319919
+    d=1213^1  F  e=1  v3(o)=0  index=3  class private
+    d=449563^1  F  e=1  v3(o)=1  index=2  class private
+n=143 k=2 leg+ q=109 s=-107  (slot prime)
+    d=107^1  P  order 1  class pin
+n=143 k=2 leg+ q=27647 s=27649
+    d=43^1  P  order 2  class pin
+    d=643^1  F  e=1  v3(o)=1  index=2  class private
+n=143 k=2 leg+ q=72739 s=-72737
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=10391^1  T  e=1  v3(o)=1  index=2  class private
+n=143 k=2 leg+ q=1149578001564947 s=1149578001564949
+    d=11^1  T  e=1  v3(o)=0  index=3  class private
+    d=23563^1  T  e=0  v3(o)=0  index=1  class private
+    d=4435220093^1  T  e=1  v3(o)=1  index=1  class private
+n=147 k=1 leg- q=71 s=73  (slot prime)
+    d=73^1  F  e=2  v3(o)=2  index=2  class private
+n=147 k=1 leg- q=251 s=253
+    d=11^1  P  order 1  class pin
+    d=23^1  T  e=1  v3(o)=1  index=1  class private
+n=147 k=1 leg- q=38501 s=38503
+    d=139^1  T  e=0  v3(o)=0  index=1  class private
+    d=277^1  T  e=0  v3(o)=0  index=1  class private
+n=147 k=1 leg+ q=20717 s=20719  (slot prime)
+    d=20719^1  F  e=2  v3(o)=2  index=2  class private
+n=147 k=1 leg+ q=33119 s=33121
+    d=11^1  P  order 1  class pin
+    d=3011^1  T  e=1  v3(o)=0  index=3  class private
+n=147 k=2 leg- q=323007228725767483055559281 s=323007228725767483055559283
+    d=53^1  T  e=3  v3(o)=3  index=2  class leg
+    d=6094476013693726095387911^1  T  e=3  v3(o)=3  index=225721333840508373903256  class leg
+n=147 k=2 leg+ q=53 s=55
+    d=5^1  P  order 1  class pin
+    d=11^1  P  order 1  class pin
+n=147 k=2 leg+ q=6094476013693726095387911 s=6094476013693726095387913
+    d=31^1  T  e=0  v3(o)=0  index=2  class private
+    d=196596000441733099851223^1  F  e=1  v3(o)=1  index=1  class private
+n=170 k=1 leg- q=89 s=91
+    d=7^1  P  order 2  class pin
+    d=13^1  T  e=0  v3(o)=0  index=1  class private
+n=170 k=1 leg- q=11923651 s=-11923649
+    d=127^1  T  e=0  v3(o)=0  index=1  class slot
+    d=93887^1  F  e=0  v3(o)=0  index=2  class private
+n=170 k=1 leg+ q=809 s=811  (slot prime)
+    d=811^1  F  e=4  v3(o)=4  index=1  class private
+n=170 k=1 leg+ q=1311749 s=1311751
+    d=7^1  P  order 2  class pin
+    d=187393^1  T  e=0  v3(o)=0  index=1  class private
+n=170 k=2 leg- q=1195082230481112218330169179 s=1195082230481112218330169181
+    d=541^1  F  e=3  v3(o)=3  index=20  class leg
+    d=2161^1  F  e=3  v3(o)=3  index=80  class leg
+    d=1022223255716240272081^1  F  e=4  v3(o)=3  index=37860120582082973040  class leg
+n=170 k=2 leg+ q=541 s=-539
+    d=7^2  P  order 2  class pin
+    d=11^1  F  e=0  v3(o)=0  index=1  class slot
+n=170 k=2 leg+ q=2161 s=-2159
+    d=17^1  F  e=0  v3(o)=0  index=4  class private
+    d=127^1  T  e=0  v3(o)=0  index=1  class slot
+n=170 k=2 leg+ q=1022223255716240272081 s=-1022223255716240272079
+    d=7^2  P  order 2  class pin
+    d=11^1  F  e=0  v3(o)=0  index=1  class slot
+    d=214087^1  F  e=1  v3(o)=1  index=1  class private
+    d=8858632703803^1  T  e=0  v3(o)=0  index=1  class private
+n=172 k=1 leg- q=631 s=-629
+    d=17^1  F  e=0  v3(o)=0  index=1  class private
+    d=37^1  F  e=2  v3(o)=2  index=1  class slot
+n=172 k=1 leg- q=1741841 s=1741843
+    d=71^1  F  e=0  v3(o)=0  index=2  class private
+    d=24533^1  F  e=0  v3(o)=0  index=2  class private
+n=172 k=1 leg+ q=89 s=91
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=13^1  T  e=0  v3(o)=0  index=1  class private
+n=172 k=1 leg+ q=1801 s=-1799
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=257^1  T  e=1  v3(o)=1  index=1  class private
+n=172 k=1 leg+ q=6857 s=6859
+    d=19^3  T  e=0  v3(o)=0  index=1  class slot
+n=172 k=2 leg- q=235357012207 s=-235357012205
+    d=5^1  P  order 1  class pin
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=6724486063^1  F  e=2  v3(o)=1  index=3  class private
+n=172 k=2 leg- q=5641394404449833 s=5641394404449835
+    d=5^1  P  order 1  class pin
+    d=149^1  T  e=1  v3(o)=1  index=2  class private
+    d=7572341482483^1  T  e=0  v3(o)=0  index=1  class private
+n=172 k=2 leg+ q=40979681 s=40979683
+    d=37^1  F  e=2  v3(o)=2  index=1  class slot
+    d=103^1  P  order 1  class pin
+    d=10753^1  F  e=1  v3(o)=1  index=1  class private
+n=172 k=2 leg+ q=66272093 s=66272095
+    d=5^1  P  order 1  class pin
+    d=19^1  T  e=0  v3(o)=0  index=1  class slot
+    d=697601^1  T  e=1  v3(o)=0  index=6  class private
+n=172 k=2 leg+ q=488893592701 s=-488893592699
+    d=19^1  T  e=0  v3(o)=0  index=1  class slot
+    d=337^1  F  e=1  v3(o)=1  index=7  class private
+    d=577^1  T  e=0  v3(o)=0  index=1  class private
+    d=132329^1  F  e=0  v3(o)=0  index=1  class private
+n=175 k=1 leg- q=37 s=-35
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=7^1  T  e=0  v3(o)=0  index=2  class slot
+n=175 k=1 leg- q=31287077 s=31287079  (slot prime)
+    d=31287079^1  F  e=2  v3(o)=2  index=2  class private
+n=175 k=1 leg+ q=17 s=19  (slot prime)
+    d=19^1  T  e=0  v3(o)=0  index=2  class slot
+n=175 k=1 leg+ q=6661 s=-6659  (slot prime)
+    d=6659^1  F  e=0  v3(o)=0  index=2  class private
+n=175 k=1 leg+ q=10223 s=10225
+    d=5^2  F  e=0  v3(o)=0  index=1  class slot
+    d=409^1  T  e=0  v3(o)=0  index=5  class private
+n=175 k=2 leg- q=43793 s=43795
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=19^1  T  e=0  v3(o)=0  index=2  class slot
+    d=461^1  F  e=0  v3(o)=0  index=2  class private
+n=175 k=2 leg- q=58707274501 s=-58707274499
+    d=1447^1  T  e=0  v3(o)=0  index=1  class private
+    d=40571717^1  T  e=1  v3(o)=1  index=2  class private
+n=175 k=2 leg- q=603397533493 s=-603397533491
+    d=1901^1  T  e=1  v3(o)=1  index=1  class private
+    d=317410591^1  F  e=1  v3(o)=1  index=7  class private
+n=175 k=2 leg+ q=10661795587 s=-10661795585
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=7^2  T  e=0  v3(o)=0  index=2  class slot
+    d=71^1  F  e=0  v3(o)=0  index=2  class private
+    d=612923^1  T  e=1  v3(o)=0  index=3  class private
+n=175 k=2 leg+ q=145502278621876873 s=-145502278621876871
+    d=19^1  T  e=0  v3(o)=0  index=2  class slot
+    d=37^1  F  e=2  v3(o)=2  index=2  class leg
+    d=43^1  T  e=0  v3(o)=0  index=1  class private
+    d=47^1  F  e=0  v3(o)=0  index=2  class private
+    d=83873^1  T  e=1  v3(o)=1  index=1  class private
+    d=1221029^1  T  e=2  v3(o)=2  index=2  class private
+n=177 k=1 leg- q=18541 s=-18539  (slot prime)
+    d=18539^1  T  e=2  v3(o)=2  index=1  class private
+n=177 k=1 leg- q=64601 s=64603
+    d=7^1  P  order 2  class pin
+    d=11^1  T  e=1  v3(o)=1  index=1  class private
+    d=839^1  F  e=0  v3(o)=0  index=2  class private
+n=177 k=1 leg+ q=1197767143 s=-1197767141
+    d=18541^1  F  e=2  v3(o)=2  index=1030  class leg
+    d=64601^1  T  e=2  v3(o)=2  index=3589  class leg
+n=177 k=2 leg- q=1718371990665194073844925861 s=1718371990665194073844925863
+    d=107^1  T  e=3  v3(o)=3  index=4  class leg
+    d=809^1  T  e=4  v3(o)=3  index=30  class leg
+    d=523437877^1  F  e=4  v3(o)=3  index=19386588  class leg
+    d=37924489193113^1  F  e=3  v3(o)=3  index=1404610710856  class leg
+n=177 k=2 leg+ q=107 s=109  (slot prime)
+    d=109^1  T  e=0  v3(o)=0  index=10  class private
+n=177 k=2 leg+ q=809 s=811  (slot prime)
+    d=811^1  T  e=0  v3(o)=0  index=1  class private
+n=177 k=2 leg+ q=523437877 s=-523437875
+    d=5^3  P  order 1  class pin
+    d=4187503^1  T  e=0  v3(o)=0  index=1  class private
+n=177 k=2 leg+ q=37924489193113 s=-37924489193111
+    d=29^2  F  e=0  v3(o)=0  index=4  class private
+    d=101^1  T  e=1  v3(o)=0  index=6  class private
+    d=139^1  T  e=0  v3(o)=0  index=4  class private
+    d=3212089^1  T  e=0  v3(o)=0  index=1  class private
+n=182 k=1 leg- q=17 s=19  (slot prime)
+    d=19^1  F  e=2  v3(o)=2  index=2  class leg
+n=182 k=1 leg- q=557 s=559
+    d=13^1  F  e=1  v3(o)=0  index=3  class slot
+    d=43^1  T  e=0  v3(o)=0  index=1  class private
+n=182 k=1 leg- q=137519 s=137521
+    d=113^1  T  e=1  v3(o)=1  index=2  class private
+    d=1217^1  F  e=0  v3(o)=0  index=4  class private
+n=182 k=1 leg+ q=19 s=-17  (slot prime)
+    d=17^1  T  e=2  v3(o)=2  index=1  class leg
+n=182 k=1 leg+ q=68535127 s=-68535125
+    d=5^3  P  order 1  class pin
+    d=151^1  T  e=0  v3(o)=0  index=8  class private
+    d=3631^1  T  e=0  v3(o)=0  index=1  class private
+n=182 k=2 leg- q=467511867397 s=-467511867395
+    d=5^1  P  order 1  class pin
+    d=421^1  T  e=0  v3(o)=0  index=2  class private
+    d=222095899^1  F  e=3  v3(o)=2  index=6  class private
+n=182 k=2 leg- q=4722889971215303 s=4722889971215305
+    d=5^1  P  order 1  class pin
+    d=944577994243061^1  T  e=1  v3(o)=1  index=1  class private
+n=182 k=2 leg+ q=379 s=-377
+    d=13^1  F  e=1  v3(o)=0  index=3  class slot
+    d=29^1  F  e=0  v3(o)=0  index=1  class private
+n=182 k=2 leg+ q=5825876279560501010747167 s=-5825876279560501010747165
+    d=5^1  P  order 1  class pin
+    d=61^1  T  e=0  v3(o)=0  index=2  class private
+    d=10423103^1  T  e=1  v3(o)=1  index=2  class private
+    d=1832586102572051^1  T  e=1  v3(o)=1  index=2  class private
+n=192 k=1 leg- q=19 s=-17  (slot prime)
+    d=17^1  T  e=2  v3(o)=2  index=2  class leg
+n=192 k=1 leg- q=53 s=55
+    d=5^1  P  order 1  class pin
+    d=11^1  F  e=0  v3(o)=0  index=1  class private
+n=192 k=1 leg- q=71 s=73  (slot prime)
+    d=73^1  T  e=0  v3(o)=0  index=1  class private
+n=192 k=1 leg- q=21383 s=21385
+    d=5^1  P  order 1  class pin
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=13^1  T  e=0  v3(o)=0  index=2  class private
+    d=47^1  F  e=0  v3(o)=0  index=1  class private
+n=192 k=1 leg+ q=17 s=19  (slot prime)
+    d=19^1  F  e=2  v3(o)=2  index=1  class leg
+n=192 k=1 leg+ q=37 s=-35
+    d=5^1  P  order 1  class pin
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+n=192 k=1 leg+ q=2430557 s=2430559
+    d=67^1  T  e=0  v3(o)=0  index=4  class private
+    d=36277^1  T  e=0  v3(o)=0  index=2  class private
+n=192 k=2 leg- q=109 s=-107  (slot prime)
+    d=107^1  F  e=0  v3(o)=0  index=1  class private
+n=192 k=2 leg- q=32782560290389007803642139 s=32782560290389007803642141
+    d=263^1  F  e=0  v3(o)=0  index=2  class private
+    d=5557^1  T  e=0  v3(o)=0  index=7  class private
+    d=5370403^1  T  e=0  v3(o)=0  index=1  class private
+    d=4176763130117^1  F  e=0  v3(o)=0  index=4  class private
+n=192 k=2 leg+ q=114114151 s=-114114149
+    d=17^1  T  e=2  v3(o)=2  index=2  class leg
+    d=1373^1  T  e=1  v3(o)=1  index=2  class private
+    d=4889^1  F  e=0  v3(o)=0  index=4  class private
+n=192 k=2 leg+ q=31313373848370495703 s=-31313373848370495701
+    d=8641^1  T  e=0  v3(o)=0  index=1  class private
+    d=29727119^1  T  e=1  v3(o)=1  index=1  class private
+    d=121902619^1  F  e=1  v3(o)=0  index=3  class private
+n=205 k=1 leg- q=127 s=-125
+    d=5^3  F  e=0  v3(o)=0  index=1  class slot
+n=205 k=1 leg- q=3617 s=3619
+    d=7^1  P  order 2  class pin
+    d=11^1  P  order 2  class pin
+    d=47^1  T  e=1  v3(o)=1  index=1  class private
+n=205 k=1 leg- q=4051 s=-4049  (slot prime)
+    d=4049^1  T  e=4  v3(o)=4  index=1  class private
+n=205 k=1 leg+ q=37 s=-35
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=7^1  P  order 2  class pin
+n=205 k=1 leg+ q=50293603 s=-50293601
+    d=83^1  T  e=1  v3(o)=0  index=6  class private
+    d=605947^1  T  e=0  v3(o)=0  index=7  class private
+n=205 k=2 leg- q=437077 s=-437075
+    d=5^2  F  e=0  v3(o)=0  index=1  class slot
+    d=17483^1  F  e=0  v3(o)=0  index=2  class private
+n=205 k=2 leg- q=5254091 s=5254093
+    d=13^1  T  e=0  v3(o)=0  index=2  class private
+    d=404161^1  T  e=0  v3(o)=0  index=1  class private
+n=205 k=2 leg- q=2806001348893867 s=-2806001348893865
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=12609137^1  F  e=0  v3(o)=0  index=1  class private
+    d=44507429^1  T  e=2  v3(o)=2  index=1  class private
+n=205 k=2 leg+ q=271 s=-269  (slot prime)
+    d=269^1  T  e=3  v3(o)=3  index=1  class private
+n=205 k=2 leg+ q=23777934617227378462804801 s=-23777934617227378462804799
+    d=43^1  T  e=0  v3(o)=0  index=1  class private
+    d=383^1  F  e=0  v3(o)=0  index=1  class private
+    d=431^1  T  e=3  v3(o)=3  index=1  class private
+    d=21893^1  F  e=0  v3(o)=0  index=2  class private
+    d=153011598339337^1  T  e=0  v3(o)=0  index=1  class private
+n=213 k=1 leg- q=17 s=19  (slot prime)
+    d=19^1  T  e=0  v3(o)=0  index=2  class private
+n=213 k=1 leg- q=122784301 s=-122784299
+    d=11^1  P  order 1  class pin
+    d=41^1  F  e=0  v3(o)=0  index=4  class private
+    d=272249^1  F  e=0  v3(o)=0  index=8  class private
+n=213 k=1 leg+ q=2087333119 s=-2087333117
+    d=17^1  T  e=2  v3(o)=2  index=1  class leg
+    d=122784301^1  F  e=2  v3(o)=2  index=6821350  class leg
+n=213 k=2 leg- q=53 s=55
+    d=5^1  P  order 2  class pin
+    d=11^1  P  order 1  class pin
+n=213 k=2 leg- q=4730347 s=-4730345
+    d=5^1  P  order 2  class pin
+    d=283^1  T  e=0  v3(o)=0  index=1  class private
+    d=3343^1  F  e=1  v3(o)=1  index=1  class private
+n=213 k=2 leg- q=16535879 s=16535881
+    d=97^1  F  e=1  v3(o)=0  index=3  class private
+    d=170473^1  T  e=0  v3(o)=0  index=1  class private
+n=213 k=2 leg- q=2193709600493 s=2193709600495
+    d=5^1  P  order 2  class pin
+    d=7^1  T  e=0  v3(o)=0  index=1  class private
+    d=173^1  F  e=0  v3(o)=0  index=1  class private
+    d=362297209^1  T  e=0  v3(o)=0  index=2  class private
+n=213 k=2 leg+ q=9094425953107546945519719679 s=-9094425953107546945519719677
+    d=53^1  T  e=3  v3(o)=3  index=1  class leg
+    d=4730347^1  F  e=3  v3(o)=3  index=87599  class leg
+    d=16535879^1  T  e=3  v3(o)=3  index=306220  class leg
+    d=2193709600493^1  T  e=4  v3(o)=3  index=40624251861  class leg
+n=215 k=1 leg- q=37 s=-35
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=7^1  P  order 1  class pin
+n=215 k=1 leg- q=53 s=55
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=11^1  F  e=0  v3(o)=0  index=2  class slot
+n=215 k=1 leg- q=1094689 s=-1094687
+    d=11^2  F  e=0  v3(o)=0  index=2  class slot
+    d=83^1  F  e=0  v3(o)=0  index=1  class slot
+    d=109^1  F  e=3  v3(o)=2  index=12  class leg
+n=215 k=1 leg+ q=109 s=-107  (slot prime)
+    d=107^1  T  e=3  v3(o)=3  index=1  class private
+n=215 k=1 leg+ q=19694359 s=-19694357
+    d=307^1  F  e=2  v3(o)=2  index=2  class private
+    d=64151^1  T  e=6  v3(o)=5  index=12  class private
+n=215 k=2 leg- q=48221 s=48223
+    d=7^1  P  order 1  class pin
+    d=83^2  F  e=0  v3(o)=0  index=1  class slot
+n=215 k=2 leg- q=205148729366709706419229 s=-205148729366709706419227
+    d=6599^1  F  e=0  v3(o)=0  index=2  class private
+    d=31087851093606562573^1  T  e=0  v3(o)=0  index=1  class private
+n=215 k=2 leg+ q=2591 s=2593  (slot prime)
+    d=2593^1  F  e=4  v3(o)=4  index=4  class private
+n=215 k=2 leg+ q=2241982261 s=-2241982259
+    d=11^2  F  e=0  v3(o)=0  index=2  class slot
+    d=1777^1  F  e=1  v3(o)=1  index=1  class private
+    d=10427^1  F  e=0  v3(o)=0  index=1  class private
+n=215 k=2 leg+ q=1702963967083361 s=1702963967083363
+    d=101^1  F  e=0  v3(o)=0  index=20  class private
+    d=149^1  F  e=0  v3(o)=0  index=2  class private
+    d=48029^1  F  e=0  v3(o)=0  index=2  class private
+    d=2356103^1  T  e=1  v3(o)=1  index=1  class private
+n=217 k=1 leg- q=17 s=19  (slot prime)
+    d=19^1  F  e=2  v3(o)=2  index=1  class leg
+n=217 k=1 leg- q=19 s=-17  (slot prime)
+    d=17^1  T  e=2  v3(o)=2  index=1  class leg
+n=217 k=1 leg- q=6833287 s=-6833285
+    d=5^1  P  order 1  class pin
+    d=1366657^1  T  e=0  v3(o)=0  index=2  class private
+n=217 k=1 leg+ q=8623 s=-8621
+    d=37^1  T  e=0  v3(o)=0  index=2  class private
+    d=233^1  T  e=2  v3(o)=2  index=1  class private
+n=217 k=1 leg+ q=255961 s=-255959
+    d=11^1  F  e=0  v3(o)=0  index=1  class slot
+    d=23269^1  F  e=1  v3(o)=0  index=12  class private
+n=217 k=2 leg- q=53 s=55
+    d=5^1  P  order 1  class pin
+    d=11^1  F  e=0  v3(o)=0  index=1  class slot
+n=217 k=2 leg- q=23761 s=-23759
+    d=23^1  F  e=0  v3(o)=0  index=2  class private
+    d=1033^1  T  e=0  v3(o)=0  index=2  class private
+n=217 k=2 leg- q=72446386717 s=-72446386715
+    d=5^1  P  order 1  class pin
+    d=14489277343^1  T  e=0  v3(o)=0  index=2  class private
+n=217 k=2 leg- q=117852619141 s=-117852619139
+    d=33311^1  T  e=1  v3(o)=1  index=4  class private
+    d=3537949^1  T  e=0  v3(o)=0  index=1  class private
+n=217 k=2 leg+ q=35970182113969 s=-35970182113967
+    d=3037^1  T  e=0  v3(o)=0  index=2  class private
+    d=11843984891^1  F  e=0  v3(o)=0  index=1  class private
+n=217 k=2 leg+ q=298919271910087 s=-298919271910085
+    d=5^1  P  order 1  class pin
+    d=101^1  F  e=0  v3(o)=0  index=2  class private
+    d=591919350317^1  T  e=2  v3(o)=1  index=3  class private
+n=220 k=1 leg- q=40193 s=40195
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=8039^1  F  e=0  v3(o)=0  index=2  class private
+n=220 k=1 leg- q=57223 s=-57221  (slot prime)
+    d=57221^1  F  e=0  v3(o)=0  index=1  class private
+n=220 k=1 leg+ q=19 s=-17  (slot prime)
+    d=17^1  F  e=0  v3(o)=0  index=2  class slot
+n=220 k=1 leg+ q=1009 s=-1007
+    d=19^1  F  e=2  v3(o)=2  index=2  class leg
+    d=53^1  T  e=3  v3(o)=3  index=1  class leg
+n=220 k=1 leg+ q=119971 s=-119969
+    d=17^1  F  e=0  v3(o)=0  index=2  class slot
+    d=7057^1  F  e=2  v3(o)=2  index=1  class private
+n=220 k=2 leg- q=53 s=55
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=11^1  T  e=1  v3(o)=0  index=3  class private
+n=220 k=2 leg- q=17452676933 s=17452676935
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=17^1  F  e=0  v3(o)=0  index=2  class slot
+    d=3929^1  F  e=0  v3(o)=0  index=1  class private
+    d=52259^1  T  e=1  v3(o)=1  index=4  class private
+n=220 k=2 leg- q=13153012064577071 s=13153012064577073
+    d=13^1  T  e=0  v3(o)=0  index=2  class private
+    d=4673^1  F  e=0  v3(o)=0  index=4  class private
+    d=216514050677^1  F  e=0  v3(o)=0  index=2  class private
+n=220 k=2 leg+ q=2593 s=-2591  (slot prime)
+    d=2591^1  F  e=0  v3(o)=0  index=2  class private
+n=220 k=2 leg+ q=4692028277563629977804617 s=-4692028277563629977804615
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=9859^1  T  e=0  v3(o)=0  index=1  class private
+    d=95182640786360279497^1  T  e=0  v3(o)=0  index=1  class private
+n=238 k=1 leg- q=2911950467 s=2911950469
+    d=19^1  F  e=2  v3(o)=2  index=2  class leg
+    d=153260551^1  F  e=2  v3(o)=2  index=17028950  class leg
+n=238 k=1 leg+ q=19 s=-17  (slot prime)
+    d=17^1  F  e=0  v3(o)=0  index=4  class private
+n=238 k=1 leg+ q=153260551 s=-153260549
+    d=13^1  P  order 2  class pin
+    d=37^1  F  e=2  v3(o)=1  index=3  class private
+    d=318629^1  F  e=0  v3(o)=0  index=1  class private
+n=238 k=2 leg- q=269 s=271  (slot prime)
+    d=271^1  F  e=3  v3(o)=2  index=3  class private
+n=238 k=2 leg- q=91790908897373691680955583 s=-91790908897373691680955581
+    d=7^1  T  e=0  v3(o)=0  index=2  class private
+    d=181^1  F  e=2  v3(o)=2  index=1  class private
+    d=72447441907950822163343^1  T  e=1  v3(o)=1  index=1  class private
+n=238 k=2 leg+ q=53 s=55
+    d=5^1  P  order 2  class pin
+    d=11^1  P  order 2  class pin
+n=238 k=2 leg+ q=647 s=649
+    d=11^1  P  order 2  class pin
+    d=59^1  F  e=0  v3(o)=0  index=1  class private
+n=238 k=2 leg+ q=720065162678064887643319 s=-720065162678064887643317
+    d=149^1  T  e=1  v3(o)=1  index=5  class private
+    d=4832652098510502601633^1  T  e=0  v3(o)=0  index=1  class private
+n=242 k=1 leg- q=3061253051 s=3061253053
+    d=17^1  T  e=2  v3(o)=2  index=2  class leg
+    d=37^1  F  e=2  v3(o)=2  index=4  class leg
+    d=4866857^1  T  e=3  v3(o)=2  index=540762  class leg
+n=242 k=1 leg+ q=17 s=19  (slot prime)
+    d=19^1  T  e=0  v3(o)=0  index=1  class slot
+n=242 k=1 leg+ q=37 s=-35
+    d=5^1  P  order 1  class pin
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+n=242 k=1 leg+ q=4866857 s=4866859  (slot prime)
+    d=4866859^1  F  e=3  v3(o)=3  index=2  class private
+n=242 k=2 leg- q=269 s=271  (slot prime)
+    d=271^1  T  e=0  v3(o)=0  index=4  class private
+n=242 k=2 leg- q=5939 s=5941
+    d=13^1  F  e=1  v3(o)=1  index=1  class slot
+    d=457^1  T  e=0  v3(o)=0  index=1  class private
+n=242 k=2 leg- q=17956929933235712508461 s=17956929933235712508463
+    d=11^1  T  e=1  v3(o)=0  index=3  class private
+    d=19^1  T  e=0  v3(o)=0  index=1  class slot
+    d=1178659^1  T  e=0  v3(o)=0  index=1  class private
+    d=72894980685173^1  F  e=0  v3(o)=0  index=2  class private
+n=242 k=2 leg+ q=163 s=-161
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=23^1  T  e=1  v3(o)=1  index=1  class private
+n=242 k=2 leg+ q=175998954901644019522114831 s=-175998954901644019522114829
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=13^1  F  e=1  v3(o)=1  index=1  class slot
+    d=17^1  T  e=2  v3(o)=2  index=2  class leg
+    d=1525649057^1  F  e=0  v3(o)=0  index=4  class private
+    d=74570169509351^1  T  e=3  v3(o)=2  index=3  class private
+n=247 k=1 leg- q=17 s=19  (slot prime)
+    d=19^1  T  e=0  v3(o)=0  index=5  class private
+n=247 k=1 leg- q=191467513 s=-191467511
+    d=241^1  F  e=1  v3(o)=0  index=3  class private
+    d=794471^1  F  e=0  v3(o)=0  index=2  class private
+n=247 k=1 leg+ q=6427 s=-6425
+    d=5^2  P  order 1  class pin
+    d=257^1  F  e=0  v3(o)=0  index=32  class private
+n=247 k=1 leg+ q=506449 s=-506447
+    d=17^1  T  e=2  v3(o)=2  index=1  class leg
+    d=31^3  F  e=1  v3(o)=1  index=1  class private
+n=247 k=2 leg- q=163 s=-161
+    d=7^1  P  order 2  class pin
+    d=23^1  F  e=0  v3(o)=0  index=2  class private
+n=247 k=2 leg- q=1511192038717 s=-1511192038715
+    d=5^1  P  order 1  class pin
+    d=59^1  F  e=0  v3(o)=0  index=2  class private
+    d=5122684877^1  F  e=0  v3(o)=0  index=1  class private
+n=247 k=2 leg- q=139998954297311 s=139998954297313
+    d=37^1  P  order 1  class pin
+    d=314591^1  F  e=0  v3(o)=0  index=1  class private
+    d=12027539^1  F  e=0  v3(o)=0  index=2  class private
+n=247 k=2 leg+ q=541 s=-539
+    d=7^2  P  order 2  class pin
+    d=11^1  F  e=0  v3(o)=0  index=1  class private
+n=247 k=2 leg+ q=63743335936296945421961863 s=-63743335936296945421961861
+    d=269^1  F  e=0  v3(o)=0  index=1  class private
+    d=236964074112628049895769^1  F  e=3  v3(o)=1  index=18  class private
+n=248 k=1 leg- q=4481 s=4483  (slot prime)
+    d=4483^1  T  e=0  v3(o)=0  index=1  class private
+n=248 k=1 leg- q=735247 s=-735245
+    d=5^1  P  order 2  class pin
+    d=7^2  T  e=0  v3(o)=0  index=1  class slot
+    d=3001^1  F  e=1  v3(o)=1  index=1  class private
+n=248 k=1 leg+ q=53 s=55
+    d=5^1  P  order 2  class pin
+    d=11^1  F  e=0  v3(o)=0  index=2  class slot
+n=248 k=1 leg+ q=62163053 s=62163055
+    d=5^1  P  order 2  class pin
+    d=491^1  F  e=0  v3(o)=0  index=2  class private
+    d=25321^1  T  e=0  v3(o)=0  index=2  class private
+n=248 k=2 leg- q=163 s=-161
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=23^1  T  e=1  v3(o)=1  index=2  class private
+n=248 k=2 leg- q=170101 s=-170099  (slot prime)
+    d=170099^1  T  e=5  v3(o)=5  index=4  class private
+n=248 k=2 leg- q=49519241 s=49519243  (slot prime)
+    d=49519243^1  F  e=3  v3(o)=3  index=1  class private
+n=248 k=2 leg- q=26046907331689 s=-26046907331687
+    d=11^1  F  e=0  v3(o)=0  index=2  class slot
+    d=17^1  F  e=0  v3(o)=0  index=1  class private
+    d=131^1  F  e=0  v3(o)=0  index=2  class private
+    d=21683^1  F  e=0  v3(o)=0  index=1  class private
+    d=49037^1  F  e=0  v3(o)=0  index=4  class private
+n=248 k=2 leg+ q=107 s=109  (slot prime)
+    d=109^1  T  e=0  v3(o)=0  index=2  class private
+n=248 k=2 leg+ q=701 s=703
+    d=19^1  T  e=0  v3(o)=0  index=1  class private
+    d=37^1  T  e=0  v3(o)=0  index=2  class private
+n=248 k=2 leg+ q=11417526503 s=11417526505
+    d=5^1  P  order 2  class pin
+    d=7^2  T  e=0  v3(o)=0  index=1  class slot
+    d=11^1  F  e=0  v3(o)=0  index=2  class slot
+    d=359^1  F  e=0  v3(o)=0  index=2  class private
+    d=11801^1  F  e=0  v3(o)=0  index=2  class private
+n=248 k=2 leg+ q=41759067446009 s=41759067446011
+    d=127^1  F  e=2  v3(o)=0  index=9  class private
+    d=328811554693^1  T  e=0  v3(o)=0  index=2  class private
+n=268 k=1 leg- q=17 s=19  (slot prime)
+    d=19^1  F  e=2  v3(o)=2  index=1  class leg
+n=268 k=1 leg- q=19 s=-17  (slot prime)
+    d=17^1  T  e=2  v3(o)=2  index=1  class leg
+n=268 k=1 leg- q=53 s=55
+    d=5^1  P  order 2  class pin
+    d=11^1  P  order 1  class pin
+n=268 k=1 leg- q=242873 s=242875
+    d=5^3  P  order 2  class pin
+    d=29^1  F  e=0  v3(o)=0  index=1  class slot
+    d=67^1  T  e=0  v3(o)=0  index=17  class private
+n=268 k=1 leg+ q=71 s=73  (slot prime)
+    d=73^1  P  order 1  class pin
+n=268 k=1 leg+ q=58559759 s=58559761
+    d=13^1  F  e=1  v3(o)=1  index=1  class slot
+    d=4504597^1  T  e=0  v3(o)=0  index=1  class private
+n=268 k=2 leg- q=109 s=-107  (slot prime)
+    d=107^1  T  e=3  v3(o)=2  index=3  class private
+n=268 k=2 leg- q=213461 s=213463
+    d=23^1  P  order 2  class pin
+    d=9281^1  T  e=1  v3(o)=1  index=1  class private
+n=268 k=2 leg- q=14302331 s=14302333  (slot prime)
+    d=14302333^1  F  e=4  v3(o)=4  index=1  class private
+n=268 k=2 leg- q=215983724356853 s=215983724356855
+    d=5^1  P  order 2  class pin
+    d=7^1  P  order 2  class pin
+    d=13^2  F  e=1  v3(o)=1  index=1  class slot
+    d=29^1  F  e=0  v3(o)=0  index=1  class slot
+    d=307^1  T  e=0  v3(o)=0  index=1  class private
+    d=4101379^1  F  e=1  v3(o)=1  index=2  class private
+n=268 k=2 leg+ q=71874177536260584898245942409 s=-71874177536260584898245942407
+    d=109^1  F  e=3  v3(o)=3  index=2  class leg
+    d=213461^1  T  e=3  v3(o)=3  index=3953  class leg
+    d=14302331^1  T  e=4  v3(o)=3  index=264858  class leg
+    d=215983724356853^1  T  e=3  v3(o)=3  index=3999698599201  class leg
+n=270 k=1 leg- q=73 s=-71  (slot prime)
+    d=71^1  T  e=2  v3(o)=2  index=2  class private
+n=270 k=1 leg- q=58240043 s=58240045
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=17^1  F  e=0  v3(o)=0  index=1  class slot
+    d=685177^1  F  e=1  v3(o)=1  index=4  class private
+n=270 k=1 leg+ q=26497 s=-26495
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=757^1  T  e=0  v3(o)=0  index=2  class private
+n=270 k=1 leg+ q=160453 s=-160451
+    d=281^1  F  e=0  v3(o)=0  index=8  class private
+    d=571^1  F  e=1  v3(o)=1  index=2  class private
+n=270 k=2 leg- q=53 s=55
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=11^1  F  e=0  v3(o)=0  index=2  class slot
+n=270 k=2 leg- q=3106781 s=3106783  (slot prime)
+    d=3106783^1  T  e=0  v3(o)=0  index=2  class private
+n=270 k=2 leg- q=466710026871748074803 s=466710026871748074805
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=13^1  T  e=0  v3(o)=0  index=2  class private
+    d=29^1  T  e=1  v3(o)=1  index=1  class private
+    d=37^1  T  e=0  v3(o)=0  index=1  class private
+    d=3083^1  F  e=0  v3(o)=0  index=2  class private
+    d=2170503687983^1  T  e=1  v3(o)=1  index=1  class private
+n=270 k=2 leg+ q=163 s=-161
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=23^1  F  e=0  v3(o)=0  index=2  class private
+n=270 k=2 leg+ q=45737 s=45739
+    d=53^1  T  e=3  v3(o)=3  index=1  class leg
+    d=863^1  T  e=3  v3(o)=3  index=2  class private
+n=270 k=2 leg+ q=48301163 s=48301165
+    d=5^1  F  e=0  v3(o)=0  index=1  class slot
+    d=11^1  F  e=0  v3(o)=0  index=2  class slot
+    d=17^1  F  e=0  v3(o)=0  index=1  class slot
+    d=51659^1  F  e=0  v3(o)=0  index=1  class private
+n=270 k=2 leg+ q=213412952652877 s=-213412952652875
+    d=5^3  F  e=0  v3(o)=0  index=1  class slot
+    d=2293^1  F  e=1  v3(o)=0  index=6  class private
+    d=744572011^1  T  e=0  v3(o)=0  index=2  class private
+n=278 k=1 leg- q=4640744627 s=4640744629  (slot prime)
+    d=4640744629^1  F  e=2  v3(o)=2  index=515638292  class leg
+n=278 k=1 leg+ q=4640744629 s=-4640744627  (slot prime)
+    d=4640744627^1  T  e=2  v3(o)=2  index=257819146  class leg
+n=278 k=2 leg- q=109 s=-107  (slot prime)
+    d=107^1  T  e=3  v3(o)=3  index=1  class private
+n=278 k=2 leg- q=541 s=-539
+    d=7^2  P  order 1  class pin
+    d=11^1  F  e=0  v3(o)=0  index=2  class slot
+n=278 k=2 leg- q=4643 s=4645
+    d=5^1  P  order 2  class pin
+    d=929^1  T  e=1  v3(o)=0  index=6  class private
+n=278 k=2 leg- q=5399 s=5401
+    d=11^1  F  e=0  v3(o)=0  index=2  class slot
+    d=491^1  T  e=1  v3(o)=1  index=4  class private
+n=278 k=2 leg- q=210437 s=210439
+    d=127^1  F  e=2  v3(o)=1  index=6  class private
+    d=1657^1  T  e=0  v3(o)=0  index=1  class private
+n=278 k=2 leg- q=321295864627 s=-321295864625
+    d=5^3  P  order 2  class pin
+    d=53^1  F  e=0  v3(o)=0  index=1  class private
+    d=48497489^1  F  e=0  v3(o)=0  index=2  class private
+n=278 k=2 leg+ q=7723 s=-7721
+    d=7^1  P  order 1  class pin
+    d=1103^1  T  e=1  v3(o)=1  index=1  class private
+n=278 k=2 leg+ q=10529 s=10531  (slot prime)
+    d=10531^1  F  e=4  v3(o)=1  index=27  class private
+n=278 k=2 leg+ q=117883 s=-117881  (slot prime)
+    d=117881^1  F  e=0  v3(o)=0  index=7  class private
+n=278 k=2 leg+ q=10426502979304829 s=10426502979304831
+    d=479^1  T  e=1  v3(o)=0  index=6  class private
+    d=21767229601889^1  T  e=1  v3(o)=1  index=2  class private
+n=283 k=1 leg- q=4895675297 s=4895675299
+    d=19^1  F  e=2  v3(o)=2  index=2  class leg
+    d=257667121^1  F  e=2  v3(o)=2  index=28629680  class leg
+n=283 k=1 leg+ q=19 s=-17  (slot prime)
+    d=17^1  P  order 2  class pin
+n=283 k=1 leg+ q=257667121 s=-257667119
+    d=2731^1  F  e=1  v3(o)=1  index=1  class private
+    d=94349^1  T  e=1  v3(o)=1  index=2  class private
+n=283 k=2 leg- q=971 s=973
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=139^1  T  e=0  v3(o)=0  index=7  class private
+n=283 k=2 leg- q=14089897 s=-14089895
+    d=5^1  P  order 2  class pin
+    d=47^1  F  e=0  v3(o)=0  index=2  class private
+    d=59957^1  F  e=0  v3(o)=0  index=2  class private
+n=283 k=2 leg- q=8576513375591496331 s=-8576513375591496329
+    d=106859^1  F  e=0  v3(o)=0  index=1  class private
+    d=80260093914331^1  F  e=1  v3(o)=1  index=1  class private
+n=283 k=2 leg+ q=1619 s=1621  (slot prime)
+    d=1621^1  T  e=0  v3(o)=0  index=1  class private
+n=283 k=2 leg+ q=3175363 s=-3175361
+    d=7^1  T  e=0  v3(o)=0  index=1  class slot
+    d=31^1  F  e=1  v3(o)=1  index=1  class private
+    d=14633^1  T  e=3  v3(o)=2  index=6  class private
+n=283 k=2 leg+ q=22824306399391771067 s=22824306399391771069  (slot prime)
+    d=22824306399391771069^1  F  e=3  v3(o)=2  index=3  class private
+n=287 k=1 leg- q=19 s=-17  (slot prime)
+    d=17^1  F  e=0  v3(o)=0  index=1  class slot
+n=287 k=1 leg- q=1367 s=1369
+    d=37^2  F  e=2  v3(o)=2  index=1  class slot
+n=287 k=1 leg- q=196597 s=-196595
+    d=5^1  P  order 1  class pin
+    d=7^1  T  e=0  v3(o)=0  index=2  class slot
+    d=41^1  F  e=0  v3(o)=0  index=10  class private
+    d=137^1  T  e=1  v3(o)=1  index=1  class private
+n=287 k=1 leg+ q=359 s=361
+    d=19^2  F  e=2  v3(o)=2  index=1  class leg
+n=287 k=1 leg+ q=14223437 s=14223439
+    d=613^1  F  e=2  v3(o)=1  index=12  class private
+    d=23203^1  T  e=0  v3(o)=0  index=1  class private
+n=287 k=2 leg- q=107 s=109  (slot prime)
+    d=109^1  T  e=0  v3(o)=0  index=2  class private
+n=287 k=2 leg- q=1297 s=-1295
+    d=5^1  P  order 1  class pin
+    d=7^1  T  e=0  v3(o)=0  index=2  class slot
+    d=37^1  F  e=2  v3(o)=2  index=1  class slot
+n=287 k=2 leg- q=5456053 s=-5456051  (slot prime)
+    d=5456051^1  F  e=0  v3(o)=0  index=1  class private
+n=287 k=2 leg- q=44942311 s=-44942309
+    d=37^1  F  e=2  v3(o)=2  index=1  class slot
+    d=1214657^1  T  e=2  v3(o)=0  index=18  class private
+n=287 k=2 leg- q=3912364153 s=-3912364151
+    d=8819^1  F  e=0  v3(o)=0  index=2  class private
+    d=443629^1  F  e=2  v3(o)=2  index=1  class private
+n=287 k=2 leg+ q=3511 s=-3509
+    d=11^2  T  e=1  v3(o)=1  index=1  class private
+    d=29^1  F  e=0  v3(o)=0  index=2  class private
+n=287 k=2 leg+ q=4967 s=4969  (slot prime)
+    d=4969^1  F  e=3  v3(o)=3  index=46  class private
+n=287 k=2 leg+ q=2093623523 s=2093623525
+    d=5^2  P  order 1  class pin
+    d=7^1  T  e=0  v3(o)=0  index=2  class slot
+    d=17^1  F  e=0  v3(o)=0  index=1  class slot
+    d=107^1  T  e=3  v3(o)=3  index=2  class leg
+    d=6577^1  F  e=1  v3(o)=1  index=1  class private
+n=287 k=2 leg+ q=3646476568873 s=-3646476568871
+    d=83^1  T  e=1  v3(o)=1  index=4  class private
+    d=32573^1  F  e=0  v3(o)=0  index=1  class private
+    d=1348769^1  T  e=1  v3(o)=1  index=1  class private
+n=298 k=1 leg- q=17 s=19  (slot prime)
+    d=19^1  P  order 1  class pin
+n=298 k=1 leg- q=53 s=55
+    d=5^1  P  order 2  class pin
+    d=11^1  T  e=1  v3(o)=1  index=1  class slot
+n=298 k=1 leg- q=6344207 s=6344209  (slot prime)
+    d=6344209^1  F  e=2  v3(o)=2  index=13  class private
+n=298 k=1 leg+ q=5716130509 s=-5716130507
+    d=17^1  T  e=2  v3(o)=2  index=1  class leg
+    d=53^1  T  e=3  v3(o)=2  index=3  class leg
+    d=6344207^1  T  e=2  v3(o)=2  index=352456  class leg
+n=298 k=2 leg- q=11060821 s=-11060819
+    d=7^2  T  e=0  v3(o)=0  index=1  class private
+    d=11^1  T  e=1  v3(o)=1  index=1  class slot
+    d=20521^1  F  e=3  v3(o)=3  index=1  class private
+n=298 k=2 leg- q=16885699001641966718447 s=16885699001641966718449
+    d=19^1  P  order 1  class pin
+    d=23^1  F  e=0  v3(o)=0  index=1  class private
+    d=907^1  T  e=0  v3(o)=0  index=1  class private
+    d=2617^1  T  e=0  v3(o)=0  index=34  class private
+    d=16278957777983^1  F  e=0  v3(o)=0  index=2  class private
+n=298 k=2 leg+ q=15767 s=15769
+    d=13^1  T  e=0  v3(o)=0  index=2  class private
+    d=1213^1  F  e=1  v3(o)=0  index=12  class private
+n=298 k=2 leg+ q=17387 s=17389  (slot prime)
+    d=17389^1  F  e=3  v3(o)=2  index=6  class private
+n=298 k=2 leg+ q=681291053209153679041 s=-681291053209153679039
+    d=11^1  T  e=1  v3(o)=1  index=1  class slot
+    d=61935550291741243549^1  T  e=0  v3(o)=0  index=2  class private
+
+BASELINE: u uniform in its group. Order bins (observed, expected, z):
+all non-prime-slot factors: 805 factors
+  3-deficit delta = e - v3(o):  [0] obs 678 exp 681.0 z -0.33  [1] obs 110 exp 105.9 z +0.48  [2] obs 11 exp 14.9 z -1.05  [>=3] obs 6 exp 3.3 z +1.55
+  index N/o:  [1] obs 347 exp 314.0 z +2.42  [2] obs 212 exp 217.7 z -0.46  [3] obs 43 exp 49.1 z -0.93  [4] obs 45 exp 74.6 z -3.78  [6] obs 32 exp 34.9 z -0.51  [other] obs 126 exp 114.8 z +1.18
+  row of n at some level: obs 120 exp 62.91 z +11.91
+  level 1: 237 factors
+  3-deficit delta = e - v3(o):  [0] obs 199 exp 200.7 z -0.34  [1] obs 30 exp 29.3 z +0.15  [2] obs 4 exp 6.2 z -0.93  [>=3] obs 4 exp 0.8 z +3.60
+  index N/o:  [1] obs 95 exp 92.9 z +0.29  [2] obs 62 exp 63.8 z -0.26  [3] obs 12 exp 13.6 z -0.46  [4] obs 13 exp 21.3 z -1.97  [6] obs 7 exp 10.0 z -1.01  [other] obs 48 exp 35.4 z +2.38
+  row of n at some level: obs 54 exp 28.67 z +8.82
+  level 2: 568 factors
+  3-deficit delta = e - v3(o):  [0] obs 479 exp 480.3 z -0.17  [1] obs 80 exp 76.6 z +0.47  [2] obs 7 exp 8.7 z -0.59  [>=3] obs 2 exp 2.4 z -0.29
+  index N/o:  [1] obs 252 exp 221.1 z +2.70  [2] obs 150 exp 153.9 z -0.38  [3] obs 31 exp 35.5 z -0.81  [4] obs 32 exp 53.3 z -3.22  [6] obs 25 exp 24.8 z +0.04  [other] obs 78 exp 79.4 z -0.17
+  row of n at some level: obs 66 exp 34.25 z +8.27
+  group F: 411 factors
+  3-deficit delta = e - v3(o):  [0] obs 347 exp 351.0 z -0.63  [1] obs 54 exp 50.0 z +0.67  [2] obs 7 exp 8.6 z -0.56  [>=3] obs 3 exp 1.4 z +1.32
+  index N/o:  [1] obs 167 exp 161.6 z +0.55  [2] obs 119 exp 112.9 z +0.70  [3] obs 18 exp 23.0 z -1.12  [4] obs 22 exp 40.3 z -3.20  [6] obs 16 exp 16.4 z -0.11  [other] obs 69 exp 56.8 z +1.84
+  row of n at some level: obs 61 exp 27.20 z +10.40
+  group T: 394 factors
+  3-deficit delta = e - v3(o):  [0] obs 331 exp 330.0 z +0.15  [1] obs 56 exp 55.9 z +0.02  [2] obs 4 exp 6.3 z -0.96  [>=3] obs 3 exp 1.8 z +0.90
+  index N/o:  [1] obs 180 exp 152.4 z +2.90  [2] obs 93 exp 104.8 z -1.38  [3] obs 25 exp 26.1 z -0.23  [4] obs 23 exp 34.3 z -2.11  [6] obs 16 exp 18.4 z -0.60  [other] obs 57 exp 58.0 z -0.14
+  row of n at some level: obs 59 exp 35.71 z +6.60
+  class private: 512 factors
+  3-deficit delta = e - v3(o):  [0] obs 436 exp 438.3 z -0.33  [1] obs 70 exp 68.7 z +0.19  [2] obs 4 exp 4.6 z -0.27  [>=3] obs 2 exp 0.4 z +2.38
+  index N/o:  [1] obs 213 exp 199.4 z +1.25  [2] obs 153 exp 144.8 z +0.83  [3] obs 27 exp 31.5 z -0.88  [4] obs 37 exp 42.8 z -0.97  [6] obs 31 exp 22.7 z +1.87  [other] obs 51 exp 70.8 z -2.65
+  row of n at some level: obs 0 exp 11.45 z -3.87
+prime slots: 137 factors
+  3-deficit delta = e - v3(o):  [0] obs 122 exp 114.7 z +1.90  [1] obs 10 exp 14.9 z -1.44  [2] obs 4 exp 6.1 z -0.91  [>=3] obs 1 exp 1.3 z -0.27
+  index N/o:  [1] obs 58 exp 51.1 z +1.23  [2] obs 37 exp 36.5 z +0.10  [3] obs 7 exp 6.8 z +0.08  [4] obs 10 exp 11.6 z -0.52  [6] obs 2 exp 5.1 z -1.43  [other] obs 23 exp 25.9 z -0.66
+  row of n at some level: obs 22 exp 18.05 z +1.62
+  prime slots level 1: 80 factors
+  3-deficit delta = e - v3(o):  [0] obs 75 exp 66.0 z +2.95  [1] obs 3 exp 9.3 z -2.35  [2] obs 2 exp 4.3 z -1.17  [>=3] obs 0 exp 0.4 z -0.62
+  index N/o:  [1] obs 35 exp 30.2 z +1.12  [2] obs 22 exp 20.6 z +0.36  [3] obs 3 exp 4.4 z -0.70  [4] obs 6 exp 7.4 z -0.56  [6] obs 0 exp 3.4 z -1.92  [other] obs 14 exp 14.0 z -0.01
+  row of n at some level: obs 21 exp 14.49 z +3.37
+  prime slots level 2: 57 factors
+  3-deficit delta = e - v3(o):  [0] obs 47 exp 48.7 z -0.71  [1] obs 7 exp 5.6 z +0.69  [2] obs 2 exp 1.9 z +0.11  [>=3] obs 1 exp 0.9 z +0.08
+  index N/o:  [1] obs 23 exp 20.9 z +0.59  [2] obs 15 exp 15.8 z -0.26  [3] obs 4 exp 2.4 z +1.07  [4] obs 4 exp 4.2 z -0.12  [6] obs 2 exp 1.7 z +0.23  [other] obs 9 exp 11.9 z -0.98
+  row of n at some level: obs 1 exp 3.56 z -1.72
+
+GROUP DEPTH e (baseline P(e=0) = 1/2, P(e=m) = 3^-m):
+all non-prime-slot factors: 805 factors; group depth e: [0] obs 433 exp 402.5 z +2.15  [1] obs 209 exp 268.3 z -4.44  [2] obs 75 exp 89.4 z -1.62  [>=3] obs 88 exp 44.7 z +6.66
+  level 1: 237 factors; group depth e: [0] obs 128 exp 118.5 z +1.23  [1] obs 46 exp 79.0 z -4.55  [2] obs 41 exp 26.3 z +3.03  [>=3] obs 22 exp 13.2 z +2.50
+  level 2: 568 factors; group depth e: [0] obs 305 exp 284.0 z +1.76  [1] obs 163 exp 189.3 z -2.34  [2] obs 34 exp 63.1 z -3.89  [>=3] obs 66 exp 31.6 z +6.31
+prime slots: 137 factors; group depth e: [0] obs 70 exp 68.5 z +0.26  [1] obs 0 exp 45.7 z -8.28  [2] obs 32 exp 15.2 z +4.56  [>=3] obs 35 exp 7.6 z +10.22
+
+PRIME SLOTS (twin columns): forced class check. s = 1 mod 2*3^(k+1); d = |s|:
+  n=1 k=1 q=197 slot 199: d mod 3 = 1, group F, e=2, v3(o)=2, index=22, class leg, above n: True
+  n=1 k=1 q=199 slot -197: d mod 3 = 2, group T, e=2, v3(o)=2, index=11, class leg, above n: True
+  n=2 k=1 q=19 slot -17: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class private, above n: True
+  n=3 k=1 q=109 slot -107: d mod 3 = 2, group T, e=3, v3(o)=1, index=9, class private, above n: True
+  n=3 k=2 q=2269 slot -2267: d mod 3 = 2, group T, e=4, v3(o)=2, index=9, class private, above n: True
+  n=5 k=1 q=71 slot 73: d mod 3 = 1, group T, e=0, v3(o)=0, index=2, class private, above n: True
+  n=5 k=1 q=17 slot 19: d mod 3 = 1, group T, e=0, v3(o)=0, index=1, class private, above n: False
+  n=5 k=2 q=28372247 slot 28372249: d mod 3 = 1, group T, e=0, v3(o)=0, index=2, class private, above n: True
+  n=7 k=1 q=1999 slot -1997: d mod 3 = 2, group T, e=3, v3(o)=2, index=3, class private, above n: True
+  n=10 k=1 q=107 slot 109: d mod 3 = 1, group F, e=3, v3(o)=1, index=9, class private, above n: True
+  n=10 k=1 q=19 slot -17: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class private, above n: False
+  n=10 k=2 q=32833 slot -32831: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class private, above n: True
+  n=12 k=1 q=17 slot 19: d mod 3 = 1, group T, e=0, v3(o)=0, index=2, class private, above n: False
+  n=12 k=2 q=27541 slot -27539: d mod 3 = 2, group T, e=4, v3(o)=4, index=1, class private, above n: True
+  n=17 k=1 q=19 slot -17: d mod 3 = 2, group F, e=0, v3(o)=0, index=4, class private, above n: False
+  n=17 k=2 q=109 slot -107: d mod 3 = 2, group T, e=3, v3(o)=3, index=1, class private, above n: True
+  n=23 k=2 q=109 slot -107: d mod 3 = 2, group F, e=0, v3(o)=0, index=2, class private, above n: False
+  n=23 k=2 q=1621 slot -1619: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class private, above n: True
+  n=25 k=1 q=17 slot 19: d mod 3 = 1, group P, e=None, v3(o)=0, index=-, class pin, above n: False
+  n=25 k=2 q=809 slot 811: d mod 3 = 1, group T, e=0, v3(o)=0, index=1, class private, above n: True
+  n=30 k=1 q=17 slot 19: d mod 3 = 1, group F, e=2, v3(o)=2, index=2, class leg, above n: False
+  n=30 k=1 q=73 slot -71: d mod 3 = 2, group F, e=0, v3(o)=0, index=2, class private, above n: False
+  n=30 k=1 q=19 slot -17: d mod 3 = 2, group T, e=2, v3(o)=2, index=1, class leg, above n: False
+  n=30 k=2 q=107 slot 109: d mod 3 = 1, group T, e=0, v3(o)=0, index=2, class private, above n: False
+  n=32 k=1 q=7077311 slot 7077313: d mod 3 = 1, group F, e=2, v3(o)=2, index=786368, class leg, above n: True
+  n=32 k=1 q=7077313 slot -7077311: d mod 3 = 2, group T, e=2, v3(o)=2, index=393184, class leg, above n: True
+  n=33 k=2 q=176018980229 slot 176018980231: d mod 3 = 1, group F, e=4, v3(o)=3, index=6, class private, above n: True
+  n=33 k=2 q=610924681 slot -610924679: d mod 3 = 2, group F, e=0, v3(o)=0, index=2, class private, above n: True
+  n=38 k=1 q=17 slot 19: d mod 3 = 1, group T, e=0, v3(o)=0, index=5, class slot, above n: False
+  n=40 k=1 q=19 slot -17: d mod 3 = 2, group P, e=None, v3(o)=0, index=-, class pin, above n: False
+  n=40 k=2 q=271 slot -269: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class private, above n: True
+  n=40 k=2 q=1999 slot -1997: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class private, above n: True
+  n=45 k=1 q=4049 slot 4051: d mod 3 = 1, group T, e=0, v3(o)=0, index=1, class private, above n: True
+  n=47 k=1 q=17 slot 19: d mod 3 = 1, group F, e=2, v3(o)=2, index=1, class leg, above n: False
+  n=47 k=1 q=19 slot -17: d mod 3 = 2, group T, e=2, v3(o)=2, index=1, class leg, above n: False
+  n=47 k=1 q=606079 slot -606077: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class private, above n: True
+  n=47 k=2 q=811 slot -809: d mod 3 = 2, group T, e=4, v3(o)=4, index=1, class private, above n: True
+  n=52 k=1 q=179 slot 181: d mod 3 = 1, group F, e=2, v3(o)=2, index=2, class private, above n: False
+  n=52 k=2 q=107 slot 109: d mod 3 = 1, group F, e=3, v3(o)=2, index=3, class private, above n: False
+  n=52 k=2 q=811 slot -809: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class private, above n: True
+  n=58 k=1 q=4159 slot -4157: d mod 3 = 2, group F, e=0, v3(o)=0, index=4, class private, above n: True
+  n=58 k=2 q=1997 slot 1999: d mod 3 = 1, group T, e=0, v3(o)=0, index=1, class private, above n: True
+  n=70 k=1 q=181 slot -179: d mod 3 = 2, group F, e=0, v3(o)=0, index=2, class private, above n: False
+  n=70 k=2 q=107 slot 109: d mod 3 = 1, group F, e=3, v3(o)=3, index=1, class private, above n: False
+  n=72 k=1 q=17 slot 19: d mod 3 = 1, group T, e=0, v3(o)=0, index=4, class slot, above n: False
+  n=72 k=1 q=199 slot -197: d mod 3 = 2, group F, e=0, v3(o)=0, index=4, class private, above n: False
+  n=72 k=1 q=23831 slot 23833: d mod 3 = 1, group F, e=2, v3(o)=2, index=1, class private, above n: True
+  n=72 k=2 q=3152251 slot -3152249: d mod 3 = 2, group T, e=3, v3(o)=3, index=10, class private, above n: True
+  n=77 k=1 q=17 slot 19: d mod 3 = 1, group T, e=0, v3(o)=0, index=1, class private, above n: False
+  n=77 k=1 q=62929 slot -62927: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class private, above n: True
+  n=77 k=2 q=107 slot 109: d mod 3 = 1, group T, e=0, v3(o)=0, index=2, class private, above n: False
+  n=77 k=2 q=271 slot -269: d mod 3 = 2, group T, e=3, v3(o)=3, index=1, class private, above n: False
+  n=77 k=2 q=1177739 slot 1177741: d mod 3 = 1, group F, e=4, v3(o)=4, index=4, class private, above n: True
+  n=87 k=1 q=71 slot 73: d mod 3 = 1, group T, e=0, v3(o)=0, index=1, class private, above n: False
+  n=87 k=1 q=109 slot -107: d mod 3 = 2, group T, e=3, v3(o)=2, index=3, class private, above n: False
+  n=87 k=1 q=19 slot -17: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class slot, above n: False
+  n=95 k=1 q=73 slot -71: d mod 3 = 2, group P, e=None, v3(o)=0, index=-, class pin, above n: False
+  n=95 k=2 q=271 slot -269: d mod 3 = 2, group F, e=0, v3(o)=0, index=2, class private, above n: False
+  n=95 k=2 q=910711 slot -910709: d mod 3 = 2, group F, e=0, v3(o)=0, index=2, class private, above n: True
+  n=95 k=2 q=923681501 slot 923681503: d mod 3 = 1, group T, e=0, v3(o)=0, index=2, class private, above n: True
+  n=100 k=1 q=215998199 slot 215998201: d mod 3 = 1, group F, e=2, v3(o)=2, index=23999800, class leg, above n: True
+  n=100 k=1 q=215998201 slot -215998199: d mod 3 = 2, group T, e=2, v3(o)=2, index=11999900, class leg, above n: True
+  n=103 k=1 q=19 slot -17: d mod 3 = 2, group F, e=0, v3(o)=0, index=2, class slot, above n: False
+  n=103 k=1 q=73 slot -71: d mod 3 = 2, group T, e=2, v3(o)=2, index=1, class private, above n: False
+  n=103 k=1 q=271 slot -269: d mod 3 = 2, group T, e=3, v3(o)=3, index=5, class leg, above n: False
+  n=103 k=2 q=269 slot 271: d mod 3 = 1, group F, e=3, v3(o)=2, index=30, class leg, above n: False
+  n=103 k=2 q=109 slot -107: d mod 3 = 2, group F, e=0, v3(o)=0, index=2, class private, above n: False
+  n=107 k=1 q=17 slot 19: d mod 3 = 1, group T, e=0, v3(o)=0, index=2, class private, above n: False
+  n=107 k=1 q=2089 slot -2087: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class private, above n: True
+  n=107 k=2 q=42281 slot 42283: d mod 3 = 1, group T, e=0, v3(o)=0, index=1, class private, above n: True
+  n=110 k=1 q=269 slot 271: d mod 3 = 1, group F, e=3, v3(o)=3, index=1, class private, above n: False
+  n=110 k=1 q=17 slot 19: d mod 3 = 1, group T, e=0, v3(o)=0, index=4, class slot, above n: False
+  n=135 k=1 q=19 slot -17: d mod 3 = 2, group F, e=0, v3(o)=0, index=2, class slot, above n: False
+  n=135 k=1 q=1151 slot 1153: d mod 3 = 1, group F, e=2, v3(o)=1, index=3, class private, above n: True
+  n=135 k=1 q=1279 slot -1277: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class private, above n: True
+  n=135 k=2 q=100547 slot 100549: d mod 3 = 1, group T, e=0, v3(o)=0, index=2, class private, above n: True
+  n=135 k=2 q=109 slot -107: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class private, above n: False
+  n=135 k=2 q=10531 slot -10529: d mod 3 = 2, group T, e=4, v3(o)=2, index=9, class private, above n: True
+  n=135 k=2 q=23504663704008583 slot -23504663704008581: d mod 3 = 2, group T, e=4, v3(o)=4, index=1, class private, above n: True
+  n=137 k=1 q=71 slot 73: d mod 3 = 1, group F, e=2, v3(o)=2, index=1, class private, above n: False
+  n=137 k=1 q=197 slot 199: d mod 3 = 1, group T, e=0, v3(o)=0, index=2, class private, above n: False
+  n=137 k=2 q=107 slot 109: d mod 3 = 1, group T, e=0, v3(o)=0, index=2, class private, above n: False
+  n=138 k=1 q=73 slot -71: d mod 3 = 2, group F, e=0, v3(o)=0, index=2, class private, above n: False
+  n=138 k=1 q=181 slot -179: d mod 3 = 2, group T, e=2, v3(o)=2, index=1, class private, above n: False
+  n=138 k=2 q=107 slot 109: d mod 3 = 1, group T, e=0, v3(o)=0, index=5, class private, above n: False
+  n=143 k=1 q=19 slot -17: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class private, above n: False
+  n=143 k=2 q=109 slot -107: d mod 3 = 2, group P, e=None, v3(o)=0, index=-, class pin, above n: False
+  n=147 k=1 q=71 slot 73: d mod 3 = 1, group F, e=2, v3(o)=2, index=2, class private, above n: False
+  n=147 k=1 q=20717 slot 20719: d mod 3 = 1, group F, e=2, v3(o)=2, index=2, class private, above n: True
+  n=170 k=1 q=809 slot 811: d mod 3 = 1, group F, e=4, v3(o)=4, index=1, class private, above n: False
+  n=175 k=1 q=31287077 slot 31287079: d mod 3 = 1, group F, e=2, v3(o)=2, index=2, class private, above n: True
+  n=175 k=1 q=17 slot 19: d mod 3 = 1, group T, e=0, v3(o)=0, index=2, class slot, above n: False
+  n=175 k=1 q=6661 slot -6659: d mod 3 = 2, group F, e=0, v3(o)=0, index=2, class private, above n: True
+  n=177 k=1 q=18541 slot -18539: d mod 3 = 2, group T, e=2, v3(o)=2, index=1, class private, above n: True
+  n=177 k=2 q=107 slot 109: d mod 3 = 1, group T, e=0, v3(o)=0, index=10, class private, above n: False
+  n=177 k=2 q=809 slot 811: d mod 3 = 1, group T, e=0, v3(o)=0, index=1, class private, above n: False
+  n=182 k=1 q=17 slot 19: d mod 3 = 1, group F, e=2, v3(o)=2, index=2, class leg, above n: False
+  n=182 k=1 q=19 slot -17: d mod 3 = 2, group T, e=2, v3(o)=2, index=1, class leg, above n: False
+  n=192 k=1 q=19 slot -17: d mod 3 = 2, group T, e=2, v3(o)=2, index=2, class leg, above n: False
+  n=192 k=1 q=71 slot 73: d mod 3 = 1, group T, e=0, v3(o)=0, index=1, class private, above n: False
+  n=192 k=1 q=17 slot 19: d mod 3 = 1, group F, e=2, v3(o)=2, index=1, class leg, above n: False
+  n=192 k=2 q=109 slot -107: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class private, above n: False
+  n=205 k=1 q=4051 slot -4049: d mod 3 = 2, group T, e=4, v3(o)=4, index=1, class private, above n: True
+  n=205 k=2 q=271 slot -269: d mod 3 = 2, group T, e=3, v3(o)=3, index=1, class private, above n: False
+  n=213 k=1 q=17 slot 19: d mod 3 = 1, group T, e=0, v3(o)=0, index=2, class private, above n: False
+  n=215 k=1 q=109 slot -107: d mod 3 = 2, group T, e=3, v3(o)=3, index=1, class private, above n: False
+  n=215 k=2 q=2591 slot 2593: d mod 3 = 1, group F, e=4, v3(o)=4, index=4, class private, above n: True
+  n=217 k=1 q=17 slot 19: d mod 3 = 1, group F, e=2, v3(o)=2, index=1, class leg, above n: False
+  n=217 k=1 q=19 slot -17: d mod 3 = 2, group T, e=2, v3(o)=2, index=1, class leg, above n: False
+  n=220 k=1 q=57223 slot -57221: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class private, above n: True
+  n=220 k=1 q=19 slot -17: d mod 3 = 2, group F, e=0, v3(o)=0, index=2, class slot, above n: False
+  n=220 k=2 q=2593 slot -2591: d mod 3 = 2, group F, e=0, v3(o)=0, index=2, class private, above n: True
+  n=238 k=1 q=19 slot -17: d mod 3 = 2, group F, e=0, v3(o)=0, index=4, class private, above n: False
+  n=238 k=2 q=269 slot 271: d mod 3 = 1, group F, e=3, v3(o)=2, index=3, class private, above n: False
+  n=242 k=1 q=17 slot 19: d mod 3 = 1, group T, e=0, v3(o)=0, index=1, class slot, above n: False
+  n=242 k=1 q=4866857 slot 4866859: d mod 3 = 1, group F, e=3, v3(o)=3, index=2, class private, above n: True
+  n=242 k=2 q=269 slot 271: d mod 3 = 1, group T, e=0, v3(o)=0, index=4, class private, above n: False
+  n=247 k=1 q=17 slot 19: d mod 3 = 1, group T, e=0, v3(o)=0, index=5, class private, above n: False
+  n=248 k=1 q=4481 slot 4483: d mod 3 = 1, group T, e=0, v3(o)=0, index=1, class private, above n: True
+  n=248 k=2 q=170101 slot -170099: d mod 3 = 2, group T, e=5, v3(o)=5, index=4, class private, above n: True
+  n=248 k=2 q=49519241 slot 49519243: d mod 3 = 1, group F, e=3, v3(o)=3, index=1, class private, above n: True
+  n=248 k=2 q=107 slot 109: d mod 3 = 1, group T, e=0, v3(o)=0, index=2, class private, above n: False
+  n=268 k=1 q=17 slot 19: d mod 3 = 1, group F, e=2, v3(o)=2, index=1, class leg, above n: False
+  n=268 k=1 q=19 slot -17: d mod 3 = 2, group T, e=2, v3(o)=2, index=1, class leg, above n: False
+  n=268 k=1 q=71 slot 73: d mod 3 = 1, group P, e=None, v3(o)=0, index=-, class pin, above n: False
+  n=268 k=2 q=109 slot -107: d mod 3 = 2, group T, e=3, v3(o)=2, index=3, class private, above n: False
+  n=268 k=2 q=14302331 slot 14302333: d mod 3 = 1, group F, e=4, v3(o)=4, index=1, class private, above n: True
+  n=270 k=1 q=73 slot -71: d mod 3 = 2, group T, e=2, v3(o)=2, index=2, class private, above n: False
+  n=270 k=2 q=3106781 slot 3106783: d mod 3 = 1, group T, e=0, v3(o)=0, index=2, class private, above n: True
+  n=278 k=1 q=4640744627 slot 4640744629: d mod 3 = 1, group F, e=2, v3(o)=2, index=515638292, class leg, above n: True
+  n=278 k=1 q=4640744629 slot -4640744627: d mod 3 = 2, group T, e=2, v3(o)=2, index=257819146, class leg, above n: True
+  n=278 k=2 q=109 slot -107: d mod 3 = 2, group T, e=3, v3(o)=3, index=1, class private, above n: False
+  n=278 k=2 q=10529 slot 10531: d mod 3 = 1, group F, e=4, v3(o)=1, index=27, class private, above n: True
+  n=278 k=2 q=117883 slot -117881: d mod 3 = 2, group F, e=0, v3(o)=0, index=7, class private, above n: True
+  n=283 k=1 q=19 slot -17: d mod 3 = 2, group P, e=None, v3(o)=0, index=-, class pin, above n: False
+  n=283 k=2 q=1619 slot 1621: d mod 3 = 1, group T, e=0, v3(o)=0, index=1, class private, above n: False
+  n=283 k=2 q=22824306399391771067 slot 22824306399391771069: d mod 3 = 1, group F, e=3, v3(o)=2, index=3, class private, above n: True
+  n=287 k=1 q=19 slot -17: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class slot, above n: False
+  n=287 k=2 q=107 slot 109: d mod 3 = 1, group T, e=0, v3(o)=0, index=2, class private, above n: False
+  n=287 k=2 q=5456053 slot -5456051: d mod 3 = 2, group F, e=0, v3(o)=0, index=1, class private, above n: True
+  n=287 k=2 q=4967 slot 4969: d mod 3 = 1, group F, e=3, v3(o)=3, index=46, class private, above n: True
+  n=298 k=1 q=17 slot 19: d mod 3 = 1, group P, e=None, v3(o)=0, index=-, class pin, above n: False
+  n=298 k=1 q=6344207 slot 6344209: d mod 3 = 1, group F, e=2, v3(o)=2, index=13, class private, above n: True
+  n=298 k=2 q=17387 slot 17389: d mod 3 = 1, group F, e=3, v3(o)=2, index=6, class private, above n: True
+  prime slots 144, forced-class exceptions 0
+
+CLASS COUNTS among slot factors: pin 163, leg 142, later 0, slot 183, private 617
+  pin: distinct d 15: [5, 7, 11, 13, 17, 19, 23, 31, 37, 43, 71, 73, 97, 103, 107]
+  leg: distinct d 90: [5, 7, 11, 13, 17, 19, 29, 37, 53, 61, 89, 107, 109, 163, 179, 181, 197, 199, 269, 271, 311, 487, 541, 701, 809, 811, 971, 1151, 1279, 1297, 1459, 1801, 1999, 2053, 2089, 2161, 2699, 4049, 4861, 7451, 7723, 18541, 27541, 47737, 64601, 95257, 146449, 169667, 192781, 198503, 213461, 626723, 687311, 727541, 1023409, 3152251, 4730347, 4866857, 6344207, 7077311, 7077313, 13117249, 14302331, 15956893, 16535879, 17932589, 33243481, 36556109, 122784301, 153260551, 215998199, 215998201, 257667121, 277407937, 523437877, 4640744627, 4640744629, 34804385423, 35561714527, 109195240321, 256357995823, 830800936943, 2193709600493, 10361304184247, 17599332482461, 37924489193113, 215983724356853, 6549777264437101, 1022223255716240272081, 6094476013693726095387911]
+  later: distinct d 0: []
+  slot: distinct d 15: [5, 7, 11, 13, 17, 19, 29, 37, 41, 43, 47, 59, 67, 83, 127]

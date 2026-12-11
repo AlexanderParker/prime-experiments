@@ -1,0 +1,2 @@
+B5: twin members q <= 20000 with v >= 2: 220; exceptions to 3^v - 3 (2 * 3^k at level k): 0
+B5: examples (q, v, teeth, teeth by level): [(17, 2, 6, {1: 6}), (19, 2, 6, {1: 6}), (71, 2, 6, {1: 6}), (73, 2, 6, {1: 6}), (107, 3, 24, {1: 6, 2: 18}), (109, 3, 24, {1: 6, 2: 18})]

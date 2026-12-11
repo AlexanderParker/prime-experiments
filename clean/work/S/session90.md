@@ -236,7 +236,7 @@ pair. Session 80: none found for general t; closed forms only on the power-of-2 
 
 (c) "Every blocker of a level image of a twin pair walks back to that twin pair." FALSE AS STATED. Instance: column 2,
 (11, 13), goes to 1691 = 19 * 89; the only arrow of 19 is 17, and 19's walk ends on (17, 19). C9: 64 blockers from
-twin bases to column 59, of which 5 walk back (two are the twin image (197, 199) itself).
+twin bases to column 59, of which 5 walk back: 89 and 1693 (column 2), 379 and 1583 (column 5), 307 (column 10). The count 64 is of rows up to the sieve bound 3 * 10^6; all rows give 71, and none of the 7 extra walks back.
 - Counterpoint: the laws in hand speak of s, not of s* - 2.
   - `step_coprime` and `orbit_coprime` keep s off the base and the earlier levels.
   - Class 3 gives s* = 1 (mod 9) (s* = 1 mod 3), so s* - 2 = -1 (mod 9), which names no row.

@@ -1,0 +1,52 @@
+walks: 299 on 314 bases (cap hits 0); depth 0 152, depth >= 1 147
+1a: S y = g x + C on every walk of depth >= 1: exceptions 0
+1d: the mirror start -2gC - x is the start of the backward walk from -y: exceptions 0
+2a: x' holds a signed prime 23; the whole mirror walk holds rows 18; x' is a prime of N N' above L 0, at any size 0
+2a mechanism: |C| < |S| on 147 of 147; |x' + x| < |x| (x' nearer the turned start than home) on 147 of 147; v3(x') = v3(x) on 24 of 147
+   instance x' row: base 2 leg N' walk [1693, 19] word [15] x' = 252 number -1511
+   instance x' row: base 3 leg N' walk [5779, 109] word [9] x' = 945 number -5669
+   instance x' row: base 38 leg N walk [33013, 3001] word [2] x' = 5498 number -32987
+F3: twin pairs above L reached 245; members from N leg only 106, N' leg only 99, both legs 47
+F4: pairs with both members reached 7
+aligned pair: base 1 (L = 5), level column m1 = 33 (v3 1), rows of N [197], rows of N' [199]; twin pair (197, 199) at columns (33, -33) (v3 1)
+   member 197 from leg N: walk [197] columns [33] word [] (S 1, g 1, C 0)
+   member 199 from leg N': walk [199] columns [-33] word [] (S 1, g 1, C 0)
+aligned pair: base 32 (L = 191), level column m1 = 1179552 (v3 1), rows of N [7077311], rows of N' [7077313]; twin pair (7077311, 7077313) at columns (1179552, -1179552) (v3 1)
+   member 7077311 from leg N: walk [7077311] columns [1179552] word [] (S 1, g 1, C 0)
+   member 7077313 from leg N': walk [7077313] columns [-1179552] word [] (S 1, g 1, C 0)
+aligned pair: base 100 (L = 599), level column m1 = 35999700 (v3 1), rows of N [215998199], rows of N' [215998201]; twin pair (215998199, 215998201) at columns (35999700, -35999700) (v3 1)
+   member 215998199 from leg N: walk [215998199] columns [35999700] word [] (S 1, g 1, C 0)
+   member 215998201 from leg N': walk [215998201] columns [-35999700] word [] (S 1, g 1, C 0)
+aligned pair: base 278 (L = 1667), level column m1 = 773457438 (v3 1), rows of N [4640744627], rows of N' [4640744629]; twin pair (4640744627, 4640744629) at columns (773457438, -773457438) (v3 1)
+   member 4640744627 from leg N: walk [4640744627] columns [773457438] word [] (S 1, g 1, C 0)
+   member 4640744629 from leg N': walk [4640744629] columns [-773457438] word [] (S 1, g 1, C 0)
+aligned pair: base 1145 (L = 6869), level column m1 = 54040447065 (v3 1), rows of N [324242682389], rows of N' [324242682391]; twin pair (324242682389, 324242682391) at columns (54040447065, -54040447065) (v3 1)
+   member 324242682389 from leg N: walk [324242682389] columns [54040447065] word [] (S 1, g 1, C 0)
+   member 324242682391 from leg N': walk [324242682391] columns [-54040447065] word [] (S 1, g 1, C 0)
+aligned pair: base 1690 (L = 10139), level column m1 = 173765118930 (v3 1), rows of N [1042590713579], rows of N' [1042590713581]; twin pair (1042590713579, 1042590713581) at columns (173765118930, -173765118930) (v3 1)
+   member 1042590713579 from leg N: walk [1042590713579] columns [173765118930] word [] (S 1, g 1, C 0)
+   member 1042590713581 from leg N': walk [1042590713581] columns [-173765118930] word [] (S 1, g 1, C 0)
+aligned pair: base 2280 (L = 13679), level column m1 = 426684665160 (v3 2), rows of N [2560107990959], rows of N' [2560107990961]; twin pair (2560107990959, 2560107990961) at columns (426684665160, -426684665160) (v3 2)
+   member 2560107990959 from leg N: walk [2560107990959] columns [426684665160] word [] (S 1, g 1, C 0)
+   member 2560107990961 from leg N': walk [2560107990961] columns [-426684665160] word [] (S 1, g 1, C 0)
+3: the 7 pairs with both members reached are the level pair itself (N and N' both prime): 7 of 7
+3 (iii): members reached from both legs 47: through a common row (one walk seen twice) 22, through separate walks (no common row) 25; kinds of join {'start row of one leg in the other': 22}
+   bases whose two legs share a row: 77; of them with a start row of one leg inside the other leg 77
+   joined: base 18, member 139: N walk [971, 139], N' walk [1259389, 971, 139], common rows [971]
+   joined: base 40, member 1153: N walk [727541, 1153], N' walk [13823281, 727541, 1153], common rows [727541]
+   joined: base 143, member 8839: N walk [631626137, 33243481, 8839], N' walk [33243481, 8839], common rows [33243481]
+   separate: base 2, member 19: N walk [19] word [] columns [-3]; N' walk [1693, 19] word [15] columns [-282, -3]
+   separate: base 3, member 109: N walk [109] word [] columns [-18]; N' walk [5779, 109] word [9] columns [-963, -18]
+   separate: base 7, member 1999: N walk [73961, 1999] word [-6] columns [12327, -333]; N' walk [1999] word [] columns [-333]
+   separate: base 45, member 4049: N walk [4049] word [] columns [675]; N' walk [19682191, 4049] word [-810] columns [-3280365, 675]
+   separate: base 107, member 2089: N walk [264607361, 2089] word [-21111] columns [44101227, -348]; N' walk [2089] word [] columns [-348]
+   separate: base 135, member 1151: N walk [1151] word [] columns [192]; N' walk [531438571, 1151] word [-76953] columns [-88573095, 192]
+meeting: bases whose legs share a row 77; with a shared row not below a level row reached by the other leg 0
+   depth at which a level row of one leg is first reached by the other leg: {1: 101}
+   at depth 1, the partner tooth (the reached row divides t, the column of the cofactor): holds 101, fails 0
+   instance: base 2: level row 1693, cofactor 1 at column t = 0 = 89 * 0; level row 89 of the other leg is an arrow of 1693
+   instance: base 2: level row 1693, cofactor 1 at column t = 0 = 19 * 0; level row 19 of the other leg is an arrow of 1693
+   instance: base 3: level row 5779, cofactor 1 at column t = 0 = 53 * 0; level row 53 of the other leg is an arrow of 5779
+   instance: base 3: level row 5779, cofactor 1 at column t = 0 = 109 * 0; level row 109 of the other leg is an arrow of 5779
+   entering level rows: with t = 0 (the row is its whole level number) 77, with t != 0 0
+F1 (first found): depth 0 152, depth >= 1 100; F2: x' integer 100 of 100, holds a prime 16, whole mirror walk rows 13, level prime 0

@@ -1,0 +1,23 @@
+1b / F5: v3(a (+) b) = min when v3 a != v3 b, and >= min always, |a|, |b| <= 200: exceptions 0
+1d: v3(m_k) = v3(n) + k for k = 1, 2, 3 on 314 bases: exceptions 0
+1c: splits of non-twin tree rows 907 (with two or more H-arrows: 36): exceptions 0
+2a: v3(k_q) = v3(k_r + k_s) on every step of every branch to an end: exceptions 0
+F1: bases 314, climbing at level 1 197, failing 117
+F2: length of the first-found escaping branch {0: 126, 1: 54, 2: 15, 3: 1, 4: 1}
+F3: v3 of the twin end's column {0: 49, 1: 111, 2: 28, 3: 7, 4: 1, 5: 1}; lower 104, upper 93
+F4: v3 profiles (most common) [((1,), 93), ((1, 0), 27), ((2,), 26), ((1, 1), 7), ((3,), 6), ((2, 0), 5), ((1, 0, 0), 5), ((2, 1), 3)]
+1c instance: column 52, row 169667 at column 28278 (v3 2); turned column -28278 splits into [(383, 64, 0), (443, 74, 0)]
+2b: ends: twin 252, stuck 444; keys (depth > 0, (v3 parent, v3 cofactor, v3 end, class mod 9)): 38; keys holding both kinds 26; keys with >= 2 ends of one kind only 1
+   key (False, (None, None, 1, 1)): twin 112, stuck 149; instance twin end: column 1 path [197] cofactors (); stuck end: column 10 path [2017] cofactors ()
+   key (False, (None, None, 2, 1)): twin 29, stuck 57; instance twin end: column 3 path [109] cofactors (); stuck end: column 3 path [53] cofactors ()
+   key (True, (1, 0, 0, 7)): twin 22, stuck 48; instance twin end: column 58 path [10133, 2027] cofactors (-5,); stuck end: column 5 path [1583, 317] cofactors (-5,)
+   key (True, (1, 0, 0, 4)): twin 20, stuck 35; instance twin end: column 12 path [1601, 229] cofactors (7,); stuck end: column 2 path [89, 13] cofactors (7,)
+   one-kind keys with >= 2 ends: [((True, (0, 0, 2, 1)), 0, 5)]
+2c: distinct cofactor words 212; words with both end kinds 18
+   word (): twin 152 (first (1, [197])), stuck 237 (first (3, [53]))
+   word (-5,): twin 7 (first (58, [10133, 2027])), stuck 21 (first (5, [1583, 317]))
+   word (7,): twin 6 (first (12, [1601, 229])), stuck 14 (first (2, [89, 13]))
+   word (-11,): twin 3 (first (38, [33013, 3001])), stuck 6 (first (147, [33119, 3011]))
+   word (): start columns 33 (twin end) and 9 (stuck end); end columns 33, 9; turned end numbers 199 = {199: 1}, 55 = {5: 1, 11: 1}
+   word (-5,): start columns 1689 (twin end) and 264 (stuck end); end columns 338, 53; turned end numbers 2029 = {2029: 1}, 319 = {11: 1, 29: 1}
+3: every twin end above L lands on a mirror pair (n', -n') with n' > n: exceptions 0

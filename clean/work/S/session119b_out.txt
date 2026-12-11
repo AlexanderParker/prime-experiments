@@ -1,0 +1,16 @@
+level 4, capped legs of the 6 bases; FLINT factor_smooth by stages
+n = 38 leg +, stage 64 bits (16.3 s): rows so far 7414903, 844082623207; remainder CAP: 173-digit composite
+n = 172 leg -, stage 64 bits (23.5 s): rows so far 2917, 181277, 4693303, 1019970354830689; remainder CAP: 214-digit composite
+n = 38 leg -, stage 64 bits (23.6 s): rows so far 58321, 1730913344487884017; remainder CAP: 168-digit composite
+n = 137 leg -, stage 64 bits (23.9 s): rows so far 466073; remainder CAP: 231-digit composite
+n = 213 leg +, stage 64 bits (27.1 s): rows so far 1459; remainder CAP: 249-digit composite
+n = 170 leg +, stage 64 bits (27.4 s): rows so far 741835106487502217; remainder CAP: 226-digit composite
+n = 213 leg -, stage 64 bits (30.2 s): rows so far ; remainder CAP: 252-digit composite
+n = 38 leg +, stage 80 bits (195.6 s): rows so far 7414903, 844082623207; remainder CAP: 173-digit composite
+n = 38 leg -, stage 80 bits (194.9 s): rows so far 58321, 1730913344487884017; remainder CAP: 168-digit composite
+n = 170 leg +, stage 80 bits (257.6 s): rows so far 741835106487502217, 1880922890151089117 [mirror prime] [EDGE]; remainder CAP: 208-digit composite
+n = 137 leg -, stage 80 bits (286.5 s): rows so far 466073; remainder CAP: 231-digit composite
+n = 172 leg -, stage 80 bits (304.0 s): rows so far 2917, 181277, 4693303, 1019970354830689, 30-digit prime [mirror prime] [EDGE]; remainder CAP: 185-digit composite
+n = 213 leg -, stage 80 bits (361.4 s): rows so far ; remainder CAP: 252-digit composite
+n = 213 leg +, stage 80 bits (425.4 s): rows so far 1459, 28-digit prime; remainder CAP: 221-digit composite
+stopped by hand after the 80-bit stage (the 96-bit stage had run about 8 minutes on every leg without finishing; it was stopped once all 6 bases had an edge); the caps are the 80-bit caps above

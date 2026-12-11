@@ -1,0 +1,8 @@
+A3: level rows (any level k >= 0) of bases n <= 200 among primes 5 <= q < 5000: 1982; X^2 - 4 square mod q iff q = 1 mod 3 fails: 0
+A1: primes q with X + 2 < q < 10000, bases n <= 200: 224194 tests; gate iff u^(2*3^e) = 1 fails: 0
+C2: twin pairs with 3 | M, 6M + 1 < 200000: 717; with D(M) = 1 (M a power of 3): [3]; prime members 6 * 3^i -+ 1 below 200000: [(3, 17), (3, 19), (9, 53), (27, 163), (81, 487), (243, 1459), (729, 4373), (2187, 13121), (6561, 39367)]
+C4: member tests on twin bases (members of twin pairs above R, 3 | M): 419144; gate iff power test fails: 0; power test passing with the wrong sign: 0
+C4: twin bases with no hold in range: 144; summed over them: members 189964, sign passes 94889, power passes 0
+   first failing bases (n, members, sign passes, power passes): [(30, 1426, 703, 0), (33, 1424, 701, 0), (38, 1424, 733, 0), (70, 1422, 706, 0), (100, 1418, 699, 0), (103, 1418, 693, 0), (137, 1416, 705, 0), (143, 1414, 690, 0)]
+A5: D = 1 members against all twin bases below them: sign decides the gate, exceptions 0
+C2: sign chi_(6M -+ 1)(9n^2 - 1) periodic in M with period 4(9n^2 - 1) (twin bases with 4(9n^2-1) < 20000): exceptions 0; least period (period, 4(9n^2 - 1)): {1: (4, 32), 2: (70, 140), 3: (5, 320), 5: (28, 896), 7: (220, 1760), 10: (1798, 3596), 12: (2590, 5180), 17: (260, 10400), 18: (5830, 11660), 23: (2380, 19040)}

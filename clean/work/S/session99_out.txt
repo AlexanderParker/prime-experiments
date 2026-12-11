@@ -1,0 +1,8 @@
+A1-A3: a in (1, 5, 7, 11, 13): C_a T = T C_a, C_a(+-1) = +-1, C_a C_b = C_ab (b = 2, 3, 4, 6), T^k x -+ 1 | T^k(C_a x) -+ 1 (k = 1, 2), 6 | C_a(6n) (n < 40): mismatches 0
+A3: n <= 40, q < 400, a in (5, 7, 11, 13): a level row of n that is not the same level row of n_a: 0
+A4: bare converse at gate level >= 1 (q a gate of n_a, not a level row of n): 135 instances; first (n, q, a, ord u_n, row of n_a): (1, 127, 7, 63, (1, "N'"))
+B: primes 5 <= r < 1500 with e >= 2: 75; gate classes not the orbit of one spine (or layer shift wrong): 0; C_b (gcd(b, 6) = 1) not a permutation of each layer, side kept: 0
+C: one-leg holds above the base: 259; both-leg holds below the base: any form 63, C1 form (same level, opposite sides) 28
+C2: holds whose pair column is a tied column of the base (m_k, m_(k-1) + m_k, C_a(6 m_k)/6): 2: [(1, 33, 197, 1, 'N'), (1, 33, 199, 1, "N'")]
+C3: holds that are not a split of the level pair's column (m_k = cplus(k_p, t) on side N, -m_k on side N'): 0 of 259
+C1: transferred level-0 pairs C_a(6n) -+ 1 (first 60 twin bases, a in 5, 7, 11, 13): twin pairs 0 of 240 (both members are multiples of 6n -+ 1 by A3)

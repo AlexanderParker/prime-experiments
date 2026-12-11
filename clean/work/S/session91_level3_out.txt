@@ -1,0 +1,7 @@
+column 87, L = 521; level-3 numbers have 74 digits; trial bound 1000000000; candidates d = +-1 mod 162
+  row 5669 on N': k_d = 945, arrows [53, 107], ends [5, 11, 107], climbs False
+  row 65609 on N': k_d = 10935, arrows [7, 13, 103], ends [5, 11, 101], climbs False
+  row 107243 on N': k_d = 17874, arrows [5, 89, 241], ends [5, 11, 239], climbs False
+  row 471907 on N: k_d = -78651, arrows [5, 7, 97, 139], ends [5, 17, 137], climbs False
+  N: cofactor after the rows found has 68 digits, prime False
+  N': cofactor after the rows found has 60 digits, prime True

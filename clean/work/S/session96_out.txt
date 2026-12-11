@@ -1,0 +1,15 @@
+walk prefixes (distinct, per leg): 494; bases with sqrt(7N) > L: 314 of 314
+1a: E = 1 + gS + 6gC and p* = E - g S q: exceptions 0; E = 1 + g mod 6: exceptions 0; prefixes with E = 2: 293; words with the letter 0 (cofactor 1): 0
+1b: q | other level number iff the congruence: exceptions 0; aligned prefixes 57
+   aligned prefix: base 1 leg N walk [197] word [] t 0 q 199 E 2
+   aligned prefix: base 1 leg N' walk [199] word [] t 0 q -197 E 2
+   aligned prefix: base 2 leg N' walk [1693] word [] t 0 q -1691 E 2
+   aligned prefixes with t != 0: 0; with a nonempty word: 0
+2a: size law (|q| - 2)(|q| - 7) <= 7N on aligned prefixes with |q| > 7 and E c != 2: exceptions 0
+3: landings depth 0 152, depth >= 1 147; landings with q not prime 0; non-landing walk ends 195, of them with q prime 0
+3: fixed by start column and word, on all 494 prefixes: y from the end map 494, class p* = E mod q 494, v3 chain 494, |y| > n 494
+1d: E([k, 0]) for k = -3..3: [2, 2, 2, 2, 2, 2, 2]; S([k, 0]) [19, 13, 7, 1, -5, -11, -17]
+2 instance: twin pair (101, 103) at columns (17, -17), word [-1] (s = 7), p* = 709 (prime True, class mod 9: 7), q class mod 9: 4, E = -12; t = 66 mod 103; M = -p*(1 - 6t) = 280055, M + 2 = 103 * 2719
+   level constraint: n with |p| | T(6n) - 1: classes mod 709 []; n with q | T(6n) + 1: classes mod 103 []; classes of n mod 73027: []; q above L needs n <= 17; meeting: []
+2 instance: twin pair (107, 109) at columns (18, -18), word [-15] (s = 91), p* = 9739 (prime True, class mod 9: 1), q class mod 9: 1, E = -180; t = 69 mod 109; M = -p*(1 - 6t) = 4022207, M + 2 = 109 * 36901
+   level constraint: n with |p| | T(6n) - 1: classes mod 9739 [1069, 2487, 6183]; n with q | T(6n) + 1: classes mod 109 [22, 90, 106]; classes of n mod 1061551: [40025, 225066, 314135, 376265, 460220, 522350, 645261, 707391, 955491]; q above L needs n <= 18; meeting: []

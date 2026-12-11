@@ -791,4 +791,430 @@ now stands, the next test.)
   - FALSE AS STATED: 1.3 (u = 1, M = 6, r = 5) and 4.3(c) (column 2, 19 on 1691 walks to (17, 19)).
   - The statement left, OPEN: a witness built from the column for a twin base pair (session 80's crossing).
   - Next: for one row p, the three root classes of T(X) - 1 mod p against the classes of p's arrow rows.
+- 2026-12-06, session 91 (`work/S/session91.md`). PROVED in the kernel (`proofs/LineSK52Climb`, 8 theorems;
+  LineSAxioms 649 in 55 files, 0 sorryAx). Structural session.
+  - Step-one law: for a row p of a level image at tooth t of p's comb, L is an arrow iff 12t = -1 (mod L), R iff
+    4t = 1 (mod R) (rows of N; swapped for N'); column form k_p = -n (mod L), k_p = n (mod R).
+  - Level-k rows have p* = 1 mod 2 * 3^(k+1), own columns on multiples of 3^k.
+  - Order law (written, session 76 per column): p meets X's orbit at exactly the level fixed by the order of u_X.
+  - Climbs: column 2 at level 1 via 19; column 23 at level 2 via 1621 and via 1301; column 87 none at levels 1, 2, and
+    none found at level 3 (rows to 10^9, arrows to 10^7).
+  - FALSE AS STATED: climb at level 1 (column 23); climb at level <= 2 (column 87).
+  - The statement left, OPEN: the climb statement C in order form, which implies the twin statement.
+  - Next: the base classes a twin member serves at length 0, as offsets from its own column.
+- 2026-12-06, session 92 (`work/S/session92.md`). PROVED in the kernel (`proofs/LineSK53Stuck`, 11 theorems;
+  LineSAxioms 660 in 56 files, 0 sorryAx). Structural session.
+  - Every row of a walk ending above R lies above R; rows <= R never climb; R of a twin base is stuck.
+  - From a row p > L: an H-walk reaches a twin pair above L iff the H-tree of p is not stopped only at stuck rows.
+  - Stuck rows (written): rows above L whose turned own column -k_r lies in K_L, home's carry orbit under rows <= L;
+    for level-k rows, the columns of G(L, k) = L-smooth multipliers = 1 mod 2 * 3^(k+1), nested in k.
+  - Level-k rows are >= 2 * 3^(k+1) - 1; a prime level number's arrows are its partner's rows.
+  - FALSE AS STATED: stuckness decided by the class mod 2 * 3^(k+1) (1459 stuck, 1801 not, same N').
+  - The statement left, OPEN: for every twin base some level row's H-tree escapes K_L.
+  - Next: the generators and columns of G(L, k) as k grows, against the turned columns of level rows.
+- 2026-12-06, session 93 (`work/S/session93.md`). PROVED in the kernel (`proofs/LineSK54Tooth`, 12 theorems;
+  LineSAxioms 672 in 57 files, 0 sorryAx). Structural session.
+  - G(L, k) is the non-negative part of a lattice of index 3^k (one label congruence; column 1, row 5, generates
+    the column group mod 3^k); nested by index 3 per level for every L.
+  - FALSE AS STATED: index-3 step per prime; per row the smallest power in G(L, k) is 3^max(0, k - j_q) (53, 107,
+    109 below 137 have j_q = 2).
+  - Partner tooth law (kernel): a row of N' is an arrow of a row p of N iff it divides the column of p's cofactor;
+    F4 (every level number's arrows are its partner's rows) is tooth 0. Both stay at depth 0.
+  - Below depth 0: the class mod 3^(k+1) is the turn's fixed point on level rows' arrow words and is carried exactly
+    along sole H-arrows, k_q = -(k_p + k_s)/s; it splits at rows with two or more H-arrows.
+  - The statement left, OPEN: for every twin base, some level row's H-tree has a branch avoiding K_L.
+  - Next: compose the sole-arrow steps along each chain to a stuck row; test whether the stop depth is fixed by the
+    co-factor word.
+- 2026-12-06, session 94 (`work/S/session94.md`). PROVED in the kernel (`proofs/LineSK55Mirror`, 14 theorems;
+  LineSAxioms 686 in 58 files, 0 sorryAx). Structural session, mirror (column) coordinate.
+  - Turn keeps 3-depth; carry takes the minimum depth when depths differ; split's shallowest parts come at least
+    two at a time; level pair (m_k, -m_k) at depth v3(n) + k; sole step v3(k_q) = v3(k_r + k_s).
+  - No key in depth, class or cofactor separates twin ends from stuck ends; the end is the split of the number at
+    the turned end column.
+  - FALSE AS STATED: the cofactor word fixes the end (word (-5): columns 58 and 5).
+  - Landing mirror (kernel): parents landing on the two members of a mirror pair with one cofactor s have
+    k_p + k_p' = -2 k_s.
+  - The statement left, OPEN: for every base pair some level pair chain lands on a mirror pair of rows (n', -n'),
+    n' > n.
+  - Next: the mirror start columns of the level-1 landings against the split of the level pair.
+- 2026-12-06, session 95 (`work/S/session95.md`). PROVED in the kernel (`proofs/LineSK56Align`, 19 theorems;
+  LineSAxioms 705 in 59 files, 0 sorryAx). Structural session, alignment of the two legs.
+  - Word end map S y = g x + C and its composition; word-level landing mirror x + x' = -2 g C (K55's landing mirror
+    is length 1); the mirror start is always an integer column, x' = x - 2 g S y, and |C| < |S|.
+  - Two-word line: starts of walks with words w, w' landing on (y, -y) satisfy g S' x + g' S x'' = -(S' C + S C').
+  - Depth-0 alignment law: the partner q of a row of N divides N' iff q divides the column t of the cofactor.
+  - MEASURED: same-word mirror start a level row 0 of 147; the 7 aligned pairs are the level pair itself; the legs
+    meet only below a prime level number (77 of 77 bases).
+  - The statement left, OPEN: for every base, a two-word alignment of a row of N_k and a row of N'_k at a mirror pair
+    of rows beyond n.
+  - Next: the depth-(1, 0) alignment law as a congruence on (t, s), kernel and reading on the level-1 trees.
+- 2026-12-06, session 96 (`work/S/session96.md`). PROVED in the kernel (`proofs/LineSK57Size`, 13 theorems;
+  LineSAxioms 718 in 60 files, 0 sorryAx). Structural session, the alignment law at every depth.
+  - Word constant E: every walk has p* = E - g S q (q = 1 + 6y, the number at -y), so p* = E mod q.
+  - Alignment congruence: q | N' iff q | 2 - E (1 - 6t), at every depth; the empty word gives q | t.
+  - E (1 - 6t) = 2 forces t = 0; with no letter 0 (walks have none) it forces the empty word.
+    FALSE AS STATED: E = 2 forces the empty word for every word (instance [k, 0]).
+  - Size law: (|q| - 2)(|q| - 7) <= 7|N| for a nontrivial alignment; the band L < q < about sqrt(7N) is open at every
+    base. Built instance of the congruence (107, 109; p* = 9739): its level classes of n start at 40025, n <= 18
+    needed.
+  - One-leg form: a landing adds only the primality of q (299 landings; 195 non-landings with q composite).
+  - The statement left, OPEN: for every base, some level row's chain of splits ends at y with 1 + 6y prime.
+  - Next: the order law of the level rows, r | N_k iff u has order 2 * 3^(k+1) (u + 1/u = 6n mod r).
+- 2026-12-06, session 97 (`work/S/session97.md`). PROVED in the kernel (`proofs/LineSK58Order`, 23 theorems;
+  LineSAxioms 741 in 61 files, 0 sorryAx). The order law of the level rows.
+  - T_k(X) = V_(3^k) (Lucas, Dickson); V_m = 2 mod q iff u^m = 1, u + 1/u = 6n.
+  - Order law: q | N_k iff ord(u) = 2 * 3^(k+1), q | N'_k iff ord(u) = 3^(k+1); level row at some level k >= 1
+    iff ord(u) = 3^j or 2 * 3^j, j >= 2; one level and one side per prime.
+  - Cross arrow law: an arrow p -> r from a row of one leg ends on the other leg's level number iff r | t.
+    FALSE AS STATED: a depth >= 1 end is never a level row (25 of 147, all cross-leg level-1 rows).
+  - MEASURED: 205 of 314 twin bases n <= 3000 have a twin level row at some level below 200,000; 79 only at
+    levels >= 2.
+  - The statement left, OPEN: every twin base n has a gate p (ord(u_n mod p) = 3^j or 2 * 3^j, j >= 2) with a walk
+    of arrows to a twin member above R.
+  - Next: the tooth tree of a prime r: the classes zeta + 1/zeta, T three to one, x -> -x swapping the sides.
+- 2026-12-07, session 98 (`work/S/session98.md`). PROVED in the kernel (`proofs/LineSK59Pair`, 23 theorems;
+  LineSAxioms 764 in 62 files, 0 sorryAx). The gate tree of a prime and the twin pair read as one.
+  - Tree of r: T sends layer j + 1 onto layer j three to one, side kept; x -> -x swaps sides; u^r = u or 1/u, so a
+    gate of level k has 3^(k+1) | r -+ 1 and column divisible by 3^k.
+  - Twin pair (6m - 1, 6m + 1): equal depth 1 + v3(m); arrow 2-cycle with cofactor 1 on columns m, -m.
+  - Pair form: q | 6m - 1 reads N_k(6n) through F_k(n, m) = H_k(n, m) - m^(3^k) and N'_k through G_k; q | 6m + 1
+    reads them the other way round. Level-1 triangle F_1(n, m) = G_1(m, n + m) = -G_1(n + m, n).
+  - The level pair m_k = T_k(6n)/6 holds both legs at every level by construction; the only both-leg hold by a twin
+    pair above the base on 314 twin bases is base 1's level pair (197, 199).
+  - The statement left, OPEN: for every twin base n, a member of a level pair m_k, or of a pair reached from it by a
+    walk of arrows above R, is a twin member.
+  - Next: the level-1 triangle on the level pair: F_1(n, m_1) read by the pairs n + m_1 and n.
+- 2026-12-08, session 99 (`work/S/session99.md`). PROVED in the kernel (`proofs/LineSK60Transfer`, 22 theorems;
+  LineSAxioms 786 in 63 files, 0 sorryAx). The transfer law and the tree as one orbit.
+  - C_a (Chebyshev, K58's lucV): C_a C_b = C_ab, C_a T^k = T^k C_a, C_a(+-1) = +-1 for a prime to 6; every level row
+    of base n is the same level row of n_a = C_a(6n)/6; the bare converse is FALSE AS STATED (base 1, q = 127, a = 7).
+  - Tower form: level k + 1 of n is level 1 of m_k; the triangle acts at every level.
+  - Every gate class of r is C_b(s) for one spine s: v3(b) fixes the layer, the parity of b the side.
+  - Every hold of a twin pair on a base is a cplus-split of m_k (left leg) or -m_k (right leg): an identity (K55 `cplus_spec`).
+  - The statement left, OPEN: for every twin base n, some split of m_k or -m_k has a twin member above R as its row,
+    or a row that opens a walk of arrows to one.
+  - Next: the aligned mirror split (C1-form both-leg holds, (36M^2 - 1) | F_k(n, M)) as one offset on the composite
+    gear (6M)^2 - 1.
+- 2026-12-08, session 100 (`work/S/session100.md`). PROVED in the kernel (`proofs/LineSK61Sign`, 16 theorems;
+  LineSAxioms 802 in 64 files, 0 sorryAx). The gate law in the twin pair's own column.
+  - Above R: q is a gate of n iff u_n^(2 * 3^e(q)) = 1.
+  - Every prime level row: X^2 - 4 is a square mod q iff q = 1 mod 3; lower member 6M - 1 non-square (torus), upper
+    member 6M + 1 square; in the 6M-group the test says the Pell unit u_n = 3n + sqrt(9n^2 - 1) is a D(M)-th power.
+  - D = 1 (M = 3^i): the sign decides; only M = 3 is a twin pair below 200000.
+  - Measured: at the 144 twin bases without a hold, the sign passes at half the members, the power test at none.
+  - Correction: session 99's split law is an identity (K55), not a measurement.
+  - The statement left, OPEN: for every twin base n, a twin member q = 6M -+ 1 above R (3 | M) with
+    C_(2 * 3^(1 + v3(M)))(6n) = 2 mod q, or a gate above R with a walk to a twin member.
+  - Next: the power test as a transfer (6n = C_D(z) mod q) against the tied bases of sessions 98-99.
+- 2026-12-08, session 101 (`work/S/session101.md`). PROVED in the kernel (`proofs/LineSK62Hand`, 17 theorems;
+  LineSAxioms 819 in 65 files, 0 sorryAx). A law that ties the power test at two different twin pairs.
+  - Hand-down: a row p with split -N_k = p* (1 - 6t) hands its mirror slot p* - 2 the trace 12t - 1 (side N'
+    1 - 12t). Every prime r of the slot is a row of n at level k + j iff r divides T^j(12t - 1) -+ 1, and at a level
+    below k iff r divides 12t + 1 or 12t - 3.
+  - So r (a member of another twin pair) passes its power test iff r divides one polynomial P(t) in the cofactor column.
+  - Offset: (1 - 6t)(p* - 2) = 12t - N'_k. The mirror slot of a left-leg row is the right leg displaced by 12t.
+  - Checks: 459 arrows, 0 exceptions; hits at twin members above R in other pairs occur only at t = 0 in range.
+  - The statement left, OPEN: for every twin base n, a row p (t != 0) and a twin member r above R of its mirror slot
+    with r | P(t), or a row that is itself a twin member above R.
+  - Next: the offset 12t as an object; a walk of length 2 as one offset on N'_k.
+- 2026-12-08, session 102 (`work/S/session102.md`). PROVED in the kernel (`proofs/LineSK63Word`, 12 theorems;
+  LineSAxioms 831 in 66 files, 0 sorryAx). A whole walk as one offset and one trace.
+  - The end member of a walk with word w reads n at every level through Z_w = 1 - wE(1 - 6t); times wsg wS (1 - 6t) it
+    is the right leg displaced by 2 - wE(1 - 6t). Words compose as mirror maps z -> 2 - s z; detours [k, 0] cancel.
+  - Offset 0 iff t = 0 and the word reduces to empty: the level number is prime, its mirror slot is the other leg, and
+    the exact alignment is the level pair m_k (3^k | m_k) being a twin pair.
+  - Every gate is a row of some level number: walks give readings, not new gates.
+  - The statement left, OPEN: for every twin base n, some N_i or N'_i (i >= 1) has a prime factor that is a twin
+    member above R.
+  - Next: exact alignment of the transfers C_a(6n): which a give a level pair that is a twin pair above R.
+- 2026-12-08, session 103 (`work/S/session103.md`). PROVED in the kernel (`proofs/LineSK64Meet`, 16 theorems;
+  LineSAxioms 847 in 67 files, 0 sorryAx). Mirror walks of the two legs on one twin column.
+  - Correction: sessions 101-102 worked a narrowed form (end member a gate of n). The original form stands open.
+  - Tooth law: both members of the column y are rows of the two legs iff (1 + 6y)(1 - 6y) | m_k - y; the walk offsets
+    read this one congruence. Off the level pair 36y^2 - 1 <= |m_k - y|.
+  - Mirrored pairs through prime rows land on twin columns by construction (end members are each other's last rows).
+  - The bridge: the two legs are the column m_k's members; a prime leg's tree contains the other leg's tree. Two-leg
+    meets above R: 17 of 55 bases (n <= 300, level 1), all through a prime leg.
+  - The statement left, OPEN: for every twin base n, at some level the walk trees of N_k and N'_k reach the same twin
+    pair above R. Single-leg form: 16 of 55 bases stopped at level 1.
+  - Next: the bridge across levels (a row r of N_k is an arrow of a row of N'_(k+1) with column t iff 4t = 1 mod r);
+    read the 16 stopped bases through it.
+- 2026-12-09, session 104 (`work/S/session104.md`). PROVED in the kernel (`proofs/LineSK65Cross`, 24 theorems;
+  LineSAxioms 871 in 68 files, 0 sorryAx). The bridge across levels.
+  - Gates: a row of N_k divides Y_K + 2 (a row of N'_k divides Y_K - 2) at every K > k; the legs then sit at fixed
+    residues modulo it. The base pair is a gate pair of every level.
+  - Cross-level arrow: a gate is an arrow of a later row iff 4t = 1 (crossed) or 12t = -1 (same side) on the cofactor
+    column; whole legs never step to a gate; a gate joins both later legs iff each has a prime row 2 modulo it.
+  - Stop object (WRITTEN): the class of one row modulo the gate. Cross-level bridges at levels 1, 2: 0.
+  - Level 2: every meet above R (15) through a prime leg; composite meets above R 0 of 39; composite trees meet only
+    below R. Bases with no meet at levels 1, 2: 28 (23 with no prime leg at either level).
+  - The statement left, OPEN: for every twin base n, at some level the walk trees of N_k and N'_k reach the same twin
+    pair above R.
+  - Next: walks through composite rows: the whole leg as a composite row bridges at every level; state which kernel
+    laws need prime rows and measure the composite-row meets above R.
+- 2026-12-09, session 105 (`work/S/session105.md`). PROVED in the kernel (`proofs/LineSK66One`, 25 theorems;
+  LineSAxioms 896 in 69 files, 0 sorryAx). Walks through composite rows.
+  - A step is a signed divisor of the mirror slot; the mirror is a step; the tree is the negation-divisor closure.
+  - The two legs are one mirror pair: one tree, meet = reach, at every level (`meet_iff_reach`, `level_one_tree`).
+  - A step mirrors or divides the row by at least 5; the tree of a leg lies in the columns |y| <= m_k.
+  - n <= 300: one-tree reach above R 49 of 55 at level 1, 55 of 55 at level 2.
+  - Stop object (WRITTEN): a complete tree under the top pair with every twin column at or below n (level 1: bases 23,
+    25, 33, 52, 70, 238).
+  - The statement left, OPEN: for every twin base n there is a level k whose one tree (the column m_k closed under
+    negation and signed divisors) holds a twin column y with |y| > n.
+  - Next: the layer law: for each twin column above n in the level-2 tree, the row it is a step of, that row's depth
+    below the top pair and its construction residues (modulo 2 * 3^(k+1), modulo the gates).
+- 2026-12-09, session 106 (`work/S/session106.md`). PROVED in the kernel (`proofs/LineSK67Layer`, 11 theorems;
+  LineSAxioms 907 in 70 files, 0 sorryAx). The layer law.
+  - The construction-fixed rows of a level's tree are the two legs and 1; a twin column with a construction-fixed step
+    row is a twin member that is a row of the level.
+  - Window law: from the level with 3^(k+1) >= 6n + 4 on, every such twin column lies above R by construction.
+  - The bases a gear q serves at level k are fixed classes mod q; a twin gear has 3^v - 3 teeth, the T-preimages of
+    the level-0 teeth +-1.
+  - n <= 300: a twin column above R with a leg as step row at 48 of 55 bases.
+  - Stop object (WRITTEN): the residue of 6n modulo a twin gear against the gear's teeth.
+  - The statement left, OPEN: for every twin base n there are a level k >= 1 and a twin member q > 6n + 2 with
+    T^k(6n) = +-1 (mod q) (sufficient for the one-tree statement of session 105).
+  - Next: the tooth carry: a tooth of a twin gear above R placed by the base pair, the gates or the order classes.
+- 2026-12-09, session 107 (`work/S/session107.md`). PROVED in the kernel (`proofs/LineSK68Succ`, 12 theorems;
+  LineSAxioms 919 in 71 files, 0 sorryAx). The successor map on twin bases.
+  - Edge n -> n': a member q = 6n' + eps of a twin base n' > n is a row of a level of n. It is an orbit merge:
+    T^k(6n) = -eps delta 6n' (mod q), and the two orbits agree up to sign from there on.
+  - The target fixes the level: edge iff q | T^(v_3(n')+1)(6n)^2 - 4; 3 | n' is needed, and the character
+    (36n^2 - 4 | q) = eps.
+  - The teeth of q with +-1, +-2 are the Dickson image D_r(H_eps), r the 3-free part of n' (MEASURED, 0 mismatches).
+  - The construction-fixed map is the tower map n -> m_k; its edge is the twin property of m_k.
+  - A successor for every twin base makes the twin bases unbounded (`succ_unbounded`).
+  - Stop object: the cofactor c(n, q) = ord(u_n) / gcd(ord(u_n), 2 * 3^(v_3(n')+1)); edge iff c = 1.
+  - The statement left, OPEN: every twin base n has a twin base n' > n with 3 | n' and 6n in D_r(H_eps) modulo
+    6n' + eps.
+  - Next: the predecessor side: the bases one twin gear collects (multiples of 6 below q - 2 in D_r(H_eps)), read as
+    a structural law on the Dickson image, small r first.
+- 2026-12-09, session 108 (`work/S/session108.md`). PROVED in the kernel (`proofs/LineSK69Basin`, 14 theorems;
+  LineSAxioms 933 in 72 files, 0 sorryAx). The basin of a twin gear.
+  - Dickson tooth law, both halves: the basin of q = 6n' + eps is D_r of the eps-half (the r-th power image of the
+    torus of order 6n'); the pair's two gears carry the same image in the split and the norm-one torus.
+  - Read on the mirror neighbors L = 6n - 2, R = 6n + 2: for r = 2 the edge is exactly (R | q) = 1 and (L | q) = eps.
+  - Block: gears with r = 2 mod 4 never collect a base with 3n + 1 a square.
+  - Along the family n' = 2 * 3^a each base has good exponent classes mod P(n) (MEASURED), empty exactly at
+    3n + 1 square; the pair 4 * 3^15 -+ 1 collects 21 of 55 bases n <= 300.
+  - The statement left, OPEN: every twin base has a twin pair 2r * 3^b -+ 1 of some shape at an exponent in its good
+    classes.
+  - Next: the union over shapes r = 2^j of the good classes, starting with the bases 3n + 1 = w^2.
+- 2026-12-09, session 109 (`work/S/session109.md`). PROVED in the kernel (`proofs/LineSK70Split`, 8 theorems;
+  LineSAxioms 941 in 73 files, 0 sorryAx). The edge condition prime by prime over r.
+  - Power image law: X is a d-image of the eps-half iff its root u is a d-th power in the torus, u^(N/d) = 1
+    (`power_image`), for every d | N = q - eps.
+  - Split: the basin of a gear is the intersection over the prime powers l^e of r of the l^e-image conditions
+    (`image_split`, `basin_split`); the 3-part is free.
+  - 2-part: a chain of square roots of R = 6n + 2 (`two_step`); for 4 | n', 2 is a square (`four_two_square`), so the
+    square block lifts at r = 0 mod 4.
+  - MEASURED: converse of square_block (good r = 2 classes nonempty when 3n + 1 is not a square) on all n <= 10^6,
+    0 exceptions; split exact on 149881 pairs; the parts at l >= 5 carry 0.665 of the failures at 103, 170, 172.
+  - The statements left, OPEN: every twin base has a twin pair above any bound at which every prime part of r holds;
+    the converse of square_block as a law.
+  - Next: the 4-part chain z_2^2 = 2 -+ sqrt R over shapes r = 2^j (does some j reach the half for every base);
+    the Pell-type bases A = k1 w^2, B = k2 v^2, k1 w^2 - k2 v^2 = 2, read in the subgroup generated by 3 modulo k1 k2.
+- 2026-12-09, session 110 (`work/S/session110.md`). PROVED in the kernel (`proofs/LineSK71Reads`, 6 theorems;
+  LineSAxioms 947 in 74 files, 0 sorryAx). The 2-part law for every base.
+  - The r = 2 gear holds 6n iff (A | q) = -1 and (B | q) = -eps (`two_gear_ls`). Class zero is blocked at every base
+    (`three_block`, `five_block`).
+  - FALSE AS STATED: the converse of square_block for every n. Instance: kernels A = 28009 w^2, B = 494 v^2, a Pell
+    family whose smallest base has 169 digits and is not a twin base. The twin-base version stays OPEN.
+  - MEASURED: shape r = 1 (pairs 2 * 3^b -+ 1, the half alone) has good classes at every n <= 10^6 and every one of 795
+    admissible kernel pairs; the square bases at r = 4 are read by the character of 2 + w sqrt 2 (dihedral, 0
+    disagreements); 8 * 3^10 -+ 1 collects 40, 385, 800, 1045, 1160, 1925.
+  - Correction recorded: the S109 bound least b <= 23 is FALSE AS STATED (n = 17372 at b = 30).
+  - The statements left, OPEN: every twin base has an r = 1 or r = 2 good class; the cover by twin pairs
+    2^(j+1) * 3^b -+ 1 in those classes.
+  - Next: the structural proof that the single r = 1 character (AB | 2 * 3^k + eps) = eps holds for some k, eps, read
+    from AB = (3n)^2 - 1 (the Pell form x^2 - delta m^2 = 1, x = 3n).
+- 2026-12-09, session 111 (`work/S/session111.md`). PROVED in the kernel (`proofs/LineSK72Mirror`, 7 theorems;
+  LineSAxioms 954 in 75 files, 0 sorryAx). Edge reciprocity between two twin bases.
+  - The forward half of n -> n' is (9n^2 - 1 | 6n' + eps') = eps': classes of n' modulo 18n^2 - 2, set by the neighbors
+    6n -+ 2 (`half_ls`, `forward_classes`).
+  - The neighbors and the members are coprime (`neighbor_member_coprime`): the reverse reading at n's own gears is
+    independent of the forward edge (MEASURED, deviation 0.0001).
+  - Self class n' = n mod 2AB: always in the half. Mirror class n' = -n: never (`self_class`, `mirror_class`).
+  - The 4-part and the l >= 5 parts have no congruence form (Kummer field of u_n, non-abelian; l = 5 MEASURED). 101 of
+    the 105 S107 edges use such a part.
+  - The statements left, OPEN: a successor at which every part holds; a structural law for the Kummer parts.
+  - Next: the self-class progression n' = n + (18n^2 - 2) t. The half holds there by construction, and the first 2-step
+    equals n's member's reading J(A | 6n + eps'), J(B | 6n + eps'). Read which shapes r' hold for every t and which part
+    is left.
+- 2026-12-10, session 112 (`work/S/session112.md`). PROVED in the kernel (`proofs/LineSK73Tower`, 9 theorems;
+  LineSAxioms 963 in 76 files, 0 sorryAx). The self-class progression n' = n + (18n^2 - 2) t.
+  - The tower lies on it: T^k(x) = x mod x^2 - 4, T^k(6n)/6 = n + 2AB t_k, t_1 = 2n (`tower_class`, `tower_t_one`).
+    Odd-index Lucas images too (`dickson_self`). At the tower points every part holds by construction.
+  - n odd: the progression is odd, r' odd, no 2-part (`self_parity`).
+  - n even, t odd: R = 6n + 2 is a non-square at both gears, no edge (`self_odd_block`).
+  - n even, t even: the first 2-step holds (`self_even_step`).
+  - MEASURED (n <= 300, t <= 3000, 6652 twin bases n'): the l-parts off the tower hold at rate 1/l; 0 off-tower edges;
+    8 edges, all at the tower point t = 2n (n = 1, 32, 100, 278).
+  - The statements left, OPEN: some tower point T^k(6n)/6 of every base is a twin base; the Kummer parts off the tower.
+  - Next: the rows T^k(6n) -+ 1 of n's own orbit as objects. Each prime factor is a gear holding 6n at level <= k
+    (K68). Read their factor pattern in their own coordinate: can the two rows of one level both be prime, and what fixes
+    their small factors.
+- 2026-12-10, session 113 (`work/S/session113.md`). PROVED in the kernel (`proofs/LineSK74Legs`, 9 theorems;
+  LineSAxioms 972 in 77 files, 0 sorryAx). The level legs T^k(6n) -+ 1.
+  - Pairwise coprime over all levels and both legs (`legs_disjoint`): a common divisor of legs of different levels
+    divides 3 (`leg_common_three`). A gear q >= 2 divides at most one leg of the tower (`gear_one_leg`).
+  - V_(3^k a)(6n) +- 1 is never prime for a > 1, a = +-1 mod 6 (`image_not_twin`): only tower points can be twin.
+  - Written proof, MEASURED with 0 exceptions (428 gears, levels 0..4; 479 factor rows):
+    - each level has 3^k teeth per leg for q = +-1 mod 3^(k+1), nested three-to-one under T;
+    - the level is fixed by the 3-part of ord(u) and the leg by its 2-part;
+    - side law: plus leg (6n+2 | q) = 1; minus leg (6n+2 | q) = -1 iff 4 does not divide q - eps.
+  - The registered side law had the legs swapped: FALSE AS STATED (269 rows).
+  - Twin levels for the 55 bases n <= 300: level 1 at n = 1, 32, 100, 278; none at levels 2..5.
+  - OPEN: some level k with empty fiber lambda_n^(-1)(k) below sqrt(T^k(6n) + 1) on both legs. No finite gear set
+    blocks it (row_size; the pin at 2); no law forces it.
+  - Next: the owner's alignment. Gears pinned at -+2 for the base are q | AB and the gears of the lower legs (K62).
+    Read whether the mirror walk of a level-0 leg (K56, K64) carries a pinned gear onto or off the next level's teeth.
+    Second lead: the level map at the successor gears of the 103 non-self edges of S111.
+- 2026-12-10, session 114 (`work/S/session114.md`). PROVED in the kernel (`proofs/LineSK75Chain`, 3 definitions,
+  11 theorems; LineSAxioms 983 in 78 files, 0 sorryAx).
+  - The chain, for every integer n: rowTwinAbove n <-> exists n', succEdge n n' <-> mirrorPrime n <-> treeTwin n.
+    The line has one object: a signed row 1 - 6y of a level k >= 1 with 1 + 6y prime and |y| > n.
+  - The column: 3^k | y, both slots = 1 mod 2 * 3^(k+1), and an edge through level k has 3^k | n'
+    (`row_column_y`, `mirror_slot_class`, `edge_three`).
+  - Pins: d | Y - delta, coprime to the cofactor 1 - 6t, divides the mirror slot iff d | 12t - (delta + 1) (minus leg)
+    or d | (delta - 1) + 12t (plus leg).
+  - Free part: y mod primes l >= 5 that are not pins; no law in K50-K75 constrains it.
+  - MEASURED (55 bases, levels 1, 2, 433 rows): 0 exceptions on the column, the class, the pin values and the pin law
+    (2989 checks). 56 edges over 34 bases, all with 3^k | n'. P3 FALSE AS STATED: pin share 35.47%, against 30%
+    registered.
+  - S113 count corrected: gear 53 is the smallest gear of 17 level-2 legs (12 minus, 5 plus).
+  - Next: the column y = 3^k w of a row as an object. Read which w the rows of level k + 1 take given those of
+    level k (K60 `level_transfer`, K65 `cross_level`), looking for a mirror walk that carries the avoidance of -1/6
+    from one level's rows to the next. Second: the rows at level 3 of the 21 bases with no edge at levels 1, 2.
+- 2026-12-10, session 115 (`work/S/session115.md`). PROVED in the kernel (`proofs/LineSK76Carry`, 10 theorems;
+  LineSAxioms 993 in 79 files, 0 sorryAx).
+  - S114 correction (FALSE AS STATED, capped factoring). With complete factoring, levels 1, 2 give 522 rows,
+    144 prime mirror slots, and 64 edges at 37 bases. The 18 bases without an edge: 18, 30, 38, 70, 87, 103, 110, 137,
+    138, 143, 170, 172, 182, 192, 213, 217, 238, 247.
+  - The next legs in P = row * cofactor: minus leg -P^3 + 3P^2 - 3 and -P^3 + 3P^2 - 1; plus leg P^3 - 3P^2 + 1 and
+    P^3 - 3P^2 + 3 (`next_leg_L/R`).
+  - The carry. A prime d of the mirror slot of a row with cofactor column t pins every later level at
+    T^j(12t - 1) or T^j(1 - 12t) (`hand_pin_L/R`). It divides a later row's mirror slot iff that row's cofactor
+    column t' hits one residue: 12t' = h_j + 1 (minus) or 1 - h_j (plus) (`carry_LL/LR/RL/RR`). At j = 0:
+    d | 12(t' - t) (same leg), d | 12(t + t') - 2 (the two legs) (`row_align_same/cross`).
+  - Freedom re-enters at the split of a composite leg into row times cofactor. Only a prime leg (cofactor 1) carries
+    fully, which is the tower of S112.
+  - MEASURED: carry 0 exceptions on 3342 checks. Level 3 of the 18 bases (factorint limit 10^7; 20 composite
+    cofactors left, printed): 7 bases gain an edge (18, 103, 143, 182, 192, 217, 238). Complete with no edge: 30, 172.
+    Capped with no edge found: 38, 70, 87, 110, 137, 138, 170, 213, 247.
+  - Next: the split of a leg as an object, through the tree walks from the leg column to its rows (K66, K64
+    `leg_bridge_N`). What fixes the set of cofactor columns of one leg, and is the cross alignment 12(t + t') = 2
+    mod d a mirror walk (K56) that can be forced or excluded. Second: ECM on the printed level-3 cofactors.
+- 2026-12-11, session 116 (`work/S/session116.md`). PROVED in the kernel (`proofs/LineSK77Split`, 6 theorems;
+  LineSAxioms 999 in 80 files, 0 sorryAx).
+  - The split of a leg is cplus algebra (`cofactor_unique`, `row_exchange`, `cross_sum`). The cofactor columns carry
+    nothing beyond the row columns: both are the divisor set of the leg.
+  - The cross alignment 12(t + t') = 2 mod d is a shared one-step target of a left row and a right row
+    (`cross_target`); the same-leg version is `same_target`.
+  - `mirror_prime_steps`: for x != 0, 1 + 6x is prime iff the only one-step targets of x are 0 and -x.
+  - Blocking object: the private step targets of the rows, i.e. primes of a mirror slot shared with no other mirror
+    slot, leg, pin or carried value of the tower. No law in K50-K77 acts on them. Excluding the cross alignment gives
+    only coprimality of two mirror slots.
+  - MEASURED: exchange 0 of 942, cross 0 of 2532; private 648 of 961 (row, d) pairs. Level 3 of the 18 bases complete
+    (FLINT, 20 cofactors, up to 1172.7 s): no new edge (P4 FALSE AS STATED); 11 bases without an edge at levels 1..3.
+    Level 4: 30 -> 367335 through row 2204009 (mirror 2204011); 172 none found, with a 214-digit cap.
+  - Next: the private target set as an object. Is a private target z of a row a row of a later level of the same base
+    (K58 order law, K74 gear_one_leg), and what sits below z in the tree: is "private" fixed at a larger scale? Second:
+    level 4 of the 10 bases left (38, 70, 87, 110, 137, 138, 170, 172, 213, 247), with caps.
+- 2026-12-11, session 117 (`work/S/session117.md`). PROVED in the kernel (`proofs/LineSK78Private`, 4 theorems; audit
+  998 blocks, 0 sorryAx).
+  - A step target d of a row (d | 1 + 6x) pins every later level to the T-orbit of 12t - 1 (minus leg) or 1 - 12t
+    (plus leg) (`target_leg_L/R`).
+  - A target the tower reaches at step j has 3^(k+j+1) | d -+ 1 (`target_gate_L/R`).
+  - With the K58 order law: the tower reaches d iff ord(u) is 3^a or 2 * 3^a.
+  - Correction to S116: 104 of its 648 private pairs are rows of the same level (102 through d | t, K58
+    cross_arrow_N; 2 in the same leg). The private set is 544 of 961.
+  - MEASURED: of the 544, the tower reaches 1 (base 220, d = 53 at level 2) and never reaches 543. For those 543,
+    ord(u) carries a prime >= 5 (453) or only the factor 4 (90).
+  - The mirror primes are gears off the tower; no law in K50-K78 acts on them. P3 FALSE AS STATED as registered
+    (reached 16.20% counted the same-level rows); P4 holds (no inherited 3-depth).
+  - Next: the pair (row q, mirror prime d) as an object. q is a tower gear, d is off the tower, q* = 2 mod d. Is any
+    part of ord_d(u) fixed by q? Pre-register the random-order baseline; test on the 543 pairs. Second: level 4 of the
+    10 bases left.
+- 2026-12-11, session 118 (`work/S/session118.md`). The primes-ce brief called it "session 117 / K78"; renumbered.
+  PROVED in the kernel (`proofs/LineSK79Forest`, 6 theorems; audit 1004 blocks, 0 sorryAx).
+  - The rows of a gear d depend on the base mod d (`row_class`).
+  - S_d is the backward tree of 6m = +-1 under tau(m) = 36m^3 - 3m: 3^j residues per leg at level j <= s - 1, where
+    3^s || d^2 - 1, so |S_d| = 3^s - 1 (K58 with the K59 gate). MEASURED on 107 gears, 0 exceptions.
+  - Tower points carry no new rows (`tower_point_row`, `private_tower`): 0 of 1629.
+  - Transfers move u to u^a (`transfer_level`, `transfer_row`, `six_odd`) and reach d iff v3(ord) >= 1 (169 of 543).
+  - Successor edges and the self class are blind mod d: 13 against the twin baseline 14.91, 78 against 82.50. P3 is
+    FALSE AS STATED, because the registered baseline counted the level-0 classes.
+  - Whether d is a target is not a function of n mod d: mixed classes for all 23 gears 5..97.
+  - Blocking object across the forest: the split {q_i* mod d} of a fixed residue, i.e. one cofactor column
+    t = t_0 mod d.
+  - Level 4: new edges 70 -> 41877, 87 -> 1620, 110 -> 390987, 138 -> 1305153. Through level 4, 49 of 55 bases have
+    an edge; 38, 137, 170, 172, 213, 247 are left (caps in session118.md).
+  - Next: the cofactor columns of a leg mod d through the tree walks (K66 `leg_step_iff`, K77 exchange). Does the
+    divisor tree fix the residues of the cofactor columns beyond their product? The baseline is that it does not.
+    Second: the capped level-4 legs of the 6 bases.
+- 2026-12-11, session 119 (`work/S/session119.md`). PROVED in the kernel (`proofs/LineSK80Split`, 8 theorems; audit
+  1012 blocks, 0 sorryAx).
+  - Mod d the divisor tree carries only the product. The step relation is total mod d (`mod_step_total`), every leg
+    has a split mod d with a target (`target_split_mod`), and the per-row congruences are CRT-free (`crt_free`).
+  - The split is held modulo the row primes: a row q of n is fixed by n mod q. So an edge n -> n' is a residue
+    condition at the twin member q (`edge_of_residue`), carried by the class of n mod 36n'^2 - 1 (`edge_class`).
+  - Power law. Let n' = c * 3^j with 3 not dividing c, j >= 1, and q = 6n' -+ 1. Then q is a row of n at a level
+    1..j iff the tower root u_n is a c-th power in G_q (order 6n') and u_n^6 != 1. Kernel: `power_level` (F_q*
+    member, c-th power gives a row or a pin). MEASURED both ways on 10,262,510 pairs, 0 exceptions.
+  - c = 1 and c = 2 are quadratic characters (K61, K72 half classes); c >= 3 are power residues.
+  - MEASURED: 55 of 55 twin bases n <= 300 have an edge.
+    - Residue reading, n' <= 10^7: 38 -> 78732 (level 9), 137 -> 9565938 (level 14), 213 -> 78732 (level 9),
+      247 -> 177390 (level 5).
+    - Level-4 ECM: 170 -> 313487148358514853 and 172 -> 38607856694063275298536654677.
+    - Residue edges equal factoring edges on levels 1, 2 (53 = 53).
+  - P2 coverage and P3 FALSE AS STATED as registered (373 distinct primes among 522 rows; recurring small rows).
+    P3b, P4, P5 hold.
+  - OPEN, restated: every twin base n has a larger twin base n' = c * 3^j at whose member u_n is a c-th power.
+  - Next: the c = 2 characters (2A | q), (2B | q) at q = 4 * 3^(j+1) + 1 and its torus partner, as K72 classes of q
+    mod 8AB. Do the forward classes fix, for every n, a class of n' in which the c = 2 edge holds? Then c = 4 through
+    K69 `basin_pow` / K70 `power_image`. Second: the level-4 caps after the 80-bit stage, at 96 bits and beyond.
+- 2026-12-11, session 120 (`work/S/session120.md`, `work/S/line_S_construction.md`). PROVED in the kernel
+  (`proofs/LineSK81Dual`, 4 theorems; audit 1016 blocks, 0 sorryAx).
+  - The line as one construction: base, T, levels, legs, rows, signed rows, cplus, tree, mirror slots, pins and
+    carry, residues, edges.
+    - Each claim is labelled KERNEL / WRITTEN / MEASURED; 114 KERNEL labels resolve.
+    - The box is mirrorPrime n (leg side), with readings chain_ab, chain_bd, chain_cd, mirror_prime_steps and the
+      power reading.
+  - Duality (closes the S119 converse and torus member). Let q = 6n' + e be prime with n' = 3^j c. Then q is a row
+    of X at a level 1..j iff X is the trace of a c-th power in the group of order q - e and q does not divide
+    (X^2 - 4)(X^2 - 1).
+    - Theorems: `power_duality`, `six_iff`, `twin_duality`. For X = 6n, n < n': `edge_power`.
+    - MEASURED: 60,984 residues, 0 exceptions.
+  - WRITTEN: each member has exactly 3^(j+1) - 3 edge residues, free of c.
+  - Constraint list C1-C11 (construction section 14).
+    - Converging answer: a law must read the base at the rows (C3), be uniform in c (C4), and produce a row with a
+      trivial second layer (mirror_prime_steps).
+    - No K50-K81 object selects divisors of mirror slots; the pins hold for every divisor.
+    - Missing object: a selecting relation on the mirror layer x -> divisors of 1 + 6x across one level's rows.
+  - OPEN: mirrorPrime n for every twin base n.
+  - Next: the mirror layer of levels 1 and 2 for twin bases n <= 300, in its own coordinate.
+    - Measure: every row's slot factor multiset, each factor's u-order mod the factor, and the private fraction.
+    - Pre-register the baseline: private factors' u-orders as for random residues.
+- 2026-12-11, session 121 (`work/S/session121.md`). PROVED in the kernel (`proofs/LineSK82Slot`, 6 theorems; audit
+  1022 blocks, 0 sorryAx).
+  - The mirror slot of a row is the opposite leg at offset 6tq*: if 1 - Y = q*(1 - 6t) then
+    2 - q* = (Y + 1) - 6tq*, and symmetrically (`slot_shift`, `slot_shift'`).
+    - A divisor of the opposite leg, coprime to 6q*, divides the slot iff it divides t (`opposite_slot`,
+      `opposite_slot'`; 1,264 pairs, 0 exceptions).
+    - At t = 0 the slot is the opposite leg (`slot_prime_leg`).
+    - At a fixed row the base mod any other d is free (`slot_free`).
+  - MEASURED (`session121*.py`): 55 twin bases n <= 300, levels 1 and 2, 522 rows, 1105 slot factors, all
+    factorizations complete.
+    - Against the uniform-in-group baseline, rows of n among slot factors are 120 against 62.9; 104 of these are the
+      t = 0 rows (44 prime legs).
+    - Against the exact null, the other 991 factors hold in group, depth, 3-deficit and index (within 2.3 sd). The row
+      bin is 28 against 44.0 (z -2.92), with no mechanism.
+    - The 144 prime slots are all in the forced class.
+  - The S120 missing object narrows: the selecting relation on the tower's own divisors is L82.2, and it produces only
+    at t = 0. What is left is the factorisation (q*, t) of a leg: the primality of L_opp - 6tq* against t.
+  - OPEN: mirrorPrime n for every twin base n.
+  - Next: the offsets t_i q_i* of one leg's rows as integers (row columns x_i = m - t_i q_i*). What does the tower fix
+    about them beyond residues? Second: the row deficit under the exact null, split by levels and legs.
 

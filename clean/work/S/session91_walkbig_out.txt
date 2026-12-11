@@ -1,0 +1,2 @@
+row 60-digit (r = 5 mod 6): arrows below 10000000: [757]; rest composite, 57 digits
+    arrow 757: rows of p* - 2 [5, 151]

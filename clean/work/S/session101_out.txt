@@ -1,0 +1,7 @@
+C1: twin bases n <= 300 (k = 1), n <= 40 (k = 2); arrows p -> r (r prime >= 5 of p* - 2, r not dividing X^2 - 4 or X^2 - 1): 459; status read from the handed-down trace differs from the order: 0
+C2: arrows whose r is a row of n (level >= 1): 88 (19.17%); of them read through the levels below k: 0; r the mirror slot itself (same twin pair): 21
+C2: hits at a twin member above R in a different pair: 12; first ones (n, k, side, p, r, status): [(2, 1, "N'", 1693, 19, (1, 'N')), (3, 1, "N'", 5779, 109, (1, 'N')), (7, 1, 'N', 73961, 1999, (1, "N'")), (12, 2, "N'", 51908474528769673, 27541, (2, 'N')), (25, 2, 'N', 38427984081461251349, 809, (2, "N'")), (45, 1, "N'", 19682191, 4049, (1, 'N')), (107, 1, 'N', 264607361, 2089, (1, "N'")), (135, 1, "N'", 531438571, 1151, (1, 'N')), (135, 1, "N'", 531438571, 1279, (1, 'N')), (177, 1, "N'", 1197767143, 18541, (1, 'N'))]
+C2: arrows from a row that is the whole level number (t = 0, mirror slot = the other leg): 69
+C2: hits by (t, level - k, side relative to p): [(('t!=0', 0, 'opposite side'), 10), (('t!=0', 0, 'same side'), 7), (('t!=0', 1, 'opposite side'), 2), (('t=0', 0, 'opposite side'), 69)]
+C2: hits with t != 0 at a twin member above R in a different pair: 0: []
+C3: crossed outcomes (q, q', base passing at q only, base passing at q' only): (19, 197, 2, 1)

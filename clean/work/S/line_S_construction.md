@@ -1,0 +1,232 @@
+# Line S as one construction
+
+This document builds line S object by object. Each object is made from the ones before it. Each claim is followed by
+the reason the construction makes it so, and by one label:
+
+- [KERNEL `name`, File]: proved in the Lean kernel, theorem `name` in `C:/dev/primes/proofs/File.lean`.
+- [WRITTEN]: proved in writing in the session record named, not in the kernel.
+- [MEASURED]: checked by computation over the stated range, with the exception count.
+
+The single open statement is in the box in section 13. Section 14 lists the constraints any law on it must respect.
+
+## 1. The base
+
+A base is an integer n >= 1. It is a twin base when 6n - 1 and 6n + 1 are both prime
+[KERNEL `twinBase`, LineSK68Succ]. Four numbers are read off the base:
+- X = 6n, the base value;
+- A = 3n + 1 and B = 3n - 1, so that X^2 - 4 = 4AB;
+- R = 6n + 2, the bound above which rows count.
+
+Every prime p >= 5 is 6m - 1 or 6m + 1 for one m. So the twin bases index the pairs of primes that differ by 2 and
+sit around a multiple of 6.
+
+## 2. The map T
+
+T(x) = x^3 - 3x [KERNEL `Tc`, LineSK37Curve].
+- Why it is the right map: if x = u + 1/u, then T(x) = u^3 + 1/u^3. So T triples the exponent of u.
+- In closed form, T^k(x) = V_(3^k)(x), the Lucas value [KERNEL `level_lucas`, LineSK58Order].
+- T moves the fixed points 2 and -2 only into themselves: T(x) - 2 = (x - 2)(x + 1)^2 and
+  T(x) + 2 = (x + 2)(x - 1)^2 [KERNEL `T_sub_two`, `T_add_two`, LineSK37Curve].
+
+## 3. The levels
+
+The level-k value is Y_k = T^k(X), with Y_0 = X.
+- Every level is a multiple of 6: Y_k = 6 m_k [KERNEL `six_tower`, LineSK74Legs]. This is because T(6m) = 6(36m^3 - 3m).
+- m_k is the column of the level. The levels grow without bound [KERNEL `tc_grow`, LineSK68Succ].
+
+## 4. The legs
+
+The two legs of level k are Y_k - 1 (the minus leg) and Y_k + 1 (the plus leg).
+- No prime divides two different legs of one base's tower [KERNEL `legs_disjoint`, `gear_one_leg`, LineSK74Legs].
+  The reason: modulo such a prime, the T-orbit of X would meet two of 1, -1 at different levels. But T(+-1) = -+2, and
+  +-2 are fixed, so the orbit meets at most one.
+- The legs of the next level are polynomials in a leg of this level [KERNEL `next_leg_L`, `next_leg_R`, LineSK76Carry].
+
+## 5. Rows and the order law
+
+A row of level k is a prime q >= 5 dividing a leg of level k.
+- Let u be a root of u^2 - Xu + 1 = 0 modulo q (in the algebraic closure of ZMod q) [KERNEL `root_exists`,
+  LineSK58Order]. Then Y_k = u^(3^k) + u^(-3^k) mod q.
+- q divides the minus leg iff ord u = 2 * 3^(k+1), and the plus leg iff ord u = 3^(k+1)
+  [KERNEL `order_law_N`, `order_law_N'`, LineSK58Order].
+- The reason: u^(3^k) + u^(-3^k) = 1 iff u^(3^k) is a primitive sixth root of unity, and = -1 iff a primitive cube
+  root.
+- Consequences:
+  - 3^(k+1) divides q - 1 or q + 1 [KERNEL `gate_depth`, LineSK59Pair];
+  - 3^(k+1) <= q + 1 [KERNEL `row_size`, LineSK67Layer].
+- Whether q is a row of the base depends only on n mod q [KERNEL `row_class`, LineSK79Forest].
+
+## 6. Signed rows and columns
+
+Every row q has a sign making q* = +-q = 1 mod 6. Write q* = 1 - 6y; y is the column of the row.
+- 3^k divides the column [KERNEL `row_column_y`, LineSK75Chain].
+- q* and its mirror 2 - q* = 1 + 6y are both 1 mod 2 * 3^(k+1) [KERNEL `mirror_slot_class`, LineSK75Chain].
+- The column y holds the pair 6|y| -+ 1. It is a twin base iff both 1 - 6y and 1 + 6y are prime
+  [KERNEL `twin_column`, LineSK75Chain].
+
+## 7. Composition of columns
+
+cplus a b = a + b - 6ab, so that (1 - 6a)(1 - 6b) = 1 - 6 cplus a b [KERNEL `cplus_spec`, LineSK55Mirror].
+Multiplication of numbers 1 mod 6 is cplus of their columns.
+- The signed minus leg 1 - Y is the column m, and the plus leg Y + 1 is the column -m (Y = 6m)
+  [KERNEL `leg_cplus`, `leg_cplus'`, LineSK64Meet].
+- A row x of a leg with column c has a cofactor column t with cplus x t = c. The cofactor is fixed by the row
+  [KERNEL `cofactor_unique`, LineSK77Split]. Two rows of one leg exchange their cofactors through one common column
+  [KERNEL `row_exchange`, LineSK77Split].
+- A minus row and a plus row of one level satisfy (1 - 6x)(1 - 6t) + (1 - 6x')(1 - 6t') = 2
+  [KERNEL `cross_sum`, LineSK77Split]. This is the two legs differing by 2.
+
+## 8. The tree
+
+A step from column x to column z with label k is cplus k z = -x [KERNEL `cwalk`, LineSK56Align]. A walk is a
+sequence of steps, and z is reached from x when some walk joins them [KERNEL `creach`, LineSK66One].
+- x steps to z iff 1 - 6z divides 1 + 6x [KERNEL `step_iff_dvd`, LineSK66One]. The step targets of a column are the
+  divisors of its mirror value.
+- The one-step targets of a leg column are exactly the divisors of the leg [KERNEL `leg_step_iff`, `leg_step_iff'`,
+  LineSK67Layer]. The rows of a leg are its first layer.
+- Every column steps to its mirror -x [KERNEL `mirror_step`, LineSK66One]. The two legs of a level lie in one tree
+  [KERNEL `legs_one_tree`, `level_one_tree`, LineSK66One].
+- A leg column whose value and mirror are both prime reaches only itself, its mirror and 0
+  [KERNEL `top_tree`, LineSK67Layer].
+
+## 9. Mirror slots
+
+The mirror slot of a row column x is 1 + 6x = 2 - q*, the other member of the pair at the column.
+- Its divisors are the step targets of x (section 8). So the second layer of the leg tree is the set of divisors of the
+  mirror slots of the rows.
+- For x != 0, the mirror slot is prime iff the only step targets of x are 0 and -x
+  [KERNEL `mirror_prime_steps`, LineSK77Split].
+- The slot is the opposite leg shifted by the row: if 1 - Y = q*(1 - 6t) then 2 - q* = (Y + 1) - 6tq*, and the same
+  with the legs exchanged [KERNEL `slot_shift`, `slot_shift'`, LineSK82Slot]. The reason: the two signed legs sum
+  to 2.
+- A divisor d of the opposite leg, coprime to 6q*, divides the slot iff d divides the cofactor column t
+  [KERNEL `opposite_slot`, `opposite_slot'`, LineSK82Slot]. MEASURED (S121): 1,264 pairs, 0 exceptions.
+- When t = 0 the slot is the opposite leg [KERNEL `slot_prime_leg`, LineSK82Slot]. This is the prime-leg edge
+  `leg_succ`.
+- At a fixed row q, every residue of the base mod a d coprime to q occurs with q still a row at the same level. The
+  tower and the order of u mod d are those of the residue [KERNEL `slot_free`, LineSK82Slot].
+  - MEASURED (S121): the 991 slot factors outside t = 0 follow the exact null "n mod d uniform among twin-compatible
+    residues" in group, depth, 3-deficit and index (all bins within 2.3 sd).
+  - The rows of n among them number 28 against 44.0 (z -2.92), with no mechanism named.
+
+## 10. Pins and the carry
+
+A gear d dividing the mirror slot of a row x with cofactor t pins the level value.
+- Y = 12t - 1 mod d on the minus leg and Y = 1 - 12t on the plus leg [KERNEL `hand_pin_L`, `hand_pin_R`,
+  LineSK76Carry], from the identity Y - (12t - 1) = -((q* - 2)(1 - 6t)) [KERNEL `hand_value`, LineSK62Hand].
+- For d dividing A, B or an earlier leg, d | mirror iff a cofactor congruence holds [KERNEL `mirror_pin_L`,
+  `mirror_pin_R`, LineSK75Chain].
+- Later levels are pinned at T^j of the pinned value [KERNEL `carry_LL`, `carry_LR`, `carry_RL`, `carry_RR`,
+  LineSK76Carry] and [KERNEL `target_leg_L`, `target_leg_R`, LineSK78Private].
+- Two rows share a target d iff d | 12(t' - t) (same leg) or d | 12(t + t') - 2 (cross)
+  [KERNEL `row_align_same`, `row_align_cross`, LineSK76Carry] and [KERNEL `same_target`, `cross_target`,
+  LineSK77Split].
+- A target that the tower reaches at a later step j has 3^(k+j+1) | d -+ 1 [KERNEL `target_gate_L`,
+  `target_gate_R`, LineSK78Private].
+
+## 11. Residues and the forest of bases
+
+- Rows depend on the base mod the row [KERNEL `row_class`, LineSK79Forest].
+- Tower points carry no new rows [KERNEL `tower_point_row`, `private_tower`, LineSK79Forest].
+- Transfers replace u by u^a [KERNEL `transfer_level`, `transfer_row`, `six_odd`, LineSK79Forest; `lucV_comp`,
+  LineSK60Transfer].
+- Modulo a fixed gear d the step relation is total, so every leg has, mod d, a split with a target
+  [KERNEL `mod_step_total`, `split_mod_free`, `target_split_mod`, `crt_free`, LineSK80Split].
+- The residues of the rows mod d range over all units. MEASURED (S119): every prime d <= 97, with 3 gears short of
+  one or two residues, consistent with 373 distinct rows.
+- A gear d's row set among the bases is a backward ternary tree of depth s - 1, where 3^s || d^2 - 1. MEASURED
+  (S118): 107 gears, 0 exceptions. WRITTEN (S118): K58 order law with the K59 gate.
+
+## 12. Edges and successors
+
+An edge n -> n' is a larger twin base n' one of whose members q = 6n' -+ 1 is a row of n at a level k >= 1
+[KERNEL `succEdge`, LineSK68Succ].
+- 3^k divides n' [KERNEL `edge_three`, LineSK75Chain].
+- An edge is a residue condition on n mod q [KERNEL `edge_of_residue`, LineSK80Split]. It is carried by every m < n'
+  with m = n mod 36n'^2 - 1 [KERNEL `edge_class`, LineSK80Split].
+- The duality. Let n' = 3^j c. q is a row of X at a level 1..j iff u^(2 * 3^(j+1)) = 1 and u^6 != 1
+  [KERNEL `power_duality`, LineSK81Dual]. Also u^6 = 1 iff q | (X^2 - 4)(X^2 - 1) [KERNEL `six_iff`, LineSK81Dual].
+- For both members: q is a row at a level 1..j iff X is the trace of a c-th power in the group of order q -+ 1 and
+  q does not divide (X^2 - 4)(X^2 - 1) [KERNEL `twin_duality`, LineSK81Dual; `power_image`, `inImage`,
+  LineSK70Split].
+- For X = 6n with n < n', the edge condition is the c-th power condition alone [KERNEL `edge_power`, LineSK81Dual].
+  MEASURED (S120): 48 twin members q < 3000, all 60,984 residues, 0 exceptions.
+- At each member, exactly 3^(j+1) - 3 residues mod q are edge residues, whatever c is. [WRITTEN, S120 section 3]:
+  - the c-th powers form the subgroup of order 2 * 3^(j+1);
+  - its 6 elements with u^6 = 1 have the 4 traces +-1, +-2;
+  - the other 2 * 3^(j+1) - 6 elements pair as {u, 1/u} with distinct traces (`trace_eq`, LineSK70Split).
+  The same count is MEASURED in every row of the S120 sweep.
+- If every twin base had an edge, the twin bases would be unbounded [KERNEL `succ_unbounded`, LineSK68Succ].
+- A prime pair of legs is itself an edge [KERNEL `leg_succ`, LineSK68Succ].
+- MEASURED (S119): every twin base n <= 300 has an edge (55 of 55).
+
+## 13. The open statement
+
++----------------------------------------------------------------------------------------------------------------+
+| OPEN. For every twin base n there is a level k >= 1 and a column y with n < |y| such that                       |
+|   1 - 6y and 1 + 6y are both prime, and                                                                         |
+|   1 - 6y divides a leg Y_k - 1 or Y_k + 1 of the tower of n.                                                     |
+| (`mirrorPrime n`, [KERNEL `mirrorPrime`, LineSK75Chain]. Leg-side form: some row of some leg of some level >= 1, |
+| above R, has a prime mirror slot.)                                                                               |
++----------------------------------------------------------------------------------------------------------------+
+
+Readings proved equivalent to the box:
+1. rowTwinAbove n (a row above R that is a twin member) iff there is an edge n -> n' [KERNEL `chain_ab`,
+   LineSK75Chain].
+2. There is an edge iff mirrorPrime n [KERNEL `chain_bd`, LineSK75Chain].
+3. treeTwin n (the tree of some level holds a twin column above n, one step from a leg column) iff mirrorPrime n
+   [KERNEL `chain_cd`, LineSK75Chain].
+4. Step-set reading: some row column x of a level >= 1, above n, whose own value is prime and whose step targets are
+   only 0 and -x [KERNEL `mirror_prime_steps`, LineSK77Split, with the box]. The assembly of the two is [WRITTEN, S116].
+5. Power reading: there is a twin base n' > n, n' = 3^j c with j >= 1 and 3 not dividing c, and a member
+   q = 6n' -+ 1, such that 6n is the trace of a c-th power in the group of order q -+ 1.
+   - Ingredients: [KERNEL `edge_power`, LineSK81Dual] for levels 1..j; [KERNEL `edge_three`, LineSK75Chain], so
+     every edge level k has 3^k | n', hence k <= j; and reading 1.
+   - The assembly is [WRITTEN, S120 section 4].
+
+Strength: the box implies that twin bases are unbounded [KERNEL `succ_unbounded`, LineSK68Succ].
+
+## 14. The constraints any law on the split must respect
+
+| # | Kernel fact | Theorem, file | What a candidate law must do with it |
+|---|---|---|---|
+| C1 | Mod any fixed gear d the split is free; every leg has a split mod d with a target | `mod_step_total`, `split_mod_free`, `target_split_mod`, LineSK80Split | not be a congruence on leg values at a fixed modulus; such a law cannot exclude a target |
+| C2 | The per-row classes (1 mod 2 * 3^(k+1), the 4AB character) leave residues mod d free | `crt_free`, LineSK80Split; `mirror_slot_class`, LineSK75Chain; `gate_character`, LineSK61Sign | not derive mirror primality from the row's class |
+| C3 | A row is fixed by the base mod the row | `row_class`, LineSK79Forest; `edge_of_residue`, `edge_class`, LineSK80Split | use: read the base at the row primes, a modulus that grows with the row |
+| C4 | The two readings of an edge are one set; the edge residues mod q number 3^(j+1) - 3 whatever c is (count WRITTEN, S120) | `power_duality`, `twin_duality`, `edge_power`, LineSK81Dual; `power_image`, LineSK70Split | act uniformly in the index c, since the residue count does not depend on c |
+| C5 | Product relations: the cplus product of one leg, the two-leg sum 2, the next-leg polynomials | `cplus_spec`, LineSK55Mirror; `row_exchange`, `cross_sum`, LineSK77Split; `next_leg_L/R`, LineSK76Carry | use these only as relations among products; they fix no single factor |
+| C6 | Pins and carry fix the level value mod a target; shared targets align by 12(t -+ t') | `hand_pin_L/R`, `carry_*`, `row_align_*`, LineSK76Carry; `mirror_pin_L/R`, LineSK75Chain | these act only on shared targets; a law on private targets needs something beyond them |
+| C7 | A gear divides at most one leg of a tower; tower points carry no new rows | `legs_disjoint`, `gear_one_leg`, LineSK74Legs; `private_tower`, LineSK79Forest | respect that the tower of n reaches a gear at one level at most |
+| C8 | Lucas images off the tower are never twin | `image_not_twin`, LineSK74Legs | the twin pair cannot come from a transfer value itself |
+| C9 | Rows at level k have 3^(k+1) dividing q -+ 1, and edges have 3^k dividing n' | `gate_depth`, LineSK59Pair; `edge_three`, LineSK75Chain | use: the 3-depth of the target twin base bounds the level |
+| C10 | A prime leg pair is an edge | `leg_succ`, LineSK68Succ; `top_tree`, LineSK67Layer | a law may use prime legs, but cannot assume them |
+| C11 | The box implies unbounded twin bases | `succ_unbounded`, LineSK68Succ | carry at least that strength |
+| C12 | The slot is the opposite leg at offset 6tq*; its divisors among the opposite leg are those of t; at a fixed row the base mod any other d is free | `slot_shift`, `slot_shift'`, `opposite_slot`, `opposite_slot'`, `slot_prime_leg`, `slot_free`, LineSK82Slot | use the offset; any selection beyond the tower's own divisors must act on the integers (q*, t), not on residues of the base |
+
+## 15. The shape of a law, and the missing object
+
+- What a law has to act on.
+  - By C1 and C2 it cannot be a congruence at a fixed modulus.
+  - By C3 and C4 it reads the base at the row primes and is uniform in c.
+  - By sections 8 and 9 the object with exactly this reach is the second layer of the leg tree: for each row x of a
+    level, its step targets (the divisors of its mirror slot).
+  - The box asks for a row whose second layer is trivial (reading 4).
+- What the kernel has.
+  - The first layer is fully described: the rows, fixed by the base mod each row (C3), with their classes (C2) and
+    product relations (C5).
+  - The second layer is described only through the mirror map x -> -x (`mirror_step`) and the pins (C6).
+  - A pin holds for every divisor d of a mirror slot: Y = 12t - 1 mod d is an identity in d. It ties each divisor to
+    the row's cofactor, but it does not select which d occur. It constrains the tower only when d is shared with
+    another object of the tower.
+- The missing object: a relation between a row and the divisors of its mirror slot that selects which divisors
+  occur. It must not be a congruence at a fixed modulus (C1, C2), a relation among products (C5), or a pin identity
+  (C6). That is, a law on the mirror-layer map (x -> divisors of 1 + 6x)
+  across the rows of a level. No object in K50-K81 has that shape. It is the next object to build, in its own
+  coordinate.
+- Session 121 (K82) built the first such relation.
+  - The slot of a row is the opposite leg shifted by 6tq* (C12). On the tower's own divisors it selects: it keeps
+    exactly the opposite-leg divisors of t.
+  - It produces a prime slot only at t = 0, the prime-leg edge.
+  - Off the tower the slot's divisors follow the exact null (MEASURED, 991 factors).
+  - The missing object narrows to a relation on the factorisation (q*, t) of a leg: between the cofactor column t
+    and the primality of (Y +- 1) - 6tq*, over the rows of one leg.

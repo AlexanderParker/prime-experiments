@@ -1,0 +1,9 @@
+residue edges
+  38 -> 78732: row 472393 at level 9, leg +; twin pair 472391, 472393; 3^9 | n': True; verified True
+  137 -> 9565938: row 57395629 at level 14, leg +; twin pair 57395627, 57395629; 3^14 | n': True; verified True
+  213 -> 78732: row 472391 at level 9, leg -; twin pair 472391, 472393; 3^9 | n': True; verified True
+  247 -> 177390: row 1064339 at level 5, leg -; twin pair 1064339, 1064341; 3^5 | n': True; verified True
+level-4 edges
+  170: p = 1880922890151089117; p | T^4(1020) + 1: True; p prime True; mirror 1880922890151089119 prime True; n' = 313487148358514853, 81 | n': True; p > R: True
+  172: p = 231647140164379651791219928061 (30 digits); p | T^4(1032) - 1: True; mirror 231647140164379651791219928063 prime True; n' = 38607856694063275298536654677, 81 | n': True; p > R: True
+  172: remaining cofactor CAP: 185-digit composite

@@ -1,0 +1,2 @@
+admissible pairs alpha != 1: 720; r = 2 empty: 1 [(28009, 494)]; r = 1 empty: 0 []; both empty: 0 []
+square kernels (alpha = 1): 75; r = 1 empty: 0 []

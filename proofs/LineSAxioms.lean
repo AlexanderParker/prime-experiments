@@ -52,6 +52,37 @@ import LineSK48Mirror
 import LineSK49Turn
 import LineSK50Walk
 import LineSK51Up
+import LineSK52Climb
+import LineSK53Stuck
+import LineSK54Tooth
+import LineSK55Mirror
+import LineSK56Align
+import LineSK57Size
+import LineSK58Order
+import LineSK59Pair
+import LineSK60Transfer
+import LineSK61Sign
+import LineSK62Hand
+import LineSK63Word
+import LineSK64Meet
+import LineSK65Cross
+import LineSK66One
+import LineSK67Layer
+import LineSK68Succ
+import LineSK69Basin
+import LineSK70Split
+import LineSK71Reads
+import LineSK72Mirror
+import LineSK73Tower
+import LineSK74Legs
+import LineSK75Chain
+import LineSK76Carry
+import LineSK77Split
+import LineSK78Private
+import LineSK79Forest
+import LineSK80Split
+import LineSK81Dual
+import LineSK82Slot
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -748,3 +779,420 @@ import LineSK51Up
 #print axioms LineS.square_step
 #print axioms LineS.level_column
 #print axioms LineS.level_multiplier
+-- LineSK52Climb: 8 theorems
+#print axioms LineS.climb_dvd_iff
+#print axioms LineS.step_one_arrow
+#print axioms LineS.climb_three
+#print axioms LineS.step_one_N_left
+#print axioms LineS.step_one_N_right
+#print axioms LineS.step_one_N'_left
+#print axioms LineS.step_one_N'_right
+#print axioms LineS.level_own_column
+-- LineSK53Stuck: 11 theorems
+#print axioms LineS.above_walk
+#print axioms LineS.walk_step_above
+#print axioms LineS.walk_rows_above
+#print axioms LineS.climb_iff_high
+#print axioms LineS.high_not_stuck
+#print axioms LineS.twin_closed_above
+#print axioms LineS.reach_above_row
+#print axioms LineS.high_or_stuck
+#print axioms LineS.climb_iff_not_stopped
+#print axioms LineS.base_upper_stuck
+#print axioms LineS.level_row_size
+-- LineSK54Tooth: 12 theorems
+#print axioms LineS.tc_six
+#print axioms LineS.level_six
+#print axioms LineS.level_arrows_N
+#print axioms LineS.level_arrows_N'
+#print axioms LineS.dvd_twelve_mul
+#print axioms LineS.partner_tooth_N
+#print axioms LineS.partner_tooth_N'
+#print axioms LineS.arrow_inherit
+#print axioms LineS.arrow_inherit_column
+#print axioms LineS.cube_lift
+#print axioms LineS.five_lift
+#print axioms LineS.five_column
+-- LineSK55Mirror: 14 theorems
+#print axioms LineS.turn_dvd
+#print axioms LineS.cplus_spec
+#print axioms LineS.cplus_comm
+#print axioms LineS.three_coprime
+#print axioms LineS.cplus_dvd
+#print axioms LineS.cplus_strict
+#print axioms LineS.cfold_prod
+#print axioms LineS.cfold_perm
+#print axioms LineS.split_low
+#print axioms LineS.split_one_low
+#print axioms LineS.sole_step_dvd
+#print axioms LineS.tc_column
+#print axioms LineS.level_pair_v3
+#print axioms LineS.landing_mirror
+-- LineSK56Align: 19 theorems
+#print axioms LineS.wsg_sq
+#print axioms LineS.wS_ne_zero
+#print axioms LineS.cwalk_affine
+#print axioms LineS.wS_append
+#print axioms LineS.wsg_append
+#print axioms LineS.wC_append
+#print axioms LineS.cwalk_append
+#print axioms LineS.cwalk_back
+#print axioms LineS.cwalk_start_unique
+#print axioms LineS.word_mirror
+#print axioms LineS.word_mirror_one
+#print axioms LineS.mirror_walk
+#print axioms LineS.mirror_start_shift
+#print axioms LineS.two_word_line
+#print axioms LineS.wsg_abs
+#print axioms LineS.wC_lt
+#print axioms LineS.coprime_twelve
+#print axioms LineS.align_depth0_N
+#print axioms LineS.align_depth0_N'
+-- LineSK57Size: 13 theorems
+#print axioms LineS.wE_eq
+#print axioms LineS.walk_start_number
+#print axioms LineS.start_mod_q
+#print axioms LineS.align_word_N
+#print axioms LineS.align_word_N'
+#print axioms LineS.align_word_nil
+#print axioms LineS.align_word_nil_iff
+#print axioms LineS.wE_six
+#print axioms LineS.align_exception
+#print axioms LineS.wE_no_one
+#print axioms LineS.align_exception_word
+#print axioms LineS.wE_abs
+#print axioms LineS.align_size_law
+-- LineSK58Order: 23 theorems
+#print axioms LineS.lucV_add_two
+#print axioms LineS.lucV_prod
+#print axioms LineS.lucV_triple
+#print axioms LineS.level_lucas
+#print axioms LineS.lucV_field
+#print axioms LineS.lucV_two_iff
+#print axioms LineS.lucas_order_dvd
+#print axioms LineS.ord_six_iff
+#print axioms LineS.ord_three_iff
+#print axioms LineS.div_gcd_three
+#print axioms LineS.level_field
+#print axioms LineS.order_law_N_field
+#print axioms LineS.order_law_N'_field
+#print axioms LineS.closure_cast_zero
+#print axioms LineS.closure_small_ne
+#print axioms LineS.root_exists
+#print axioms LineS.order_law_N
+#print axioms LineS.order_law_N'
+#print axioms LineS.order_law_zero
+#print axioms LineS.level_row_classify
+#print axioms LineS.level_once
+#print axioms LineS.cross_arrow_N
+#print axioms LineS.cross_arrow_N'
+-- LineSK59Pair: 23 theorems
+#print axioms LineS.level_neg
+#print axioms LineS.side_swap
+#print axioms LineS.layer_order
+#print axioms LineS.layer_down
+#print axioms LineS.cube_field
+#print axioms LineS.frob_root
+#print axioms LineS.order_frob
+#print axioms LineS.gate_depth
+#print axioms LineS.gate_column
+#print axioms LineS.tc_fiber
+#print axioms LineS.fiber_field
+#print axioms LineS.pair_depth
+#print axioms LineS.pair_two_cycle
+#print axioms LineS.pair_gate_column
+#print axioms LineS.pairH_one
+#print axioms LineS.pairH_homog
+#print axioms LineS.pairH_mod
+#print axioms LineS.pairH_neg
+#print axioms LineS.pair_core
+#print axioms LineS.pair_form_lower
+#print axioms LineS.pair_form_upper
+#print axioms LineS.pair_both
+#print axioms LineS.triangle_one
+-- LineSK60Transfer: 22 theorems
+#print axioms LineS.root_complex
+#print axioms LineS.lucV_comp
+#print axioms LineS.tc_lucV
+#print axioms LineS.lucV_tc
+#print axioms LineS.lucV_level
+#print axioms LineS.lucV_sub_dvd
+#print axioms LineS.lucV_zero_odd
+#print axioms LineS.lucV_odd_dvd
+#print axioms LineS.six_transfer
+#print axioms LineS.lucV_one_three
+#print axioms LineS.lucV_neg_one_three
+#print axioms LineS.lucV_one
+#print axioms LineS.lucV_neg_one
+#print axioms LineS.level_transfer
+#print axioms LineS.gate_transfer
+#print axioms LineS.tree_undo
+#print axioms LineS.layer_shift
+#print axioms LineS.layer_shift_even
+#print axioms LineS.tree_orbit
+#print axioms LineS.tree_orbit_class
+#print axioms LineS.tower_lower
+#print axioms LineS.tower_upper
+-- LineSK61Sign: 16 theorems
+#print axioms LineS.int_pow_card
+#print axioms LineS.u_ne_pm_one
+#print axioms LineS.pow_frob_split
+#print axioms LineS.pow_frob_torus
+#print axioms LineS.small_order_exclude
+#print axioms LineS.gate_iff_pow
+#print axioms LineS.above_R_clear
+#print axioms LineS.split_iff_square
+#print axioms LineS.gate_split_mod3
+#print axioms LineS.gate_character
+#print axioms LineS.lower_gate_sign
+#print axioms LineS.upper_gate_sign
+#print axioms LineS.cyclic_dpow
+#print axioms LineS.pair_D1_lower
+#print axioms LineS.pair_D1_upper
+#print axioms LineS.zero_class_block
+-- LineSK62Hand: 17 theorems
+#print axioms LineS.tc_dvd_sub
+#print axioms LineS.tc_iter_dvd_sub
+#print axioms LineS.hand_shift
+#print axioms LineS.hand_value
+#print axioms LineS.hand_value'
+#print axioms LineS.mirror_offset
+#print axioms LineS.mirror_offset'
+#print axioms LineS.hand_column
+#print axioms LineS.level_read
+#print axioms LineS.hand_level
+#print axioms LineS.hand_level'
+#print axioms LineS.tc_iter_plus_two
+#print axioms LineS.tc_iter_minus_two
+#print axioms LineS.low_levels
+#print axioms LineS.hand_low
+#print axioms LineS.hand_low'
+#print axioms LineS.hand_gate
+-- LineSK63Word: 12 theorems
+#print axioms LineS.word_value
+#print axioms LineS.word_value'
+#print axioms LineS.word_offset
+#print axioms LineS.word_offset'
+#print axioms LineS.word_level
+#print axioms LineS.word_level'
+#print axioms LineS.word_gate
+#print axioms LineS.word_gate'
+#print axioms LineS.wE_append
+#print axioms LineS.word_offset_zero
+#print axioms LineS.wE_two_cycle
+#print axioms LineS.wE_detour
+-- LineSK64Meet: 16 theorems
+#print axioms LineS.mirror_align
+#print axioms LineS.member_coprime
+#print axioms LineS.tooth_law
+#print axioms LineS.tooth_column
+#print axioms LineS.walk_tooth
+#print axioms LineS.tooth_cross
+#print axioms LineS.tooth_size
+#print axioms LineS.center_walk
+#print axioms LineS.mirror_center
+#print axioms LineS.cwalk_swap
+#print axioms LineS.leg_cplus
+#print axioms LineS.leg_cplus'
+#print axioms LineS.leg_arrow_N
+#print axioms LineS.leg_arrow_N'
+#print axioms LineS.leg_bridge_N
+#print axioms LineS.leg_bridge_N'
+-- LineSK65Cross: 24 theorems
+#print axioms LineS.gate_step_N
+#print axioms LineS.gate_stay_N
+#print axioms LineS.gate_step_N'
+#print axioms LineS.gate_stay_N'
+#print axioms LineS.gate_later_N
+#print axioms LineS.gate_later_N'
+#print axioms LineS.gate_cop_iff
+#print axioms LineS.fix_arrow_R
+#print axioms LineS.fix_arrow_L
+#print axioms LineS.fix_arrow_R'
+#print axioms LineS.fix_arrow_L'
+#print axioms LineS.cross_level_NR
+#print axioms LineS.cross_level_NL
+#print axioms LineS.cross_level_N'R
+#print axioms LineS.cross_level_N'L
+#print axioms LineS.gate_miss_L
+#print axioms LineS.gate_miss_R
+#print axioms LineS.gate_miss_L'
+#print axioms LineS.gate_miss_R'
+#print axioms LineS.step_of_dvd
+#print axioms LineS.arrow_step
+#print axioms LineS.common_arrow
+#print axioms LineS.gate_bridge_N
+#print axioms LineS.gate_bridge_N'
+-- LineSK66One: 25 theorems
+#print axioms LineS.dvd_of_step
+#print axioms LineS.step_iff_dvd
+#print axioms LineS.mirror_step
+#print axioms LineS.mirror_cycle
+#print axioms LineS.div_step
+#print axioms LineS.creach_refl
+#print axioms LineS.creach_trans
+#print axioms LineS.creach_mirror
+#print axioms LineS.creach_step
+#print axioms LineS.creach_div
+#print axioms LineS.creach_mirror_iff
+#print axioms LineS.creach_neg_closed
+#print axioms LineS.creach_div_closed
+#print axioms LineS.walk_closed
+#print axioms LineS.creach_least
+#print axioms LineS.legs_one_tree
+#print axioms LineS.leg_rows_reach
+#print axioms LineS.meet_iff_reach
+#print axioms LineS.level_one_tree
+#print axioms LineS.step_shrink
+#print axioms LineS.step_mirror_or_shrink
+#print axioms LineS.step_col_bound
+#print axioms LineS.step_col_le
+#print axioms LineS.walk_col_le
+#print axioms LineS.creach_col_le
+-- LineSK67Layer: 11 theorems
+#print axioms LineS.leg_step_iff
+#print axioms LineS.leg_step_iff'
+#print axioms LineS.unit_row_dvd
+#print axioms LineS.unit_tree
+#print axioms LineS.top_tree
+#print axioms LineS.row_size
+#print axioms LineS.row_above
+#print axioms LineS.twin_row_above
+#print axioms LineS.neighbor_tooth_R
+#print axioms LineS.neighbor_tooth_L
+#print axioms LineS.tooth_period
+-- LineSK68Succ: 12 theorems
+#print axioms LineS.base_align
+#print axioms LineS.tc_iter_neg
+#print axioms LineS.orbit_sync
+#print axioms LineS.edge_sync
+#print axioms LineS.basin_two
+#print axioms LineS.basin_neg_two
+#print axioms LineS.edge_level
+#print axioms LineS.tc_three_step
+#print axioms LineS.level_three_exact
+#print axioms LineS.tc_grow
+#print axioms LineS.leg_succ
+#print axioms LineS.succ_unbounded
+-- LineSK69Basin: 14 theorems
+#print axioms LineS.frob_fixed
+#print axioms LineS.trace_two_iff
+#print axioms LineS.half_torus
+#print axioms LineS.lucV_sq
+#print axioms LineS.basin_pow
+#print axioms LineS.pow_basin
+#print axioms LineS.gear_torus
+#print axioms LineS.dickson_teeth
+#print axioms LineS.tooth_half
+#print axioms LineS.even_gear
+#print axioms LineS.two_gear
+#print axioms LineS.square_block
+#print axioms LineS.gear_three
+#print axioms LineS.edge_order
+-- LineSK70Split: 8 theorems
+#print axioms LineS.trace_eq
+#print axioms LineS.torus_trace_int
+#print axioms LineS.power_image
+#print axioms LineS.pow_split
+#print axioms LineS.image_split
+#print axioms LineS.basin_split
+#print axioms LineS.two_step
+#print axioms LineS.four_two_square
+-- LineSK71Reads: 6 theorems
+#print axioms LineS.nonsq_two_mul
+#print axioms LineS.two_gear_ls
+#print axioms LineS.three_reads
+#print axioms LineS.five_pair
+#print axioms LineS.three_block
+#print axioms LineS.five_block
+-- LineSK72Mirror: 7 theorems
+#print axioms LineS.half_ls
+#print axioms LineS.class_read
+#print axioms LineS.jac_four
+#print axioms LineS.forward_classes
+#print axioms LineS.neighbor_member_coprime
+#print axioms LineS.self_class
+#print axioms LineS.mirror_class
+-- LineSK73Tower: 9 theorems
+#print axioms LineS.tower_self
+#print axioms LineS.dickson_self
+#print axioms LineS.tower_class
+#print axioms LineS.tower_t_one
+#print axioms LineS.self_parity
+#print axioms LineS.jac_shift
+#print axioms LineS.jac_two_shift
+#print axioms LineS.self_odd_block
+#print axioms LineS.self_even_step
+-- LineSK74Legs: 9 theorems
+#print axioms LineS.six_tower
+#print axioms LineS.leg_common_three
+#print axioms LineS.leg_unit
+#print axioms LineS.legs_disjoint
+#print axioms LineS.gear_one_leg
+#print axioms LineS.lucV_step
+#print axioms LineS.lucV_grow
+#print axioms LineS.lucV_lt
+#print axioms LineS.image_not_twin
+-- LineSK75Chain: 11 theorems
+#print axioms LineS.prime_neg_iff'
+#print axioms LineS.twin_column
+#print axioms LineS.chain_ab
+#print axioms LineS.chain_bd
+#print axioms LineS.chain_cd
+#print axioms LineS.row_column
+#print axioms LineS.row_column_y
+#print axioms LineS.mirror_slot_class
+#print axioms LineS.edge_three
+#print axioms LineS.mirror_pin_L
+#print axioms LineS.mirror_pin_R
+-- LineSK76Carry: 10 theorems
+#print axioms LineS.next_leg_L
+#print axioms LineS.next_leg_R
+#print axioms LineS.hand_pin_L
+#print axioms LineS.hand_pin_R
+#print axioms LineS.carry_LL
+#print axioms LineS.carry_LR
+#print axioms LineS.carry_RL
+#print axioms LineS.carry_RR
+#print axioms LineS.row_align_same
+#print axioms LineS.row_align_cross
+-- LineSK77Split: 6 theorems
+#print axioms LineS.cofactor_unique
+#print axioms LineS.row_exchange
+#print axioms LineS.cross_sum
+#print axioms LineS.cross_target
+#print axioms LineS.same_target
+#print axioms LineS.mirror_prime_steps
+-- LineSK78Private: 4 theorems
+#print axioms LineS.target_leg_L
+#print axioms LineS.target_leg_R
+#print axioms LineS.target_gate_L
+#print axioms LineS.target_gate_R
+-- LineSK79Forest: 6 theorems
+#print axioms LineS.row_class
+#print axioms LineS.tower_point_row
+#print axioms LineS.private_tower
+#print axioms LineS.transfer_level
+#print axioms LineS.transfer_row
+#print axioms LineS.six_odd
+-- LineSK80Split: 8 theorems
+#print axioms LineS.mod_step_total
+#print axioms LineS.split_mod_free
+#print axioms LineS.target_split_mod
+#print axioms LineS.crt_free
+#print axioms LineS.edge_of_residue
+#print axioms LineS.edge_class
+#print axioms LineS.power_level_field
+#print axioms LineS.power_level
+-- LineSK81Dual: 4 theorems
+#print axioms LineS.power_duality
+#print axioms LineS.six_iff
+#print axioms LineS.twin_duality
+#print axioms LineS.edge_power
+-- LineSK82Slot: 6 theorems
+#print axioms LineS.slot_shift
+#print axioms LineS.slot_shift'
+#print axioms LineS.opposite_slot
+#print axioms LineS.opposite_slot'
+#print axioms LineS.slot_prime_leg
+#print axioms LineS.slot_free

@@ -1,0 +1,9 @@
+P4 split: pairs (base, candidate gear) 149881; edge iff every prime-power part holds: mismatches 0
+P3 square base n=1: collecting gears by r: odd [(197, 11), (199, 11)] (2), 0 mod 4 [] (0), 2 mod 4 0
+P3 square base n=5: collecting gears by r: odd [] (0), 0 mod 4 [(71, 4), (394633, 812)] (2), 2 mod 4 0
+P3 square base n=33: collecting gears by r: odd [] (0), 0 mod 4 [] (0), 2 mod 4 0
+P3 square base n=40: collecting gears by r: odd [(271, 5), (1999, 37)] (2), 0 mod 4 [(139969, 32), (472391, 4), (472393, 4)] (3), 2 mod 4 0
+P5 bases [103, 170, 172]: candidates 8136; 2-part holds and a part at l >= 5 fails: 5414, share 0.665
+  n=103: candidates 2690, 2-part ok and l >= 5 fails 1768; least failing l: [(5, 476), (7, 235), (11, 100), (13, 95), (17, 45), (19, 45), (23, 33), (29, 37)]
+  n=170: candidates 2736, 2-part ok and l >= 5 fails 1832; least failing l: [(5, 472), (7, 259), (11, 122), (13, 84), (17, 45), (19, 41), (23, 30), (29, 26)]
+  n=172: candidates 2710, 2-part ok and l >= 5 fails 1814; least failing l: [(5, 500), (7, 221), (11, 127), (13, 81), (17, 53), (19, 44), (23, 31), (29, 33)]

@@ -1,0 +1,111 @@
+P3b legs with at least 3 rows prime to d, rows q > 1000 only; rate of q* = 2 mod d, by L* mod d
+  d = 5 (1/(d-1) = 0.2500):
+    L* = 1 mod 5: rows 63, q* = 2: 15, rate 0.2381
+    L* = 3 mod 5: rows 67, q* = 2: 21, rate 0.3134
+    L* = 4 mod 5: rows 59, q* = 2: 15, rate 0.2542
+  d = 7 (1/(d-1) = 0.1667):
+    L* = 1 mod 7: rows 26, q* = 2: 5, rate 0.1923 (fewer than 30 rows)
+    L* = 3 mod 7: rows 50, q* = 2: 7, rate 0.1400
+    L* = 4 mod 7: rows 42, q* = 2: 9, rate 0.2143
+    L* = 5 mod 7: rows 30, q* = 2: 9, rate 0.3000
+    L* = 6 mod 7: rows 41, q* = 2: 5, rate 0.1220
+  d = 11 (1/(d-1) = 0.1000):
+    L* = 1 mod 11: rows 58, q* = 2: 10, rate 0.1724
+    L* = 3 mod 11: rows 15, q* = 2: 2, rate 0.1333 (fewer than 30 rows)
+    L* = 4 mod 11: rows 18, q* = 2: 3, rate 0.1667 (fewer than 30 rows)
+    L* = 5 mod 11: rows 29, q* = 2: 3, rate 0.1034 (fewer than 30 rows)
+    L* = 8 mod 11: rows 21, q* = 2: 0, rate 0.0000 (fewer than 30 rows)
+    L* = 9 mod 11: rows 21, q* = 2: 2, rate 0.0952 (fewer than 30 rows)
+    L* = 10 mod 11: rows 27, q* = 2: 3, rate 0.1111 (fewer than 30 rows)
+  d = 13 (1/(d-1) = 0.0833):
+    L* = 1 mod 13: rows 55, q* = 2: 5, rate 0.0909
+    L* = 3 mod 13: rows 8, q* = 2: 1, rate 0.1250 (fewer than 30 rows)
+    L* = 4 mod 13: rows 16, q* = 2: 3, rate 0.1875 (fewer than 30 rows)
+    L* = 6 mod 13: rows 25, q* = 2: 1, rate 0.0400 (fewer than 30 rows)
+    L* = 7 mod 13: rows 24, q* = 2: 2, rate 0.0833 (fewer than 30 rows)
+    L* = 8 mod 13: rows 11, q* = 2: 2, rate 0.1818 (fewer than 30 rows)
+    L* = 9 mod 13: rows 18, q* = 2: 2, rate 0.1111 (fewer than 30 rows)
+    L* = 11 mod 13: rows 19, q* = 2: 0, rate 0.0000 (fewer than 30 rows)
+    L* = 12 mod 13: rows 13, q* = 2: 0, rate 0.0000 (fewer than 30 rows)
+P3b the 12 most frequent rows of levels 1, 2 (signed q*, legs containing it, mirror slot 2 - q* factored)
+  q* = -53: 27 legs; mirror slot 55 = {5: 1, 11: 1}
+  q* = -17: 19 legs; mirror slot 19 = {19: 1}
+  q* = 19: 18 legs; mirror slot -17 = {17: 1}
+  q* = 109: 11 legs; mirror slot -107 = {107: 1}
+  q* = 37: 11 legs; mirror slot -35 = {5: 1, 7: 1}
+  q* = -107: 10 legs; mirror slot 109 = {109: 1}
+  q* = 163: 9 legs; mirror slot -161 = {7: 1, 23: 1}
+  q* = -71: 6 legs; mirror slot 73 = {73: 1}
+  q* = 541: 6 legs; mirror slot -539 = {7: 2, 11: 1}
+  q* = -89: 5 legs; mirror slot 91 = {7: 1, 13: 1}
+  q* = 73: 5 legs; mirror slot -71 = {71: 1}
+  q* = 271: 5 legs; mirror slot -269 = {269: 1}
+  distinct row primes: 373; rows counted with repetition: 522
+P5 twin bases n' <= 10000000 with 3 | n': 93304  [4 s]
+P5 residue scan done  [12 s]
+P5 levels 1, 2 with n' <= 10000000: factoring edges 53, residue edges 53; only by factoring []; only by residue []
+P5 edges with 3^k not dividing n' (edge_three): 0
+P5 per base: edges found with n' <= 10^7 at every level (count), and the first edge (n', level, row q)
+  n = 1: 3 edges, by level {1: 2, 6: 1}; first (33, 1, 197)
+  n = 2: 2 edges, by level {1: 1, 11: 1}; first (3, 1, 19)
+  n = 3: 5 edges, by level {1: 1, 2: 1, 5: 1, 6: 1, 13: 1}; first (18, 1, 109)
+  n = 5: 3 edges, by level {1: 1, 2: 1, 4: 1}; first (12, 1, 71)
+  n = 7: 2 edges, by level {1: 1, 4: 1}; first (333, 1, 1999)
+  n = 10: 3 edges, by level {1: 1, 2: 1, 3: 1}; first (18, 1, 107)
+  n = 12: 2 edges, by level {2: 1, 14: 1}; first (4590, 2, 27541)
+  n = 17: 4 edges, by level {2: 1, 3: 1, 5: 1, 14: 1}; first (18, 2, 109)
+  n = 18: 4 edges, by level {3: 2, 6: 2}; first (675, 3, 4051)
+  n = 23: 3 edges, by level {2: 1, 4: 1, 9: 1}; first (270, 2, 1621)
+  n = 25: 3 edges, by level {2: 1, 3: 1, 14: 1}; first (135, 2, 809)
+  n = 30: 4 edges, by level {4: 1, 8: 1, 9: 1, 13: 1}; first (367335, 4, 2204009)
+  n = 32: 8 edges, by level {1: 2, 3: 3, 4: 2, 9: 1}; first (135, 3, 811)
+  n = 33: 1 edges, by level {5: 1}; first (3657393, 5, 21944359)
+  n = 38: 1 edges, by level {9: 1}; first (78732, 9, 472393)
+  n = 40: 6 edges, by level {2: 2, 6: 1, 7: 1, 8: 1, 9: 1}; first (45, 2, 271)
+  n = 45: 5 edges, by level {1: 1, 3: 2, 4: 1, 6: 1}; first (432, 3, 2593)
+  n = 47: 3 edges, by level {1: 1, 2: 1, 6: 1}; first (135, 2, 811)
+  n = 52: 1 edges, by level {2: 1}; first (135, 2, 811)
+  n = 58: 3 edges, by level {1: 1, 2: 1, 12: 1}; first (333, 2, 1997)
+  n = 70: 2 edges, by level {4: 1, 6: 1}; first (41877, 4, 251261)
+  n = 72: 6 edges, by level {1: 1, 2: 1, 3: 1, 6: 1, 7: 1, 14: 1}; first (378, 3, 2267)
+  n = 77: 4 edges, by level {1: 1, 2: 1, 3: 1, 4: 1}; first (3510, 3, 21061)
+  n = 87: 2 edges, by level {4: 1, 14: 1}; first (1620, 4, 9721)
+  n = 95: 5 edges, by level {2: 1, 3: 2, 5: 1, 7: 1}; first (432, 3, 2593)
+  n = 100: 1 edges, by level {14: 1}; first (9565938, 14, 57395629)
+  n = 103: 0 edges, by level {}; first None
+  n = 107: 2 edges, by level {1: 1, 2: 1}; first (348, 1, 2089)
+  n = 110: 3 edges, by level {4: 1, 6: 1, 8: 1}; first (23328, 6, 139969)
+  n = 135: 7 edges, by level {1: 2, 2: 2, 3: 3}; first (192, 1, 1151)
+  n = 137: 1 edges, by level {14: 1}; first (9565938, 14, 57395629)
+  n = 138: 3 edges, by level {4: 1, 5: 1, 8: 1}; first (23328, 5, 139969)
+  n = 143: 1 edges, by level {11: 1}; first (9565938, 11, 57395627)
+  n = 147: 5 edges, by level {1: 1, 3: 1, 4: 1, 7: 1, 8: 1}; first (3453, 1, 20717)
+  n = 170: 0 edges, by level {}; first None
+  n = 172: 0 edges, by level {}; first None
+  n = 175: 5 edges, by level {1: 2, 3: 1, 6: 1, 14: 1}; first (432, 3, 2591)
+  n = 177: 4 edges, by level {1: 1, 4: 1, 8: 2}; first (1620, 4, 9719)
+  n = 182: 2 edges, by level {3: 1, 14: 1}; first (837, 3, 5021)
+  n = 192: 2 edges, by level {3: 2}; first (270, 3, 1621)
+  n = 205: 3 edges, by level {1: 1, 5: 1, 14: 1}; first (675, 1, 4051)
+  n = 213: 1 edges, by level {9: 1}; first (78732, 9, 472391)
+  n = 215: 3 edges, by level {2: 1, 4: 1, 14: 1}; first (432, 2, 2591)
+  n = 217: 3 edges, by level {3: 1, 5: 1, 11: 1}; first (270, 3, 1619)
+  n = 220: 7 edges, by level {1: 1, 2: 1, 3: 2, 4: 1, 14: 2}; first (432, 2, 2593)
+  n = 238: 2 edges, by level {3: 2}; first (3510, 3, 21061)
+  n = 242: 2 edges, by level {1: 1, 14: 1}; first (811143, 1, 4866857)
+  n = 247: 3 edges, by level {5: 1, 6: 1, 14: 1}; first (177390, 5, 1064339)
+  n = 248: 3 edges, by level {1: 1, 2: 2}; first (747, 1, 4481)
+  n = 268: 5 edges, by level {2: 1, 3: 2, 4: 1, 14: 1}; first (675, 3, 4051)
+  n = 270: 3 edges, by level {2: 1, 5: 1, 9: 1}; first (10692, 5, 64151)
+  n = 278: 3 edges, by level {2: 2, 5: 1}; first (1755, 2, 10529)
+  n = 283: 2 edges, by level {4: 1, 14: 1}; first (13608, 4, 81647)
+  n = 287: 6 edges, by level {2: 2, 3: 1, 7: 1, 13: 1, 14: 1}; first (828, 2, 4967)
+  n = 298: 4 edges, by level {1: 1, 2: 1, 4: 2}; first (1620, 4, 9719)
+P5 the 6 bases without an edge through level 4: all edges found with n' <= 10^7
+  n = 38: [(78732, 9, 472393)]
+  n = 137: [(9565938, 14, 57395629)]
+  n = 170: none
+  n = 172: none
+  n = 213: [(78732, 9, 472391)]
+  n = 247: [(177390, 5, 1064339), (1273563, 6, 7641377), (9565938, 14, 57395627)]
+  [12 s]

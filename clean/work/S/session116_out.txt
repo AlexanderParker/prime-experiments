@@ -1,0 +1,21 @@
+P2 exchange law: 942 ordered pairs of distinct rows of one leg; exceptions (incl. cplus(x, t) = leg column) 0
+P2 two-leg sum (1-6x)(1-6t) + (1-6x')(1-6t') = 2: exceptions 0
+P2 cross law: 2532 checks; d divides the other mirror in 142; exceptions 0
+P3 prime factors d >= 5 of composite mirror slots, levels 1, 2, as (row, d) pairs: 961; private 648 (0.6743)
+P3 table (flags -> pairs):
+  private: 648
+  pin: 68
+  same: 34
+  cross: 33
+  carry: 30
+  pin+carry: 22
+  cross+pin: 21
+  same+pin: 19
+  cross+carry: 19
+  cross+same+pin: 14
+  same+carry: 12
+  same+pin+carry: 10
+  cross+same+pin+carry: 9
+  cross+same: 8
+  cross+pin+carry: 8
+  cross+same+carry: 6

@@ -1,0 +1,1 @@
+order law: cells 116800, meetings 294, exceptions 0

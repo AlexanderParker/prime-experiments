@@ -1,0 +1,37 @@
+1a: order of -5 mod 3^(k+1) is 3^k and the column of (-5)^(3^k) is divisible by 3^k exactly, k = 1..6: exceptions 0
+1a: carry rule and additivity of labels on columns -40..39, k = 1..3: exceptions 0
+1b: L = 137, rows 5..137: 31 rows
+   k = 1: labels lambda_k(q) = {5: 1, 7: 2, 11: 2, 13: 1, 17: 0, 19: 0, 23: 1, 29: 2, 31: 1, 37: 0, 41: 1, 43: 2, 47: 2, 53: 0, 59: 1, 61: 2, 67: 1, 71: 0, 73: 0, 79: 2, 83: 2, 89: 0, 97: 2, 101: 2, 103: 1, 107: 0, 109: 0, 113: 1, 127: 0, 131: 1, 137: 2}
+   k = 1: index of Lambda_k = 3; rows with label 0 (q* = 1 mod 2*3^2, single-row generators): [17, 19, 37, 53, 71, 73, 89, 107, 109, 127]
+   k = 2: labels lambda_k(q) = {5: 1, 7: 5, 11: 8, 13: 7, 17: 3, 19: 6, 23: 4, 29: 2, 31: 4, 37: 3, 41: 7, 43: 8, 47: 5, 53: 0, 59: 1, 61: 5, 67: 7, 71: 3, 73: 6, 79: 2, 83: 2, 89: 6, 97: 8, 101: 5, 103: 1, 107: 0, 109: 0, 113: 1, 127: 6, 131: 4, 137: 2}
+   k = 2: index of Lambda_k = 9; rows with label 0 (q* = 1 mod 2*3^3, single-row generators): [53, 107, 109]
+   k = 3: labels lambda_k(q) = {5: 1, 7: 23, 11: 17, 13: 25, 17: 12, 19: 15, 23: 4, 29: 11, 31: 22, 37: 3, 41: 7, 43: 8, 47: 5, 53: 9, 59: 10, 61: 14, 67: 16, 71: 21, 73: 6, 79: 20, 83: 20, 89: 6, 97: 26, 101: 14, 103: 10, 107: 18, 109: 9, 113: 19, 127: 24, 131: 22, 137: 2}
+   k = 3: index of Lambda_k = 27; rows with label 0 (q* = 1 mod 2*3^4, single-row generators): []
+1b: lambda_(k+1) reduces to lambda_k modulo 3^k (k = 1, 2): exceptions 0
+1c: rows with q* = 1 mod 9 (j_q >= 1): {q: (j_q, smallest power in G(L,1), G(L,2), G(L,3))} = {17: (1, [1, 3, 9]), 19: (1, [1, 3, 9]), 37: (1, [1, 3, 9]), 53: (2, [1, 1, 3]), 71: (1, [1, 3, 9]), 73: (1, [1, 3, 9]), 89: (1, [1, 3, 9]), 107: (2, [1, 1, 3]), 109: (2, [1, 1, 3]), 127: (1, [1, 3, 9])}
+1c: smallest power of q* in G(L, k) = 3^max(0, k - j_q): exceptions 0
+1b: minimal zero-sum label words over Z/3 (generator shapes of G(L, 1)): [(0,), (1, 2), (1, 1, 1), (2, 2, 2)]
+1b read: column 23, L = 137
+   level 1 N row 2627657: smooth part {} (label 0), H-arrows [1459, 1801]
+   level 1 N' row 1459: STUCK, 2 - p* = {31: 1, 47: 1}, labels mod 3^1 [(31, 1), (47, 2)], sum 0, words [[31, 47]]
+   level 1 N' row 1801: smooth part {7: 1} (label 2), H-arrows [257]
+   level 2 N row 541: STUCK, 2 - p* = {7: 2, 11: 1}, labels mod 3^2 [(7, 5), (7, 5), (11, 8)], sum 0, words [[7, 7, 11]]
+   level 2 N row 17-digit: smooth part {23: 1, 101: 1} (label 0), H-arrows [1301, 187373, 59221]
+   level 2 N' row 1621: smooth part {} (label 0), H-arrows [1619]
+   level 2 N' row 15-digit: smooth part {59: 1} (label 1), H-arrows [487, 3573683053]
+1b read: column 87, L = 521
+   level 1 N row 18379: STUCK, 2 - p* = {17: 1, 23: 1, 47: 1}, labels mod 3^1 [(17, 0), (23, 1), (47, 2)], sum 0, words [[17], [23, 47]]
+   level 2 N row 25-digit: smooth part {} (label 0), H-arrows [701, 626723, -16]
+   level 2 N' row 701: STUCK, 2 - p* = {19: 1, 37: 1}, labels mod 3^2 [(19, 6), (37, 3)], sum 0, words [[19, 37]]
+   level 2 N' row 626723: STUCK, 2 - p* = {5: 2, 11: 1, 43: 1, 53: 1}, labels mod 3^2 [(5, 1), (5, 1), (11, 8), (43, 8), (53, 0)], sum 0, words [[53], [5, 11], [5, 43]]
+   level 2 N' row 16-digit: smooth part {7: 1, 11: 1, 337: 1} (label 2), H-arrows [28843, 8751157]
+2a: T_k(X) = 0 mod 6 and N* - 2 = -N', N'* - 2 = N (levels 1, 2): exceptions 0
+2b: partner tooth law (r | p* - 2 iff r | t) on 3980 (row, partner row) pairs: exceptions 0; partner arrows with t != 0: 67; first [(30, 1, 'N', 17, 19, -57171), (30, 1, "N'", 19, 17, -51153), (103, 1, "N'", 16433, 19, 2394), (182, 1, 'N', 17, 19, -12766347), (182, 1, "N'", 19, 17, -11422521), (192, 1, 'N', 19, 17, 13410705), (192, 1, "N'", 17, 19, 14988435), (215, 1, 'N', 1094689, 109, 327), (247, 1, "N'", 506449, 17, -1071), (287, 1, "N'", 359, 19, 2370573), (352, 1, 'N', 17, 19, -92359437), (352, 1, 'N', 701, 19, -2239815)]
+3d / F1: failed bases 117; distinct stuck rows by BFS depth {0: 110, 1: 90, 2: 31, 3: 4}; bases whose stuck rows are all at depth 0: 22
+3a: arrow word multiplies to 2 - r* on every non-twin tree row: exceptions 0
+3b: sole H-arrow (exponent 1) class q* = (2 - p*) s^-1 mod 3^6, and level class inherited when s = 1 mod 9: exceptions 0
+3d: depth-1 stuck rows by the edge into them: {'prime level number': 0, 'partner tooth': 0, 'sole H-arrow': 81, 'two or more H-arrows': 9}
+3d: their classes r* mod 9 by edge type: {'prime level number': {}, 'partner tooth': {}, 'sole H-arrow': {4: 23, 7: 36, 1: 22}, 'two or more H-arrows': {4: 4, 7: 2, 1: 3}}
+3d: stuck rows at depth >= 1 by (depth, edge type): {(1, 'sole H-arrow'): 81, (1, 'two or more H-arrows'): 9, (2, 'sole H-arrow'): 31, (3, 'sole H-arrow'): 4}
+3c: two-or-more-H-arrow parents at depth 0 (all level rows: p* = 1 mod 9), arrow classes seen: {1: [1, 4, 7]}; instances {1: {4: (52, 169667, 383), 7: (52, 169667, 443), 1: (1810, 75342589613, 12671)}}
+2c: failed bases with a prime level number above L: [(23, 2627657), (25, 3374549), (33, 7761799), (52, 30370391), (70, 74086741), (213, 2087333119), (238, 2911950467), (355, 9663590609), (425, 16581367349), (495, 26198064089), (578, 41709708829), (628, 53497389527), (798, 109764617509), (880, 147197936161), (920, 168196591441), (1095, 283593373289), (1132, 313323524711), (1325, 502459851151), (1398, 590167441907), (1438, 642288863269), (1495, 721734246091), (1500, 728999972999), (1572, 839095441271), (1810, 1280824023419), (1950, 1601612964901), (1972, 1656435286871), (2007, 1746207541961), (2040, 1833767387279), (2313, 2672887270517), (2317, 2686778385101), (2333, 2742824125997), (2347, 2792498917121), (2545, 3560550137191), (2608, 3831567730847), (2662, 4074533562133), (2690, 4204463495579), (2742, 4453034888051)]; exceptions 0
