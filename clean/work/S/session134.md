@@ -19,6 +19,18 @@ Applied to `session133.md` (section 0.1 there, and labels in place):
   Caldwell, Krywaruczenko and Lownsdale 2009 for every base; Brier for both signs at once). `ray_cover` (K88) is an
   instance for the pair of members. It is not re-derived here.
 
+## 0.2 Record points from the check of this session (applied in session 135)
+
+- Section 3.1, audit names: on propext alone `nine_pow`, `pos_sq`, `ray_shift`; on propext and Quot.sound
+  `dist_square`, `dist_law`, `meets_neg`, `meets_mod`, `member_strikes`. The counts 40 / 5 / 3 stand.
+- L95.3: "every gear q <= 2j + 2 is recurring at j" is WRITTEN (one line from `period_le_half` and `first_iff`).
+- L95.2: the passage from the roots of x^(2P) = 1 (`orbit_roots`) to the 2 P_q classes of w is one WRITTEN step;
+  computed below 100, 0 exceptions.
+- L95.7: "the carried condition is read from gcd(M_j^2 - 1, C_j)" is WRITTEN; the check found 0 mismatching rows of
+  104. L95.7 and the Part 4 decision are WRITTEN.
+- C1 at w = 35 failed at j = 11 (37200869, 37200871, periods 18600434 and 1240029); the adjudication stands.
+- Prior art for the positions of a ray free of the gears of small period: the covering-set work (Sierpinski, Riesel,
+  Brier; every base in Brunner, Caldwell, Krywaruczenko and Lownsdale 2009).
 ## 1. Definitions
 
 - The ray of w (w >= 1): positions M_j = 6 * 3^j * w, j >= 0 (`rayOf`, K92).
@@ -154,8 +166,8 @@ The file imports LineSK94Carry and has 803 lines, 2 definitions (`isPeriod`, `me
   with no progress). The three laws `first_iff`, `recur_iff`, `period_le_half` were added after the check (section
   6.4), with one rewrite error on the way. Final build: exit 0, empty log.
 - Audit through K95: 1270 lines, 0 errors, 0 sorryAx. New theorems: 40 on propext, Classical.choice and Quot.sound;
-  5 on propext and Quot.sound (`nine_pow`, `pos_sq`, `ray_shift`, `dist_square`, `dist_law`); 3 on propext only
-  (`meets_neg`, `meets_mod`, `member_strikes`).
+  5 on propext and Quot.sound (`dist_square`, `dist_law`, `meets_neg`, `meets_mod`, `member_strikes`); 3 on propext only
+  (`nine_pow`, `pos_sq`, `ray_shift`).
 
 | part | theorems |
 |---|---|
@@ -377,11 +389,11 @@ below F_j.
 - **L95.1 (R1, distance law).** Two positions of a ray at distance d share only primes of 9^d - 1; a gear's strikes
   on a ray are none or one class mod its period P_q. PROVED: `dist_law`, `dist_back`, `period_dvd`, `strike_class`.
 - **L95.2 (R2, meeting).** Gear q meets the ray of w iff 6w = +-3^j mod q, iff q \| (6w)^(2 P_q) - 1; the classes
-  met are the orbit of 6^(-1) under w -> 3w and w -> -w, 2 P_q of them; q meets every ray it does not divide iff
+  met are the orbit of 6^(-1) under w -> 3w and w -> -w, 2 P_q of them (WRITTEN from `orbit_roots`, which counts the roots of x^(2P) = 1; computed below 100: 0 exceptions); q meets every ray it does not divide iff
   2 P_q = q - 1. PROVED: `meets_iff_orbit`, `meets_iff_pow`, `orbit_roots`, `meets_three`, `meets_neg`,
   `meets_mod`, `meets_every_iff`.
 - **L95.3 (R3, history).** A gear striking position j is fresh iff P_q > j and recurring iff q \| 9^d - 1 for some
-  d <= j; every gear q <= 2j + 2 is recurring at j. PROVED: `first_iff`, `recur_iff`, `period_le_half`.
+  d <= j. PROVED: `first_iff`, `recur_iff`, `period_le_half`. Every gear q <= 2j + 2 is recurring at j: WRITTEN, one line from `period_le_half` and `first_iff`.
 - **L95.4 (R4, period and depth).** P_q \| (q - 1)/2; on the - side 3 does not divide P_q; on the + side
   v_3(P_q) <= v_3(q - 1), with equality iff q does not divide 3^((q-1)/3) - 1; 3^(k+1) \| P_q makes q deep at k; at
   every row of a tower (X^2 - 4) tdr(k, X)^2 = -3 * 9^k mod q; the tower coordinate leaves the 3-part of the period
@@ -394,7 +406,7 @@ below F_j.
   positions i + t P; inside the window a deep gear at a member is the member. PROVED: `member_first`,
   `member_period`, `twin_blocks`, `window_member`.
 - **L95.7 (the split, WRITTEN from L95.3 and L95.6).** Inside the window, position j is a twin center iff no carried
-  gear strikes it and no fresh gear below F_j strikes it; the carried condition is read from gcd(M_j^2 - 1, C_j).
+  gear strikes it and no fresh gear below F_j strikes it; the carried condition is read from gcd(M_j^2 - 1, C_j) (WRITTEN; checked by the session 135 brief: 0 mismatching rows of 104).
 
 ## 8. Open items
 

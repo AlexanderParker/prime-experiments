@@ -96,6 +96,7 @@ import LineSK92Block
 import LineSK93Gears
 import LineSK94Carry
 import LineSK95Period
+import LineSK96Sink
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1465,3 +1466,15 @@ import LineSK95Period
 #print axioms LineS.member_period
 #print axioms LineS.twin_blocks
 #print axioms LineS.window_member
+-- LineSK96Sink: 11 theorems
+#print axioms LineS.sink_neg
+#print axioms LineS.prime_dvd_cases
+#print axioms LineS.sink_closed
+#print axioms LineS.strike_descends
+#print axioms LineS.strike_descends'
+#print axioms LineS.strike_step_of
+#print axioms LineS.down_step
+#print axioms LineS.twin_sink_aux
+#print axioms LineS.twin_sink
+#print axioms LineS.twin_sink_lt
+#print axioms LineS.leg_sink

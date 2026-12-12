@@ -2169,6 +2169,21 @@
                                                                           twin members block i + t P. No ray law makes: the
                                                                           fresh gears are the line's teeth at scale j.
                                                                           STRONG. Next: RC, the carried covering of a ray.
+                                                                        - Session 135 (`work/S/session135.md`): the wall.
+                                                                          The four stops K92-K95 are one object, the small
+                                                                          gears at one center all at once (the box at one
+                                                                          center). C1-C26 fall into six shared edges; each
+                                                                          leaves what follows a strike. W3: mirror walks
+                                                                          align on the tooth; forced: level and unit pairs.
+                                                                          FACT.
+                                                                          - S135.1, the twin sink (child). PROVED
+                                                                            (`LineSK96Sink`, 11 theorems): a strike is a step
+                                                                            down the reach graph; twin columns are its only
+                                                                            ends; every column and every leg tree reaches one.
+                                                                            C2 (depth 4-7) FALSE AS STATED: depth <= 2 below
+                                                                            20000, square law. STRONG as a law; no converging
+                                                                            law: the end is forced, its height is not. Next:
+                                                                            SH, the sink height of a row.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3251,6 +3266,18 @@
   window first appearances = 52 prime members; C5, C6 (2260 primes) 0 exceptions; twin positions held on 7 rays,
   refuted at w = 35 (a twin center at j = 11, predicted none). Converging answer: no ray law makes; the stop object is
   the fresh gears of a window position, the line's teeth at scale j. Next: RC.
+- 2026-12-12, session 135 (`work/S/session135.md`). The wall made by the four stops, and the twin sink. Session 134
+  record labelled (audit names; L95.2, L95.3, L95.7 WRITTEN steps). Part 1: one entry per fence (K92 to K95) with
+  object, what was tried, stop, shape, new objects and ways to build them; four of four fences point at one new object,
+  the strike read as a step down the reach graph. W1: the four stops are St(M), the gears q >= 5, q | M^2 - 1,
+  q^2 <= M + 1 at one center all at once; windowFree and levelFree n are its emptiness. W2: C1 to C26 as six shared
+  edges and five independent constraints. W3: mirror walks align iff the level column lies on the tooth; forced at
+  every base: the level pair and the unit pair. PROVED in the kernel (`proofs/LineSK96Sink`, 11 theorems; audit 1281
+  lines, 0 errors): strike_descends, strike_step_of, sink_closed, down_step, twin_sink, twin_sink_lt, leg_sink. Check:
+  0 of 20000 columns without a twin sink; depths 0, 1, 2 on 1423, 17826, 751 columns (predicted up to 4 to 7: FALSE AS
+  STATED; the square law puts depth 3 at |x| >= 121,268); 20 of 20 leg trees hold a twin column, 17 least-gear
+  descents end at members <= 19, level 2 has depth-one twin columns at 5 of 10 bases. No converging law: the end of the
+  walk is forced and unblockable, its height is not. Next: SH.
 
 ## Law register
 
