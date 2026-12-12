@@ -2203,6 +2203,13 @@
                                                                                   the root u is a 3^j-th power iff 3^(k+1+j) | r - 1; the slot carries order 2 by reciprocity, order 3 not (norm
                                                                                   against ratio). CL FALSE AS STATED. Found: y^2 -+ y - 1 has the cubic character of 3. No converging law; stop
                                                                                   object: the odd part of a fixed square. Next: SL, the small shadow.
+                                                                                  - S139, the floor stop as its own part (child of S138; the floor stop from S136). FACT. PROVED (`proofs/LineSK100Part`):
+                                                                                    the slot of a tower prime is the other member of its lattice column; floorStop read through the slot; two-gear floor
+                                                                                    stops are unique inverse pairs mod N_k; floor stops keep their kind level to level; 4 * 9^k + 1 prime is a floor stop;
+                                                                                    a prime slot holds no gear below F_k. The four stop objects of S135..S138 are one: the floor split s = sigma A B of the
+                                                                                    slot. SL decided (level 1 only). Separating statement FALSE AS STATED (base 1, r = 17, the shadow). Found: the depth
+                                                                                    law (least depth of the slot gears attained twice), MEASURED. No converging law; stop object: the depth profile of the
+                                                                                    floor-stop slot. Next: DL.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3324,6 +3331,15 @@
   law cyc_pow, root_depth, root_three; slot_pow. Check: all roots modulo 906 primes at levels 1..3, 0 exceptions to
   every fixed law, every other candidate two values; the record's trial reproduced; test S both cubic values for 7
   gears. CL FALSE AS STATED. No converging law; stop object the odd part of a fixed square. Next: SL.
+- 2026-12-13, session 139 (`work/S/session139.md`). The floor stop as its own part. Session 138 record points applied (base
+  2 gear 37 in the level-1 list; L99.5 on the - leg; SL decided, level 1 only). PROVED in the kernel
+  (`proofs/LineSK100Part`, 19 theorems; audit 1377 theorems, 0 errors): slot_member, above_iff, stop_iff, prod_stop,
+  cell_stop, two_big, inv_unique, inv_eq, inv_flip, pair_sign, level_down, floor_up, stop_up, stop_neg, slot_step,
+  twin_slot_gear, pow_level_minus. Check: windows k = 1..3 as the record point (12/4/3, 16/12/15, 28/32/47), inverse
+  pairs, transitions, teeth 0 exceptions; 177 rows 33/93/51, no law fails at a row. FALSE AS STATED: the separating
+  statement (base 1, r = 17, the shadow), my X clause (bases 5, 9 at 89), my J (level 2, bases 1, 2). Found: the depth
+  law, MEASURED k = 1..4. The four stop objects are the floor split of the slot. No converging law; stop object the
+  depth profile of the floor-stop slot. Next: DL.
 
 ## Law register
 

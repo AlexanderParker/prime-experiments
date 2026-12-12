@@ -178,8 +178,8 @@ primes below 40,000, 4,176 tests; k = 3: 150 primes below 80,000, 8,100 tests): 
 
 N = y (3y -+ 1), its gears of odd exponent >= 5 (J), and the rows in hand of that base, leg and level with one or all
 gears of J in the slot. (N \| r) = 1 at every row (48 of 48 lines). J is a single gear at level 1 for bases 1 (17 on
-+, 19 on -), 3 (53 on +), 4 (71, 73), 6 (107, 109), 9 (163 on -): the bases where 6n is a square up to the factors 2
-and 3, and 18n -+ 1 is prime. Rows with all of J in the slot: 3 (base 3, level 1, + leg: row 5779, slot -5777 =
++, 19 on -), 2 (37 on -; record point of the session 139 brief), 3 (53 on +), 4 (71, 73), 6 (107, 109), 9 (163 on -):
+the bases where 6n is a square up to the factors 2 and 3, and 18n -+ 1 is prime. Rows with all of J in the slot: 3 (base 3, level 1, + leg: row 5779, slot -5777 =
 -53 * 109; base 3, level 1, - leg: row 53, slot 55 = 5 * 11; base 7, level 1, + leg). At level 2, J has 2 to 6 gears
 at every base, and no row in hand has all of J in its slot.
 
@@ -320,7 +320,7 @@ that at unboundedly many levels some row of the leg tree cannot be a floor stop?
 - (i) The numbers 3T^(k-1)(X) -+ 1. Their cubic law does not reach the slot (R4, d = 3). Their quadratic shadow
   y (3y -+ 1) reaches it in joint classes over its odd gears J and in single classes when J is one gear. J is fixed
   by the integer y (3y -+ 1) at each base and level; its gears are of the size of 3y, far above the floor F_k (the
-  level-1 single gears 17, 19, 53, 71, 73, 107, 109, 163 at bases 1, 3, 4, 6, 9), except for small gears that divide
+  level-1 single gears 17, 19, 37, 53, 71, 73, 107, 109, 163 at bases 1, 2, 3, 4, 6, 9), except for small gears that divide
   y or 3y -+ 1 to an odd power, which come with the large ones (at level 2 J has 2 to 6 gears at every base 1..12). A
   floor-stop row is reached only when all of J lies in its slot (base 3, row 53, the one instance among the rows in
   hand). No identity makes J a set of small gears at unboundedly many levels.
@@ -391,7 +391,8 @@ periodicity of that gear in the tower (tower period of g, K84), which would make
 - **L99.4 (the shadow).** (y (3y - 1) | r) = 1 on the + leg, (y (3y + 1) | r) = 1 on the - leg, at every row of level
   k + 1. PROVED (`shadow_ls_plus`, `shadow_ls_minus`).
 - **L99.5 (the 3-power orders).** z^(3^j) - T^j(z) -+ 1 is a 3^j-th power at every row of level j + k, z = T^k(X).
-  PROVED (`pow_level`, `nine_plus`, `nine_minus`).
+  PROVED (`pow_level` on the + leg, `pow_level_minus` (K100, session 139) on the - leg, both for every j;
+  `nine_plus`, `nine_minus` the instance j = 2).
 - **L99.6 (the root).** A root u of order 3^(k+1) is a 3^j-th power modulo r iff 3^(k+1+j) | r - 1. PROVED
   (`cyc_pow`, `root_depth`, `root_three`); the - leg and side - forms WRITTEN by the same lemma.
 - **L99.7 (what the slot carries).** g | 2 - e r: every character of r* modulo g is that of 2. PROVED (`slot_pow`).
@@ -406,7 +407,10 @@ periodicity of that gear in the tower (tower period of g, K84), which would make
 
 ## 10. Open items
 
-- floorFree n for every n >= 1. OPEN; next test SL (section 7).
+- floorFree n for every n >= 1. OPEN. SL decided in session 139 (checked by primes-ce, reproduced in
+  `session139b_out.txt`, section J): the odd part outside the base gears is one gear below F_k only at level 1 (base 3,
+  - leg, gear 11, J = {5, 11}; base 7, + leg, gear 7, J = {5, 7}), none at levels 2 and 3; no base has it at two
+  levels. The prediction holds; the child (tower period of that gear) is not opened.
 - L99.3 for every a, L99.6 on side -, L99.8 (the converse), L99.10: WRITTEN, not in the kernel.
 - The shadow's single-gear bases at level 1 (6n a square up to 2 and 3, 18n -+ 1 prime): the closed classes per gear,
   in the kernel as instances.

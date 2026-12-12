@@ -1,16 +1,16 @@
 # State
 
-Updated: 2026-12-12. Updated by each working session before it ends.
+Updated: 2026-12-13. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 138).
+**S** (worked on the owner's go; records in `work/S/`, latest session 139).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK99`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C30.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK100`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C31.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1472,3 +1472,18 @@ now stands, the next test.)
   - No converging law: order 2 reaches the slot only jointly over the odd part of a fixed square (base gears, or the
     shadow's gears of the size of T^(k-1)(X)); order 3 does not reach it (norm against ratio). Stop object: the odd part
     of a fixed square. Next: SL, the small shadow.
+- 2026-12-13, session 139, line S (`work/S/session139.md`; kernel `proofs/LineSK100Part`, 19 theorems, audit 1377
+  theorems, 0 errors, 0 sorryAx). The floor stop as its own part.
+  - PROVED: the slot of a tower prime is the other member of its lattice column; floorStop read through the slot
+    (`stop_iff`); two-gear floor stops are unique inverse pairs mod N_k (`inv_unique`, `pair_sign`); a floor stop stays
+    one level to level (`stop_up`); 4 * 9^k + 1 prime is a floor stop (`cell_stop`); a prime slot holds no gear below
+    F_k (`twin_slot_gear`); L99.5 on the - leg (`pow_level_minus`).
+  - Check: windows k = 1, 2, 3: 12 / 4 / 3, 16 / 12 / 15, 28 / 32 / 47 (twin / floor stop / third kind), as the record
+    point; inverse pairs, transitions, teeth: 0 exceptions; 177 rows: 33 / 93 / 51, no law fails at a row. SL decided
+    (level 1 only). FALSE AS STATED: the separating statement (base 1, - leg, level 1, r = 17, shadow J = {19}); my X
+    clause (base 9 and base 5 remove 89 on the - leg); my J (level 2, bases 1 and 2, J inside the floor).
+  - One object: the four stop objects are the floor split s = sigma A B of the slot. Found: the depth law (least depth
+    of the slot gears attained twice), MEASURED k = 1..4, 306 slots, 0 exceptions.
+  - No converging law: the laws reach A only through a complete J. Stop object: the depth profile of the floor-stop
+    slot. Next: DL, the depth law in the kernel (valuation in (Z/N_k)*/{+-1}) and on the 93 floor-stop rows (is a slot
+    gear of depth d a row of the same base at level d).

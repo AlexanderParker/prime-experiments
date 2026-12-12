@@ -1,0 +1,1120 @@
+# Session 139: the floor stop as its own part
+
+## W: the window of level 1 (N_k = 18, F_k = 17, F_k^2 = 289), base left out
+
+| r | side | slot s | factorization of s | kind | gears >= F_k |
+|---|---|---|---|---|---|
+| 17 | - | 19 | 19 | twin | [19] |
+| 19 | + | -17 | -17 | twin | [17] |
+| 37 | + | -35 | -5 * 7 | floor |  |
+| 53 | - | 55 | 5 * 11 | floor |  |
+| 71 | - | 73 | 73 | twin | [73] |
+| 73 | + | -71 | -71 | twin | [71] |
+| 89 | - | 91 | 7 * 13 | floor |  |
+| 107 | - | 109 | 109 | twin | [109] |
+| 109 | + | -107 | -107 | twin | [107] |
+| 127 | + | -125 | -5^3 | floor |  |
+| 163 | + | -161 | -7 * 23 | third | [23] |
+| 179 | - | 181 | 181 | twin | [181] |
+| 181 | + | -179 | -179 | twin | [179] |
+| 197 | - | 199 | 199 | twin | [199] |
+| 199 | + | -197 | -197 | twin | [197] |
+| 233 | - | 235 | 5 * 47 | third | [47] |
+| 251 | - | 253 | 11 * 23 | third | [23] |
+| 269 | - | 271 | 271 | twin | [271] |
+| 271 | + | -269 | -269 | twin | [269] |
+
+level 1: tower primes 19; twin 12 / floor stop 4 / third kind 3; floor stops with exactly two gears: 3; slots not 1 mod N_k: 0
+
+## W: the window of level 2 (N_k = 54, F_k = 53, F_k^2 = 2809), base left out
+
+| r | side | slot s | factorization of s | kind | gears >= F_k |
+|---|---|---|---|---|---|
+| 53 | - | 55 | 5 * 11 | floor |  |
+| 107 | - | 109 | 109 | twin | [109] |
+| 109 | + | -107 | -107 | twin | [107] |
+| 163 | + | -161 | -7 * 23 | floor |  |
+| 269 | - | 271 | 271 | twin | [271] |
+| 271 | + | -269 | -269 | twin | [269] |
+| 379 | + | -377 | -13 * 29 | floor |  |
+| 431 | - | 433 | 433 | twin | [433] |
+| 433 | + | -431 | -431 | twin | [431] |
+| 487 | + | -485 | -5 * 97 | third | [97] |
+| 541 | + | -539 | -7^2 * 11 | floor |  |
+| 593 | - | 595 | 5 * 7 * 17 | floor |  |
+| 647 | - | 649 | 11 * 59 | third | [59] |
+| 701 | - | 703 | 19 * 37 | floor |  |
+| 757 | + | -755 | -5 * 151 | third | [151] |
+| 809 | - | 811 | 811 | twin | [811] |
+| 811 | + | -809 | -809 | twin | [809] |
+| 863 | - | 865 | 5 * 173 | third | [173] |
+| 919 | + | -917 | -7 * 131 | third | [131] |
+| 971 | - | 973 | 7 * 139 | third | [139] |
+| 1187 | - | 1189 | 29 * 41 | floor |  |
+| 1297 | + | -1295 | -5 * 7 * 37 | floor |  |
+| 1459 | + | -1457 | -31 * 47 | floor |  |
+| 1511 | - | 1513 | 17 * 89 | third | [89] |
+| 1567 | + | -1565 | -5 * 313 | third | [313] |
+| 1619 | - | 1621 | 1621 | twin | [1621] |
+| 1621 | + | -1619 | -1619 | twin | [1619] |
+| 1783 | + | -1781 | -13 * 137 | third | [137] |
+| 1889 | - | 1891 | 31 * 61 | third | [61] |
+| 1997 | - | 1999 | 1999 | twin | [1999] |
+| 1999 | + | -1997 | -1997 | twin | [1997] |
+| 2053 | + | -2051 | -7 * 293 | third | [293] |
+| 2161 | + | -2159 | -17 * 127 | third | [127] |
+| 2213 | - | 2215 | 5 * 443 | third | [443] |
+| 2267 | - | 2269 | 2269 | twin | [2269] |
+| 2269 | + | -2267 | -2267 | twin | [2267] |
+| 2377 | + | -2375 | -5^3 * 19 | floor |  |
+| 2539 | + | -2537 | -43 * 59 | third | [59] |
+| 2591 | - | 2593 | 2593 | twin | [2593] |
+| 2593 | + | -2591 | -2591 | twin | [2591] |
+| 2647 | + | -2645 | -5 * 23^2 | floor |  |
+| 2699 | - | 2701 | 37 * 73 | third | [73] |
+| 2753 | - | 2755 | 5 * 19 * 29 | floor |  |
+
+level 2: tower primes 43; twin 16 / floor stop 12 / third kind 15; floor stops with exactly two gears: 6; slots not 1 mod N_k: 0
+
+## W: the window of level 3 (N_k = 162, F_k = 161, F_k^2 = 25921), base left out
+
+| r | side | slot s | factorization of s | kind | gears >= F_k |
+|---|---|---|---|---|---|
+| 163 | + | -161 | -7 * 23 | floor |  |
+| 487 | + | -485 | -5 * 97 | floor |  |
+| 647 | - | 649 | 11 * 59 | floor |  |
+| 809 | - | 811 | 811 | twin | [811] |
+| 811 | + | -809 | -809 | twin | [809] |
+| 971 | - | 973 | 7 * 139 | floor |  |
+| 1297 | + | -1295 | -5 * 7 * 37 | floor |  |
+| 1459 | + | -1457 | -31 * 47 | floor |  |
+| 1619 | - | 1621 | 1621 | twin | [1621] |
+| 1621 | + | -1619 | -1619 | twin | [1619] |
+| 1783 | + | -1781 | -13 * 137 | floor |  |
+| 2267 | - | 2269 | 2269 | twin | [2269] |
+| 2269 | + | -2267 | -2267 | twin | [2267] |
+| 2591 | - | 2593 | 2593 | twin | [2593] |
+| 2593 | + | -2591 | -2591 | twin | [2591] |
+| 2753 | - | 2755 | 5 * 19 * 29 | floor |  |
+| 2917 | + | -2915 | -5 * 11 * 53 | floor |  |
+| 3079 | + | -3077 | -17 * 181 | third | [181] |
+| 3727 | + | -3725 | -5^2 * 149 | floor |  |
+| 3889 | + | -3887 | -13^2 * 23 | floor |  |
+| 4049 | - | 4051 | 4051 | twin | [4051] |
+| 4051 | + | -4049 | -4049 | twin | [4049] |
+| 4211 | - | 4213 | 11 * 383 | third | [383] |
+| 4373 | - | 4375 | 5^4 * 7 | floor |  |
+| 4861 | + | -4859 | -43 * 113 | floor |  |
+| 5021 | - | 5023 | 5023 | twin | [5023] |
+| 5023 | + | -5021 | -5021 | twin | [5021] |
+| 5347 | + | -5345 | -5 * 1069 | third | [1069] |
+| 5507 | - | 5509 | 7 * 787 | third | [787] |
+| 5669 | - | 5671 | 53 * 107 | floor |  |
+| 6317 | - | 6319 | 71 * 89 | floor |  |
+| 6481 | + | -6479 | -11 * 19 * 31 | floor |  |
+| 6803 | - | 6805 | 5 * 1361 | third | [1361] |
+| 6967 | + | -6965 | -5 * 7 * 199 | third | [199] |
+| 7127 | - | 7129 | 7129 | twin | [7129] |
+| 7129 | + | -7127 | -7127 | twin | [7127] |
+| 7451 | - | 7453 | 29 * 257 | third | [257] |
+| 7937 | - | 7939 | 17 * 467 | third | [467] |
+| 8101 | + | -8099 | -7 * 13 * 89 | floor |  |
+| 8263 | + | -8261 | -11 * 751 | third | [751] |
+| 8423 | - | 8425 | 5^2 * 337 | third | [337] |
+| 8747 | - | 8749 | 13 * 673 | third | [673] |
+| 9397 | + | -9395 | -5 * 1879 | third | [1879] |
+| 9719 | - | 9721 | 9721 | twin | [9721] |
+| 9721 | + | -9719 | -9719 | twin | [9719] |
+| 9883 | + | -9881 | -41 * 241 | third | [241] |
+| 10369 | + | -10367 | -7 * 1481 | third | [1481] |
+| 10529 | - | 10531 | 10531 | twin | [10531] |
+| 10531 | + | -10529 | -10529 | twin | [10529] |
+| 10691 | - | 10693 | 17^2 * 37 | floor |  |
+| 10853 | - | 10855 | 5 * 13 * 167 | third | [167] |
+| 11177 | - | 11179 | 7 * 1597 | third | [1597] |
+| 11503 | + | -11501 | -7 * 31 * 53 | floor |  |
+| 11827 | + | -11825 | -5^2 * 11 * 43 | floor |  |
+| 11987 | - | 11989 | 19 * 631 | third | [631] |
+| 12149 | - | 12151 | 29 * 419 | third | [419] |
+| 12473 | - | 12475 | 5^2 * 499 | third | [499] |
+| 12637 | + | -12635 | -5 * 7 * 19^2 | floor |  |
+| 12799 | + | -12797 | -67 * 191 | third | [191] |
+| 12959 | - | 12961 | 13 * 997 | third | [997] |
+| 13121 | - | 13123 | 11 * 1193 | third | [1193] |
+| 13931 | - | 13933 | 13933 | twin | [13933] |
+| 13933 | + | -13931 | -13931 | twin | [13931] |
+| 14419 | + | -14417 | -13 * 1109 | third | [1109] |
+| 14741 | - | 14743 | 23 * 641 | third | [641] |
+| 15227 | - | 15229 | 97 * 157 | floor |  |
+| 15391 | + | -15389 | -11 * 1399 | third | [1399] |
+| 15551 | - | 15553 | 103 * 151 | floor |  |
+| 15877 | + | -15875 | -5^3 * 127 | floor |  |
+| 16361 | - | 16363 | 16363 | twin | [16363] |
+| 16363 | + | -16361 | -16361 | twin | [16361] |
+| 17011 | + | -17009 | -73 * 233 | third | [233] |
+| 17333 | - | 17335 | 5 * 3467 | third | [3467] |
+| 17497 | + | -17495 | -5 * 3499 | third | [3499] |
+| 17657 | - | 17659 | 17659 | twin | [17659] |
+| 17659 | + | -17657 | -17657 | twin | [17657] |
+| 17981 | - | 17983 | 7^2 * 367 | third | [367] |
+| 18143 | - | 18145 | 5 * 19 * 191 | third | [191] |
+| 18307 | + | -18305 | -5 * 7 * 523 | third | [523] |
+| 18793 | + | -18791 | -19 * 23 * 43 | floor |  |
+| 19441 | + | -19439 | -7 * 2777 | third | [2777] |
+| 19603 | + | -19601 | -17 * 1153 | third | [1153] |
+| 19763 | - | 19765 | 5 * 59 * 67 | floor |  |
+| 19927 | + | -19925 | -5^2 * 797 | third | [797] |
+| 20089 | + | -20087 | -53 * 379 | third | [379] |
+| 20249 | - | 20251 | 7 * 11 * 263 | third | [263] |
+| 20411 | - | 20413 | 137 * 149 | floor |  |
+| 20897 | - | 20899 | 20899 | twin | [20899] |
+| 20899 | + | -20897 | -20897 | twin | [20897] |
+| 21059 | - | 21061 | 21061 | twin | [21061] |
+| 21061 | + | -21059 | -21059 | twin | [21059] |
+| 21221 | - | 21223 | 19 * 1117 | third | [1117] |
+| 21383 | - | 21385 | 5 * 7 * 13 * 47 | floor |  |
+| 21871 | + | -21869 | -19 * 1151 | third | [1151] |
+| 22031 | - | 22033 | 11 * 2003 | third | [2003] |
+| 22193 | - | 22195 | 5 * 23 * 193 | third | [193] |
+| 22679 | - | 22681 | 37 * 613 | third | [613] |
+| 23003 | - | 23005 | 5 * 43 * 107 | floor |  |
+| 23167 | + | -23165 | -5 * 41 * 113 | floor |  |
+| 23327 | - | 23329 | 41 * 569 | third | [569] |
+| 23813 | - | 23815 | 5 * 11 * 433 | third | [433] |
+| 23977 | + | -23975 | -5^2 * 7 * 137 | floor |  |
+| 24137 | - | 24139 | 101 * 239 | third | [239] |
+| 24623 | - | 24625 | 5^3 * 197 | third | [197] |
+| 25111 | + | -25109 | -7 * 17 * 211 | third | [211] |
+| 25759 | + | -25757 | -43 * 599 | third | [599] |
+| 25919 | - | 25921 | 7^2 * 23^2 | floor |  |
+
+level 3: tower primes 107; twin 28 / floor stop 32 / third kind 47; floor stops with exactly two gears: 12; slots not 1 mod N_k: 0
+
+## A: third kind in the window
+
+level 1: third-kind slots 3; exceptions (not one big gear of exponent 1, or a big gear +-1 mod N_k) 0; slots with |s| = F_k^2: []
+level 2: third-kind slots 15; exceptions (not one big gear of exponent 1, or a big gear +-1 mod N_k) 0; slots with |s| = F_k^2: []
+level 3: third-kind slots 47; exceptions (not one big gear of exponent 1, or a big gear +-1 mod N_k) 0; slots with |s| = F_k^2: [25919]
+
+## B and P: the floor stops; two-gear floor stops as inverse pairs
+
+level 1:
+
+| r | s | sigma | gears (with multiplicity) | classes mod N_k | product of classes mod N_k | two-gear pair (g, h, h+ = g^(-1) mod N_k, expected h) | ok |
+|---|---|---|---|---|---|---|---|
+| 37 | -35 | -1 | [5, 7] | [5, 7] | 17 | (5, 7, 11, 7) | True |
+| 53 | 55 | +1 | [5, 11] | [5, 11] | 1 | (5, 11, 11, 11) | True |
+| 89 | 91 | +1 | [7, 13] | [7, 13] | 1 | (7, 13, 13, 13) | True |
+| 127 | -125 | -1 | [5, 5, 5] | [5, 5, 5] | 17 |  | True |
+
+level 1: B exceptions 0; P exceptions 0
+
+level 2:
+
+| r | s | sigma | gears (with multiplicity) | classes mod N_k | product of classes mod N_k | two-gear pair (g, h, h+ = g^(-1) mod N_k, expected h) | ok |
+|---|---|---|---|---|---|---|---|
+| 53 | 55 | +1 | [5, 11] | [5, 11] | 1 | (5, 11, 11, 11) | True |
+| 163 | -161 | -1 | [7, 23] | [7, 23] | 53 | (7, 23, 31, 23) | True |
+| 379 | -377 | -1 | [13, 29] | [13, 29] | 53 | (13, 29, 25, 29) | True |
+| 541 | -539 | -1 | [7, 7, 11] | [7, 7, 11] | 53 |  | True |
+| 593 | 595 | +1 | [5, 7, 17] | [5, 7, 17] | 1 |  | True |
+| 701 | 703 | +1 | [19, 37] | [19, 37] | 1 | (19, 37, 37, 37) | True |
+| 1187 | 1189 | +1 | [29, 41] | [29, 41] | 1 | (29, 41, 41, 41) | True |
+| 1297 | -1295 | -1 | [5, 7, 37] | [5, 7, 37] | 53 |  | True |
+| 1459 | -1457 | -1 | [31, 47] | [31, 47] | 53 | (31, 47, 7, 47) | True |
+| 2377 | -2375 | -1 | [5, 5, 5, 19] | [5, 5, 5, 19] | 53 |  | True |
+| 2647 | -2645 | -1 | [5, 23, 23] | [5, 23, 23] | 53 |  | True |
+| 2753 | 2755 | +1 | [5, 19, 29] | [5, 19, 29] | 1 |  | True |
+
+level 2: B exceptions 0; P exceptions 0
+
+level 3:
+
+| r | s | sigma | gears (with multiplicity) | classes mod N_k | product of classes mod N_k | two-gear pair (g, h, h+ = g^(-1) mod N_k, expected h) | ok |
+|---|---|---|---|---|---|---|---|
+| 163 | -161 | -1 | [7, 23] | [7, 23] | 161 | (7, 23, 139, 23) | True |
+| 487 | -485 | -1 | [5, 97] | [5, 97] | 161 | (5, 97, 65, 97) | True |
+| 647 | 649 | +1 | [11, 59] | [11, 59] | 1 | (11, 59, 59, 59) | True |
+| 971 | 973 | +1 | [7, 139] | [7, 139] | 1 | (7, 139, 139, 139) | True |
+| 1297 | -1295 | -1 | [5, 7, 37] | [5, 7, 37] | 161 |  | True |
+| 1459 | -1457 | -1 | [31, 47] | [31, 47] | 161 | (31, 47, 115, 47) | True |
+| 1783 | -1781 | -1 | [13, 137] | [13, 137] | 161 | (13, 137, 25, 137) | True |
+| 2753 | 2755 | +1 | [5, 19, 29] | [5, 19, 29] | 1 |  | True |
+| 2917 | -2915 | -1 | [5, 11, 53] | [5, 11, 53] | 161 |  | True |
+| 3727 | -3725 | -1 | [5, 5, 149] | [5, 5, 149] | 161 |  | True |
+| 3889 | -3887 | -1 | [13, 13, 23] | [13, 13, 23] | 161 |  | True |
+| 4373 | 4375 | +1 | [5, 5, 5, 5, 7] | [5, 5, 5, 5, 7] | 1 |  | True |
+| 4861 | -4859 | -1 | [43, 113] | [43, 113] | 161 | (43, 113, 49, 113) | True |
+| 5669 | 5671 | +1 | [53, 107] | [53, 107] | 1 | (53, 107, 107, 107) | True |
+| 6317 | 6319 | +1 | [71, 89] | [71, 89] | 1 | (71, 89, 89, 89) | True |
+| 6481 | -6479 | -1 | [11, 19, 31] | [11, 19, 31] | 161 |  | True |
+| 8101 | -8099 | -1 | [7, 13, 89] | [7, 13, 89] | 161 |  | True |
+| 10691 | 10693 | +1 | [17, 17, 37] | [17, 17, 37] | 1 |  | True |
+| 11503 | -11501 | -1 | [7, 31, 53] | [7, 31, 53] | 161 |  | True |
+| 11827 | -11825 | -1 | [5, 5, 11, 43] | [5, 5, 11, 43] | 161 |  | True |
+| 12637 | -12635 | -1 | [5, 7, 19, 19] | [5, 7, 19, 19] | 161 |  | True |
+| 15227 | 15229 | +1 | [97, 157] | [97, 157] | 1 | (97, 157, 157, 157) | True |
+| 15551 | 15553 | +1 | [103, 151] | [103, 151] | 1 | (103, 151, 151, 151) | True |
+| 15877 | -15875 | -1 | [5, 5, 5, 127] | [5, 5, 5, 127] | 161 |  | True |
+| 18793 | -18791 | -1 | [19, 23, 43] | [19, 23, 43] | 161 |  | True |
+| 19763 | 19765 | +1 | [5, 59, 67] | [5, 59, 67] | 1 |  | True |
+| 20411 | 20413 | +1 | [137, 149] | [137, 149] | 1 | (137, 149, 149, 149) | True |
+| 21383 | 21385 | +1 | [5, 7, 13, 47] | [5, 7, 13, 47] | 1 |  | True |
+| 23003 | 23005 | +1 | [5, 43, 107] | [5, 43, 107] | 1 |  | True |
+| 23167 | -23165 | -1 | [5, 41, 113] | [5, 41, 113] | 161 |  | True |
+| 23977 | -23975 | -1 | [5, 5, 7, 137] | [5, 5, 7, 137] | 161 |  | True |
+| 25919 | 25921 | +1 | [7, 7, 23, 23] | [7, 7, 23, 23] | 1 |  | True |
+
+level 3: B exceptions 0; P exceptions 0
+
+## FC: the floor-cell stops
+
+The four level-(k-1) floor numbers below F_k are the numbers +-1 mod N_(k-1) below F_k: 2*3^k - 1, 2*3^k + 1, 4*3^k - 1, 4*3^k + 1. Their four products that are +-1 mod N_k (K87 `floor_cell`):
+
+| k | family | slot s | r | r prime | kind at level k | r < F_k^2 |
+|---|---|---|---|---|---|---|
+| 1 | A1 -(a-1)(a+1) | -35 | 37 | True | floor | True |
+| 1 | A2 -(2a-1)(2a+1) | -143 | 145 | False |  | True |
+| 1 | A3 (a-1)(2a-1) | 55 | 53 | True | floor | True |
+| 1 | A4 (a+1)(2a+1) | 91 | 89 | True | floor | True |
+| 2 | A1 -(a-1)(a+1) | -323 | 325 | False |  | True |
+| 2 | A2 -(2a-1)(2a+1) | -1295 | 1297 | True | floor | True |
+| 2 | A3 (a-1)(2a-1) | 595 | 593 | True | floor | True |
+| 2 | A4 (a+1)(2a+1) | 703 | 701 | True | floor | True |
+| 3 | A1 -(a-1)(a+1) | -2915 | 2917 | True | floor | True |
+| 3 | A2 -(2a-1)(2a+1) | -11663 | 11665 | False |  | True |
+| 3 | A3 (a-1)(2a-1) | 5671 | 5669 | True | floor | True |
+| 3 | A4 (a+1)(2a+1) | 5995 | 5993 | False |  | True |
+| 4 | A1 -(a-1)(a+1) | -26243 | 26245 | False |  | True |
+| 4 | A2 -(2a-1)(2a+1) | -104975 | 104977 | False |  | True |
+| 4 | A3 (a-1)(2a-1) | 52003 | 52001 | False |  | True |
+| 4 | A4 (a+1)(2a+1) | 52975 | 52973 | True | floor | True |
+| 5 | A1 -(a-1)(a+1) | -236195 | 236197 | False |  | True |
+| 5 | A2 -(2a-1)(2a+1) | -944783 | 944785 | False |  | True |
+| 5 | A3 (a-1)(2a-1) | 470935 | 470933 | True | floor | True |
+| 5 | A4 (a+1)(2a+1) | 473851 | 473849 | False |  | True |
+| 6 | A1 -(a-1)(a+1) | -2125763 | 2125765 | False |  | True |
+| 6 | A2 -(2a-1)(2a+1) | -8503055 | 8503057 | True | floor | True |
+| 6 | A3 (a-1)(2a-1) | 4247155 | 4247153 | False |  | True |
+| 6 | A4 (a+1)(2a+1) | 4255903 | 4255901 | False |  | True |
+| 7 | A1 -(a-1)(a+1) | -19131875 | 19131877 | True | floor | True |
+| 7 | A2 -(2a-1)(2a+1) | -76527503 | 76527505 | False |  | True |
+| 7 | A3 (a-1)(2a-1) | 38250631 | 38250629 | False |  | True |
+| 7 | A4 (a+1)(2a+1) | 38276875 | 38276873 | False |  | True |
+| 8 | A1 -(a-1)(a+1) | -172186883 | 172186885 | False |  | True |
+| 8 | A2 -(2a-1)(2a+1) | -688747535 | 688747537 | False |  | True |
+| 8 | A3 (a-1)(2a-1) | 344334403 | 344334401 | False |  | True |
+| 8 | A4 (a+1)(2a+1) | 344413135 | 344413133 | False |  | True |
+| 9 | A1 -(a-1)(a+1) | -1549681955 | 1549681957 | False |  | True |
+| 9 | A2 -(2a-1)(2a+1) | -6198727823 | 6198727825 | False |  | True |
+| 9 | A3 (a-1)(2a-1) | 3099245815 | 3099245813 | False |  | True |
+| 9 | A4 (a+1)(2a+1) | 3099482011 | 3099482009 | False |  | True |
+| 10 | A1 -(a-1)(a+1) | -13947137603 | 13947137605 | False |  | True |
+| 10 | A2 -(2a-1)(2a+1) | -55788550415 | 55788550417 | False |  | True |
+| 10 | A3 (a-1)(2a-1) | 27893920915 | 27893920913 | False |  | True |
+| 10 | A4 (a+1)(2a+1) | 27894629503 | 27894629501 | False |  | True |
+| 11 | A1 -(a-1)(a+1) | -125524238435 | 125524238437 | False |  | True |
+| 11 | A2 -(2a-1)(2a+1) | -502096953743 | 502096953745 | False |  | True |
+| 11 | A3 (a-1)(2a-1) | 251047413991 | 251047413989 | False |  | True |
+| 11 | A4 (a+1)(2a+1) | 251049539755 | 251049539753 | False |  | True |
+| 12 | A1 -(a-1)(a+1) | -1129718145923 | 1129718145925 | False |  | True |
+| 12 | A2 -(2a-1)(2a+1) | -4518872583695 | 4518872583697 | True | floor | True |
+| 12 | A3 (a-1)(2a-1) | 2259433103203 | 2259433103201 | True | floor | True |
+| 12 | A4 (a+1)(2a+1) | 2259439480495 | 2259439480493 | False |  | True |
+
+FC exceptions (r prime, not a floor stop): 0
+
+Window floor stops whose slot gears are all level-(k-1) floor numbers (+-1 mod N_(k-1)):
+
+level 1: floor stops 4; floor-cell ones 4: [37, 53, 89, 127]
+level 2: floor stops 12; floor-cell ones 1: [701]
+level 3: floor stops 32; floor-cell ones 1: [5669]
+
+## D: transitions from level k to level k + 1 (tower primes of level k + 1 below F_k^2)
+
+k = 1 to 2:
+
+| r | slot | kind at k | kind at k + 1 | rule holds |
+|---|---|---|---|---|
+| 53 | 55 | floor | floor | True |
+| 107 | 109 | twin | twin | True |
+| 109 | -107 | twin | twin | True |
+| 163 | -161 | third | floor | True |
+| 269 | 271 | twin | twin | True |
+| 271 | -269 | twin | twin | True |
+
+k = 1 to 2: breaks 0
+
+k = 2 to 3:
+
+| r | slot | kind at k | kind at k + 1 | rule holds |
+|---|---|---|---|---|
+| 163 | -161 | floor | floor | True |
+| 487 | -485 | third | floor | True |
+| 647 | 649 | third | floor | True |
+| 809 | 811 | twin | twin | True |
+| 811 | -809 | twin | twin | True |
+| 971 | 973 | third | floor | True |
+| 1297 | -1295 | floor | floor | True |
+| 1459 | -1457 | floor | floor | True |
+| 1619 | 1621 | twin | twin | True |
+| 1621 | -1619 | twin | twin | True |
+| 1783 | -1781 | third | floor | True |
+| 2267 | 2269 | twin | twin | True |
+| 2269 | -2267 | twin | twin | True |
+| 2591 | 2593 | twin | twin | True |
+| 2593 | -2591 | twin | twin | True |
+| 2753 | 2755 | floor | floor | True |
+
+k = 2 to 3: breaks 0
+
+## E: the slot tooth
+
+cofactor m = s / g against g^(-1) mod N_k, and the one lift of the three at level k + 1: 186 tests, exceptions 0
+
+The two teeth of a gear g in the window column w (members 1 - N_k w and 1 + N_k w): g | 1 + N_k w at w = -N_k^(-1) mod g, g | 1 - N_k w at w = N_k^(-1) mod g. From level k to k + 1 the column w of level k + 1 is the column 3w of level k (`strike_step`, `slot_step`), so each tooth is multiplied by 3^(-1) mod g.
+
+| g | 3^(-1) mod g | least P with 3^P = +-1 mod g (sign) | teeth (w+, w-) at k = 1..6 | move w(k+1) = w(k) / 3 holds |
+|---|---|---|---|---|
+| 5 | 2 | 2 (-) | (3,2) (1,4) (2,3) (4,1) (3,2) (1,4) | True |
+| 7 | 5 | 3 (-) | (5,2) (4,3) (6,1) (2,5) (3,4) (1,6) | True |
+| 11 | 4 | 5 (+) | (3,8) (1,10) (4,7) (5,6) (9,2) (3,8) | True |
+| 13 | 9 | 3 (+) | (5,8) (6,7) (2,11) (5,8) (6,7) (2,11) | True |
+| 17 | 6 | 8 (-) | (16,1) (11,6) (15,2) (5,12) (13,4) (10,7) | True |
+| 19 | 13 | 9 (-) | (1,18) (13,6) (17,2) (12,7) (4,15) (14,5) | True |
+| 23 | 8 | 11 (+) | (14,9) (20,3) (22,1) (15,8) (5,18) (17,6) | True |
+| 29 | 10 | 14 (-) | (8,21) (22,7) (17,12) (25,4) (18,11) (6,23) | True |
+| 31 | 21 | 15 (-) | (12,19) (4,27) (22,9) (28,3) (30,1) (10,21) | True |
+| 37 | 25 | 9 (-) | (2,35) (13,24) (29,8) (22,15) (32,5) (23,14) | True |
+| 41 | 14 | 4 (-) | (25,16) (22,19) (21,20) (7,34) (16,25) (19,22) | True |
+| 43 | 29 | 21 (-) | (31,12) (39,4) (13,30) (33,10) (11,32) (18,25) | True |
+| 47 | 16 | 23 (+) | (13,34) (20,27) (38,9) (44,3) (46,1) (31,16) | True |
+| 53 | 18 | 26 (-) | (50,3) (52,1) (35,18) (47,6) (51,2) (17,36) | True |
+| 59 | 20 | 29 (+) | (36,23) (12,47) (4,55) (21,38) (7,52) (22,37) | True |
+
+## X: H3 (d), the floor stops of the windows k = 1, 2 removed by the slot laws, per base and leg
+
+A law F (a product of X + 2, X - 2 and the shadow sh = y (3y -+ 1), y = T^(k-1)(X)) removes the tower prime r from the rows of (base, level, leg) by the slot when every gear of odd exponent >= 5 of F (its set J) divides the slot and (F | r) differs from the law's value. 'cell' marks a K98 cell (F = g c^2, F without the shadow); 'class' a joint class. Laws with J empty read r mod 24 only and are listed apart.
+
+| base | level | leg | floor stops removed (r: law, J, cell/class) | floor stops left | removed by a J-empty law (class of r only) |
+|---|---|---|---|---|---|
+| 1 | 1 | + |  | 37, 53, 89, 127 | 37: X+2,X+2*X-2 / 53: X+2,X-2 / 89: X-2,X+2*X-2 |
+| 1 | 1 | - |  | 37, 53, 89, 127 | 37: X+2,X+2*X-2 / 89: X+2,X+2*X-2 / 127: X+2,X-2 |
+| 1 | 2 | + |  | 53, 163, 379, 541, 593, 701, 1187, 1297, 1459, 2377, 2647, 2753 | 53: X+2,X-2 / 163: X+2,X+2*X-2 / 379: X+2,X+2*X-2 / 541: X+2,X+2*X-2 / 593: X-2,X+2*X-2 / 701: X+2,X-2 / 1187: X+2,X-2 / 1459: X+2,X+2*X-2 / 2753: X-2,X+2*X-2 |
+| 1 | 2 | - |  | 53, 163, 379, 541, 593, 701, 1187, 1297, 1459, 2377, 2647, 2753 | 163: X-2,X+2*X-2 / 379: X-2,X+2*X-2 / 541: X+2,X+2*X-2 / 593: X+2,X+2*X-2 / 1187: X+2,X-2 / 1459: X-2,X+2*X-2 / 2647: X+2,X-2 / 2753: X+2,X+2*X-2 |
+| 2 | 1 | + | 37: X+2 [7] class; X+2*X-2 [5, 7] class; sh [5, 7] class; X-2*sh [7] class / 53: X-2 [5] class; X+2*sh [5] class / 89: X+2 [7] class; X-2*sh [7] class / 127: X-2 [5] class |  | 127: X+2*X-2*sh |
+| 2 | 1 | - | 37: X+2 [7] class; X+2*X-2 [5, 7] class | 53, 89, 127 |  |
+| 2 | 2 | + | 53: X-2 [5] class / 541: X+2 [7] class / 593: X+2 [7] class; X+2*X-2 [5, 7] class / 1297: X-2 [5] class; X+2*X-2 [5, 7] class / 2377: X-2 [5] class / 2647: X-2 [5] class | 163, 379, 701, 1187, 1459, 2753 |  |
+| 2 | 2 | - | 163: X+2 [7] class / 541: X+2 [7] class / 593: X-2 [5] class; X+2*X-2 [5, 7] class / 1297: X-2 [5] class; X+2*X-2 [5, 7] class / 2377: X-2 [5] class / 2753: X-2 [5] class | 53, 379, 701, 1187, 1459, 2647 |  |
+| 3 | 1 | + | 37: X+2 [5] cell; X+2*X-2 [5] cell / 53: X+2 [5] cell / 127: X+2 [5] cell; X+2*X-2 [5] cell | 89 | 53: X-2 / 89: X-2 |
+| 3 | 1 | - | 37: X+2 [5] cell; X+2*X-2 [5] cell / 127: X+2*X-2 [5] cell | 53, 89 | 127: X-2 |
+| 3 | 2 | + | 53: X+2 [5] cell / 593: X+2 [5] cell / 1297: X+2 [5] cell; X+2*X-2 [5] cell / 2377: X+2 [5] cell; X+2*X-2 [5] cell / 2647: X+2 [5] cell; X+2*X-2 [5] cell / 2753: X+2 [5] cell | 163, 379, 541, 701, 1187, 1459 | 53: X-2 / 593: X-2 / 701: X-2 / 1187: X-2 / 2753: X-2 |
+| 3 | 2 | - | 1297: X+2 [5] cell; X+2*X-2 [5] cell / 2377: X+2 [5] cell; X+2*X-2 [5] cell / 2647: X+2*X-2 [5] cell | 53, 163, 379, 541, 593, 701, 1187, 1459, 2753 | 163: X-2 / 379: X-2 / 1187: X-2 / 1459: X-2 / 2647: X-2 |
+| 4 | 1 | + | 89: X+2 [13] class | 37, 53, 127 |  |
+| 4 | 1 | - | 53: X-2 [11] class | 37, 89, 127 |  |
+| 4 | 2 | + |  | 53, 163, 379, 541, 593, 701, 1187, 1297, 1459, 2377, 2647, 2753 |  |
+| 4 | 2 | - | 53: X-2 [11] class / 379: X+2 [13] class | 163, 541, 593, 701, 1187, 1297, 1459, 2377, 2647, 2753 |  |
+| 5 | 1 | + | 37: X+2*X-2 [7] class | 53, 89, 127 | 37: X+2 / 53: X+2 |
+| 5 | 1 | - | 37: X+2*X-2 [7] class / 89: X-2 [7] cell | 53, 127 | 37: X+2 / 89: X+2 / 127: X+2 |
+| 5 | 2 | + | 163: X-2 [7] cell / 541: X+2*X-2 [7] class | 53, 379, 593, 701, 1187, 1297, 1459, 2377, 2647, 2753 | 53: X+2 / 163: X+2 / 379: X+2 / 541: X+2 / 701: X+2 / 1187: X+2 / 1459: X+2 |
+| 5 | 2 | - | 541: X+2*X-2 [7] class / 593: X-2 [7] cell | 53, 163, 379, 701, 1187, 1297, 1459, 2377, 2647, 2753 | 541: X+2 / 593: X+2 / 1187: X+2 / 2647: X+2 / 2753: X+2 |
+| 6 | 1 | + |  | 37, 53, 89, 127 |  |
+| 6 | 1 | - |  | 37, 53, 89, 127 |  |
+| 6 | 2 | + | 593: X-2 [17] class / 701: X+2 [19] class / 2377: X+2 [19] class | 53, 163, 379, 541, 1187, 1297, 1459, 2647, 2753 |  |
+| 6 | 2 | - | 2377: X+2 [19] class / 2753: X+2 [19] class | 53, 163, 379, 541, 593, 701, 1187, 1297, 1459, 2647 |  |
+| 7 | 1 | + | 53: X-2 [5] class; X+2*X-2 [5, 11] class / 89: X-2*sh [7] class / 127: X-2 [5] class | 37 |  |
+| 7 | 1 | - | 53: X+2 [11] cell; X+2*X-2 [5, 11] class | 37, 89, 127 |  |
+| 7 | 2 | + | 53: X-2 [5] class; X+2*X-2 [5, 11] class / 541: X+2 [11] cell / 1297: X-2 [5] class / 2377: X-2 [5] class / 2647: X-2 [5] class | 163, 379, 593, 701, 1187, 1459, 2753 |  |
+| 7 | 2 | - | 53: X+2 [11] cell; X+2*X-2 [5, 11] class / 541: X+2 [11] cell / 593: X-2 [5] class / 1297: X-2 [5] class / 2377: X-2 [5] class / 2753: X-2 [5] class | 163, 379, 701, 1187, 1459, 2647 |  |
+| 8 | 1 | + |  | 37, 53, 89, 127 | 37: X+2 / 53: X+2 |
+| 8 | 1 | - |  | 37, 53, 89, 127 | 37: X+2 / 89: X+2 / 127: X+2 |
+| 8 | 2 | + | 163: X+2*X-2 [23] cell / 2647: X-2 [23] class; X+2*X-2 [23] cell | 53, 379, 541, 593, 701, 1187, 1297, 1459, 2377, 2753 | 53: X+2 / 163: X+2 / 379: X+2 / 541: X+2 / 701: X+2 / 1187: X+2 / 1459: X+2 |
+| 8 | 2 | - | 163: X-2 [23] class; X+2*X-2 [23] cell / 2647: X+2*X-2 [23] cell | 53, 379, 541, 593, 701, 1187, 1297, 1459, 2377, 2753 | 541: X+2 / 593: X+2 / 1187: X+2 / 2647: X+2 / 2753: X+2 |
+| 9 | 1 | + | 37: X+2 [7] class / 89: X+2 [7] class; X+2*X-2 [7, 13] class | 53, 127 |  |
+| 9 | 1 | - | 37: X+2 [7] class / 89: X-2 [13] cell; X+2*X-2 [7, 13] class | 53, 127 |  |
+| 9 | 2 | + | 379: X-2 [13] cell / 541: X+2 [7] class / 593: X+2 [7] class | 53, 163, 701, 1187, 1297, 1459, 2377, 2647, 2753 |  |
+| 9 | 2 | - | 163: X+2 [7] class / 541: X+2 [7] class | 53, 379, 593, 701, 1187, 1297, 1459, 2377, 2647, 2753 |  |
+| 10 | 1 | + |  | 37, 53, 89, 127 |  |
+| 10 | 1 | - |  | 37, 53, 89, 127 |  |
+| 10 | 2 | + | 1187: X-2 [29] class | 53, 163, 379, 541, 593, 701, 1297, 1459, 2377, 2647, 2753 |  |
+| 10 | 2 | - | 379: X-2 [29] class / 1187: X-2 [29] class / 1459: X+2 [31] class / 2753: X-2 [29] class | 53, 163, 541, 593, 701, 1297, 2377, 2647 |  |
+| 11 | 1 | + |  | 37, 53, 89, 127 | 53: X-2 / 89: X-2 |
+| 11 | 1 | - |  | 37, 53, 89, 127 | 127: X-2 |
+| 11 | 2 | + | 593: X+2*X-2 [17] cell | 53, 163, 379, 541, 701, 1187, 1297, 1459, 2377, 2647, 2753 | 53: X-2 / 593: X-2 / 701: X-2 / 1187: X-2 / 2753: X-2 |
+| 11 | 2 | - | 593: X+2 [17] cell; X+2*X-2 [17] cell | 53, 163, 379, 541, 701, 1187, 1297, 1459, 2377, 2647, 2753 | 163: X-2 / 379: X-2 / 1187: X-2 / 1459: X-2 / 2647: X-2 |
+| 12 | 1 | + |  | 37, 53, 89, 127 |  |
+| 12 | 1 | - |  | 37, 53, 89, 127 |  |
+| 12 | 2 | + | 593: X-2 [5, 7] class / 1297: X+2 [37] class; X-2 [5, 7] class | 53, 163, 379, 541, 701, 1187, 1459, 2377, 2647, 2753 |  |
+| 12 | 2 | - | 701: X+2 [37] class / 1297: X+2 [37] class; X-2 [5, 7] class | 53, 163, 379, 541, 593, 1187, 1459, 2377, 2647, 2753 |  |
+
+## C: H3 (c), twin tower primes of the windows removed by a slot law (J not empty)
+
+| base | level | leg | r | slot | law | J | law has the shadow | every base gear below F_k |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | + | 19 | -17 | X+2*sh | [17] | True | True |
+| 1 | 1 | + | 19 | -17 | X+2*X-2*sh | [17] | True | True |
+| 1 | 1 | - | 17 | 19 | sh | [19] | True | True |
+| 1 | 1 | - | 17 | 19 | X-2*sh | [19] | True | True |
+| 6 | 1 | + | 19 | -17 | X-2 | [17] | False | False |
+| 6 | 1 | + | 109 | -107 | sh | [107] | True | False |
+| 6 | 1 | - | 17 | 19 | X+2 | [19] | False | False |
+| 6 | 1 | - | 107 | 109 | sh | [109] | True | False |
+| 11 | 1 | - | 19 | -17 | X+2 | [17] | False | False |
+
+twin slots removed by a slot law: 9; of them by a law without the shadow at a level where every base gear is below F_k: 0
+
+## J: the odd part of the shadow and of (X +- 2) times the shadow, bases 1..12, levels 1..6
+
+Levels 1..3: complete factorizations. Levels 4..6: trial division by every prime below F_k, then the F_k-rough part tested for a square (exact: isqrt); a rough part that is not a square has a gear of odd exponent at or above F_k, which is not named (factorization capped at F_k).
+
+| base | level | leg | form | J (odd gears >= 5) or, levels 4..6, odd gears below F_k + rough part square? | J outside the base gears | one gear below F_k outside the base gears | J inside the gears below F_k | gears of X of odd exponent in J |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | + | sh | [17] | [17] | False | False | [] |
+| 1 | 1 | + | (X+2)sh | [17] | [17] | False | False | [] |
+| 1 | 1 | + | (X-2)sh | [17] | [17] | False | False | [] |
+| 1 | 1 | - | sh | [19] | [19] | False | False | [] |
+| 1 | 1 | - | (X+2)sh | [19] | [19] | False | False | [] |
+| 1 | 1 | - | (X-2)sh | [19] | [19] | False | False | [] |
+| 1 | 2 | + | sh | [11, 593] | [11, 593] | False | False | [] |
+| 1 | 2 | + | (X+2)sh | [11, 593] | [11, 593] | False | False | [] |
+| 1 | 2 | + | (X-2)sh | [11, 593] | [11, 593] | False | False | [] |
+| 1 | 2 | - | sh | [5, 7, 11, 17] | [5, 7, 11, 17] | False | True | [] |
+| 1 | 2 | - | (X+2)sh | [5, 7, 11, 17] | [5, 7, 11, 17] | False | True | [] |
+| 1 | 2 | - | (X-2)sh | [5, 7, 11, 17] | [5, 7, 11, 17] | False | True | [] |
+| 1 | 3 | + | sh | [11, 17, 19, 73, 179, 72091] | [11, 17, 19, 73, 179, 72091] | False | False | [] |
+| 1 | 3 | + | (X+2)sh | [11, 17, 19, 73, 179, 72091] | [11, 17, 19, 73, 179, 72091] | False | False | [] |
+| 1 | 3 | + | (X-2)sh | [11, 17, 19, 73, 179, 72091] | [11, 17, 19, 73, 179, 72091] | False | False | [] |
+| 1 | 3 | - | sh | [5, 7, 11, 37, 73, 179, 17981] | [5, 7, 11, 37, 73, 179, 17981] | False | False | [] |
+| 1 | 3 | - | (X+2)sh | [5, 7, 11, 37, 73, 179, 17981] | [5, 7, 11, 37, 73, 179, 17981] | False | False | [] |
+| 1 | 3 | - | (X-2)sh | [5, 7, 11, 37, 73, 179, 17981] | [5, 7, 11, 37, 73, 179, 17981] | False | False | [] |
+| 1 | 4 | + | sh | below F_k: [11, 73, 107, 179]; rough part square: False | [11, 73, 107, 179] (below F_k) | False | False | [] |
+| 1 | 4 | + | (X+2)sh | below F_k: [11, 73, 107, 179]; rough part square: False | [11, 73, 107, 179] (below F_k) | False | False | [] |
+| 1 | 4 | + | (X-2)sh | below F_k: [11, 73, 107, 179]; rough part square: False | [11, 73, 107, 179] (below F_k) | False | False | [] |
+| 1 | 4 | - | sh | below F_k: [5, 7, 11, 17, 73, 107, 179]; rough part square: False | [5, 7, 11, 17, 73, 107, 179] (below F_k) | False | False | [] |
+| 1 | 4 | - | (X+2)sh | below F_k: [5, 7, 11, 17, 73, 107, 179]; rough part square: False | [5, 7, 11, 17, 73, 107, 179] (below F_k) | False | False | [] |
+| 1 | 4 | - | (X-2)sh | below F_k: [5, 7, 11, 17, 73, 107, 179]; rough part square: False | [5, 7, 11, 17, 73, 107, 179] (below F_k) | False | False | [] |
+| 1 | 5 | + | sh | below F_k: [11, 17, 73, 107, 179]; rough part square: False | [11, 17, 73, 107, 179] (below F_k) | False | False | [] |
+| 1 | 5 | + | (X+2)sh | below F_k: [11, 17, 73, 107, 179]; rough part square: False | [11, 17, 73, 107, 179] (below F_k) | False | False | [] |
+| 1 | 5 | + | (X-2)sh | below F_k: [11, 17, 73, 107, 179]; rough part square: False | [11, 17, 73, 107, 179] (below F_k) | False | False | [] |
+| 1 | 5 | - | sh | below F_k: [5, 7, 11, 19, 73, 107, 179, 347]; rough part square: False | [5, 7, 11, 19, 73, 107, 179, 347] (below F_k) | False | False | [] |
+| 1 | 5 | - | (X+2)sh | below F_k: [5, 7, 11, 19, 73, 107, 179, 347]; rough part square: False | [5, 7, 11, 19, 73, 107, 179, 347] (below F_k) | False | False | [] |
+| 1 | 5 | - | (X-2)sh | below F_k: [5, 7, 11, 19, 73, 107, 179, 347]; rough part square: False | [5, 7, 11, 19, 73, 107, 179, 347] (below F_k) | False | False | [] |
+| 1 | 6 | + | sh | below F_k: [11, 73, 107, 179, 971, 2267]; rough part square: False | [11, 73, 107, 179, 971, 2267] (below F_k) | False | False | [] |
+| 1 | 6 | + | (X+2)sh | below F_k: [11, 73, 107, 179, 971, 2267]; rough part square: False | [11, 73, 107, 179, 971, 2267] (below F_k) | False | False | [] |
+| 1 | 6 | + | (X-2)sh | below F_k: [11, 73, 107, 179, 971, 2267]; rough part square: False | [11, 73, 107, 179, 971, 2267] (below F_k) | False | False | [] |
+| 1 | 6 | - | sh | below F_k: [5, 7, 11, 17, 73, 107, 179, 971, 2267]; rough part square: False | [5, 7, 11, 17, 73, 107, 179, 971, 2267] (below F_k) | False | False | [] |
+| 1 | 6 | - | (X+2)sh | below F_k: [5, 7, 11, 17, 73, 107, 179, 971, 2267]; rough part square: False | [5, 7, 11, 17, 73, 107, 179, 971, 2267] (below F_k) | False | False | [] |
+| 1 | 6 | - | (X-2)sh | below F_k: [5, 7, 11, 17, 73, 107, 179, 971, 2267]; rough part square: False | [5, 7, 11, 17, 73, 107, 179, 971, 2267] (below F_k) | False | False | [] |
+| 2 | 1 | + | sh | [5, 7] | [] | False | True | [] |
+| 2 | 1 | + | (X+2)sh | [5] | [] | False | True | [] |
+| 2 | 1 | + | (X-2)sh | [7] | [] | False | True | [] |
+| 2 | 1 | - | sh | [37] | [37] | False | False | [] |
+| 2 | 1 | - | (X+2)sh | [7, 37] | [37] | False | False | [] |
+| 2 | 1 | - | (X-2)sh | [5, 37] | [37] | False | False | [] |
+| 2 | 2 | + | sh | [7, 29, 47] | [29, 47] | False | True | [] |
+| 2 | 2 | + | (X+2)sh | [29, 47] | [29, 47] | False | True | [] |
+| 2 | 2 | + | (X-2)sh | [5, 7, 29, 47] | [29, 47] | False | True | [] |
+| 2 | 2 | - | sh | [47, 5077] | [47, 5077] | False | False | [] |
+| 2 | 2 | - | (X+2)sh | [7, 47, 5077] | [47, 5077] | False | False | [] |
+| 2 | 2 | - | (X-2)sh | [5, 47, 5077] | [47, 5077] | False | False | [] |
+| 2 | 3 | + | sh | [5, 7, 47, 954287, 415196641] | [47, 954287, 415196641] | False | False | [] |
+| 2 | 3 | + | (X+2)sh | [5, 47, 954287, 415196641] | [47, 954287, 415196641] | False | False | [] |
+| 2 | 3 | + | (X-2)sh | [7, 47, 954287, 415196641] | [47, 954287, 415196641] | False | False | [] |
+| 2 | 3 | - | sh | [41, 47, 97, 954287, 3653981] | [41, 47, 97, 954287, 3653981] | False | False | [] |
+| 2 | 3 | - | (X+2)sh | [7, 41, 47, 97, 954287, 3653981] | [41, 47, 97, 954287, 3653981] | False | False | [] |
+| 2 | 3 | - | (X-2)sh | [5, 41, 47, 97, 954287, 3653981] | [41, 47, 97, 954287, 3653981] | False | False | [] |
+| 2 | 4 | + | sh | below F_k: [7, 47, 109]; rough part square: False | [47, 109] (below F_k) | False | False | [] |
+| 2 | 4 | + | (X+2)sh | below F_k: [47, 109]; rough part square: False | [47, 109] (below F_k) | False | False | [] |
+| 2 | 4 | + | (X-2)sh | below F_k: [5, 7, 47, 109]; rough part square: False | [47, 109] (below F_k) | False | False | [] |
+| 2 | 4 | - | sh | below F_k: [47, 109]; rough part square: False | [47, 109] (below F_k) | False | False | [] |
+| 2 | 4 | - | (X+2)sh | below F_k: [7, 47, 109]; rough part square: False | [47, 109] (below F_k) | False | False | [] |
+| 2 | 4 | - | (X-2)sh | below F_k: [5, 47, 109]; rough part square: False | [47, 109] (below F_k) | False | False | [] |
+| 2 | 5 | + | sh | below F_k: [5, 7, 29, 47, 109, 647]; rough part square: False | [29, 47, 109, 647] (below F_k) | False | False | [] |
+| 2 | 5 | + | (X+2)sh | below F_k: [5, 29, 47, 109, 647]; rough part square: False | [29, 47, 109, 647] (below F_k) | False | False | [] |
+| 2 | 5 | + | (X-2)sh | below F_k: [7, 29, 47, 109, 647]; rough part square: False | [29, 47, 109, 647] (below F_k) | False | False | [] |
+| 2 | 5 | - | sh | below F_k: [47, 109, 181, 647]; rough part square: False | [47, 109, 181, 647] (below F_k) | False | False | [] |
+| 2 | 5 | - | (X+2)sh | below F_k: [7, 47, 109, 181, 647]; rough part square: False | [47, 109, 181, 647] (below F_k) | False | False | [] |
+| 2 | 5 | - | (X-2)sh | below F_k: [5, 47, 109, 181, 647]; rough part square: False | [47, 109, 181, 647] (below F_k) | False | False | [] |
+| 2 | 6 | + | sh | below F_k: [7, 47, 109, 647, 2267]; rough part square: False | [47, 109, 647, 2267] (below F_k) | False | False | [] |
+| 2 | 6 | + | (X+2)sh | below F_k: [47, 109, 647, 2267]; rough part square: False | [47, 109, 647, 2267] (below F_k) | False | False | [] |
+| 2 | 6 | + | (X-2)sh | below F_k: [5, 7, 47, 109, 647, 2267]; rough part square: False | [47, 109, 647, 2267] (below F_k) | False | False | [] |
+| 2 | 6 | - | sh | below F_k: [41, 47, 109, 647, 2267]; rough part square: False | [41, 47, 109, 647, 2267] (below F_k) | False | False | [] |
+| 2 | 6 | - | (X+2)sh | below F_k: [7, 41, 47, 109, 647, 2267]; rough part square: False | [41, 47, 109, 647, 2267] (below F_k) | False | False | [] |
+| 2 | 6 | - | (X-2)sh | below F_k: [5, 41, 47, 109, 647, 2267]; rough part square: False | [41, 47, 109, 647, 2267] (below F_k) | False | False | [] |
+| 3 | 1 | + | sh | [53] | [53] | False | False | [] |
+| 3 | 1 | + | (X+2)sh | [5, 53] | [53] | False | False | [] |
+| 3 | 1 | + | (X-2)sh | [53] | [53] | False | False | [] |
+| 3 | 1 | - | sh | [5, 11] | [11] | True | True | [] |
+| 3 | 1 | - | (X+2)sh | [11] | [11] | True | True | [] |
+| 3 | 1 | - | (X-2)sh | [5, 11] | [11] | True | True | [] |
+| 3 | 2 | + | sh | [107, 17333] | [107, 17333] | False | False | [] |
+| 3 | 2 | + | (X+2)sh | [5, 107, 17333] | [107, 17333] | False | False | [] |
+| 3 | 2 | + | (X-2)sh | [107, 17333] | [107, 17333] | False | False | [] |
+| 3 | 2 | - | sh | [5, 107, 3467] | [107, 3467] | False | False | [] |
+| 3 | 2 | - | (X+2)sh | [107, 3467] | [107, 3467] | False | False | [] |
+| 3 | 2 | - | (X-2)sh | [5, 107, 3467] | [107, 3467] | False | False | [] |
+| 3 | 3 | + | sh | [107, 3739, 11128427, 154774127] | [107, 3739, 11128427, 154774127] | False | False | [] |
+| 3 | 3 | + | (X+2)sh | [5, 107, 3739, 11128427, 154774127] | [107, 3739, 11128427, 154774127] | False | False | [] |
+| 3 | 3 | + | (X-2)sh | [107, 3739, 11128427, 154774127] | [107, 3739, 11128427, 154774127] | False | False | [] |
+| 3 | 3 | - | sh | [5, 11, 107, 20939, 502499, 11128427] | [11, 107, 20939, 502499, 11128427] | False | False | [] |
+| 3 | 3 | - | (X+2)sh | [11, 107, 20939, 502499, 11128427] | [11, 107, 20939, 502499, 11128427] | False | False | [] |
+| 3 | 3 | - | (X-2)sh | [5, 11, 107, 20939, 502499, 11128427] | [11, 107, 20939, 502499, 11128427] | False | False | [] |
+| 3 | 4 | + | sh | below F_k: [107]; rough part square: False | [107] (below F_k) | False | False | [] |
+| 3 | 4 | + | (X+2)sh | below F_k: [5, 107]; rough part square: False | [107] (below F_k) | False | False | [] |
+| 3 | 4 | + | (X-2)sh | below F_k: [107]; rough part square: False | [107] (below F_k) | False | False | [] |
+| 3 | 4 | - | sh | below F_k: [5, 37, 107, 191]; rough part square: False | [37, 107, 191] (below F_k) | False | False | [] |
+| 3 | 4 | - | (X+2)sh | below F_k: [37, 107, 191]; rough part square: False | [37, 107, 191] (below F_k) | False | False | [] |
+| 3 | 4 | - | (X-2)sh | below F_k: [5, 37, 107, 191]; rough part square: False | [37, 107, 191] (below F_k) | False | False | [] |
+| 3 | 5 | + | sh | below F_k: [107]; rough part square: False | [107] (below F_k) | False | False | [] |
+| 3 | 5 | + | (X+2)sh | below F_k: [5, 107]; rough part square: False | [107] (below F_k) | False | False | [] |
+| 3 | 5 | + | (X-2)sh | below F_k: [107]; rough part square: False | [107] (below F_k) | False | False | [] |
+| 3 | 5 | - | sh | below F_k: [5, 11, 107]; rough part square: False | [11, 107] (below F_k) | False | False | [] |
+| 3 | 5 | - | (X+2)sh | below F_k: [11, 107]; rough part square: False | [11, 107] (below F_k) | False | False | [] |
+| 3 | 5 | - | (X-2)sh | below F_k: [5, 11, 107]; rough part square: False | [11, 107] (below F_k) | False | False | [] |
+| 3 | 6 | + | sh | below F_k: [107]; rough part square: False | [107] (below F_k) | False | False | [] |
+| 3 | 6 | + | (X+2)sh | below F_k: [5, 107]; rough part square: False | [107] (below F_k) | False | False | [] |
+| 3 | 6 | + | (X-2)sh | below F_k: [107]; rough part square: False | [107] (below F_k) | False | False | [] |
+| 3 | 6 | - | sh | below F_k: [5, 107]; rough part square: False | [107] (below F_k) | False | False | [] |
+| 3 | 6 | - | (X+2)sh | below F_k: [107]; rough part square: False | [107] (below F_k) | False | False | [] |
+| 3 | 6 | - | (X-2)sh | below F_k: [5, 107]; rough part square: False | [107] (below F_k) | False | False | [] |
+| 4 | 1 | + | sh | [71] | [71] | False | False | [] |
+| 4 | 1 | + | (X+2)sh | [13, 71] | [71] | False | False | [] |
+| 4 | 1 | + | (X-2)sh | [11, 71] | [71] | False | False | [] |
+| 4 | 1 | - | sh | [73] | [73] | False | False | [] |
+| 4 | 1 | - | (X+2)sh | [13, 73] | [73] | False | False | [] |
+| 4 | 1 | - | (X-2)sh | [11, 73] | [73] | False | False | [] |
+| 4 | 2 | + | sh | [5, 37, 191, 223] | [5, 37, 191, 223] | False | False | [] |
+| 4 | 2 | + | (X+2)sh | [5, 13, 37, 191, 223] | [5, 37, 191, 223] | False | False | [] |
+| 4 | 2 | + | (X-2)sh | [5, 11, 37, 191, 223] | [5, 37, 191, 223] | False | False | [] |
+| 4 | 2 | - | sh | [191, 41257] | [191, 41257] | False | False | [] |
+| 4 | 2 | - | (X+2)sh | [13, 191, 41257] | [191, 41257] | False | False | [] |
+| 4 | 2 | - | (X-2)sh | [11, 191, 41257] | [191, 41257] | False | False | [] |
+| 4 | 3 | + | sh | [5, 191, 337, 63039167, 4630404523] | [5, 191, 337, 63039167, 4630404523] | False | False | [] |
+| 4 | 3 | + | (X+2)sh | [5, 13, 191, 337, 63039167, 4630404523] | [5, 191, 337, 63039167, 4630404523] | False | False | [] |
+| 4 | 3 | + | (X-2)sh | [5, 11, 191, 337, 63039167, 4630404523] | [5, 191, 337, 63039167, 4630404523] | False | False | [] |
+| 4 | 3 | - | sh | [191, 366133, 21309829, 63039167] | [191, 366133, 21309829, 63039167] | False | False | [] |
+| 4 | 3 | - | (X+2)sh | [13, 191, 366133, 21309829, 63039167] | [191, 366133, 21309829, 63039167] | False | False | [] |
+| 4 | 3 | - | (X-2)sh | [11, 191, 366133, 21309829, 63039167] | [191, 366133, 21309829, 63039167] | False | False | [] |
+| 4 | 4 | + | sh | below F_k: [5, 191, 331, 433]; rough part square: False | [5, 191, 331, 433] (below F_k) | False | False | [] |
+| 4 | 4 | + | (X+2)sh | below F_k: [5, 13, 191, 331, 433]; rough part square: False | [5, 191, 331, 433] (below F_k) | False | False | [] |
+| 4 | 4 | + | (X-2)sh | below F_k: [5, 11, 191, 331, 433]; rough part square: False | [5, 191, 331, 433] (below F_k) | False | False | [] |
+| 4 | 4 | - | sh | below F_k: [191, 433]; rough part square: False | [191, 433] (below F_k) | False | False | [] |
+| 4 | 4 | - | (X+2)sh | below F_k: [13, 191, 433]; rough part square: False | [191, 433] (below F_k) | False | False | [] |
+| 4 | 4 | - | (X-2)sh | below F_k: [11, 191, 433]; rough part square: False | [191, 433] (below F_k) | False | False | [] |
+| 4 | 5 | + | sh | below F_k: [5, 191, 433]; rough part square: False | [5, 191, 433] (below F_k) | False | False | [] |
+| 4 | 5 | + | (X+2)sh | below F_k: [5, 13, 191, 433]; rough part square: False | [5, 191, 433] (below F_k) | False | False | [] |
+| 4 | 5 | + | (X-2)sh | below F_k: [5, 11, 191, 433]; rough part square: False | [5, 191, 433] (below F_k) | False | False | [] |
+| 4 | 5 | - | sh | below F_k: [191, 433]; rough part square: False | [191, 433] (below F_k) | False | False | [] |
+| 4 | 5 | - | (X+2)sh | below F_k: [13, 191, 433]; rough part square: False | [191, 433] (below F_k) | False | False | [] |
+| 4 | 5 | - | (X-2)sh | below F_k: [11, 191, 433]; rough part square: False | [191, 433] (below F_k) | False | False | [] |
+| 4 | 6 | + | sh | below F_k: [5, 61, 191, 337, 433, 719, 971, 1303, 1621]; rough part square: False | [5, 61, 191, 337, 433, 719, 971, 1303, 1621] (below F_k) | False | False | [] |
+| 4 | 6 | + | (X+2)sh | below F_k: [5, 13, 61, 191, 337, 433, 719, 971, 1303, 1621]; rough part square: False | [5, 61, 191, 337, 433, 719, 971, 1303, 1621] (below F_k) | False | False | [] |
+| 4 | 6 | + | (X-2)sh | below F_k: [5, 11, 61, 191, 337, 433, 719, 971, 1303, 1621]; rough part square: False | [5, 61, 191, 337, 433, 719, 971, 1303, 1621] (below F_k) | False | False | [] |
+| 4 | 6 | - | sh | below F_k: [47, 191, 433, 971, 1621]; rough part square: False | [47, 191, 433, 971, 1621] (below F_k) | False | False | [] |
+| 4 | 6 | - | (X+2)sh | below F_k: [13, 47, 191, 433, 971, 1621]; rough part square: False | [47, 191, 433, 971, 1621] (below F_k) | False | False | [] |
+| 4 | 6 | - | (X-2)sh | below F_k: [11, 47, 191, 433, 971, 1621]; rough part square: False | [47, 191, 433, 971, 1621] (below F_k) | False | False | [] |
+| 5 | 1 | + | sh | [5, 89] | [5, 89] | False | False | [5] |
+| 5 | 1 | + | (X+2)sh | [5, 89] | [5, 89] | False | False | [5] |
+| 5 | 1 | + | (X-2)sh | [5, 7, 89] | [5, 89] | False | False | [5] |
+| 5 | 1 | - | sh | [5, 7, 13] | [5, 13] | False | True | [5] |
+| 5 | 1 | - | (X+2)sh | [5, 7, 13] | [5, 13] | False | True | [5] |
+| 5 | 1 | - | (X-2)sh | [5, 13] | [5, 13] | False | True | [5] |
+| 5 | 2 | + | sh | [5, 11, 13, 23, 41, 179] | [5, 11, 13, 23, 41, 179] | False | False | [5] |
+| 5 | 2 | + | (X+2)sh | [5, 11, 13, 23, 41, 179] | [5, 11, 13, 23, 41, 179] | False | False | [5] |
+| 5 | 2 | + | (X-2)sh | [5, 7, 11, 13, 23, 41, 179] | [5, 11, 13, 23, 41, 179] | False | False | [5] |
+| 5 | 2 | - | sh | [5, 7, 13, 19, 23, 607] | [5, 13, 19, 23, 607] | False | False | [5] |
+| 5 | 2 | - | (X+2)sh | [5, 7, 13, 19, 23, 607] | [5, 13, 19, 23, 607] | False | False | [5] |
+| 5 | 2 | - | (X-2)sh | [5, 13, 19, 23, 607] | [5, 13, 19, 23, 607] | False | False | [5] |
+| 5 | 3 | + | sh | [5, 13, 23, 8893, 27143, 187637, 311561557] | [5, 13, 23, 8893, 27143, 187637, 311561557] | False | False | [5] |
+| 5 | 3 | + | (X+2)sh | [5, 13, 23, 8893, 27143, 187637, 311561557] | [5, 13, 23, 8893, 27143, 187637, 311561557] | False | False | [5] |
+| 5 | 3 | + | (X-2)sh | [5, 7, 13, 23, 8893, 27143, 187637, 311561557] | [5, 13, 23, 8893, 27143, 187637, 311561557] | False | False | [5] |
+| 5 | 3 | - | sh | [5, 13, 23, 7459, 8893, 27143, 159950521] | [5, 13, 23, 7459, 8893, 27143, 159950521] | False | False | [5] |
+| 5 | 3 | - | (X+2)sh | [5, 13, 23, 7459, 8893, 27143, 159950521] | [5, 13, 23, 7459, 8893, 27143, 159950521] | False | False | [5] |
+| 5 | 3 | - | (X-2)sh | [5, 7, 13, 23, 7459, 8893, 27143, 159950521] | [5, 13, 23, 7459, 8893, 27143, 159950521] | False | False | [5] |
+| 5 | 4 | + | sh | below F_k: [5, 11, 13, 19, 23]; rough part square: False | [5, 11, 13, 19, 23] (below F_k) | False | False | [5] |
+| 5 | 4 | + | (X+2)sh | below F_k: [5, 11, 13, 19, 23]; rough part square: False | [5, 11, 13, 19, 23] (below F_k) | False | False | [5] |
+| 5 | 4 | + | (X-2)sh | below F_k: [5, 7, 11, 13, 19, 23]; rough part square: False | [5, 11, 13, 19, 23] (below F_k) | False | False | [5] |
+| 5 | 4 | - | sh | below F_k: [5, 7, 13, 23, 157]; rough part square: False | [5, 13, 23, 157] (below F_k) | False | False | [5] |
+| 5 | 4 | - | (X+2)sh | below F_k: [5, 7, 13, 23, 157]; rough part square: False | [5, 13, 23, 157] (below F_k) | False | False | [5] |
+| 5 | 4 | - | (X-2)sh | below F_k: [5, 13, 23, 157]; rough part square: False | [5, 13, 23, 157] (below F_k) | False | False | [5] |
+| 5 | 5 | + | sh | below F_k: [5, 13, 23, 41]; rough part square: False | [5, 13, 23, 41] (below F_k) | False | False | [5] |
+| 5 | 5 | + | (X+2)sh | below F_k: [5, 13, 23, 41]; rough part square: False | [5, 13, 23, 41] (below F_k) | False | False | [5] |
+| 5 | 5 | + | (X-2)sh | below F_k: [5, 7, 13, 23, 41]; rough part square: False | [5, 13, 23, 41] (below F_k) | False | False | [5] |
+| 5 | 5 | - | sh | below F_k: [5, 7, 13, 23]; rough part square: False | [5, 13, 23] (below F_k) | False | False | [5] |
+| 5 | 5 | - | (X+2)sh | below F_k: [5, 7, 13, 23]; rough part square: False | [5, 13, 23] (below F_k) | False | False | [5] |
+| 5 | 5 | - | (X-2)sh | below F_k: [5, 13, 23]; rough part square: False | [5, 13, 23] (below F_k) | False | False | [5] |
+| 5 | 6 | + | sh | below F_k: [5, 13, 23, 383, 971]; rough part square: False | [5, 13, 23, 383, 971] (below F_k) | False | False | [5] |
+| 5 | 6 | + | (X+2)sh | below F_k: [5, 13, 23, 383, 971]; rough part square: False | [5, 13, 23, 383, 971] (below F_k) | False | False | [5] |
+| 5 | 6 | + | (X-2)sh | below F_k: [5, 7, 13, 23, 383, 971]; rough part square: False | [5, 13, 23, 383, 971] (below F_k) | False | False | [5] |
+| 5 | 6 | - | sh | below F_k: [5, 13, 19, 23, 103, 613, 971]; rough part square: False | [5, 13, 19, 23, 103, 613, 971] (below F_k) | False | False | [5] |
+| 5 | 6 | - | (X+2)sh | below F_k: [5, 13, 19, 23, 103, 613, 971]; rough part square: False | [5, 13, 19, 23, 103, 613, 971] (below F_k) | False | False | [5] |
+| 5 | 6 | - | (X-2)sh | below F_k: [5, 7, 13, 19, 23, 103, 613, 971]; rough part square: False | [5, 13, 19, 23, 103, 613, 971] (below F_k) | False | False | [5] |
+| 6 | 1 | + | sh | [107] | [107] | False | False | [] |
+| 6 | 1 | + | (X+2)sh | [19, 107] | [107] | False | False | [] |
+| 6 | 1 | + | (X-2)sh | [17, 107] | [107] | False | False | [] |
+| 6 | 1 | - | sh | [109] | [109] | False | False | [] |
+| 6 | 1 | - | (X+2)sh | [19, 109] | [109] | False | False | [] |
+| 6 | 1 | - | (X-2)sh | [17, 109] | [109] | False | False | [] |
+| 6 | 2 | + | sh | [7, 431, 19949] | [7, 431, 19949] | False | False | [] |
+| 6 | 2 | + | (X+2)sh | [7, 19, 431, 19949] | [7, 431, 19949] | False | False | [] |
+| 6 | 2 | + | (X-2)sh | [7, 17, 431, 19949] | [7, 431, 19949] | False | False | [] |
+| 6 | 2 | - | sh | [5, 11, 431, 2539] | [5, 11, 431, 2539] | False | False | [] |
+| 6 | 2 | - | (X+2)sh | [5, 11, 19, 431, 2539] | [5, 11, 431, 2539] | False | False | [] |
+| 6 | 2 | - | (X-2)sh | [5, 11, 17, 431, 2539] | [5, 11, 431, 2539] | False | False | [] |
+| 6 | 3 | + | sh | [7, 71, 431, 10172377, 43224133019549] | [7, 71, 431, 10172377, 43224133019549] | False | False | [] |
+| 6 | 3 | + | (X+2)sh | [7, 19, 71, 431, 10172377, 43224133019549] | [7, 71, 431, 10172377, 43224133019549] | False | False | [] |
+| 6 | 3 | + | (X-2)sh | [7, 17, 71, 431, 10172377, 43224133019549] | [7, 71, 431, 10172377, 43224133019549] | False | False | [] |
+| 6 | 3 | - | sh | [5, 71, 431, 10172377, 60513786227369] | [5, 71, 431, 10172377, 60513786227369] | False | False | [] |
+| 6 | 3 | - | (X+2)sh | [5, 19, 71, 431, 10172377, 60513786227369] | [5, 71, 431, 10172377, 60513786227369] | False | False | [] |
+| 6 | 3 | - | (X-2)sh | [5, 17, 71, 431, 10172377, 60513786227369] | [5, 71, 431, 10172377, 60513786227369] | False | False | [] |
+| 6 | 4 | + | sh | below F_k: [7, 71, 97, 107, 431]; rough part square: False | [7, 71, 97, 107, 431] (below F_k) | False | False | [] |
+| 6 | 4 | + | (X+2)sh | below F_k: [7, 19, 71, 97, 107, 431]; rough part square: False | [7, 71, 97, 107, 431] (below F_k) | False | False | [] |
+| 6 | 4 | + | (X-2)sh | below F_k: [7, 17, 71, 97, 107, 431]; rough part square: False | [7, 71, 97, 107, 431] (below F_k) | False | False | [] |
+| 6 | 4 | - | sh | below F_k: [5, 11, 71, 107, 223, 431]; rough part square: False | [5, 11, 71, 107, 223, 431] (below F_k) | False | False | [] |
+| 6 | 4 | - | (X+2)sh | below F_k: [5, 11, 19, 71, 107, 223, 431]; rough part square: False | [5, 11, 71, 107, 223, 431] (below F_k) | False | False | [] |
+| 6 | 4 | - | (X-2)sh | below F_k: [5, 11, 17, 71, 107, 223, 431]; rough part square: False | [5, 11, 71, 107, 223, 431] (below F_k) | False | False | [] |
+| 6 | 5 | + | sh | below F_k: [7, 71, 107, 431]; rough part square: False | [7, 71, 107, 431] (below F_k) | False | False | [] |
+| 6 | 5 | + | (X+2)sh | below F_k: [7, 19, 71, 107, 431]; rough part square: False | [7, 71, 107, 431] (below F_k) | False | False | [] |
+| 6 | 5 | + | (X-2)sh | below F_k: [7, 17, 71, 107, 431]; rough part square: False | [7, 71, 107, 431] (below F_k) | False | False | [] |
+| 6 | 5 | - | sh | below F_k: [5, 43, 71, 107, 431]; rough part square: False | [5, 43, 71, 107, 431] (below F_k) | False | False | [] |
+| 6 | 5 | - | (X+2)sh | below F_k: [5, 19, 43, 71, 107, 431]; rough part square: False | [5, 43, 71, 107, 431] (below F_k) | False | False | [] |
+| 6 | 5 | - | (X-2)sh | below F_k: [5, 17, 43, 71, 107, 431]; rough part square: False | [5, 43, 71, 107, 431] (below F_k) | False | False | [] |
+| 6 | 6 | + | sh | below F_k: [7, 71, 107, 431, 2593]; rough part square: False | [7, 71, 107, 431, 2593] (below F_k) | False | False | [] |
+| 6 | 6 | + | (X+2)sh | below F_k: [7, 19, 71, 107, 431, 2593]; rough part square: False | [7, 71, 107, 431, 2593] (below F_k) | False | False | [] |
+| 6 | 6 | + | (X-2)sh | below F_k: [7, 17, 71, 107, 431, 2593]; rough part square: False | [7, 71, 107, 431, 2593] (below F_k) | False | False | [] |
+| 6 | 6 | - | sh | below F_k: [5, 11, 71, 107, 431, 2593]; rough part square: False | [5, 11, 71, 107, 431, 2593] (below F_k) | False | False | [] |
+| 6 | 6 | - | (X+2)sh | below F_k: [5, 11, 19, 71, 107, 431, 2593]; rough part square: False | [5, 11, 71, 107, 431, 2593] (below F_k) | False | False | [] |
+| 6 | 6 | - | (X-2)sh | below F_k: [5, 11, 17, 71, 107, 431, 2593]; rough part square: False | [5, 11, 71, 107, 431, 2593] (below F_k) | False | False | [] |
+| 7 | 1 | + | sh | [5, 7] | [7] | True | True | [7] |
+| 7 | 1 | + | (X+2)sh | [5, 7, 11] | [7] | True | True | [7] |
+| 7 | 1 | + | (X-2)sh | [7] | [7] | True | True | [7] |
+| 7 | 1 | - | sh | [7, 127] | [7, 127] | False | False | [7] |
+| 7 | 1 | - | (X+2)sh | [7, 11, 127] | [7, 127] | False | False | [7] |
+| 7 | 1 | - | (X-2)sh | [5, 7, 127] | [7, 127] | False | False | [7] |
+| 7 | 2 | + | sh | [5, 7, 199, 223, 587] | [7, 199, 223, 587] | False | False | [7] |
+| 7 | 2 | + | (X+2)sh | [5, 7, 11, 199, 223, 587] | [7, 199, 223, 587] | False | False | [7] |
+| 7 | 2 | + | (X-2)sh | [7, 199, 223, 587] | [7, 199, 223, 587] | False | False | [7] |
+| 7 | 2 | - | sh | [7, 47, 587, 4721] | [7, 47, 587, 4721] | False | False | [7] |
+| 7 | 2 | - | (X+2)sh | [7, 11, 47, 587, 4721] | [7, 47, 587, 4721] | False | False | [7] |
+| 7 | 2 | - | (X-2)sh | [5, 7, 47, 587, 4721] | [7, 47, 587, 4721] | False | False | [7] |
+| 7 | 3 | + | sh | [7, 29, 109, 127, 587, 16728983, 13182733303] | [7, 29, 109, 127, 587, 16728983, 13182733303] | False | False | [7] |
+| 7 | 3 | + | (X+2)sh | [7, 11, 29, 109, 127, 587, 16728983, 13182733303] | [7, 29, 109, 127, 587, 16728983, 13182733303] | False | False | [7] |
+| 7 | 3 | + | (X-2)sh | [5, 7, 29, 109, 127, 587, 16728983, 13182733303] | [7, 29, 109, 127, 587, 16728983, 13182733303] | False | False | [7] |
+| 7 | 3 | - | sh | [7, 31, 109, 587, 16728983, 39154844157217] | [7, 31, 109, 587, 16728983, 39154844157217] | False | False | [7] |
+| 7 | 3 | - | (X+2)sh | [7, 11, 31, 109, 587, 16728983, 39154844157217] | [7, 31, 109, 587, 16728983, 39154844157217] | False | False | [7] |
+| 7 | 3 | - | (X-2)sh | [5, 7, 31, 109, 587, 16728983, 39154844157217] | [7, 31, 109, 587, 16728983, 39154844157217] | False | False | [7] |
+| 7 | 4 | + | sh | below F_k: [5, 7, 109, 149]; rough part square: False | [7, 109, 149] (below F_k) | False | False | [7] |
+| 7 | 4 | + | (X+2)sh | below F_k: [5, 7, 11, 109, 149]; rough part square: False | [7, 109, 149] (below F_k) | False | False | [7] |
+| 7 | 4 | + | (X-2)sh | below F_k: [7, 109, 149]; rough part square: False | [7, 109, 149] (below F_k) | False | False | [7] |
+| 7 | 4 | - | sh | below F_k: [7, 109]; rough part square: False | [7, 109] (below F_k) | False | False | [7] |
+| 7 | 4 | - | (X+2)sh | below F_k: [7, 11, 109]; rough part square: False | [7, 109] (below F_k) | False | False | [7] |
+| 7 | 4 | - | (X-2)sh | below F_k: [5, 7, 109]; rough part square: False | [7, 109] (below F_k) | False | False | [7] |
+| 7 | 5 | + | sh | below F_k: [7, 109, 587]; rough part square: False | [7, 109, 587] (below F_k) | False | False | [7] |
+| 7 | 5 | + | (X+2)sh | below F_k: [7, 11, 109, 587]; rough part square: False | [7, 109, 587] (below F_k) | False | False | [7] |
+| 7 | 5 | + | (X-2)sh | below F_k: [5, 7, 109, 587]; rough part square: False | [7, 109, 587] (below F_k) | False | False | [7] |
+| 7 | 5 | - | sh | below F_k: [7, 109, 331, 587]; rough part square: False | [7, 109, 331, 587] (below F_k) | False | False | [7] |
+| 7 | 5 | - | (X+2)sh | below F_k: [7, 11, 109, 331, 587]; rough part square: False | [7, 109, 331, 587] (below F_k) | False | False | [7] |
+| 7 | 5 | - | (X-2)sh | below F_k: [5, 7, 109, 331, 587]; rough part square: False | [7, 109, 331, 587] (below F_k) | False | False | [7] |
+| 7 | 6 | + | sh | below F_k: [5, 7, 29, 109, 587]; rough part square: False | [7, 29, 109, 587] (below F_k) | False | False | [7] |
+| 7 | 6 | + | (X+2)sh | below F_k: [5, 7, 11, 29, 109, 587]; rough part square: False | [7, 29, 109, 587] (below F_k) | False | False | [7] |
+| 7 | 6 | + | (X-2)sh | below F_k: [7, 29, 109, 587]; rough part square: False | [7, 29, 109, 587] (below F_k) | False | False | [7] |
+| 7 | 6 | - | sh | below F_k: [7, 109, 587]; rough part square: False | [7, 109, 587] (below F_k) | False | False | [7] |
+| 7 | 6 | - | (X+2)sh | below F_k: [7, 11, 109, 587]; rough part square: False | [7, 109, 587] (below F_k) | False | False | [7] |
+| 7 | 6 | - | (X-2)sh | below F_k: [5, 7, 109, 587]; rough part square: False | [7, 109, 587] (below F_k) | False | False | [7] |
+| 8 | 1 | + | sh | [11, 13] | [11, 13] | False | True | [] |
+| 8 | 1 | + | (X+2)sh | [11, 13] | [11, 13] | False | True | [] |
+| 8 | 1 | + | (X-2)sh | [11, 13, 23] | [11, 13] | False | False | [] |
+| 8 | 1 | - | sh | [5, 29] | [5, 29] | False | False | [] |
+| 8 | 1 | - | (X+2)sh | [5, 29] | [5, 29] | False | False | [] |
+| 8 | 1 | - | (X-2)sh | [5, 23, 29] | [5, 29] | False | False | [] |
+| 8 | 2 | + | sh | [13, 59, 127, 2609] | [13, 59, 127, 2609] | False | False | [] |
+| 8 | 2 | + | (X+2)sh | [13, 59, 127, 2609] | [13, 59, 127, 2609] | False | False | [] |
+| 8 | 2 | + | (X-2)sh | [13, 23, 59, 127, 2609] | [13, 59, 127, 2609] | False | False | [] |
+| 8 | 2 | - | sh | [5, 7, 13, 59, 9467] | [5, 7, 13, 59, 9467] | False | False | [] |
+| 8 | 2 | - | (X+2)sh | [5, 7, 13, 59, 9467] | [5, 7, 13, 59, 9467] | False | False | [] |
+| 8 | 2 | - | (X-2)sh | [5, 7, 13, 23, 59, 9467] | [5, 7, 13, 59, 9467] | False | False | [] |
+| 8 | 3 | + | sh | [11, 13, 59, 61, 71, 1549, 36973, 6023824390033] | [11, 13, 59, 61, 71, 1549, 36973, 6023824390033] | False | False | [] |
+| 8 | 3 | + | (X+2)sh | [11, 13, 59, 61, 71, 1549, 36973, 6023824390033] | [11, 13, 59, 61, 71, 1549, 36973, 6023824390033] | False | False | [] |
+| 8 | 3 | + | (X-2)sh | [11, 13, 23, 59, 61, 71, 1549, 36973, 6023824390033] | [11, 13, 59, 61, 71, 1549, 36973, 6023824390033] | False | False | [] |
+| 8 | 3 | - | sh | [5, 7, 13, 59, 71, 191, 563, 1549, 6343, 36973, 169313] | [5, 7, 13, 59, 71, 191, 563, 1549, 6343, 36973, 169313] | False | False | [] |
+| 8 | 3 | - | (X+2)sh | [5, 7, 13, 59, 71, 191, 563, 1549, 6343, 36973, 169313] | [5, 7, 13, 59, 71, 191, 563, 1549, 6343, 36973, 169313] | False | False | [] |
+| 8 | 3 | - | (X-2)sh | [5, 7, 13, 23, 59, 71, 191, 563, 1549, 6343, 36973, 169313] | [5, 7, 13, 59, 71, 191, 563, 1549, 6343, 36973, 169313] | False | False | [] |
+| 8 | 4 | + | sh | below F_k: [13, 59, 71]; rough part square: False | [13, 59, 71] (below F_k) | False | False | [] |
+| 8 | 4 | + | (X+2)sh | below F_k: [13, 59, 71]; rough part square: False | [13, 59, 71] (below F_k) | False | False | [] |
+| 8 | 4 | + | (X-2)sh | below F_k: [13, 23, 59, 71]; rough part square: False | [13, 59, 71] (below F_k) | False | False | [] |
+| 8 | 4 | - | sh | below F_k: [5, 7, 13, 29, 59, 71, 127, 347]; rough part square: False | [5, 7, 13, 29, 59, 71, 127, 347] (below F_k) | False | False | [] |
+| 8 | 4 | - | (X+2)sh | below F_k: [5, 7, 13, 29, 59, 71, 127, 347]; rough part square: False | [5, 7, 13, 29, 59, 71, 127, 347] (below F_k) | False | False | [] |
+| 8 | 4 | - | (X-2)sh | below F_k: [5, 7, 13, 23, 29, 59, 71, 127, 347]; rough part square: False | [5, 7, 13, 29, 59, 71, 127, 347] (below F_k) | False | False | [] |
+| 8 | 5 | + | sh | below F_k: [13, 59, 71, 503, 541]; rough part square: False | [13, 59, 71, 503, 541] (below F_k) | False | False | [] |
+| 8 | 5 | + | (X+2)sh | below F_k: [13, 59, 71, 503, 541]; rough part square: False | [13, 59, 71, 503, 541] (below F_k) | False | False | [] |
+| 8 | 5 | + | (X-2)sh | below F_k: [13, 23, 59, 71, 503, 541]; rough part square: False | [13, 59, 71, 503, 541] (below F_k) | False | False | [] |
+| 8 | 5 | - | sh | below F_k: [5, 7, 13, 59, 71, 103, 541]; rough part square: False | [5, 7, 13, 59, 71, 103, 541] (below F_k) | False | False | [] |
+| 8 | 5 | - | (X+2)sh | below F_k: [5, 7, 13, 59, 71, 103, 541]; rough part square: False | [5, 7, 13, 59, 71, 103, 541] (below F_k) | False | False | [] |
+| 8 | 5 | - | (X-2)sh | below F_k: [5, 7, 13, 23, 59, 71, 103, 541]; rough part square: False | [5, 7, 13, 59, 71, 103, 541] (below F_k) | False | False | [] |
+| 8 | 6 | + | sh | below F_k: [13, 59, 71, 127, 541, 1549]; rough part square: False | [13, 59, 71, 127, 541, 1549] (below F_k) | False | False | [] |
+| 8 | 6 | + | (X+2)sh | below F_k: [13, 59, 71, 127, 541, 1549]; rough part square: False | [13, 59, 71, 127, 541, 1549] (below F_k) | False | False | [] |
+| 8 | 6 | + | (X-2)sh | below F_k: [13, 23, 59, 71, 127, 541, 1549]; rough part square: False | [13, 59, 71, 127, 541, 1549] (below F_k) | False | False | [] |
+| 8 | 6 | - | sh | below F_k: [5, 7, 13, 37, 59, 71, 541, 691, 1549]; rough part square: False | [5, 7, 13, 37, 59, 71, 541, 691, 1549] (below F_k) | False | False | [] |
+| 8 | 6 | - | (X+2)sh | below F_k: [5, 7, 13, 37, 59, 71, 541, 691, 1549]; rough part square: False | [5, 7, 13, 37, 59, 71, 541, 691, 1549] (below F_k) | False | False | [] |
+| 8 | 6 | - | (X-2)sh | below F_k: [5, 7, 13, 23, 37, 59, 71, 541, 691, 1549]; rough part square: False | [5, 7, 13, 37, 59, 71, 541, 691, 1549] (below F_k) | False | False | [] |
+| 9 | 1 | + | sh | [7, 23] | [23] | False | False | [] |
+| 9 | 1 | + | (X+2)sh | [23] | [23] | False | False | [] |
+| 9 | 1 | + | (X-2)sh | [7, 13, 23] | [23] | False | False | [] |
+| 9 | 1 | - | sh | [163] | [163] | False | False | [] |
+| 9 | 1 | - | (X+2)sh | [7, 163] | [163] | False | False | [] |
+| 9 | 1 | - | (X-2)sh | [13, 163] | [163] | False | False | [] |
+| 9 | 2 | + | sh | [5, 7, 97, 139, 971] | [5, 97, 139, 971] | False | False | [] |
+| 9 | 2 | + | (X+2)sh | [5, 97, 139, 971] | [5, 97, 139, 971] | False | False | [] |
+| 9 | 2 | + | (X-2)sh | [5, 7, 13, 97, 139, 971] | [5, 97, 139, 971] | False | False | [] |
+| 9 | 2 | - | sh | [971, 471907] | [971, 471907] | False | False | [] |
+| 9 | 2 | - | (X+2)sh | [7, 971, 471907] | [971, 471907] | False | False | [] |
+| 9 | 2 | - | (X-2)sh | [13, 971, 471907] | [971, 471907] | False | False | [] |
+| 9 | 3 | + | sh | [5, 7, 37, 67, 193, 971, 222918191, 25800245113] | [5, 37, 67, 193, 971, 222918191, 25800245113] | False | False | [] |
+| 9 | 3 | + | (X+2)sh | [5, 37, 67, 193, 971, 222918191, 25800245113] | [5, 37, 67, 193, 971, 222918191, 25800245113] | False | False | [] |
+| 9 | 3 | + | (X-2)sh | [5, 7, 13, 37, 67, 193, 971, 222918191, 25800245113] | [5, 37, 67, 193, 971, 222918191, 25800245113] | False | False | [] |
+| 9 | 3 | - | sh | [37, 971, 646913, 222918191, 18050037539] | [37, 971, 646913, 222918191, 18050037539] | False | False | [] |
+| 9 | 3 | - | (X+2)sh | [7, 37, 971, 646913, 222918191, 18050037539] | [37, 971, 646913, 222918191, 18050037539] | False | False | [] |
+| 9 | 3 | - | (X-2)sh | [13, 37, 971, 646913, 222918191, 18050037539] | [37, 971, 646913, 222918191, 18050037539] | False | False | [] |
+| 9 | 4 | + | sh | below F_k: [5, 7, 37, 71, 109]; rough part square: False | [5, 37, 71, 109] (below F_k) | False | False | [] |
+| 9 | 4 | + | (X+2)sh | below F_k: [5, 37, 71, 109]; rough part square: False | [5, 37, 71, 109] (below F_k) | False | False | [] |
+| 9 | 4 | + | (X-2)sh | below F_k: [5, 7, 13, 37, 71, 109]; rough part square: False | [5, 37, 71, 109] (below F_k) | False | False | [] |
+| 9 | 4 | - | sh | below F_k: [37, 103, 109]; rough part square: False | [37, 103, 109] (below F_k) | False | False | [] |
+| 9 | 4 | - | (X+2)sh | below F_k: [7, 37, 103, 109]; rough part square: False | [37, 103, 109] (below F_k) | False | False | [] |
+| 9 | 4 | - | (X-2)sh | below F_k: [13, 37, 103, 109]; rough part square: False | [37, 103, 109] (below F_k) | False | False | [] |
+| 9 | 5 | + | sh | below F_k: [5, 7, 37, 109, 139, 971]; rough part square: False | [5, 37, 109, 139, 971] (below F_k) | False | False | [] |
+| 9 | 5 | + | (X+2)sh | below F_k: [5, 37, 109, 139, 971]; rough part square: False | [5, 37, 109, 139, 971] (below F_k) | False | False | [] |
+| 9 | 5 | + | (X-2)sh | below F_k: [5, 7, 13, 37, 109, 139, 971]; rough part square: False | [5, 37, 109, 139, 971] (below F_k) | False | False | [] |
+| 9 | 5 | - | sh | below F_k: [37, 109, 149, 163, 173, 971]; rough part square: False | [37, 109, 149, 163, 173, 971] (below F_k) | False | False | [] |
+| 9 | 5 | - | (X+2)sh | below F_k: [7, 37, 109, 149, 163, 173, 971]; rough part square: False | [37, 109, 149, 163, 173, 971] (below F_k) | False | False | [] |
+| 9 | 5 | - | (X-2)sh | below F_k: [13, 37, 109, 149, 163, 173, 971]; rough part square: False | [37, 109, 149, 163, 173, 971] (below F_k) | False | False | [] |
+| 9 | 6 | + | sh | below F_k: [5, 7, 37, 109, 971]; rough part square: False | [5, 37, 109, 971] (below F_k) | False | False | [] |
+| 9 | 6 | + | (X+2)sh | below F_k: [5, 37, 109, 971]; rough part square: False | [5, 37, 109, 971] (below F_k) | False | False | [] |
+| 9 | 6 | + | (X-2)sh | below F_k: [5, 7, 13, 37, 109, 971]; rough part square: False | [5, 37, 109, 971] (below F_k) | False | False | [] |
+| 9 | 6 | - | sh | below F_k: [37, 97, 109, 971]; rough part square: False | [37, 97, 109, 971] (below F_k) | False | False | [] |
+| 9 | 6 | - | (X+2)sh | below F_k: [7, 37, 97, 109, 971]; rough part square: False | [37, 97, 109, 971] (below F_k) | False | False | [] |
+| 9 | 6 | - | (X-2)sh | below F_k: [13, 37, 97, 109, 971]; rough part square: False | [37, 97, 109, 971] (below F_k) | False | False | [] |
+| 10 | 1 | + | sh | [5, 179] | [5, 179] | False | False | [5] |
+| 10 | 1 | + | (X+2)sh | [5, 31, 179] | [5, 179] | False | False | [5] |
+| 10 | 1 | + | (X-2)sh | [5, 29, 179] | [5, 179] | False | False | [5] |
+| 10 | 1 | - | sh | [5, 181] | [5, 181] | False | False | [5] |
+| 10 | 1 | - | (X+2)sh | [5, 31, 181] | [5, 181] | False | False | [5] |
+| 10 | 1 | - | (X-2)sh | [5, 29, 181] | [5, 181] | False | False | [5] |
+| 10 | 2 | + | sh | [5, 11, 109, 167, 3877] | [5, 11, 109, 167, 3877] | False | False | [5] |
+| 10 | 2 | + | (X+2)sh | [5, 11, 31, 109, 167, 3877] | [5, 11, 109, 167, 3877] | False | False | [5] |
+| 10 | 2 | + | (X-2)sh | [5, 11, 29, 109, 167, 3877] | [5, 11, 109, 167, 3877] | False | False | [5] |
+| 10 | 2 | - | sh | [5, 11, 109, 587, 1103] | [5, 11, 109, 587, 1103] | False | False | [5] |
+| 10 | 2 | - | (X+2)sh | [5, 11, 31, 109, 587, 1103] | [5, 11, 109, 587, 1103] | False | False | [5] |
+| 10 | 2 | - | (X-2)sh | [5, 11, 29, 109, 587, 1103] | [5, 11, 109, 587, 1103] | False | False | [5] |
+| 10 | 3 | + | sh | [5, 11, 109, 317, 9518099, 9995093, 15526090799] | [5, 11, 109, 317, 9518099, 9995093, 15526090799] | False | False | [5] |
+| 10 | 3 | + | (X+2)sh | [5, 11, 31, 109, 317, 9518099, 9995093, 15526090799] | [5, 11, 109, 317, 9518099, 9995093, 15526090799] | False | False | [5] |
+| 10 | 3 | + | (X-2)sh | [5, 11, 29, 109, 317, 9518099, 9995093, 15526090799] | [5, 11, 109, 317, 9518099, 9995093, 15526090799] | False | False | [5] |
+| 10 | 3 | - | sh | [5, 11, 83, 109, 7349, 15526090799, 49441311163] | [5, 11, 83, 109, 7349, 15526090799, 49441311163] | False | False | [5] |
+| 10 | 3 | - | (X+2)sh | [5, 11, 31, 83, 109, 7349, 15526090799, 49441311163] | [5, 11, 83, 109, 7349, 15526090799, 49441311163] | False | False | [5] |
+| 10 | 3 | - | (X-2)sh | [5, 11, 29, 83, 109, 7349, 15526090799, 49441311163] | [5, 11, 83, 109, 7349, 15526090799, 49441311163] | False | False | [5] |
+| 10 | 4 | + | sh | below F_k: [5, 11, 41, 109]; rough part square: False | [5, 11, 41, 109] (below F_k) | False | False | [5] |
+| 10 | 4 | + | (X+2)sh | below F_k: [5, 11, 31, 41, 109]; rough part square: False | [5, 11, 41, 109] (below F_k) | False | False | [5] |
+| 10 | 4 | + | (X-2)sh | below F_k: [5, 11, 29, 41, 109]; rough part square: False | [5, 11, 41, 109] (below F_k) | False | False | [5] |
+| 10 | 4 | - | sh | below F_k: [5, 11, 47, 67, 109]; rough part square: False | [5, 11, 47, 67, 109] (below F_k) | False | False | [5] |
+| 10 | 4 | - | (X+2)sh | below F_k: [5, 11, 31, 47, 67, 109]; rough part square: False | [5, 11, 47, 67, 109] (below F_k) | False | False | [5] |
+| 10 | 4 | - | (X-2)sh | below F_k: [5, 11, 29, 47, 67, 109]; rough part square: False | [5, 11, 47, 67, 109] (below F_k) | False | False | [5] |
+| 10 | 5 | + | sh | below F_k: [5, 11, 109]; rough part square: False | [5, 11, 109] (below F_k) | False | False | [5] |
+| 10 | 5 | + | (X+2)sh | below F_k: [5, 11, 31, 109]; rough part square: False | [5, 11, 109] (below F_k) | False | False | [5] |
+| 10 | 5 | + | (X-2)sh | below F_k: [5, 11, 29, 109]; rough part square: False | [5, 11, 109] (below F_k) | False | False | [5] |
+| 10 | 5 | - | sh | below F_k: [5, 11, 109, 593]; rough part square: False | [5, 11, 109, 593] (below F_k) | False | False | [5] |
+| 10 | 5 | - | (X+2)sh | below F_k: [5, 11, 31, 109, 593]; rough part square: False | [5, 11, 109, 593] (below F_k) | False | False | [5] |
+| 10 | 5 | - | (X-2)sh | below F_k: [5, 11, 29, 109, 593]; rough part square: False | [5, 11, 109, 593] (below F_k) | False | False | [5] |
+| 10 | 6 | + | sh | below F_k: [5, 11, 109, 647]; rough part square: False | [5, 11, 109, 647] (below F_k) | False | False | [5] |
+| 10 | 6 | + | (X+2)sh | below F_k: [5, 11, 31, 109, 647]; rough part square: False | [5, 11, 109, 647] (below F_k) | False | False | [5] |
+| 10 | 6 | + | (X-2)sh | below F_k: [5, 11, 29, 109, 647]; rough part square: False | [5, 11, 109, 647] (below F_k) | False | False | [5] |
+| 10 | 6 | - | sh | below F_k: [5, 11, 109, 2969]; rough part square: False | [5, 11, 109, 2969] (below F_k) | False | False | [5] |
+| 10 | 6 | - | (X+2)sh | below F_k: [5, 11, 31, 109, 2969]; rough part square: False | [5, 11, 109, 2969] (below F_k) | False | False | [5] |
+| 10 | 6 | - | (X-2)sh | below F_k: [5, 11, 29, 109, 2969]; rough part square: False | [5, 11, 109, 2969] (below F_k) | False | False | [5] |
+| 11 | 1 | + | sh | [11, 197] | [11, 197] | False | False | [11] |
+| 11 | 1 | + | (X+2)sh | [11, 17, 197] | [11, 197] | False | False | [11] |
+| 11 | 1 | + | (X-2)sh | [11, 197] | [11, 197] | False | False | [11] |
+| 11 | 1 | - | sh | [11, 199] | [11, 199] | False | False | [11] |
+| 11 | 1 | - | (X+2)sh | [11, 17, 199] | [11, 199] | False | False | [11] |
+| 11 | 1 | - | (X-2)sh | [11, 199] | [11, 199] | False | False | [11] |
+| 11 | 2 | + | sh | [11, 31, 1451, 27803] | [11, 31, 1451, 27803] | False | False | [11] |
+| 11 | 2 | + | (X+2)sh | [11, 17, 31, 1451, 27803] | [11, 31, 1451, 27803] | False | False | [11] |
+| 11 | 2 | + | (X-2)sh | [11, 31, 1451, 27803] | [11, 31, 1451, 27803] | False | False | [11] |
+| 11 | 2 | - | sh | [5, 11, 223, 773, 1451] | [5, 11, 223, 773, 1451] | False | False | [11] |
+| 11 | 2 | - | (X+2)sh | [5, 11, 17, 223, 773, 1451] | [5, 11, 223, 773, 1451] | False | False | [11] |
+| 11 | 2 | - | (X-2)sh | [5, 11, 223, 773, 1451] | [5, 11, 223, 773, 1451] | False | False | [11] |
+| 11 | 3 | + | sh | [11, 1231, 1451, 27513380267, 57791106511403] | [11, 1231, 1451, 27513380267, 57791106511403] | False | False | [11] |
+| 11 | 3 | + | (X+2)sh | [11, 17, 1231, 1451, 27513380267, 57791106511403] | [11, 1231, 1451, 27513380267, 57791106511403] | False | False | [11] |
+| 11 | 3 | + | (X-2)sh | [11, 1231, 1451, 27513380267, 57791106511403] | [11, 1231, 1451, 27513380267, 57791106511403] | False | False | [11] |
+| 11 | 3 | - | sh | [5, 11, 41, 103, 421, 1451, 8002872193, 27513380267] | [5, 11, 41, 103, 421, 1451, 8002872193, 27513380267] | False | False | [11] |
+| 11 | 3 | - | (X+2)sh | [5, 11, 17, 41, 103, 421, 1451, 8002872193, 27513380267] | [5, 11, 41, 103, 421, 1451, 8002872193, 27513380267] | False | False | [11] |
+| 11 | 3 | - | (X-2)sh | [5, 11, 41, 103, 421, 1451, 8002872193, 27513380267] | [5, 11, 41, 103, 421, 1451, 8002872193, 27513380267] | False | False | [11] |
+| 11 | 4 | + | sh | below F_k: [11, 107]; rough part square: False | [11, 107] (below F_k) | False | False | [11] |
+| 11 | 4 | + | (X+2)sh | below F_k: [11, 17, 107]; rough part square: False | [11, 107] (below F_k) | False | False | [11] |
+| 11 | 4 | + | (X-2)sh | below F_k: [11, 107]; rough part square: False | [11, 107] (below F_k) | False | False | [11] |
+| 11 | 4 | - | sh | below F_k: [5, 11, 107]; rough part square: False | [5, 11, 107] (below F_k) | False | False | [11] |
+| 11 | 4 | - | (X+2)sh | below F_k: [5, 11, 17, 107]; rough part square: False | [5, 11, 107] (below F_k) | False | False | [11] |
+| 11 | 4 | - | (X-2)sh | below F_k: [5, 11, 107]; rough part square: False | [5, 11, 107] (below F_k) | False | False | [11] |
+| 11 | 5 | + | sh | below F_k: [11, 47, 107, 743, 1187, 1451]; rough part square: False | [11, 47, 107, 743, 1187, 1451] (below F_k) | False | False | [11] |
+| 11 | 5 | + | (X+2)sh | below F_k: [11, 17, 47, 107, 743, 1187, 1451]; rough part square: False | [11, 47, 107, 743, 1187, 1451] (below F_k) | False | False | [11] |
+| 11 | 5 | + | (X-2)sh | below F_k: [11, 47, 107, 743, 1187, 1451]; rough part square: False | [11, 47, 107, 743, 1187, 1451] (below F_k) | False | False | [11] |
+| 11 | 5 | - | sh | below F_k: [5, 11, 107, 1187, 1451]; rough part square: False | [5, 11, 107, 1187, 1451] (below F_k) | False | False | [11] |
+| 11 | 5 | - | (X+2)sh | below F_k: [5, 11, 17, 107, 1187, 1451]; rough part square: False | [5, 11, 107, 1187, 1451] (below F_k) | False | False | [11] |
+| 11 | 5 | - | (X-2)sh | below F_k: [5, 11, 107, 1187, 1451]; rough part square: False | [5, 11, 107, 1187, 1451] (below F_k) | False | False | [11] |
+| 11 | 6 | + | sh | below F_k: [11, 107, 1187, 1451]; rough part square: False | [11, 107, 1187, 1451] (below F_k) | False | False | [11] |
+| 11 | 6 | + | (X+2)sh | below F_k: [11, 17, 107, 1187, 1451]; rough part square: False | [11, 107, 1187, 1451] (below F_k) | False | False | [11] |
+| 11 | 6 | + | (X-2)sh | below F_k: [11, 107, 1187, 1451]; rough part square: False | [11, 107, 1187, 1451] (below F_k) | False | False | [11] |
+| 11 | 6 | - | sh | below F_k: [5, 11, 31, 41, 107, 257, 1187, 1451]; rough part square: False | [5, 11, 31, 41, 107, 257, 1187, 1451] (below F_k) | False | False | [11] |
+| 11 | 6 | - | (X+2)sh | below F_k: [5, 11, 17, 31, 41, 107, 257, 1187, 1451]; rough part square: False | [5, 11, 31, 41, 107, 257, 1187, 1451] (below F_k) | False | False | [11] |
+| 11 | 6 | - | (X-2)sh | below F_k: [5, 11, 31, 41, 107, 257, 1187, 1451]; rough part square: False | [5, 11, 31, 41, 107, 257, 1187, 1451] (below F_k) | False | False | [11] |
+| 12 | 1 | + | sh | [5, 43] | [43] | False | False | [] |
+| 12 | 1 | + | (X+2)sh | [5, 37, 43] | [43] | False | False | [] |
+| 12 | 1 | + | (X-2)sh | [7, 43] | [43] | False | False | [] |
+| 12 | 1 | - | sh | [7, 31] | [31] | False | False | [] |
+| 12 | 1 | - | (X+2)sh | [7, 31, 37] | [31] | False | False | [] |
+| 12 | 1 | - | (X-2)sh | [5, 31] | [31] | False | False | [] |
+| 12 | 2 | + | sh | [5, 11, 41, 53, 103, 157] | [11, 41, 53, 103, 157] | False | False | [] |
+| 12 | 2 | + | (X+2)sh | [5, 11, 37, 41, 53, 103, 157] | [11, 41, 53, 103, 157] | False | False | [] |
+| 12 | 2 | + | (X-2)sh | [7, 11, 41, 53, 103, 157] | [11, 41, 53, 103, 157] | False | False | [] |
+| 12 | 2 | - | sh | [7, 11, 157, 159871] | [11, 157, 159871] | False | False | [] |
+| 12 | 2 | - | (X+2)sh | [7, 11, 37, 157, 159871] | [11, 157, 159871] | False | False | [] |
+| 12 | 2 | - | (X-2)sh | [5, 11, 157, 159871] | [11, 157, 159871] | False | False | [] |
+| 12 | 3 | + | sh | [5, 11, 157, 331, 46384291007, 94093911532513] | [11, 157, 331, 46384291007, 94093911532513] | False | False | [] |
+| 12 | 3 | + | (X+2)sh | [5, 11, 37, 157, 331, 46384291007, 94093911532513] | [11, 157, 331, 46384291007, 94093911532513] | False | False | [] |
+| 12 | 3 | + | (X-2)sh | [7, 11, 157, 331, 46384291007, 94093911532513] | [11, 157, 331, 46384291007, 94093911532513] | False | False | [] |
+| 12 | 3 | - | sh | [7, 11, 157, 14802743, 1502862617, 46384291007] | [11, 157, 14802743, 1502862617, 46384291007] | False | False | [] |
+| 12 | 3 | - | (X+2)sh | [7, 11, 37, 157, 14802743, 1502862617, 46384291007] | [11, 157, 14802743, 1502862617, 46384291007] | False | False | [] |
+| 12 | 3 | - | (X-2)sh | [5, 11, 157, 14802743, 1502862617, 46384291007] | [11, 157, 14802743, 1502862617, 46384291007] | False | False | [] |
+| 12 | 4 | + | sh | below F_k: [5, 11, 157]; rough part square: False | [11, 157] (below F_k) | False | False | [] |
+| 12 | 4 | + | (X+2)sh | below F_k: [5, 11, 37, 157]; rough part square: False | [11, 157] (below F_k) | False | False | [] |
+| 12 | 4 | + | (X-2)sh | below F_k: [7, 11, 157]; rough part square: False | [11, 157] (below F_k) | False | False | [] |
+| 12 | 4 | - | sh | below F_k: [7, 11, 157]; rough part square: False | [11, 157] (below F_k) | False | False | [] |
+| 12 | 4 | - | (X+2)sh | below F_k: [7, 11, 37, 157]; rough part square: False | [11, 157] (below F_k) | False | False | [] |
+| 12 | 4 | - | (X-2)sh | below F_k: [5, 11, 157]; rough part square: False | [11, 157] (below F_k) | False | False | [] |
+| 12 | 5 | + | sh | below F_k: [5, 11, 31, 41, 157]; rough part square: False | [11, 31, 41, 157] (below F_k) | False | False | [] |
+| 12 | 5 | + | (X+2)sh | below F_k: [5, 11, 31, 37, 41, 157]; rough part square: False | [11, 31, 41, 157] (below F_k) | False | False | [] |
+| 12 | 5 | + | (X-2)sh | below F_k: [7, 11, 31, 41, 157]; rough part square: False | [11, 31, 41, 157] (below F_k) | False | False | [] |
+| 12 | 5 | - | sh | below F_k: [7, 11, 157]; rough part square: False | [11, 157] (below F_k) | False | False | [] |
+| 12 | 5 | - | (X+2)sh | below F_k: [7, 11, 37, 157]; rough part square: False | [11, 157] (below F_k) | False | False | [] |
+| 12 | 5 | - | (X-2)sh | below F_k: [5, 11, 157]; rough part square: False | [11, 157] (below F_k) | False | False | [] |
+| 12 | 6 | + | sh | below F_k: [5, 11, 43, 157, 317, 1619, 3889, 4211]; rough part square: False | [11, 43, 157, 317, 1619, 3889, 4211] (below F_k) | False | False | [] |
+| 12 | 6 | + | (X+2)sh | below F_k: [5, 11, 37, 43, 157, 317, 1619, 3889, 4211]; rough part square: False | [11, 43, 157, 317, 1619, 3889, 4211] (below F_k) | False | False | [] |
+| 12 | 6 | + | (X-2)sh | below F_k: [7, 11, 43, 157, 317, 1619, 3889, 4211]; rough part square: False | [11, 43, 157, 317, 1619, 3889, 4211] (below F_k) | False | False | [] |
+| 12 | 6 | - | sh | below F_k: [7, 11, 157, 1619, 3889, 4211]; rough part square: False | [11, 157, 1619, 3889, 4211] (below F_k) | False | False | [] |
+| 12 | 6 | - | (X+2)sh | below F_k: [7, 11, 37, 157, 1619, 3889, 4211]; rough part square: False | [11, 157, 1619, 3889, 4211] (below F_k) | False | False | [] |
+| 12 | 6 | - | (X-2)sh | below F_k: [5, 11, 157, 1619, 3889, 4211]; rough part square: False | [11, 157, 1619, 3889, 4211] (below F_k) | False | False | [] |
+
+one gear below F_k outside the base gears (SL): 6
+  base 3, level 1, leg -, form sh: gear 11, J = [5, 11]
+  base 3, level 1, leg -, form (X+2)sh: gear 11, J = [11]
+  base 3, level 1, leg -, form (X-2)sh: gear 11, J = [5, 11]
+  base 7, level 1, leg +, form sh: gear 7, J = [5, 7]
+  base 7, level 1, leg +, form (X+2)sh: gear 7, J = [5, 7, 11]
+  base 7, level 1, leg +, form (X-2)sh: gear 7, J = [7]
+J inside the gears below F_k: 20
+  base 1, level 2, leg -, form sh: J = [5, 7, 11, 17]
+  base 1, level 2, leg -, form (X+2)sh: J = [5, 7, 11, 17]
+  base 1, level 2, leg -, form (X-2)sh: J = [5, 7, 11, 17]
+  base 2, level 1, leg +, form sh: J = [5, 7]
+  base 2, level 1, leg +, form (X+2)sh: J = [5]
+  base 2, level 1, leg +, form (X-2)sh: J = [7]
+  base 2, level 2, leg +, form sh: J = [7, 29, 47]
+  base 2, level 2, leg +, form (X+2)sh: J = [29, 47]
+  base 2, level 2, leg +, form (X-2)sh: J = [5, 7, 29, 47]
+  base 3, level 1, leg -, form sh: J = [5, 11]
+  base 3, level 1, leg -, form (X+2)sh: J = [11]
+  base 3, level 1, leg -, form (X-2)sh: J = [5, 11]
+  base 5, level 1, leg -, form sh: J = [5, 7, 13]
+  base 5, level 1, leg -, form (X+2)sh: J = [5, 7, 13]
+  base 5, level 1, leg -, form (X-2)sh: J = [5, 13]
+  base 7, level 1, leg +, form sh: J = [5, 7]
+  base 7, level 1, leg +, form (X+2)sh: J = [5, 7, 11]
+  base 7, level 1, leg +, form (X-2)sh: J = [7]
+  base 8, level 1, leg +, form sh: J = [11, 13]
+  base 8, level 1, leg +, form (X+2)sh: J = [11, 13]
+gears of X of odd exponent missing from J of the shadow: 0
+
+## R: the rows in hand, bases 1..12, rows below 3000000, levels 1..14: 177 rows
+
+Laws decided by the slot: J of the law inside the gears of the slot (tested on the integer F with the slot gears, 2 and 3 divided out: the rest a square).
+
+| base | r | level | leg | side | tower prime of its level | slot | factorization | kind | laws decided by the slot (value ok) |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 53 | 2 | - | - | True | 55 | 5 * 11 | floor | X+2, X-2, X+2*X-2 |
+| 1 | 197 | 1 | - | - | True | 199 | 199 | twin | X+2, X-2, X+2*X-2 |
+| 1 | 199 | 1 | + | + | True | -197 | -197 | twin | X+2, X-2, X+2*X-2 |
+| 1 | 487 | 3 | + | + | True | -485 | -5 * 97 | floor | X+2, X-2, X+2*X-2 |
+| 1 | 4373 | 5 | - | - | True | 4375 | 5^4 * 7 | floor | X+2, X-2, X+2*X-2 |
+| 1 | 10853 | 3 | - | - | True | 10855 | 5 * 13 * 167 | third | X+2, X-2, X+2*X-2 |
+| 1 | 32887 | 3 | + | + | True | -32885 | -5 * 6577 | third | X+2, X-2, X+2*X-2 |
+| 1 | 39367 | 7 | + | + | True | -39365 | -5 * 7873 | floor | X+2, X-2, X+2*X-2 |
+| 1 | 47791 | 3 | + | + | True | -47789 | -7 * 6827 | third | X+2, X-2, X+2*X-2 |
+| 1 | 146449 | 2 | - | + | True | -146447 | -7 * 20921 | third | X+2, X-2, X+2*X-2 |
+| 1 | 244781 | 3 | - | - | True | 244783 | 7 * 11^2 * 17^2 | floor | X+2, X-2, X+2*X-2 |
+| 1 | 1573183 | 5 | + | + | True | -1573181 | -19 * 82799 | third | X+2, X-2, X+2*X-2 |
+| 2 | 19 | 1 | - | + | True | -17 | -17 | twin |  |
+| 2 | 53 | 2 | - | - | True | 55 | 5 * 11 | floor | X-2 |
+| 2 | 89 | 1 | - | - | True | 91 | 7 * 13 | floor | X+2 |
+| 2 | 163 | 2 | + | + | True | -161 | -7 * 23 | floor | X+2 |
+| 2 | 487 | 4 | - | + | True | -485 | -5 * 97 | floor | X-2 |
+| 2 | 1459 | 5 | - | + | True | -1457 | -31 * 47 | floor |  |
+| 2 | 1693 | 1 | + | + | True | -1691 | -19 * 89 | third | X+2*X-2*sh |
+| 2 | 1889 | 2 | - | - | True | 1891 | 31 * 61 | third |  |
+| 2 | 2917 | 5 | + | + | True | -2915 | -5 * 11 * 53 | floor | X-2 |
+| 2 | 13121 | 7 | - | - | True | 13123 | 11 * 1193 | floor |  |
+| 2 | 21871 | 6 | + | + | True | -21869 | -19 * 1151 | floor |  |
+| 2 | 48383 | 2 | - | - | True | 48385 | 5 * 9677 | third | X-2 |
+| 2 | 65609 | 7 | - | - | True | 65611 | 7^2 * 13 * 103 | floor | X+2 |
+| 2 | 500579 | 4 | - | - | True | 500581 | 383 * 1307 | third |  |
+| 2 | 733373 | 5 | - | - | True | 733375 | 5^3 * 5867 | third | X-2 |
+| 2 | 885977 | 3 | + | - | True | 885979 | 29 * 137 * 223 | third |  |
+| 3 | 53 | 1 | - | - | True | 55 | 5 * 11 | floor | X+2, X-2, X+2*X-2, sh, X+2*sh, X-2*sh, X+2*X-2*sh |
+| 3 | 109 | 1 | - | + | True | -107 | -107 | twin | X-2 |
+| 3 | 1459 | 4 | + | + | True | -1457 | -31 * 47 | floor | X-2 |
+| 3 | 2269 | 2 | - | + | True | -2267 | -2267 | twin | X-2 |
+| 3 | 3079 | 2 | + | + | True | -3077 | -17 * 181 | third | X-2 |
+| 3 | 4373 | 2 | - | - | True | 4375 | 5^4 * 7 | floor | X+2, X-2, X+2*X-2 |
+| 3 | 5779 | 1 | + | + | True | -5777 | -53 * 109 | third | X-2, sh, X-2*sh |
+| 3 | 19441 | 2 | - | + | True | -19439 | -7 * 2777 | third | X-2 |
+| 3 | 52489 | 6 | + | + | True | -52487 | -73 * 719 | floor | X-2 |
+| 3 | 58321 | 4 | + | + | True | -58319 | -29 * 2011 | third | X-2 |
+| 3 | 59779 | 3 | + | + | True | -59777 | -23^2 * 113 | floor | X-2 |
+| 3 | 183709 | 6 | + | + | True | -183707 | -183707 | twin | X-2 |
+| 3 | 1277209 | 5 | + | + | True | -1277207 | -1277207 | twin | X-2 |
+| 3 | 2716253 | 8 | - | - | True | 2716255 | 5 * 167 * 3253 | floor | X+2, X-2, X+2*X-2 |
+| 4 | 17 | 1 | + | - | True | 19 | 19 | twin |  |
+| 4 | 109 | 2 | - | + | True | -107 | -107 | twin |  |
+| 4 | 163 | 3 | + | + | True | -161 | -7 * 23 | floor |  |
+| 4 | 487 | 4 | - | + | True | -485 | -5 * 97 | floor |  |
+| 4 | 647 | 3 | + | - | True | 649 | 11 * 59 | floor | X-2 |
+| 4 | 809 | 1 | + | - | True | 811 | 811 | twin |  |
+| 4 | 1459 | 4 | - | + | True | -1457 | -31 * 47 | floor |  |
+| 4 | 2917 | 5 | - | + | True | -2915 | -5 * 11 * 53 | floor | X-2 |
+| 4 | 8747 | 6 | - | - | True | 8749 | 13 * 673 | floor | X+2 |
+| 4 | 13751 | 1 | - | - | True | 13753 | 17 * 809 | third |  |
+| 4 | 125063 | 3 | - | - | True | 125065 | 5 * 25013 | third |  |
+| 4 | 138511 | 4 | + | + | True | -138509 | -7 * 47 * 421 | floor |  |
+| 4 | 212869 | 5 | - | + | True | -212867 | -212867 | twin |  |
+| 4 | 333719 | 3 | - | - | True | 333721 | 333721 | twin |  |
+| 4 | 472393 | 8 | + | + | True | -472391 | -472391 | twin |  |
+| 4 | 1062881 | 11 | + | - | True | 1062883 | 353 * 3011 | floor |  |
+| 5 | 17 | 1 | + | - | True | 19 | 19 | twin | X+2 |
+| 5 | 53 | 2 | - | - | True | 55 | 5 * 11 | floor | X+2 |
+| 5 | 71 | 1 | - | - | True | 73 | 73 | twin | X+2 |
+| 5 | 163 | 3 | - | + | True | -161 | -7 * 23 | floor | X+2, X-2, X+2*X-2 |
+| 5 | 379 | 1 | - | + | True | -377 | -13 * 29 | third | X+2 |
+| 5 | 1583 | 1 | + | - | True | 1585 | 5 * 317 | third | X+2 |
+| 5 | 3727 | 3 | + | + | True | -3725 | -5^2 * 149 | floor | X+2 |
+| 5 | 10639 | 2 | + | + | True | -10637 | -11 * 967 | third | X+2 |
+| 5 | 12959 | 2 | - | - | True | 12961 | 13 * 997 | third | X+2 |
+| 5 | 13121 | 7 | + | - | True | 13123 | 11 * 1193 | floor | X+2 |
+| 5 | 39367 | 8 | + | + | True | -39365 | -5 * 7873 | floor | X+2 |
+| 5 | 87481 | 6 | - | + | True | -87479 | -7 * 12497 | third | X+2, X-2, X+2*X-2 |
+| 5 | 174959 | 6 | - | - | True | 174961 | 23 * 7607 | third | X+2 |
+| 5 | 196831 | 8 | + | + | True | -196829 | -149 * 1321 | floor | X+2 |
+| 5 | 394633 | 4 | - | + | True | -394631 | -394631 | twin | X+2 |
+| 6 | 53 | 2 | + | - | True | 55 | 5 * 11 | floor |  |
+| 6 | 89 | 1 | - | - | True | 91 | 7 * 13 | floor |  |
+| 6 | 109 | 2 | - | + | True | -107 | -107 | twin |  |
+| 6 | 163 | 2 | + | + | True | -161 | -7 * 23 | floor |  |
+| 6 | 523 | 1 | - | + | True | -521 | -521 | twin |  |
+| 6 | 1567 | 2 | - | + | True | -1565 | -5 * 313 | third |  |
+| 6 | 1619 | 3 | + | - | True | 1621 | 1621 | twin |  |
+| 6 | 2917 | 5 | + | + | True | -2915 | -5 * 11 * 53 | floor |  |
+| 6 | 4373 | 4 | + | - | True | 4375 | 5^4 * 7 | floor |  |
+| 6 | 8747 | 6 | + | - | True | 8749 | 13 * 673 | floor |  |
+| 6 | 13121 | 6 | + | - | True | 13123 | 11 * 1193 | floor |  |
+| 6 | 17497 | 6 | - | + | True | -17495 | -5 * 3499 | floor |  |
+| 6 | 46549 | 1 | + | + | True | -46547 | -89 * 523 | third |  |
+| 6 | 144341 | 7 | - | - | True | 144343 | 19 * 71 * 107 | floor | X+2 |
+| 6 | 244943 | 6 | - | - | True | 244945 | 5 * 48989 | third |  |
+| 6 | 459271 | 7 | + | + | True | -459269 | -61 * 7529 | floor |  |
+| 6 | 866053 | 8 | + | + | True | -866051 | -866051 | twin |  |
+| 6 | 2480057 | 9 | + | - | True | 2480059 | 397 * 6247 | floor |  |
+| 7 | 37 | 1 | + | + | True | -35 | -5 * 7 | floor | X-2, sh, X-2*sh |
+| 7 | 487 | 2 | - | + | True | -485 | -5 * 97 | third | X-2 |
+| 7 | 1999 | 1 | + | + | True | -1997 | -1997 | twin |  |
+| 7 | 4373 | 5 | - | - | True | 4375 | 5^4 * 7 | floor | X-2 |
+| 7 | 23327 | 5 | - | - | True | 23329 | 41 * 569 | floor |  |
+| 7 | 39367 | 7 | - | + | True | -39365 | -5 * 7873 | floor | X-2 |
+| 7 | 73961 | 1 | - | - | True | 73963 | 37 * 1999 | third |  |
+| 7 | 91369 | 4 | - | + | True | -91367 | -91367 | twin |  |
+| 7 | 129763 | 5 | + | + | True | -129761 | -17^2 * 449 | floor |  |
+| 7 | 156007 | 5 | - | + | True | -156005 | -5 * 41 * 761 | floor | X-2 |
+| 7 | 314927 | 8 | + | - | True | 314929 | 31 * 10159 | floor |  |
+| 7 | 1062881 | 11 | - | - | True | 1062883 | 353 * 3011 | floor |  |
+| 7 | 1456541 | 8 | + | - | True | 1456543 | 11 * 17 * 7789 | floor | X+2 |
+| 8 | 17 | 1 | + | - | True | 19 | 19 | twin | X+2 |
+| 8 | 19 | 1 | - | + | True | -17 | -17 | twin | X+2 |
+| 8 | 53 | 2 | - | - | True | 55 | 5 * 11 | floor | X+2 |
+| 8 | 73 | 1 | + | + | True | -71 | -71 | twin | X+2 |
+| 8 | 89 | 1 | + | - | True | 91 | 7 * 13 | floor | X+2 |
+| 8 | 647 | 3 | + | - | True | 649 | 11 * 59 | floor | X+2 |
+| 8 | 1459 | 5 | - | + | True | -1457 | -31 * 47 | floor | X+2 |
+| 8 | 2377 | 2 | - | + | True | -2375 | -5^3 * 19 | floor | X+2 |
+| 8 | 5813 | 1 | - | - | True | 5815 | 5 * 1163 | third | X+2 |
+| 8 | 13121 | 7 | + | - | True | 13123 | 11 * 1193 | floor | X+2 |
+| 8 | 21871 | 5 | + | + | True | -21869 | -19 * 1151 | floor | X+2 |
+| 8 | 39367 | 8 | + | + | True | -39365 | -5 * 7873 | floor | X+2 |
+| 8 | 50543 | 4 | + | - | True | 50545 | 5 * 11 * 919 | third | X+2 |
+| 8 | 52489 | 5 | - | + | True | -52487 | -73 * 719 | floor | X+2 |
+| 8 | 86993 | 4 | + | - | True | 86995 | 5 * 127 * 137 | floor | X+2 |
+| 8 | 87481 | 6 | - | + | True | -87479 | -7 * 12497 | third | X+2 |
+| 8 | 310553 | 6 | + | - | True | 310555 | 5 * 7 * 19 * 467 | floor | X+2 |
+| 8 | 459271 | 6 | + | + | True | -459269 | -61 * 7529 | third | X+2 |
+| 8 | 572833 | 3 | + | + | True | -572831 | -7 * 19 * 59 * 73 | floor | X+2 |
+| 8 | 1062881 | 11 | + | - | True | 1062883 | 353 * 3011 | floor | X+2 |
+| 9 | 17 | 1 | - | - | True | 19 | 19 | twin |  |
+| 9 | 19 | 1 | - | + | True | -17 | -17 | twin |  |
+| 9 | 487 | 1 | - | + | True | -485 | -5 * 97 | third |  |
+| 9 | 4373 | 6 | + | - | True | 4375 | 5^4 * 7 | floor | X+2 |
+| 9 | 8747 | 4 | - | - | True | 8749 | 13 * 673 | third | X-2 |
+| 9 | 13121 | 7 | - | - | True | 13123 | 11 * 1193 | floor |  |
+| 9 | 17497 | 6 | - | + | True | -17495 | -5 * 3499 | floor |  |
+| 9 | 39367 | 7 | + | + | True | -39365 | -5 * 7873 | floor |  |
+| 9 | 131221 | 7 | + | + | True | -131219 | -11 * 79 * 151 | floor |  |
+| 9 | 157303 | 1 | + | + | True | -157301 | -17 * 19 * 487 | third |  |
+| 9 | 1440883 | 2 | - | + | True | -1440881 | -13 * 23 * 61 * 79 | third | X-2 |
+| 9 | 2217617 | 7 | - | - | True | 2217619 | 137 * 16187 | third |  |
+| 10 | 19 | 1 | + | + | True | -17 | -17 | twin |  |
+| 10 | 37 | 1 | + | + | True | -35 | -5 * 7 | floor |  |
+| 10 | 53 | 2 | + | - | True | 55 | 5 * 11 | floor |  |
+| 10 | 107 | 1 | - | - | True | 109 | 109 | twin |  |
+| 10 | 163 | 2 | + | + | True | -161 | -7 * 23 | floor |  |
+| 10 | 307 | 1 | + | + | True | -305 | -5 * 61 | third |  |
+| 10 | 487 | 4 | + | + | True | -485 | -5 * 97 | floor |  |
+| 10 | 757 | 2 | - | + | True | -755 | -5 * 151 | third |  |
+| 10 | 2017 | 1 | - | + | True | -2015 | -5 * 13 * 31 | third | X+2 |
+| 10 | 2917 | 5 | - | + | True | -2915 | -5 * 11 * 53 | floor |  |
+| 10 | 32833 | 2 | - | + | True | -32831 | -32831 | twin |  |
+| 10 | 37907 | 5 | - | - | True | 37909 | 167 * 227 | floor |  |
+| 10 | 39367 | 8 | - | + | True | -39365 | -5 * 7873 | floor |  |
+| 10 | 1050083 | 3 | - | - | True | 1050085 | 5 * 103 * 2039 | third |  |
+| 10 | 1220347 | 8 | + | + | True | -1220345 | -5 * 7^2 * 17 * 293 | floor |  |
+| 10 | 1484243 | 4 | - | - | True | 1484245 | 5 * 7 * 42407 | third |  |
+| 10 | 2480057 | 10 | - | - | True | 2480059 | 397 * 6247 | floor |  |
+| 11 | 19 | 1 | + | + | True | -17 | -17 | twin | X+2, X-2, X+2*X-2 |
+| 11 | 3889 | 4 | + | + | True | -3887 | -13^2 * 23 | floor | X-2 |
+| 11 | 13121 | 7 | - | - | True | 13123 | 11 * 1193 | floor | X-2 |
+| 11 | 15121 | 1 | + | + | True | -15119 | -13 * 1163 | third | X-2 |
+| 11 | 17497 | 6 | + | + | True | -17495 | -5 * 3499 | floor | X-2 |
+| 11 | 88937 | 5 | - | - | True | 88939 | 19 * 31 * 151 | floor | X-2 |
+| 11 | 115183 | 4 | + | + | True | -115181 | -11 * 37 * 283 | floor | X-2 |
+| 11 | 129277 | 4 | + | + | True | -129275 | -5^2 * 5171 | third | X-2 |
+| 11 | 287297 | 1 | - | - | True | 287299 | 19 * 15121 | third | X-2 |
+| 11 | 1062881 | 10 | - | - | True | 1062883 | 353 * 3011 | floor | X-2 |
+| 11 | 2367793 | 5 | - | + | True | -2367791 | -41 * 57751 | third | X-2 |
+| 12 | 17 | 1 | - | - | True | 19 | 19 | twin |  |
+| 12 | 53 | 2 | - | - | True | 55 | 5 * 11 | floor |  |
+| 12 | 233 | 1 | + | - | True | 235 | 5 * 47 | third |  |
+| 12 | 1459 | 5 | - | + | True | -1457 | -31 * 47 | floor |  |
+| 12 | 1601 | 1 | + | - | True | 1603 | 7 * 229 | third |  |
+| 12 | 4861 | 3 | + | + | True | -4859 | -43 * 113 | floor |  |
+| 12 | 7451 | 3 | - | - | True | 7453 | 29 * 257 | third |  |
+| 12 | 8747 | 6 | - | - | True | 8749 | 13 * 673 | floor |  |
+| 12 | 21943 | 1 | - | + | True | -21941 | -37 * 593 | third | X+2 |
+| 12 | 27541 | 2 | - | + | True | -27539 | -27539 | twin |  |
+| 12 | 58321 | 5 | + | + | True | -58319 | -29 * 2011 | third |  |
+| 12 | 115183 | 5 | - | + | True | -115181 | -11 * 37 * 283 | floor | X+2 |
+| 12 | 1062881 | 10 | - | - | True | 1062883 | 353 * 3011 | floor |  |
+
+rows 177; not a tower prime of their level: 0; kinds: twin 33 / floor stop 93 / third kind 51; a decided law failing at a row (a closed cell or class holding a row): 0
+
