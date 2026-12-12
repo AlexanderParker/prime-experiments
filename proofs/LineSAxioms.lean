@@ -93,6 +93,7 @@ import LineSK89Deep
 import LineSK90Base
 import LineSK91Floor
 import LineSK92Block
+import LineSK93Gears
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1352,3 +1353,24 @@ import LineSK92Block
 #print axioms LineS.ray_center_big
 #print axioms LineS.ray_unblocked
 #print axioms LineS.ray_blocked_iff
+-- LineSK93Gears: 20 theorems
+#print axioms LineS.member_six
+#print axioms LineS.minFac_ge_five
+#print axioms LineS.composite_strike
+#print axioms LineS.d_blocked
+#print axioms LineS.crt_pair
+#print axioms LineS.sq_dvd_not_prime
+#print axioms LineS.gear_above
+#print axioms LineS.coprime_sq_gear
+#print axioms LineS.pos_six
+#print axioms LineS.d_classes
+#print axioms LineS.d_prime
+#print axioms LineS.line_class_need
+#print axioms LineS.prime_eq_gear
+#print axioms LineS.twin_iff_gears
+#print axioms LineS.multiple_twin
+#print axioms LineS.side_clear
+#print axioms LineS.basin_clear
+#print axioms LineS.stack_prime
+#print axioms LineS.stack_witness
+#print axioms LineS.stack_iff

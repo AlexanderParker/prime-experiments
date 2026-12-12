@@ -1,0 +1,52 @@
+# Q1: bases 1..6, levels 1, 2: prime factors of both legs; class mod 3^(k+1); 36n^2-4 square mod q; q mod 3
+n=1 k=1 leg -1 = 197 = 197 [mod 3^2: -1; sq: False; q mod 3: 2; ok: True]
+n=1 k=1 leg +1 = 199 = 199 [mod 3^2: +1; sq: True; q mod 3: 1; ok: True]
+n=1 k=2 leg -1 = 7761797 = 53 [mod 3^3: -1; sq: False; q mod 3: 2; ok: True] * 146449 [mod 3^3: +1; sq: True; q mod 3: 1; ok: True]
+n=1 k=2 leg +1 = 7761799 = 7761799 [mod 3^3: +1; sq: True; q mod 3: 1; ok: True]
+n=2 k=1 leg -1 = 1691 = 19 [mod 3^2: +1; sq: True; q mod 3: 1; ok: True] * 89 [mod 3^2: -1; sq: False; q mod 3: 2; ok: True]
+n=2 k=1 leg +1 = 1693 = 1693 [mod 3^2: +1; sq: True; q mod 3: 1; ok: True]
+n=2 k=2 leg -1 = 4843960811 = 53 [mod 3^3: -1; sq: False; q mod 3: 2; ok: True] * 1889 [mod 3^3: -1; sq: False; q mod 3: 2; ok: True] * 48383 [mod 3^3: -1; sq: False; q mod 3: 2; ok: True]
+n=2 k=2 leg +1 = 4843960813 = 163 [mod 3^3: +1; sq: True; q mod 3: 1; ok: True] * 29717551 [mod 3^3: +1; sq: True; q mod 3: 1; ok: True]
+n=3 k=1 leg -1 = 5777 = 53 [mod 3^2: -1; sq: False; q mod 3: 2; ok: True] * 109 [mod 3^2: +1; sq: True; q mod 3: 1; ok: True]
+n=3 k=1 leg +1 = 5779 = 5779 [mod 3^2: +1; sq: True; q mod 3: 1; ok: True]
+n=3 k=2 leg -1 = 192900153617 = 2269 [mod 3^3: +1; sq: True; q mod 3: 1; ok: True] * 4373 [mod 3^3: -1; sq: False; q mod 3: 2; ok: True] * 19441 [mod 3^3: +1; sq: True; q mod 3: 1; ok: True]
+n=3 k=2 leg +1 = 192900153619 = 3079 [mod 3^3: +1; sq: True; q mod 3: 1; ok: True] * 62650261 [mod 3^3: +1; sq: True; q mod 3: 1; ok: True]
+n=4 k=1 leg -1 = 13751 = 13751 [mod 3^2: -1; sq: False; q mod 3: 2; ok: True]
+n=4 k=1 leg +1 = 13753 = 17 [mod 3^2: -1; sq: False; q mod 3: 2; ok: True] * 809 [mod 3^2: -1; sq: False; q mod 3: 2; ok: True]
+n=4 k=2 leg -1 = 2600743873751 = 109 [mod 3^3: +1; sq: True; q mod 3: 1; ok: True] * 23860035539 [mod 3^3: -1; sq: False; q mod 3: 2; ok: True]
+n=4 k=2 leg +1 = 2600743873753 = 2600743873753 [mod 3^3: +1; sq: True; q mod 3: 1; ok: True]
+n=5 k=1 leg -1 = 26909 = 71 [mod 3^2: -1; sq: False; q mod 3: 2; ok: True] * 379 [mod 3^2: +1; sq: True; q mod 3: 1; ok: True]
+n=5 k=1 leg +1 = 26911 = 17 [mod 3^2: -1; sq: False; q mod 3: 2; ok: True] * 1583 [mod 3^2: -1; sq: False; q mod 3: 2; ok: True]
+n=5 k=2 leg -1 = 19486825290269 = 53 [mod 3^3: -1; sq: False; q mod 3: 2; ok: True] * 12959 [mod 3^3: -1; sq: False; q mod 3: 2; ok: True] * 28372247 [mod 3^3: -1; sq: False; q mod 3: 2; ok: True]
+n=5 k=2 leg +1 = 19486825290271 = 10639 [mod 3^3: +1; sq: True; q mod 3: 1; ok: True] * 1831640689 [mod 3^3: +1; sq: True; q mod 3: 1; ok: True]
+n=6 k=1 leg -1 = 46547 = 89 [mod 3^2: -1; sq: False; q mod 3: 2; ok: True] * 523 [mod 3^2: +1; sq: True; q mod 3: 1; ok: True]
+n=6 k=1 leg +1 = 46549 = 46549 [mod 3^2: +1; sq: True; q mod 3: 1; ok: True]
+n=6 k=2 leg -1 = 100856310378947 = 109 [mod 3^3: +1; sq: True; q mod 3: 1; ok: True] * 1567 [mod 3^3: +1; sq: True; q mod 3: 1; ok: True] * 590483249 [mod 3^3: -1; sq: False; q mod 3: 2; ok: True]
+n=6 k=2 leg +1 = 100856310378949 = 53 [mod 3^3: -1; sq: False; q mod 3: 2; ok: True] * 163 [mod 3^3: +1; sq: True; q mod 3: 1; ok: True] * 11674535291 [mod 3^3: -1; sq: False; q mod 3: 2; ok: True]
+# Q1 exceptions: 0
+# Q2: gears 5 <= q < 200 cleared by the side law from the tower of 6n (q | 9n^2-1, or character mismatch)
+# gears below 200: 44
+n=1 | cleared 21: [13, 17, 19, 23, 37, 41, 43, 47, 61, 67, 71, 89, 109, 113, 137, 139, 157, 163, 167, 181, 191] | Legendre form agrees: True | least gear not cleared: 5
+n=2 | cleared 17: [5, 7, 17, 23, 29, 37, 59, 61, 79, 103, 107, 131, 149, 151, 173, 181, 193] | Legendre form agrees: True | least gear not cleared: 11
+n=3 | cleared 24: [5, 7, 11, 13, 29, 37, 41, 43, 59, 67, 71, 73, 89, 97, 101, 103, 127, 131, 149, 157, 163, 179, 191, 193] | Legendre form agrees: True | least gear not cleared: 17
+n=4 | cleared 20: [7, 11, 13, 19, 37, 41, 47, 53, 59, 61, 71, 97, 103, 107, 113, 131, 149, 151, 197, 199] | Legendre form agrees: True | least gear not cleared: 5
+n=5 | cleared 20: [5, 7, 11, 19, 37, 47, 73, 79, 97, 101, 107, 109, 113, 127, 137, 139, 151, 167, 173, 179] | Legendre form agrees: True | least gear not cleared: 13
+n=6 | cleared 20: [11, 13, 17, 19, 23, 29, 31, 41, 43, 59, 61, 73, 79, 101, 113, 131, 137, 149, 173, 179] | Legendre form agrees: True | least gear not cleared: 5
+# Q3: centers M = 18w, w = 1..15: least gear, q^2 > M + 1?, both members prime?
+w=1 M=18 | M-1 = {17: 1} | M+1 = {19: 1} | least gear 17 | q^2 > M+1: True | twin: True
+w=2 M=36 | M-1 = {5: 1, 7: 1} | M+1 = {37: 1} | least gear 5 | q^2 > M+1: False | twin: False
+w=3 M=54 | M-1 = {53: 1} | M+1 = {5: 1, 11: 1} | least gear 5 | q^2 > M+1: False | twin: False
+w=4 M=72 | M-1 = {71: 1} | M+1 = {73: 1} | least gear 71 | q^2 > M+1: True | twin: True
+w=5 M=90 | M-1 = {89: 1} | M+1 = {7: 1, 13: 1} | least gear 7 | q^2 > M+1: False | twin: False
+w=6 M=108 | M-1 = {107: 1} | M+1 = {109: 1} | least gear 107 | q^2 > M+1: True | twin: True
+w=7 M=126 | M-1 = {5: 3} | M+1 = {127: 1} | least gear 5 | q^2 > M+1: False | twin: False
+w=8 M=144 | M-1 = {11: 1, 13: 1} | M+1 = {5: 1, 29: 1} | least gear 5 | q^2 > M+1: False | twin: False
+w=9 M=162 | M-1 = {7: 1, 23: 1} | M+1 = {163: 1} | least gear 7 | q^2 > M+1: False | twin: False
+w=10 M=180 | M-1 = {179: 1} | M+1 = {181: 1} | least gear 179 | q^2 > M+1: True | twin: True
+w=11 M=198 | M-1 = {197: 1} | M+1 = {199: 1} | least gear 197 | q^2 > M+1: True | twin: True
+w=12 M=216 | M-1 = {5: 1, 43: 1} | M+1 = {7: 1, 31: 1} | least gear 5 | q^2 > M+1: False | twin: False
+w=13 M=234 | M-1 = {233: 1} | M+1 = {5: 1, 47: 1} | least gear 5 | q^2 > M+1: False | twin: False
+w=14 M=252 | M-1 = {251: 1} | M+1 = {11: 1, 23: 1} | least gear 11 | q^2 > M+1: False | twin: False
+w=15 M=270 | M-1 = {269: 1} | M+1 = {271: 1} | least gear 269 | q^2 > M+1: True | twin: True
+# Q4: centers M <= 10^6 divisible by every gear q with q^2 <= M + 1
+# Q4 centers: [6, 12, 18, 30]

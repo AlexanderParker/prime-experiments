@@ -156,7 +156,7 @@ progression).
 | C19 (a ray no finite gear set covers carries a twin center at unboundedly many scales) | the ray of w is blocked from scale J on | 6 * 3^j * w, j >= J | gears with q^2 <= 6 * 3^j * w + 1. By `ray_blocked_iff` and the uncovered hypothesis, no finite list does it, so infinitely many gears, each striking on at most two classes of j mod ord_q(3) |
 | C20 (deep twins below F_j^2 at unboundedly many scales, windowFree) | the window columns of every scale j >= J are blocked | 6 * 3^j * w < F_j^2 | gears q <= F_j. The window bound gives q^2 <= M + 1 < F_j^2. Every one of them is below the floor, where depth does not reach a window column |
 | C21 (certFree n: twin columns on the legs of n at unboundedly many levels) | from level J on, at every level k, every prime p < F_k^2 dividing a leg of n has a partner member that is struck | the centers 6\|y\| whose member 1 - 6y is +-p for a window row p of n (the partner member is 1 + 6y) | gears q < F_k (`colOpen` fails), on the partner member only, since the row member is prime |
-| C22 (Loc(n) unbounded) | from level J on, no gear in [F_k, F_k^2) divides a leg of n | the tower of n at levels k >= J | on the legs, only gears >= F_k^2 (`prime_floor` already removes the gears below F_k); every gear acts at one level (`row_once`) |
+| C22 (Loc(n) unbounded) | from level J on, no gear in [F_k, F_k^2) divides a leg of n (session 132: this is a statement about where the leg factors lie, not a blocked statement; a level with both legs prime satisfies it and has no blocker) | the tower of n at levels k >= J | on the legs, only gears >= F_k^2 (`prime_floor` already removes the gears below F_k); every gear acts at one level (`row_once`) |
 
 ### 3.4 Part 2 (session131b_out.txt, in full)
 
@@ -276,7 +276,7 @@ The first 5 centers 6 * 33215 * t with M - 1 prime:
   - Way b: compute, per scale, the window columns surviving the gears below F_j, scale by scale with their gear masks.
   - What counts: a column located by its congruences to tower values.
 - **Idea 2: the window as a ray of rays.**
-  - Way a: the window columns of scale j are the rays of w < 2 * 3^j at scale j. Apply B3 class by class, and
+  - Way a: the window columns of scale j are the rays of w < 6 * 3^j - 2 at scale j (`window_eq`, K86; corrected in session 132). Apply B3 class by class, and
     determine which w classes mod small gears survive at all scales.
   - Way b: kernel: a w class that no gear below 3^(j/2) covers at scale j.
   - What counts: a w class that stays open at unboundedly many scales.
@@ -377,9 +377,9 @@ The first 5 centers 6 * 33215 * t with M - 1 prime:
 - So B and the line cannot be told apart modulo any finite set of gears, and B is blocked.
 
 **The exact object that stops it: local indistinguishability.**
-- Every law of the construction that speaks about finitely many gears at a time is shared by a blocked set.
+- Every law of the construction that speaks about finitely many gears at a time is shared by a blocked set. (Session 132: FALSE AS STATED for B; see section 10 and the repaired form A1 in `session132.md`.)
 - A law that forbids blocking must use a gear range that grows with the center.
-- K50-K92 hold exactly one growing-range law on centers: depth.
+- K50-K92 hold exactly one growing-range law on centers: depth. (Scope, session 132: this holds for laws that clear every gear below a growing bound. `gate_character` (K61) also acts on every gear at once, without a full range.)
   - `prime_floor`: no gear below F_k divides a level-k leg.
   - `gear_free_prime` / `window_deep`: a deep member below F_j^2 is prime.
   - The depth exclusion reaches sqrt(M + 1) only in the window. There, F_j >= sqrt(M + 1), which is why a deep window
@@ -430,7 +430,7 @@ The first 5 centers 6 * 33215 * t with M - 1 prime:
 - L92.4 (B4): a blocked line has infinitely many blockers, and above every bound a blocker outside any finite list, on
   M + 1 of a center with M - 1 prime. PROVED, `blocker_outside`.
 - L92.5 (local indistinguishability): the composite-member set satisfies E, E1 and K and is blocked from 0 on.
-  PROVED, written proof in section 5 (Dirichlet); kernel form is the next test.
+  WRITTEN (proof in section 5, Dirichlet); the kernel form is the next test. Session 132 relabels it from PROVED, the kernel label, and proves the symmetric form A1 in the kernel.
 
 ## 8. Open items
 
@@ -443,3 +443,22 @@ The first 5 centers 6 * 33215 * t with M - 1 prime:
 - `C:/dev/primes/proofs/LineSK92Block.lean`.
 - `session131_axioms.txt`: 1163 lines, 0 errors.
 - `session131b.py` and `session131b_out.txt`: the ray, the towers and the line. Factorizations are complete.
+
+## 10. Record notes from the check of session 131 (added in session 132)
+
+- **The sentence of section 5 is FALSE AS STATED for B.** The sentence: every law of the construction that speaks about
+  finitely many gears at a time is shared by a blocked set.
+  - Instance: `line_escape` with s = -1 is a finite-gear law (a center above N with M + 1 prime and no listed modulus
+    on either member). It holds on the line, and it fails on B, which has no center with M + 1 prime.
+  - Counterpoint: B was built for E, E1 (M - 1 prime) and K, and it satisfies those three.
+  - Adjudication: the sentence is general and B is one-sided, so it is FALSE AS STATED. The symmetric set D (at least
+    one member composite) has no such defect. The repaired form, with a definition of the class of laws, is A1 of
+    session 132, where it is PROVED in the kernel.
+- **The sentence was shown only for E, E1 and K.** A general form needs a definition of the class of laws, and A1
+  fixes one: classes modulo a modulus Q, with either member prime.
+- **The depth sentence has a scope.** It holds for laws that clear every gear below a growing bound. `gate_character`
+  (K61) also acts on every gear at once: a gear q not dividing X^2 - 4 divides a leg of the tower of X only if
+  (X^2 - 4 is a square mod q) iff (q = 1 mod 3).
+- **The C22 negation is not a blocked statement** (section 3.3), as noted in its row.
+- **C20 idea 2:** the window columns are w < 6 * 3^j - 2 (`window_eq`), corrected in section 4.
+- **L92.5 is relabelled WRITTEN.**

@@ -230,6 +230,7 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
 | C21 | A prime is a row of one base at one level at most; every finite set of distinct twin columns is carried by one base; windowFree and certFree at some base differ exactly in the order of "for every r" and "there is a base" | `row_once`, `finite_rows`, `window_finite`, `cert_finite`, LineSK90Base | the Chinese remainder step decides every finite stage and no infinite one; a law for one base must locate the window part W_j(n) of its own legs |
 | C22 | A prime p is a window row of base n at level j iff the point u of 6n at p has order 3^(j+1) or 2 * 3^(j+1) and p < F_j^2; a floor prime 6 * 3^j -+ 1 is a row only at levels <= j, on one side, and a window row exactly at levels k with j <= 2k + 1 | `window_order`, `floor_cap`, `floor_side`, `floor_window`, LineSK91Floor | a law for the located part must place the order of one point at primes below F_j^2 at unboundedly many levels; one prime serves one level of a base, and the conditions at different primes are joined freely |
 | C23 | No finite gear list blocks the line (even on centers with one member prime), a tower, or a ray with w = 0 mod the list; a list blocks a ray iff it divides a member at every scale; a blocked line has infinitely many blockers | `line_escape`, `line_unblocked`, `tower_unblocked`, `ray_blocked_iff`, `blocker_outside`, LineSK92Block | every law modulo finitely many gears is shared by the blocked set of centers with M + 1 composite; a law that forbids blocking must use a gear range growing with the center, and the only one in the kernel is depth |
+| C24 | The line without its twin centers is blocked and holds the line's classes modulo every Q with either member prime; twin iff every gear on a member has q^2 > M + 1; the side law clears half the gears from a whole tower; the stacked side law on a member is its primality | `d_blocked`, `d_classes`, `d_prime`, `line_class_need`, `twin_iff_gears`, `side_clear`, `basin_clear`, `stack_iff`, LineSK93Gears | a converging law must read the center through a growing modulus at no size cost; all-gears laws reach a member only through m \| leg(X), a congruence on X modulo the prime powers of m |
 
 ## 15. The shape of a law, and the missing object
 
@@ -332,3 +333,9 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
   - The four stop objects C19-C22 negate to sets blocked by infinitely many gears from a range that grows with the
     center. Every finite-gear law is shared by a blocked set (local indistinguishability).
   - Depth is the one growing-range law; it reaches sqrt(M + 1) only in the window, which is why the window returns.
+- Session 132 (K93): the all-gears laws (C24).
+  - Fixed-modulus reads cannot separate the line from the line without its twin centers (A1).
+  - Depth clears a full range at exponential size. The side law clears half the gears from a whole tower at no size,
+    and its stack on one member is that member's primality.
+  - The stop object is the incidence m | leg(X). The aligned center (both members on one base) is the one incidence
+    not read from m; it is the next test (DC).

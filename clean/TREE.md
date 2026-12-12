@@ -2141,6 +2141,15 @@
                                                                           shares every finite-gear law and is blocked.
                                                                           STRONG. Next: LI-D, depth carried to a second
                                                                           coordinate.
+                                                                        - Session 132 (`work/S/session132.md`): the laws
+                                                                          on every gear at once. PROVED (`LineSK93Gears`,
+                                                                          20 theorems): D (one member composite) is
+                                                                          blocked and holds the line's classes modulo
+                                                                          every Q with either member prime; twin iff
+                                                                          every gear on a member has q^2 > M + 1; side law
+                                                                          clears half the gears from a whole tower; the
+                                                                          stacked side law is primality (stack_iff).
+                                                                          STRONG. Next: DC, deep centers by a walk.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3192,6 +3201,14 @@
   5, 7, 13 at no level, 73 at level 1 of base 8 only; centers 6 * 33215 * t, t = 1..12: no G strike, 0 twins; t = 13
   and 19 are twin centers. Converging answer: no finite-gear law forbids blocking (the composite-member set shares
   them and is blocked); the one growing-range law is depth, which reaches sqrt(M + 1) only in the window. Next: LI-D.
+- 2026-12-12, session 132 (`work/S/session132.md`). The laws that act on every gear at once. Session 131 record
+  corrected (window_eq bound; L92.5 WRITTEN; the finite-gear sentence FALSE AS STATED for B, repaired as A1; depth
+  sentence scoped; C22 negation not a blocked statement). PROVED in the kernel (`proofs/LineSK93Gears`, 20 theorems,
+  2 definitions; audit 1183 lines, 0 errors): A1 d_blocked / d_classes / d_prime / line_class_need, A2 twin_iff_gears,
+  A3 multiple_twin, A4 side_clear / basin_clear, stack_prime / stack_witness / stack_iff. Written: depth costs size
+  (3 + 2 sqrt 2)^(3^k); the gear-product centers are 6, 12, 18, 30; side set infinite with constant range; A5. Check:
+  Q1 0 exceptions, Q2 21/17/24/20/20/20, Q3 twins at w = 1, 4, 6, 10, 11, 15, Q4 four centers. Converging answer: no
+  size-free law clears a growing range from both members; the stop object is the incidence m | leg(X). Next: DC.
 
 ## Law register
 

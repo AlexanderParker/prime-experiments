@@ -4,13 +4,13 @@ Updated: 2026-12-12. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 131).
+**S** (worked on the owner's go; records in `work/S/`, latest session 132).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK92`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C23.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK93`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C24.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1383,3 +1383,14 @@ now stands, the next test.)
     (written proof). A converging law must use a gear range that grows with the center; the only such law in
     K50-K92 is depth, which reaches sqrt(M + 1) only in the window.
   - Next: LI-D (session131.md section 5): LI in the kernel, then depth carried to a second coordinate.
+
+- 2026-12-12, session 132, line S (`work/S/session132.md`; kernel `proofs/LineSK93Gears`, 20 theorems, audit 1183
+  lines, 0 errors). The laws that act on every gear at once.
+  - The line without its twin centers (D) is blocked from 0 on and holds the line's classes modulo every Q, with either
+    member prime (PROVED). Twin iff every gear on a member has q^2 > M + 1 (PROVED).
+  - Depth clears every gear below F_k at size (3 + 2 sqrt 2)^(3^k) (written). The side law clears half the gears from a
+    whole tower at no size, with a constant range (PROVED, written). The stacked side law on a member is primality
+    (stack_iff, PROVED).
+  - No size-free law clears a growing range from both members. The stop object is the incidence m | leg(X), a
+    congruence on X modulo the prime powers of m.
+  - Next: DC (session132.md section 5): deep centers as T^k(X) = M mod M^2 - 1, and whether a walk builds X from M.
