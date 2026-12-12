@@ -4,13 +4,13 @@ Updated: 2026-12-12. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 137).
+**S** (worked on the owner's go; records in `work/S/`, latest session 138).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK98`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C29.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK99`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C30.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1460,3 +1460,15 @@ now stands, the next test.)
     (2, 11); LW FALSE AS STATED (9 of 26 trees end at a floor stop).
   - No converging law: the tower fixes the characters of X +- 2 only, the same at every level. Stop object: the open
     gear (outside X^2 - 4). Next: CL, the 3-power characters of the tower at its rows.
+- 2026-12-13, session 138, line S (`work/S/session138.md`; kernel `proofs/LineSK99Reach`, 26 theorems, audit 1358
+  theorems, 0 errors). The reach of the tower.
+  - PROVED: every fixed character is N = c y^d read at a row (`pow_class`). Order 2: X + 2, X - 2 as explicit squares
+    (W, V the products of the lower legs) and the shadow y (3y -+ 1) = y^4, y = T^(k-1)(X). Order 3: 3y -+ 1 = y^3,
+    3y^2 - 7 = (y^2 - 2)^3, 9 (y^2 -+ y - 1) = ((y -+ 2)(y +- 1))^3. Order 3^j: z^(3^j) - T^j(z) -+ 1. The root u of order
+    3^(k+1) is a 3^j-th power iff 3^(k+1+j) | r - 1. The slot fixes every character of r* modulo g.
+  - CL FALSE AS STATED: the cubic characters of X +- 2 and of the lower legs take two values at one row prime over two
+    bases (k = 1, r = 19; k = 2, r = 109; k = 3, r = 163). The record's trial reproduced in every count.
+  - Check: all roots modulo 906 primes (k = 1, 2, 3), 0 exceptions to every fixed law; every other candidate two values.
+  - No converging law: order 2 reaches the slot only jointly over the odd part of a fixed square (base gears, or the
+    shadow's gears of the size of T^(k-1)(X)); order 3 does not reach it (norm against ratio). Stop object: the odd part
+    of a fixed square. Next: SL, the small shadow.

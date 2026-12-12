@@ -363,3 +363,18 @@ with k. Refuted if each such character takes all three values on a class of 9 or
   `work/S/session137_axioms.txt`.
 - `C:/dev/primes/proofs/LineSK98Slot.lean` (and its object file).
 - `work/S/session136.md`: record points of section 12.
+
+## 12. Record points from the check of session 137 (applied in session 138)
+
+- The closed cells stand on the kernel, not on the table. In the check they are met by 3 rows (3, 5, +), 1 row
+  (11, 17, -), 1 row (7, 11, - leg), and three predicted classes have no row at this size: base 5, gear 7, + leg;
+  base 8, gear 23; base 9, gear 13, + leg.
+- Base 11, gear 17, - leg: by `leg_minus`, `three_char` and `slot_one_four`, the - leg rows with 17 in the slot have
+  r* = 1 mod 4 ((X + 2 | r) = (3 | r) = chi4(r*) and (17 | r) = (2 | 17) = 1). Added to the C3 class list; 0 rows at
+  this size.
+- `side_cell` holds for either sign e: its hypothesis g | 2 - e r does not tie e to the side of r. The statement as it
+  is: for a row r and a gear g = 1 mod 4 with X^2 - 4 = g c^2, if g divides 2 - r or 2 + r, then r = 1 mod 3 iff
+  (2 | g) = 1.
+- `tower_add_two`, `tower_sub_two` state that W and V exist; in the proofs they are the products of the lower legs:
+  T^k(X) + 2 = (X + 2) (prod over j < k of (T^j(X) - 1))^2 and T^k(X) - 2 = (X - 2) (prod over j < k of
+  (T^j(X) + 1))^2. Session 138 puts the explicit form in the kernel (`tower_add_prod`, `tower_sub_prod`, LineSK99).

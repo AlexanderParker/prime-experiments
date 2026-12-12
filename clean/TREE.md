@@ -2197,6 +2197,12 @@
                                                                                 square, side or leg cells close (base 3 gear 5 side +; base 11 gear 17 side -; base 7 gear 11 - leg); several gears
                                                                                 close joint classes only. Check: 177 rows, 0 exceptions; no fixed lower-leg character. LW of S136 FALSE AS STATED.
                                                                                 No converging law; stop object: the open gear (outside X^2 - 4). Next: CL, the 3-power characters.
+                                                                                - S138, the reach of the tower (child of S137, from its stop object: the open gear). FACT. PROVED
+                                                                                  (`proofs/LineSK99Reach`): every fixed character is N = c y^d at a row; order 2: X +- 2 (level-free) and the
+                                                                                  shadow y (3y -+ 1) (new at each level); orders 3^j: the cube of the value one level down, growing with the level;
+                                                                                  the root u is a 3^j-th power iff 3^(k+1+j) | r - 1; the slot carries order 2 by reciprocity, order 3 not (norm
+                                                                                  against ratio). CL FALSE AS STATED. Found: y^2 -+ y - 1 has the cubic character of 3. No converging law; stop
+                                                                                  object: the odd part of a fixed square. Next: SL, the small shadow.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3309,6 +3315,15 @@
   base_eleven_cell. Check: 177 rows of bases 1..12, 0 exceptions to the leg law, 0 of 352 slot-law pairs; closed cells
   exactly (3, 5, +), (11, 17, -), leg cells (3, 5, +), (7, 11, -); lower-leg characters not fixed; 22 floor-stop rows,
   0 with a closed-class gear. No converging law: the tower fixes the characters of X +- 2 only. Next: CL.
+
+- 2026-12-13, session 138 (`work/S/session138.md`). The reach of the tower. Session 137 record points applied (the
+  closed cells stand on the kernel; base 11 gear 17 - leg r* = 1 mod 4; side_cell for either e; W, V the products of
+  the lower legs). PROVED in the kernel (`proofs/LineSK99Reach`, 26 theorems; audit 1358 theorems, 0 errors): the
+  transfer step pow_class; the explicit tower squares; the cube laws cube_plus, cube_minus, cube_conj, quot_plus,
+  quot_minus; the shadow shadow_ls_plus, shadow_ls_minus; the 3-power laws pow_level, nine_plus, nine_minus; the root
+  law cyc_pow, root_depth, root_three; slot_pow. Check: all roots modulo 906 primes at levels 1..3, 0 exceptions to
+  every fixed law, every other candidate two values; the record's trial reproduced; test S both cubic values for 7
+  gears. CL FALSE AS STATED. No converging law; stop object the odd part of a fixed square. Next: SL.
 
 ## Law register
 
