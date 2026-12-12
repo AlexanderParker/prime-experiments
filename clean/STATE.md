@@ -4,13 +4,13 @@ Updated: 2026-12-12. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 135).
+**S** (worked on the owner's go; records in `work/S/`, latest session 136).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK96`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C27.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK97`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C28.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1437,3 +1437,15 @@ now stands, the next test.)
     members <= 19.
   - No converging law: the end of the walk is forced and unblockable, its height is not. Next: SH, the sink height of
     a row.
+- 2026-12-12, session 136, line S (`work/S/session136.md`; kernel `proofs/LineSK97Floor`, 30 theorems, audit 1303
+  blocks, 0 errors). The floor walk.
+  - PROVED: every floor walk of level k (prime steps, every column with |x| >= 3^k) ends at a twin column or a floor
+    stop (above the floor, not twin, each composite member a product of gears below F_k); floorSink n k fails iff every
+    maximal floor walk from the leg column ends at a floor stop; the leg column is never one; levelFree n => floorFree
+    n => highSink n => the twin statement; a slot factor +-1 mod N_k pairs with a cofactor in its class and needs a slot
+    >= F_k^2; a tower prime's slot is 1 mod N_k again.
+  - Check: floorSink at 23 of 23 trees (k = 1, 2 for n <= 10; k = 3 for n <= 3, all legs factored); level-3
+    predictions held (3 of 3; one step at n = 1 only); 40 floor stops, each one prime member and one product of 2 to 5
+    gears below F_k; 20 in the tower, all rows.
+  - No converging law: the stop object is the smooth slot of a tower prime. Next: LW, the largest-row walk (from the
+    largest row, step to the largest prime factor each time; does it end at a twin column above the floor at every k).

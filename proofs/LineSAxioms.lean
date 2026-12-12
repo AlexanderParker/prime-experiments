@@ -97,6 +97,7 @@ import LineSK93Gears
 import LineSK94Carry
 import LineSK95Period
 import LineSK96Sink
+import LineSK97Floor
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1478,3 +1479,34 @@ import LineSK96Sink
 #print axioms LineS.twin_sink
 #print axioms LineS.twin_sink_lt
 #print axioms LineS.leg_sink
+-- LineSK97Floor: 30 theorems
+#print axioms LineS.above_ne
+#print axioms LineS.floor_keep
+#print axioms LineS.abs_dvd_of
+#print axioms LineS.pstep_creach
+#print axioms LineS.pstep_lt_aux
+#print axioms LineS.pstep_lt
+#print axioms LineS.sink_no_pstep
+#print axioms LineS.freach_above
+#print axioms LineS.freach_creach
+#print axioms LineS.floor_end_aux
+#print axioms LineS.floor_end
+#print axioms LineS.maximal_end
+#print axioms LineS.floor_dichotomy
+#print axioms LineS.tc_iter_ge
+#print axioms LineS.leg_above
+#print axioms LineS.leg_dichotomy
+#print axioms LineS.slot_floor
+#print axioms LineS.level_high
+#print axioms LineS.high_twin
+#print axioms LineS.twin_iff_reach
+#print axioms LineS.split_one
+#print axioms LineS.split_neg
+#print axioms LineS.class_floor
+#print axioms LineS.slot_no_deep
+#print axioms LineS.deep_slot
+#print axioms LineS.level_floor
+#print axioms LineS.floor_high
+#print axioms LineS.col_of_prime
+#print axioms LineS.leg_step
+#print axioms LineS.leg_not_stop

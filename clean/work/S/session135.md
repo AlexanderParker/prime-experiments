@@ -20,6 +20,21 @@ Applied to `session134.md` (section 0.2 there, and labels in place):
 - prior art for the positions of a ray free of small-period gears: covering sets (Sierpinski, Riesel, Brier; every base
   in Brunner, Caldwell, Krywaruczenko and Lownsdale 2009).
 
+## 0.1 Record points from the check of this session (applied in session 136)
+
+- The depth label. Section 1 defines a strike by q^2 <= |member| and section 4.4 the depth by strike steps; the numbers
+  reported (1,423 / 17,826 / 751 and the depth column of the leg table) are the depth on prime steps (every prime factor
+  of a composite member). By strike steps alone: 1,423 / 17,391 / 1,186; the two depths differ at 435 columns, and in
+  the leg table at k = 1, n = 3, 6, 7 and k = 2, n = 5 (2 in place of 1). The square law holds for both (the least
+  prime factor of a composite member is a striking gear).
+- The reach relation (`creach`) also steps to the columns of composite divisors in the class 1 mod 6
+  (`step_iff_dvd`). The depth of this record and the lower bounds for H in the check are on prime steps; the kernel
+  theorems `twin_sink`, `leg_sink`, `sink_closed` are on the full relation.
+- L96.7: depth 3 occurs (first at 219,363 on prime steps, 125,533 on strike steps; columns to 10^6 by depth
+  0 / 1 / 2 / 3: 37,915 / 914,862 / 47,210 / 13 on prime steps). The law stays WRITTEN; unboundedness stays open.
+- W3, "no other constant column": the written step stands.
+- L96.3 is elementary; I made no literature search for it.
+- SH is taken in session 136 as statement F3, inside the walk above the floor.
 ## 1. Definitions
 
 - A column is an integer x. Its members are 1 - 6x and 1 + 6x (the pair 6|x| -+ 1 up to sign); the center is
@@ -399,7 +414,7 @@ Quot.sound, 1 on propext and Quot.sound (`sink_neg`).
 ### 5.2 Part 3, the check (`session135b_out.txt`, every table in full there)
 
 - C1. 0 of the columns 1 <= x <= 20000 fail to reach a twin column.
-- C2. The depth (least number of strike steps to a twin column, the mirror free):
+- C2. The depth on prime steps (least number of steps to the column of a prime factor of a composite member, any prime factor, the mirror free; this is the depth the script computes). By strike steps alone (q^2 <= |member|) the counts are 1,423 / 17,391 / 1,186 (from the check of session 136):
 
 | depth | columns 1..20000 | first column |
 |---|---|---|
@@ -413,7 +428,7 @@ Quot.sound, 1 on propext and Quot.sound (`sink_neg`).
   size: 0 exceptions.
 - C3, leg trees of bases n = 1..10 at levels 1 and 2, legs factored completely (no cap):
 
-| k | n | depth | twin columns one step from the leg | least-gear sink (members) |
+| k | n | depth (prime steps) | twin columns one step from the leg | least-gear sink (members) |
 |---|---|---|---|---|
 | 1 | 1 | 0 | the legs 197, 199 themselves | 197, 199 |
 | 1 | 2 | 1 | 19/17 | 19, 17 |
@@ -503,7 +518,7 @@ twin columns below a fixed bound (the check above has such rows: slots with the 
 2. **`twin_sink` is elementary.**
    - Counterpoint: every prime p >= 5 has a chain p -> a prime of p -+ 2 -> ... that ends at a twin pair; nothing here
      needs the machine.
-   - Adjudication: the descent is elementary, and no named prior art was located for it. What the machine adds is the
+   - Adjudication: the descent is elementary; I made no literature search for it. What the machine adds is the
      reading: the strikes of K92 to K95 are steps of the reach graph (`strike_step_of`), the twin columns are its only
      end points (`sink_closed`), and the box is the depth-one case of `leg_sink`. That places the box exactly.
 3. **The child is the box restated.**
@@ -548,7 +563,7 @@ twin columns below a fixed bound (the check above has such rows: slots with the 
 
 - OPEN: the box, levelFree n for every base n >= 1.
 - OPEN: SH (section 7), the sink height of a row.
-- OPEN: L96.7 in the kernel; whether the depth is unbounded.
+- OPEN: L96.7 in the kernel; whether the depth is unbounded (depth 3 occurs: the check of session 136 finds the first column of depth 3 at 219,363 on prime steps and 125,533 on strike steps).
 - OPEN: the forced-alignment statement of W3 for polynomial columns c(X) (needs the irreducibility of the legs as
   polynomials in X).
 - OPEN, carried: RC (session 134), recorded as one candidate under fence K95; L95.7 as one kernel theorem; the cube

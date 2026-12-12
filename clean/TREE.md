@@ -2184,6 +2184,13 @@
                                                                             20000, square law. STRONG as a law; no converging
                                                                             law: the end is forced, its height is not. Next:
                                                                             SH, the sink height of a row.
+                                                                            - S136, the floor walk (child of S135.1, from its stop: the height of the twin sink). FACT. PROVED
+                                                                              (`proofs/LineSK97Floor`): every floor walk of level k ends at a twin column or a floor stop (above the floor, not
+                                                                              twin, each composite member a product of gears below F_k); floorSink n k fails iff every maximal floor walk from the
+                                                                              leg column ends at a floor stop; the leg column is never one; levelFree n => floorFree n => highSink n => the twin
+                                                                              statement; a slot factor +-1 mod N_k pairs with a cofactor of its class and needs a slot >= F_k^2; a tower prime's
+                                                                              slot is 1 mod N_k again. Check: floorSink at 23 of 23 trees, 40 floor stops (one prime member, 2 to 5 gears below
+                                                                              F_k). No converging law; stop object: the smooth slot of a tower prime. Next: LW, the largest-row walk.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3278,6 +3285,15 @@
   STATED; the square law puts depth 3 at |x| >= 121,268); 20 of 20 leg trees hold a twin column, 17 least-gear
   descents end at members <= 19, level 2 has depth-one twin columns at 5 of 10 bases. No converging law: the end of the
   walk is forced and unblockable, its height is not. Next: SH.
+
+- 2026-12-12, session 136 (`work/S/session136.md`). The floor walk. Session 135 record relabelled (depth on prime
+  steps; strike depths 1,423 / 17,391 / 1,186; depth 3 found at 219,363 and 125,533). PROVED in the kernel
+  (`proofs/LineSK97Floor`, 30 theorems; audit 1303 blocks, 0 errors): floor_end, maximal_end, floor_dichotomy,
+  leg_dichotomy, leg_step, leg_not_stop, slot_floor, level_floor, floor_high, level_high, high_twin, twin_iff_reach,
+  split_one, split_neg, class_floor, slot_no_deep, deep_slot. Check: 23 leg trees (k = 1, 2 for n <= 10; k = 3 for
+  n <= 3, all legs factored): floorSink 23 of 23; level 3 one step at n = 1 only (both predicted); 17 floor-stop rows,
+  29 floor stops over the 20 trees, 40 with level 3; least gears 2. Converses of the links OPEN. No converging law:
+  the floor is carried by class at the rows and by size after; stop object the smooth slot of a tower prime. Next: LW.
 
 ## Law register
 

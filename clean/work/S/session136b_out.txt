@@ -1,0 +1,565 @@
+﻿# Session 136: floor walks from the leg columns
+
+| k | n | floorSink | twin one step | largest twin column (members) | nodes | twin | floor stops | stop rows | capped |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | yes | yes | 33 (197, 199) | 1 | 1 | 0 | 0 | 0 |
+| 1 | 2 | yes | yes | -3 (19, 17) | 3 | 1 | 1 | 1 | 0 |
+| 1 | 3 | yes | yes | -18 (109, 107) | 3 | 1 | 1 | 1 | 0 |
+| 1 | 4 | yes | yes | 135 (809, 811) | 3 | 2 | 0 | 0 | 0 |
+| 1 | 5 | yes | yes | 12 (71, 73) | 7 | 3 | 0 | 0 | 0 |
+| 1 | 6 | yes | yes | -87 (523, 521) | 3 | 1 | 1 | 1 | 0 |
+| 1 | 7 | yes | yes | -333 (1999, 1997) | 3 | 1 | 1 | 1 | 0 |
+| 1 | 8 | yes | yes | -12 (73, 71) | 9 | 3 | 2 | 1 | 0 |
+| 1 | 9 | yes | yes | -3 (19, 17) | 5 | 2 | 0 | 0 | 0 |
+| 1 | 10 | yes | yes | 18 (107, 109) | 8 | 4 | 1 | 1 | 0 |
+| 2 | 1 | yes | no | -10 (61, 59) | 5 | 1 | 1 | 1 | 0 |
+| 2 | 2 | yes | no | 1613 (9677, 9679) | 11 | 4 | 2 | 2 | 0 |
+| 2 | 3 | yes | yes | -378 (2269, 2267) | 14 | 3 | 3 | 1 | 0 |
+| 2 | 4 | yes | yes | 25483 (152897, 152899) | 7 | 3 | 1 | 0 | 0 |
+| 2 | 5 | yes | yes | 4728708 (28372247, 28372249) | 15 | 6 | 2 | 1 | 0 |
+| 2 | 6 | yes | yes | 98413875 (590483249, 590483251) | 14 | 6 | 2 | 2 | 0 |
+| 2 | 7 | yes | no | 707 (4241, 4243) | 8 | 1 | 2 | 0 | 0 |
+| 2 | 8 | yes | no | 29725 (178349, 178351) | 7 | 2 | 3 | 2 | 0 |
+| 2 | 9 | yes | no | -12 (73, 71) | 10 | 2 | 2 | 0 | 0 |
+| 2 | 10 | yes | yes | -5472 (32833, 32831) | 16 | 6 | 4 | 2 | 0 |
+| 3 | 1 | yes | yes | 29336496705 (176018980229, 176018980231) | 12 | 3 | 4 | 2 | 0 |
+| 3 | 2 | yes | no | 3407 (20441, 20443) | 15 | 5 | 2 | 0 | 0 |
+| 3 | 3 | yes | no | 3667608 (22005647, 22005649) | 25 | 4 | 5 | 1 | 0 |
+
+over the 20 trees (k = 1, 2): floorSink 20 of 20; rows whose column is a floor stop 17 ; floor stops in all (distinct per tree) 29
+level 3: floorSink [True, True, True] ; twin one step [True, False, False]
+least number of gears (with multiplicity) in a composite member of a floor stop: 2
+law: row slots not 1 mod N_k: 0
+law: composite row slots below F_k^2 checked 22 ; with a prime factor +-1 mod N_k: 0
+capped numbers or nodes: 0 (cap 120 s per number above 10^18)
+
+## k=1 n=1  F_k=17  N_k=18
+Y = 198
+  Y - 1 = 197
+  Y + 1 = 199
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 197  r* = -197  slot s = 199  s mod N_k = 1  s = 199  (prime)  [prime factors +-1 mod N_k: [199]]
+    R: r = 199  r* = 199  slot s = -197  s mod N_k = 1  s = 197  (prime)  [prime factors +-1 mod N_k: [197]]
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    33  (-197, 199)  TWIN COLUMN [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: yes;  largest twin column reached: 33 (197, 199)
+  twin columns reached: [33]; in the tower (3^k | y): [33]
+  nodes 1, twin columns 1, floor stops 0, capped 0, rows whose column is a floor stop 0
+
+## k=1 n=2  F_k=17  N_k=18
+Y = 1692
+  Y - 1 = 19 * 89
+  Y + 1 = 1693
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 19  r* = 19  slot s = -17  s mod N_k = 1  s = 17  (prime)  [prime factors +-1 mod N_k: [17]]
+    L: r = 89  r* = -89  slot s = 91  s mod N_k = 1  s = 7 * 13  (composite)  [all prime factors below F_k]
+    R: r = 1693  r* = 1693  slot s = -1691  s mod N_k = 1  s = 19 * 89  (composite)  [prime factors +-1 mod N_k: [19, 89]]
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    282  (-1691, 1693)   [tower: 3^k | x]
+      15  (-89, 91)  FLOOR STOP [tower: 3^k | x]
+      -3  (19, -17)  TWIN COLUMN [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: yes;  largest twin column reached: -3 (19, 17)
+  twin columns reached: [-3]; in the tower (3^k | y): [-3]
+  nodes 3, twin columns 1, floor stops 1, capped 0, rows whose column is a floor stop 1
+
+## k=1 n=3  F_k=17  N_k=18
+Y = 5778
+  Y - 1 = 53 * 109
+  Y + 1 = 5779
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 53  r* = -53  slot s = 55  s mod N_k = 1  s = 5 * 11  (composite)  [all prime factors below F_k]
+    L: r = 109  r* = 109  slot s = -107  s mod N_k = 1  s = 107  (prime)  [prime factors +-1 mod N_k: [107]]
+    R: r = 5779  r* = 5779  slot s = -5777  s mod N_k = 1  s = 53 * 109  (composite)  [prime factors +-1 mod N_k: [53, 109]]
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    963  (-5777, 5779)   [tower: 3^k | x]
+      -18  (109, -107)  TWIN COLUMN [tower: 3^k | x]
+      9  (-53, 55)  FLOOR STOP [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: yes;  largest twin column reached: -18 (109, 107)
+  twin columns reached: [-18]; in the tower (3^k | y): [-18]
+  nodes 3, twin columns 1, floor stops 1, capped 0, rows whose column is a floor stop 1
+
+## k=1 n=4  F_k=17  N_k=18
+Y = 13752
+  Y - 1 = 13751
+  Y + 1 = 17 * 809
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 13751  r* = -13751  slot s = 13753  s mod N_k = 1  s = 17 * 809  (composite)  [prime factors +-1 mod N_k: [17, 809]]
+    R: r = 17  r* = -17  slot s = 19  s mod N_k = 1  s = 19  (prime)  [prime factors +-1 mod N_k: [19]]
+    R: r = 809  r* = -809  slot s = 811  s mod N_k = 1  s = 811  (prime)  [prime factors +-1 mod N_k: [811]]
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    2292  (-13751, 13753)   [tower: 3^k | x]
+      135  (-809, 811)  TWIN COLUMN [tower: 3^k | x]
+      3  (-17, 19)  TWIN COLUMN [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: yes;  largest twin column reached: 135 (809, 811)
+  twin columns reached: [3, 135]; in the tower (3^k | y): [135, 3]
+  nodes 3, twin columns 2, floor stops 0, capped 0, rows whose column is a floor stop 0
+
+## k=1 n=5  F_k=17  N_k=18
+Y = 26910
+  Y - 1 = 71 * 379
+  Y + 1 = 17 * 1583
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 71  r* = -71  slot s = 73  s mod N_k = 1  s = 73  (prime)  [prime factors +-1 mod N_k: [73]]
+    L: r = 379  r* = 379  slot s = -377  s mod N_k = 1  s = 13 * 29  (composite)
+    R: r = 17  r* = -17  slot s = 19  s mod N_k = 1  s = 19  (prime)  [prime factors +-1 mod N_k: [19]]
+    R: r = 1583  r* = -1583  slot s = 1585  s mod N_k = 1  s = 5 * 317  (composite)
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    4485  (-26909, 26911)   [tower: 3^k | x]
+      264  (-1583, 1585)   [tower: 3^k | x]
+        53  (-317, 319)  
+          5  (-29, 31)  TWIN COLUMN
+      -63  (379, -377)   [tower: 3^k | x]
+        5  (-29, 31)  TWIN COLUMN (seen above)
+      12  (-71, 73)  TWIN COLUMN [tower: 3^k | x]
+      3  (-17, 19)  TWIN COLUMN [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: yes;  largest twin column reached: 12 (71, 73)
+  twin columns reached: [3, 5, 12]; in the tower (3^k | y): [12, 3]
+  nodes 7, twin columns 3, floor stops 0, capped 0, rows whose column is a floor stop 0
+
+## k=1 n=6  F_k=17  N_k=18
+Y = 46548
+  Y - 1 = 89 * 523
+  Y + 1 = 46549
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 89  r* = -89  slot s = 91  s mod N_k = 1  s = 7 * 13  (composite)  [all prime factors below F_k]
+    L: r = 523  r* = 523  slot s = -521  s mod N_k = 1  s = 521  (prime)  [prime factors +-1 mod N_k: [521]]
+    R: r = 46549  r* = 46549  slot s = -46547  s mod N_k = 1  s = 89 * 523  (composite)  [prime factors +-1 mod N_k: [89, 523]]
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    7758  (-46547, 46549)   [tower: 3^k | x]
+      -87  (523, -521)  TWIN COLUMN [tower: 3^k | x]
+      15  (-89, 91)  FLOOR STOP [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: yes;  largest twin column reached: -87 (523, 521)
+  twin columns reached: [-87]; in the tower (3^k | y): [-87]
+  nodes 3, twin columns 1, floor stops 1, capped 0, rows whose column is a floor stop 1
+
+## k=1 n=7  F_k=17  N_k=18
+Y = 73962
+  Y - 1 = 73961
+  Y + 1 = 37 * 1999
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 73961  r* = -73961  slot s = 73963  s mod N_k = 1  s = 37 * 1999  (composite)  [prime factors +-1 mod N_k: [37, 1999]]
+    R: r = 37  r* = 37  slot s = -35  s mod N_k = 1  s = 5 * 7  (composite)  [all prime factors below F_k]
+    R: r = 1999  r* = 1999  slot s = -1997  s mod N_k = 1  s = 1997  (prime)  [prime factors +-1 mod N_k: [1997]]
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    12327  (-73961, 73963)   [tower: 3^k | x]
+      -333  (1999, -1997)  TWIN COLUMN [tower: 3^k | x]
+      -6  (37, -35)  FLOOR STOP [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: yes;  largest twin column reached: -333 (1999, 1997)
+  twin columns reached: [-333]; in the tower (3^k | y): [-333]
+  nodes 3, twin columns 1, floor stops 1, capped 0, rows whose column is a floor stop 1
+
+## k=1 n=8  F_k=17  N_k=18
+Y = 110448
+  Y - 1 = 19 * 5813
+  Y + 1 = 17 * 73 * 89
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 19  r* = 19  slot s = -17  s mod N_k = 1  s = 17  (prime)  [prime factors +-1 mod N_k: [17]]
+    L: r = 5813  r* = -5813  slot s = 5815  s mod N_k = 1  s = 5 * 1163  (composite)
+    R: r = 17  r* = -17  slot s = 19  s mod N_k = 1  s = 19  (prime)  [prime factors +-1 mod N_k: [19]]
+    R: r = 73  r* = 73  slot s = -71  s mod N_k = 1  s = 71  (prime)  [prime factors +-1 mod N_k: [71]]
+    R: r = 89  r* = -89  slot s = 91  s mod N_k = 1  s = 7 * 13  (composite)  [all prime factors below F_k]
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    18408  (-110447, 110449)   [tower: 3^k | x]
+      969  (-5813, 5815)   [tower: 3^k | x]
+        194  (-1163, 1165)  
+          39  (-233, 235)   [tower: 3^k | x]
+            8  (-47, 49)  FLOOR STOP
+      15  (-89, 91)  FLOOR STOP [tower: 3^k | x]
+      -12  (73, -71)  TWIN COLUMN [tower: 3^k | x]
+      3  (-17, 19)  TWIN COLUMN [tower: 3^k | x]
+      -3  (19, -17)  TWIN COLUMN [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: yes;  largest twin column reached: -12 (73, 71)
+  twin columns reached: [3, -3, -12]; in the tower (3^k | y): [-12, 3, -3]
+  nodes 9, twin columns 3, floor stops 2, capped 0, rows whose column is a floor stop 1
+
+## k=1 n=9  F_k=17  N_k=18
+Y = 157302
+  Y - 1 = 17 * 19 * 487
+  Y + 1 = 157303
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 17  r* = -17  slot s = 19  s mod N_k = 1  s = 19  (prime)  [prime factors +-1 mod N_k: [19]]
+    L: r = 19  r* = 19  slot s = -17  s mod N_k = 1  s = 17  (prime)  [prime factors +-1 mod N_k: [17]]
+    L: r = 487  r* = 487  slot s = -485  s mod N_k = 1  s = 5 * 97  (composite)
+    R: r = 157303  r* = 157303  slot s = -157301  s mod N_k = 1  s = 17 * 19 * 487  (composite)  [prime factors +-1 mod N_k: [17, 19, 487]]
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    26217  (-157301, 157303)   [tower: 3^k | x]
+      -81  (487, -485)   [tower: 3^k | x]
+        -16  (97, -95)  
+          -3  (19, -17)  TWIN COLUMN [tower: 3^k | x]
+      3  (-17, 19)  TWIN COLUMN [tower: 3^k | x]
+      -3  (19, -17)  TWIN COLUMN [tower: 3^k | x] (seen above)
+  floorSink: yes;  twin column one step from the leg column: yes;  largest twin column reached: -3 (19, 17)
+  twin columns reached: [-3, 3]; in the tower (3^k | y): [-3, 3]
+  nodes 5, twin columns 2, floor stops 0, capped 0, rows whose column is a floor stop 0
+
+## k=1 n=10  F_k=17  N_k=18
+Y = 215820
+  Y - 1 = 107 * 2017
+  Y + 1 = 19 * 37 * 307
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 107  r* = -107  slot s = 109  s mod N_k = 1  s = 109  (prime)  [prime factors +-1 mod N_k: [109]]
+    L: r = 2017  r* = 2017  slot s = -2015  s mod N_k = 1  s = 5 * 13 * 31  (composite)
+    R: r = 19  r* = 19  slot s = -17  s mod N_k = 1  s = 17  (prime)  [prime factors +-1 mod N_k: [17]]
+    R: r = 37  r* = 37  slot s = -35  s mod N_k = 1  s = 5 * 7  (composite)  [all prime factors below F_k]
+    R: r = 307  r* = 307  slot s = -305  s mod N_k = 1  s = 5 * 61  (composite)
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    35970  (-215819, 215821)   [tower: 3^k | x]
+      -336  (2017, -2015)   [tower: 3^k | x]
+        -5  (31, -29)  TWIN COLUMN
+      -51  (307, -305)   [tower: 3^k | x]
+        -10  (61, -59)  TWIN COLUMN
+      18  (-107, 109)  TWIN COLUMN [tower: 3^k | x]
+      -6  (37, -35)  FLOOR STOP [tower: 3^k | x]
+      -3  (19, -17)  TWIN COLUMN [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: yes;  largest twin column reached: 18 (107, 109)
+  twin columns reached: [-3, -5, -10, 18]; in the tower (3^k | y): [18, -3]
+  nodes 8, twin columns 4, floor stops 1, capped 0, rows whose column is a floor stop 1
+
+## k=2 n=1  F_k=53  N_k=54
+Y = 7761798
+  Y - 1 = 53 * 146449
+  Y + 1 = 7761799
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 53  r* = -53  slot s = 55  s mod N_k = 1  s = 5 * 11  (composite)  [all prime factors below F_k]
+    L: r = 146449  r* = 146449  slot s = -146447  s mod N_k = 1  s = 7 * 20921  (composite)
+    R: r = 7761799  r* = 7761799  slot s = -7761797  s mod N_k = 1  s = 53 * 146449  (composite)  [prime factors +-1 mod N_k: [53, 146449]]
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    1293633  (-7761797, 7761799)   [tower: 3^k | x]
+      -24408  (146449, -146447)   [tower: 3^k | x]
+        3487  (-20921, 20923)  
+          -10  (61, -59)  TWIN COLUMN
+      9  (-53, 55)  FLOOR STOP [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: no;  largest twin column reached: -10 (61, 59)
+  twin columns reached: [-10]; in the tower (3^k | y): []
+  nodes 5, twin columns 1, floor stops 1, capped 0, rows whose column is a floor stop 1
+
+## k=2 n=2  F_k=53  N_k=54
+Y = 4843960812
+  Y - 1 = 53 * 1889 * 48383
+  Y + 1 = 163 * 29717551
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 53  r* = -53  slot s = 55  s mod N_k = 1  s = 5 * 11  (composite)  [all prime factors below F_k]
+    L: r = 1889  r* = -1889  slot s = 1891  s mod N_k = 1  s = 31 * 61  (composite)
+    L: r = 48383  r* = -48383  slot s = 48385  s mod N_k = 1  s = 5 * 9677  (composite)
+    R: r = 163  r* = 163  slot s = -161  s mod N_k = 1  s = 7 * 23  (composite)  [all prime factors below F_k]
+    R: r = 29717551  r* = 29717551  slot s = -29717549  s mod N_k = 1  s = 37 * 757 * 1061  (composite)  [prime factors +-1 mod N_k: [757]]
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    807326802  (-4843960811, 4843960813)   [tower: 3^k | x]
+      -4952925  (29717551, -29717549)   [tower: 3^k | x]
+        177  (-1061, 1063)  TWIN COLUMN
+        -126  (757, -755)   [tower: 3^k | x]
+          -25  (151, -149)  TWIN COLUMN
+      8064  (-48383, 48385)   [tower: 3^k | x]
+        1613  (-9677, 9679)  TWIN COLUMN
+      315  (-1889, 1891)   [tower: 3^k | x]
+        -10  (61, -59)  TWIN COLUMN
+      -27  (163, -161)  FLOOR STOP [tower: 3^k | x]
+      9  (-53, 55)  FLOOR STOP [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: no;  largest twin column reached: 1613 (9677, 9679)
+  twin columns reached: [-10, -25, 177, 1613]; in the tower (3^k | y): []
+  nodes 11, twin columns 4, floor stops 2, capped 0, rows whose column is a floor stop 2
+
+## k=2 n=3  F_k=53  N_k=54
+Y = 192900153618
+  Y - 1 = 2269 * 4373 * 19441
+  Y + 1 = 3079 * 62650261
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 2269  r* = 2269  slot s = -2267  s mod N_k = 1  s = 2267  (prime)  [prime factors +-1 mod N_k: [2267]]
+    L: r = 4373  r* = -4373  slot s = 4375  s mod N_k = 1  s = 5^4 * 7  (composite)  [all prime factors below F_k]
+    L: r = 19441  r* = 19441  slot s = -19439  s mod N_k = 1  s = 7 * 2777  (composite)
+    R: r = 3079  r* = 3079  slot s = -3077  s mod N_k = 1  s = 17 * 181  (composite)
+    R: r = 62650261  r* = 62650261  slot s = -62650259  s mod N_k = 1  s = 7 * 8950037  (composite)
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    32150025603  (-192900153617, 192900153619)   [tower: 3^k | x]
+      -10441710  (62650261, -62650259)   [tower: 3^k | x]
+        1491673  (-8950037, 8950039)  
+          -506  (3037, -3035)  
+            -101  (607, -605)  FLOOR STOP
+          -70  (421, -419)  TWIN COLUMN
+      -3240  (19441, -19439)   [tower: 3^k | x]
+        463  (-2777, 2779)  
+          -66  (397, -395)  
+            -13  (79, -77)  FLOOR STOP
+      729  (-4373, 4375)  FLOOR STOP [tower: 3^k | x]
+      -513  (3079, -3077)   [tower: 3^k | x]
+        -30  (181, -179)  TWIN COLUMN
+      -378  (2269, -2267)  TWIN COLUMN [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: yes;  largest twin column reached: -378 (2269, 2267)
+  twin columns reached: [-30, -70, -378]; in the tower (3^k | y): [-378]
+  nodes 14, twin columns 3, floor stops 3, capped 0, rows whose column is a floor stop 1
+
+## k=2 n=4  F_k=53  N_k=54
+Y = 2600743873752
+  Y - 1 = 109 * 23860035539
+  Y + 1 = 2600743873753
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 109  r* = 109  slot s = -107  s mod N_k = 1  s = 107  (prime)  [prime factors +-1 mod N_k: [107]]
+    L: r = 23860035539  r* = -23860035539  slot s = 23860035541  s mod N_k = 1  s = 113 * 1381 * 152897  (composite)
+    R: r = 2600743873753  r* = 2600743873753  slot s = -2600743873751  s mod N_k = 1  s = 109 * 23860035539  (composite)  [prime factors +-1 mod N_k: [109, 23860035539]]
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    433457312292  (-2600743873751, 2600743873753)   [tower: 3^k | x]
+      3976672590  (-23860035539, 23860035541)   [tower: 3^k | x]
+        25483  (-152897, 152899)  TWIN COLUMN
+        -230  (1381, -1379)  
+          33  (-197, 199)  TWIN COLUMN
+        19  (-113, 115)  FLOOR STOP
+      -18  (109, -107)  TWIN COLUMN [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: yes;  largest twin column reached: 25483 (152897, 152899)
+  twin columns reached: [-18, 33, 25483]; in the tower (3^k | y): [-18]
+  nodes 7, twin columns 3, floor stops 1, capped 0, rows whose column is a floor stop 0
+
+## k=2 n=5  F_k=53  N_k=54
+Y = 19486825290270
+  Y - 1 = 53 * 12959 * 28372247
+  Y + 1 = 10639 * 1831640689
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 53  r* = -53  slot s = 55  s mod N_k = 1  s = 5 * 11  (composite)  [all prime factors below F_k]
+    L: r = 12959  r* = -12959  slot s = 12961  s mod N_k = 1  s = 13 * 997  (composite)
+    L: r = 28372247  r* = -28372247  slot s = 28372249  s mod N_k = 1  s = 28372249  (prime)  [prime factors +-1 mod N_k: [28372249]]
+    R: r = 10639  r* = 10639  slot s = -10637  s mod N_k = 1  s = 11 * 967  (composite)
+    R: r = 1831640689  r* = 1831640689  slot s = -1831640687  s mod N_k = 1  s = 109 * 1277 * 13159  (composite)  [prime factors +-1 mod N_k: [109]]
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    3247804215045  (-19486825290269, 19486825290271)   [tower: 3^k | x]
+      -305273448  (1831640689, -1831640687)   [tower: 3^k | x]
+        -2193  (13159, -13157)  
+          -37  (223, -221)  FLOOR STOP
+          10  (-59, 61)  TWIN COLUMN
+        213  (-1277, 1279)  TWIN COLUMN
+        -18  (109, -107)  TWIN COLUMN [tower: 3^k | x]
+      4728708  (-28372247, 28372249)  TWIN COLUMN [tower: 3^k | x]
+      2160  (-12959, 12961)   [tower: 3^k | x]
+        -166  (997, -995)  
+          -33  (199, -197)  TWIN COLUMN
+      -1773  (10639, -10637)   [tower: 3^k | x]
+        -161  (967, -965)  
+          -32  (193, -191)  TWIN COLUMN
+      9  (-53, 55)  FLOOR STOP [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: yes;  largest twin column reached: 4728708 (28372247, 28372249)
+  twin columns reached: [10, -18, -32, -33, 213, 4728708]; in the tower (3^k | y): [-18, 4728708]
+  nodes 15, twin columns 6, floor stops 2, capped 0, rows whose column is a floor stop 1
+
+## k=2 n=6  F_k=53  N_k=54
+Y = 100856310378948
+  Y - 1 = 109 * 1567 * 590483249
+  Y + 1 = 53 * 163 * 11674535291
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 109  r* = 109  slot s = -107  s mod N_k = 1  s = 107  (prime)  [prime factors +-1 mod N_k: [107]]
+    L: r = 1567  r* = 1567  slot s = -1565  s mod N_k = 1  s = 5 * 313  (composite)
+    L: r = 590483249  r* = -590483249  slot s = 590483251  s mod N_k = 1  s = 590483251  (prime)  [prime factors +-1 mod N_k: [590483251]]
+    R: r = 53  r* = -53  slot s = 55  s mod N_k = 1  s = 5 * 11  (composite)  [all prime factors below F_k]
+    R: r = 163  r* = 163  slot s = -161  s mod N_k = 1  s = 7 * 23  (composite)  [all prime factors below F_k]
+    R: r = 11674535291  r* = -11674535291  slot s = 11674535293  s mod N_k = 1  s = 23 * 73 * 6953267  (composite)
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    16809385063158  (-100856310378947, 100856310378949)   [tower: 3^k | x]
+      1945755882  (-11674535291, 11674535293)   [tower: 3^k | x]
+        1158878  (-6953267, 6953269)  
+          -37383  (224299, -224297)  
+            613  (-3677, 3679)  
+              -47  (283, -281)  TWIN COLUMN
+            -10  (61, -59)  TWIN COLUMN
+        -12  (73, -71)  TWIN COLUMN
+      98413875  (-590483249, 590483251)  TWIN COLUMN [tower: 3^k | x]
+      -261  (1567, -1565)   [tower: 3^k | x]
+        -52  (313, -311)  TWIN COLUMN
+      -27  (163, -161)  FLOOR STOP [tower: 3^k | x]
+      -18  (109, -107)  TWIN COLUMN [tower: 3^k | x]
+      9  (-53, 55)  FLOOR STOP [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: yes;  largest twin column reached: 98413875 (590483249, 590483251)
+  twin columns reached: [-10, -12, -18, -47, -52, 98413875]; in the tower (3^k | y): [98413875, -18]
+  nodes 14, twin columns 6, floor stops 2, capped 0, rows whose column is a floor stop 2
+
+## k=2 n=7  F_k=53  N_k=54
+Y = 404600056291242
+  Y - 1 = 487 * 830800936943
+  Y + 1 = 404600056291243
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 487  r* = 487  slot s = -485  s mod N_k = 1  s = 5 * 97  (composite)
+    L: r = 830800936943  r* = -830800936943  slot s = 830800936945  s mod N_k = 1  s = 5 * 7 * 23737169627  (composite)
+    R: r = 404600056291243  r* = 404600056291243  slot s = -404600056291241  s mod N_k = 1  s = 487 * 830800936943  (composite)  [prime factors +-1 mod N_k: [487, 830800936943]]
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    67433342715207  (-404600056291241, 404600056291243)   [tower: 3^k | x]
+      138466822824  (-830800936943, 830800936945)   [tower: 3^k | x]
+        3956194938  (-23737169627, 23737169629)  
+          -5392  (32353, -32351)  
+            29  (-173, 175)  FLOOR STOP
+          707  (-4241, 4243)  TWIN COLUMN
+          29  (-173, 175)  FLOOR STOP (seen above)
+      -81  (487, -485)   [tower: 3^k | x]
+        -16  (97, -95)  FLOOR STOP
+  floorSink: yes;  twin column one step from the leg column: no;  largest twin column reached: 707 (4241, 4243)
+  twin columns reached: [707]; in the tower (3^k | y): []
+  nodes 8, twin columns 1, floor stops 2, capped 0, rows whose column is a floor stop 0
+
+## k=2 n=8  F_k=53  N_k=54
+Y = 1347328721904048
+  Y - 1 = 53 * 2377 * 10694697787
+  Y + 1 = 1347328721904049
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 53  r* = -53  slot s = 55  s mod N_k = 1  s = 5 * 11  (composite)  [all prime factors below F_k]
+    L: r = 2377  r* = 2377  slot s = -2375  s mod N_k = 1  s = 5^3 * 19  (composite)  [all prime factors below F_k]
+    L: r = 10694697787  r* = 10694697787  slot s = -10694697785  s mod N_k = 1  s = 5 * 67 * 179 * 178349  (composite)
+    R: r = 1347328721904049  r* = 1347328721904049  slot s = -1347328721904047  s mod N_k = 1  s = 53 * 2377 * 10694697787  (composite)  [prime factors +-1 mod N_k: [53, 2377, 10694697787]]
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    224554786984008  (-1347328721904047, 1347328721904049)   [tower: 3^k | x]
+      -1782449631  (10694697787, -10694697785)   [tower: 3^k | x]
+        29725  (-178349, 178351)  TWIN COLUMN
+        30  (-179, 181)  TWIN COLUMN
+        -11  (67, -65)  FLOOR STOP
+      -396  (2377, -2375)  FLOOR STOP [tower: 3^k | x]
+      9  (-53, 55)  FLOOR STOP [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: no;  largest twin column reached: 29725 (178349, 178351)
+  twin columns reached: [30, 29725]; in the tower (3^k | y): []
+  nodes 7, twin columns 2, floor stops 3, capped 0, rows whose column is a floor stop 2
+
+## k=2 n=9  F_k=53  N_k=54
+Y = 3892267978155702
+  Y - 1 = 1440883 * 2701307447
+  Y + 1 = 3892267978155703
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 1440883  r* = 1440883  slot s = -1440881  s mod N_k = 1  s = 13 * 23 * 61 * 79  (composite)
+    L: r = 2701307447  r* = -2701307447  slot s = 2701307449  s mod N_k = 1  s = 4451 * 606899  (composite)
+    R: r = 3892267978155703  r* = 3892267978155703  slot s = -3892267978155701  s mod N_k = 1  s = 1440883 * 2701307447  (composite)  [prime factors +-1 mod N_k: [1440883, 2701307447]]
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    648711329692617  (-3892267978155701, 3892267978155703)   [tower: 3^k | x]
+      450217908  (-2701307447, 2701307449)   [tower: 3^k | x]
+        101150  (-606899, 606901)  
+          4398  (-26387, 26389)  
+            400  (-2399, 2401)  FLOOR STOP
+        742  (-4451, 4453)  
+          -12  (73, -71)  TWIN COLUMN
+          -10  (61, -59)  TWIN COLUMN
+      -240147  (1440883, -1440881)   [tower: 3^k | x]
+        -13  (79, -77)  FLOOR STOP
+        -10  (61, -59)  TWIN COLUMN (seen above)
+  floorSink: yes;  twin column one step from the leg column: no;  largest twin column reached: -12 (73, 71)
+  twin columns reached: [-10, -12]; in the tower (3^k | y): []
+  nodes 10, twin columns 2, floor stops 2, capped 0, rows whose column is a floor stop 0
+
+## k=2 n=10  F_k=53  N_k=54
+Y = 10052522748720540
+  Y - 1 = 757 * 32833 * 404453519
+  Y + 1 = 53 * 163 * 1163621107619
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 757  r* = 757  slot s = -755  s mod N_k = 1  s = 5 * 151  (composite)
+    L: r = 32833  r* = 32833  slot s = -32831  s mod N_k = 1  s = 32831  (prime)  [prime factors +-1 mod N_k: [32831]]
+    L: r = 404453519  r* = -404453519  slot s = 404453521  s mod N_k = 1  s = 9829 * 41149  (composite)  [prime factors +-1 mod N_k: [9829, 41149]]
+    R: r = 53  r* = -53  slot s = 55  s mod N_k = 1  s = 5 * 11  (composite)  [all prime factors below F_k]
+    R: r = 163  r* = 163  slot s = -161  s mod N_k = 1  s = 7 * 23  (composite)  [all prime factors below F_k]
+    R: r = 1163621107619  r* = -1163621107619  slot s = 1163621107621  s mod N_k = 1  s = 7 * 97 * 103 * 3467 * 4799  (composite)
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    1675420458120090  (-10052522748720539, 10052522748720541)   [tower: 3^k | x]
+      193936851270  (-1163621107619, 1163621107621)   [tower: 3^k | x]
+        800  (-4799, 4801)  TWIN COLUMN
+        578  (-3467, 3469)  TWIN COLUMN
+        -17  (103, -101)  TWIN COLUMN
+        -16  (97, -95)  FLOOR STOP
+      67408920  (-404453519, 404453521)   [tower: 3^k | x]
+        -6858  (41149, -41147)   [tower: 3^k | x]
+          -298  (1789, -1787)  TWIN COLUMN
+        -1638  (9829, -9827)   [tower: 3^k | x]
+          53  (-317, 319)  FLOOR STOP
+      -5472  (32833, -32831)  TWIN COLUMN [tower: 3^k | x]
+      -126  (757, -755)   [tower: 3^k | x]
+        -25  (151, -149)  TWIN COLUMN
+      -27  (163, -161)  FLOOR STOP [tower: 3^k | x]
+      9  (-53, 55)  FLOOR STOP [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: yes;  largest twin column reached: -5472 (32833, 32831)
+  twin columns reached: [-17, -25, -298, 578, 800, -5472]; in the tower (3^k | y): [-5472]
+  nodes 16, twin columns 6, floor stops 4, capped 0, rows whose column is a floor stop 2
+
+## k=3 n=1  F_k=161  N_k=162
+Y = 467613464999866416198
+  Y - 1 = 10853 * 244781 * 176018980229
+  Y + 1 = 487 * 32887 * 47791 * 610924681
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 10853  r* = -10853  slot s = 10855  s mod N_k = 1  s = 5 * 13 * 167  (composite)
+    L: r = 244781  r* = -244781  slot s = 244783  s mod N_k = 1  s = 7 * 11^2 * 17^2  (composite)  [all prime factors below F_k]
+    L: r = 176018980229  r* = -176018980229  slot s = 176018980231  s mod N_k = 1  s = 176018980231  (prime)  [prime factors +-1 mod N_k: [176018980231]]
+    R: r = 487  r* = 487  slot s = -485  s mod N_k = 1  s = 5 * 97  (composite)  [all prime factors below F_k]
+    R: r = 32887  r* = 32887  slot s = -32885  s mod N_k = 1  s = 5 * 6577  (composite)
+    R: r = 47791  r* = 47791  slot s = -47789  s mod N_k = 1  s = 7 * 6827  (composite)
+    R: r = 610924681  r* = 610924681  slot s = -610924679  s mod N_k = 1  s = 610924679  (prime)  [prime factors +-1 mod N_k: [610924679]]
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    77935577499977736033  (-467613464999866416197, 467613464999866416199)   [tower: 3^k | x]
+      29336496705  (-176018980229, 176018980231)  TWIN COLUMN [tower: 3^k | x]
+      -101820780  (610924681, -610924679)  TWIN COLUMN [tower: 3^k | x]
+      40797  (-244781, 244783)  FLOOR STOP [tower: 3^k | x]
+      -7965  (47791, -47789)   [tower: 3^k | x]
+        1138  (-6827, 6829)  TWIN COLUMN
+      -5481  (32887, -32885)   [tower: 3^k | x]
+        -1096  (6577, -6575)  
+          44  (-263, 265)  FLOOR STOP
+      1809  (-10853, 10855)   [tower: 3^k | x]
+        28  (-167, 169)  FLOOR STOP
+      -81  (487, -485)  FLOOR STOP [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: yes;  largest twin column reached: 29336496705 (176018980229, 176018980231)
+  twin columns reached: [1138, -101820780, 29336496705]; in the tower (3^k | y): [29336496705, -101820780]
+  nodes 12, twin columns 3, floor stops 4, capped 0, rows whose column is a floor stop 2
+
+## k=3 n=2  F_k=161  N_k=162
+Y = 113658485045119218671490224892
+  Y - 1 = 113658485045119218671490224891
+  Y + 1 = 885977 * 128286044722514488154309
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 113658485045119218671490224891  r* = -113658485045119218671490224891  slot s = 113658485045119218671490224893  s mod N_k = 1  s = 885977 * 128286044722514488154309  (composite)  [prime factors +-1 mod N_k: [885977, 128286044722514488154309]]
+    R: r = 885977  r* = -885977  slot s = 885979  s mod N_k = 1  s = 29 * 137 * 223  (composite)
+    R: r = 128286044722514488154309  r* = -128286044722514488154309  slot s = 128286044722514488154311  s mod N_k = 1  s = 79 * 17807 * 130488737 * 698857351  (composite)
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    18943080840853203111915037482  (-113658485045119218671490224891, 113658485045119218671490224893)   [tower: 3^k | x]
+      21381007453752414692385  (-128286044722514488154309, 128286044722514488154311)   [tower: 3^k | x]
+        -116476225  (698857351, -698857349)  
+          3407  (-20441, 20443)  TWIN COLUMN
+          32  (-191, 193)  TWIN COLUMN
+          30  (-179, 181)  TWIN COLUMN
+        21748123  (-130488737, 130488739)  
+          -54781  (328687, -328685)  
+            -1565  (9391, -9389)  
+              -38  (229, -227)  TWIN COLUMN
+          -66  (397, -395)  FLOOR STOP
+        2968  (-17807, 17809)  
+          270  (-1619, 1621)  TWIN COLUMN [tower: 3^k | x]
+      147663  (-885977, 885979)   [tower: 3^k | x]
+        -37  (223, -221)  FLOOR STOP
+  floorSink: yes;  twin column one step from the leg column: no;  largest twin column reached: 3407 (20441, 20443)
+  twin columns reached: [30, 32, -38, 270, 3407]; in the tower (3^k | y): [270]
+  nodes 15, twin columns 5, floor stops 2, capped 0, rows whose column is a floor stop 0
+
+## k=3 n=3  F_k=161  N_k=162
+Y = 7177905237579946589743592924684178
+  Y - 1 = 448607550257 * 16000411124306403070561
+  Y + 1 = 59779 * 120074026624398979403194983601
+  rows (prime factors of the legs) and their mirror slots:
+    L: r = 448607550257  r* = -448607550257  slot s = 448607550259  s mod N_k = 1  s = 11 * 17 * 29 * 59 * 1402087  (composite)
+    L: r = 16000411124306403070561  r* = 16000411124306403070561  slot s = -16000411124306403070559  s mod N_k = 1  s = 154039531 * 103872110103389  (composite)
+    R: r = 59779  r* = 59779  slot s = -59777  s mod N_k = 1  s = 23^2 * 113  (composite)  [all prime factors below F_k]
+    R: r = 120074026624398979403194983601  r* = 120074026624398979403194983601  slot s = -120074026624398979403194983599  s mod N_k = 1  s = 74802643 * 2517386947 * 637649694119  (composite)
+  floor-walk tree (prime steps above the floor; each node: column, members, kind):
+    1196317539596657764957265487447363  (-7177905237579946589743592924684177, 7177905237579946589743592924684179)   [tower: 3^k | x]
+      -20012337770733163233865830600  (120074026624398979403194983601, -120074026624398979403194983599)   [tower: 3^k | x]
+        106274949020  (-637649694119, 637649694121)  
+          9661359002  (-57968154011, 57968154013)  
+            242693  (-1456157, 1456159)  TWIN COLUMN
+        -419564491  (2517386947, -2517386945)  
+          133407  (-800441, 800443)   [tower: 3^k | x]
+            465  (-2789, 2791)  TWIN COLUMN
+        -12467107  (74802643, -74802641)  
+          336949  (-2021693, 2021695)  
+            273  (-1637, 1639)  FLOOR STOP
+      -2666735187384400511760  (16000411124306403070561, -16000411124306403070559)   [tower: 3^k | x]
+        17312018350565  (-103872110103389, 103872110103391)  
+          268839  (-1613033, 1613035)   [tower: 3^k | x]
+            53768  (-322607, 322609)  
+              452  (-2711, 2713)  TWIN COLUMN
+          -1088  (6529, -6527)  FLOOR STOP
+          235  (-1409, 1411)  FLOOR STOP
+        -25673255  (154039531, -154039529)  
+          3667608  (-22005647, 22005649)  TWIN COLUMN
+      74767925043  (-448607550257, 448607550259)   [tower: 3^k | x]
+        -233681  (1402087, -1402085)  
+          -766  (4597, -4595)  
+            -153  (919, -917)  FLOOR STOP
+      -9963  (59779, -59777)  FLOOR STOP [tower: 3^k | x]
+  floorSink: yes;  twin column one step from the leg column: no;  largest twin column reached: 3667608 (22005647, 22005649)
+  twin columns reached: [452, 465, 242693, 3667608]; in the tower (3^k | y): []
+  nodes 25, twin columns 4, floor stops 5, capped 0, rows whose column is a floor stop 1
+
