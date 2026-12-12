@@ -2150,6 +2150,15 @@
                                                                           clears half the gears from a whole tower; the
                                                                           stacked side law is primality (stack_iff).
                                                                           STRONG. Next: DC, deep centers by a walk.
+                                                                        - Session 133 (`work/S/session133.md`): the
+                                                                          aligned center and the carry. PROVED
+                                                                          (`LineSK94Carry`, 39 theorems): aligned at k iff
+                                                                          both members deep at k, every size (Hensel,
+                                                                          CRT); alignment forces 3^(k+1) | M; twin level
+                                                                          v_3(M) - 1; every polynomial step inherits a
+                                                                          member (no twin image) or has a support coprime
+                                                                          to M's outside a fixed integer. No listed step
+                                                                          makes. STRONG. Next: RS, the ray supports.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3209,6 +3218,17 @@
   (3 + 2 sqrt 2)^(3^k); the gear-product centers are 6, 12, 18, 30; side set infinite with constant range; A5. Check:
   Q1 0 exceptions, Q2 21/17/24/20/20/20, Q3 twins at w = 1, 4, 6, 10, 11, 15, Q4 four centers. Converging answer: no
   size-free law clears a growing range from both members; the stop object is the incidence m | leg(X). Next: DC.
+- 2026-12-12, session 133 (`work/S/session133.md`). The aligned center, and whether alignment carries. Session 132
+  record corrected (the no-law sentence WRITTEN with its K50-K93 scope; stack forms named; x^3/64; DC (b) prior art,
+  replaced by the carry question; DC (a) forward half is congr_deep). PROVED in the kernel (`proofs/LineSK94Carry`,
+  39 theorems, 2 definitions; audit 1222 lines, 0 errors): J1 aligned_iff_deep (composite deep members by Hensel at
+  the simple roots, tdr_coprime / hensel_pow / deep_root_nat); J2 deep_mod, aligned_three, twin_level, aligned_twin,
+  twin_out (the forward window statement FALSE AS STATED at 42); J3 poly_support / poly_inherit / inherit_twin /
+  fresh_twin and the tower, ray, doubling, mirror laws with tower_drop, ray_drop, double_drop; J4 edge_aligned,
+  box_edge. Check on 18w, w <= 60: 16 aligned at level 1 (12 twins, 360, 630, 702, 1008), as predicted; base counts
+  3^omega, 0 exceptions; tower images aligned at 2: 5, predicted 3, refuted at 108 and 270 (fresh supports reached
+  level 3). Converging answer: no listed step or polynomial composition makes; the stop object is the support of the
+  image against M's. Next: RS.
 
 ## Law register
 

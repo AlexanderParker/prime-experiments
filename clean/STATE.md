@@ -4,13 +4,13 @@ Updated: 2026-12-12. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 132).
+**S** (worked on the owner's go; records in `work/S/`, latest session 133).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK93`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C24.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK94`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C25.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1394,3 +1394,16 @@ now stands, the next test.)
   - No size-free law clears a growing range from both members. The stop object is the incidence m | leg(X), a
     congruence on X modulo the prime powers of m.
   - Next: DC (session132.md section 5): deep centers as T^k(X) = M mod M^2 - 1, and whether a walk builds X from M.
+
+- 2026-12-12, session 133, line S (`work/S/session133.md`; kernel `proofs/LineSK94Carry`, 39 theorems, audit 1222
+  lines, 0 errors). The aligned center, and whether alignment carries.
+  - For 6 | M, M is aligned at k (one base carries both members) iff both members are deep at k, at every size
+    (PROVED, Hensel at the simple roots of T^k(X) = 1, then CRT). Alignment at k forces 3^(k+1) | M; a twin center is
+    aligned exactly up to v_3(M) - 1 (PROVED). "A twin center is aligned at some k with M + 1 < F_k^2" is FALSE AS
+    STATED at 42.
+  - Every integer polynomial step either puts a member of M inside a member of the image (no twin image) or has a
+    support coprime to M's outside a fixed integer (PROVED). Tower: fresh, aligned at k + 1 only at tower values,
+    leaves the floor square. Ray: fresh, keeps the floor square. Doubling: inherits, never twin. No listed step makes.
+  - Check (18w, w <= 60): 16 aligned at level 1 as predicted; tower images aligned at 2 numbered 5, not 3 (108 and
+    270 reached level 3 through their own fresh supports).
+  - Next: RS (session133.md section 5): the ray support law, and the depth of the first-appearance primes.

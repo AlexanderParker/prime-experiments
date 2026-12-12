@@ -109,7 +109,7 @@ The file imports LineSK92Block and has 294 lines, 2 definitions (`dSet`, `stackC
 | A2 | `twin_iff_gears`: both members of 6w prime iff every gear dividing a member has q^2 > 6w + 1 |
 | A3 | `multiple_twin`: a center divisible by every gear q with q^2 <= M + 1 is a twin center |
 | A4 | `side_clear`: a gear q not dividing X^2 - 4, with (X^2 - 4 square mod q) not equivalent to (q = 1 mod 3), divides no leg of the tower of X at any level. `basin_clear`: a gear dividing X^2 - 4 divides no leg at any level |
-| Part 4 | `stack_prime`, `stack_witness`, `stack_iff`: for m >= 2 prime to 6, m is prime iff every gear q with q^2 <= m is cleared from m by the side law (or the basin) of some base whose leg m divides. The witness base sits at level 0, with X = 1 mod m and X = 2 mod q |
+| Part 4 | `stack_prime`, `stack_witness`, `stack_iff`: for m >= 2 prime to 6, m is prime iff every gear q with q^2 <= m is cleared from m by the side law (or the basin) of some integer X whose leg m divides. The witness sits at level 0, with X = 1 mod m and X = 2 mod q. Form note (session 133): the kernel form takes X as any integer. The form with bases X = 6n (6 \| X) holds by one more remainder step, since m and q are prime to 6 and CRT adds X = 0 mod 6; that step is WRITTEN, not kernel |
 | tools | `member_six`, `minFac_ge_five`, `composite_strike`, `crt_pair`, `sq_dvd_not_prime`, `gear_above`, `coprime_sq_gear`, `pos_six`, `prime_eq_gear` |
 
 ### 3.2 The decisions
@@ -138,8 +138,11 @@ The file imports LineSK92Block and has 294 lines, 2 definitions (`dSet`, `stackC
     - A center divisible by every gear q with q^2 <= M + 1 is a twin center (`multiple_twin`, PROVED).
     - The centers are exactly 6, 12, 18 and 30. Written proof: with x = floor(sqrt(M + 1)), every prime up to x
       divides M (2 and 3 since 6 | M). Bertrand gives primes in (x/2, x], (x/4, x/2] and (x/8, x/4], whose product
-      exceeds x^3/512. M < (x + 1)^2 = x^2 + 2x + 1, and x^3/512 > x^2 + 2x + 1 once x >= 520, so no center has x >= 520. Below that (M < 520^2 + 2 * 520, under 10^6) the check Q4 covers every center. Check: exactly
-      6, 12, 18, 30 up to 10^6.
+      exceeds (x/2)(x/4)(x/8) = x^3/64 (corrected in session 133; the first record wrote x^3/512, a weaker bound
+      that is also valid). M < (x + 1)^2 = x^2 + 2x + 1, and x^3/512 > x^2 + 2x + 1 once x >= 520, so no center has
+      x >= 520; with x^3/64 the threshold is lower. Below that (M < 520^2 + 2 * 520, under 10^6) the check Q4 covers
+      every center. Check: exactly 6, 12, 18, 30 up to 10^6. The peer's check: the product of the gears up to x
+      exceeds (x + 1)^2 from x = 11 on (checked to x = 2000).
     - Range sqrt(M + 1) at size M, but only at those four centers.
 - **A4.**
   - From the tower of X = 6n, the side law clears, at every level at once:
@@ -235,7 +238,8 @@ the gear. The order is a function of X mod q, so the law is the image of X mod q
 | characters (K69-K73) | as in section 4 | gears from the legs of one tower | through divisibility of a leg only | fixed-modulus reads in the center coordinate hold on D (A1). In the leg coordinate they reduce to the incidence of (ii) |
 
 **There is no law of the construction that clears a growing range of gears from both members of a line center at no
-size cost.** Each candidate does one of three things:
+size cost.** WRITTEN, with this scope: it is a survey of the laws listed from K50-K93 (section 4 and the table
+above). It is not a kernel statement about every possible law. Each candidate does one of three things:
 - costs size: depth (exponential) or gear-product multiples (four centers);
 - reads the center through a fixed modulus: shared with D by A1;
 - is fed by the incidence m | leg(X): restates m's factorization (`stack_iff`).
@@ -256,6 +260,15 @@ size cost.** Each candidate does one of three things:
   that produces X from M without the factors of M - 1 and M + 1.
 - Prediction: no. The solvability is equivalent to the factor condition. The refutation would be a family of centers
   whose X is built by a walk from M alone. This is the owner's mirror-walk alignment, posed as a test that can fail.
+
+Record notes from the check of session 132 (applied in session 133):
+- DC (a): `congr_deep` (K89) is already its forward half with no window bound (6 | M and (M^2 - 1) | T^j(X) - M give
+  deepTwin j M). `twin_congr` gives the converse for prime members. The missing piece is the converse for composite
+  deep members; session 133 takes it as J1.
+- DC (b), "a walk that produces X from M alone", has prior art: Lucas-Lehmer type tests for A * 3^n -+ 1 with a seed
+  computed from the number (Williams 1972 for 2A * 3^n - 1; Berrizbeitia and Berry 1999 for A * 3^n -+ 1 by cubic
+  reciprocity). That is a test for a given center, not a step that makes centers. DC (b) is replaced in session 133
+  by the carry question.
 
 ## 6. Counterpoints and adjudications
 
@@ -288,7 +301,8 @@ size cost.** Each candidate does one of three things:
 - L93.4 (A4): the side law clears {q \| 9n^2 - 1} union {legendre(-3(9n^2 - 1), q) = -1} from every level of the tower
   of 6n. PROVED: `side_clear`, `basin_clear`. Infinite, with constant range: written.
 - L93.5 (A5, Part 4): m prime to 6 is prime iff the side laws of bases whose legs it divides clear every gear below
-  sqrt(m). PROVED: `stack_iff`. A5 (i) and (ii) are written.
+  sqrt(m). PROVED: `stack_iff`, with X any integer; the form with X = 6n is WRITTEN (one more CRT step, X = 0 mod 6).
+  A5 (i) and (ii) are written.
 
 ## 8. Open items
 
