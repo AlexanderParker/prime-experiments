@@ -2210,6 +2210,19 @@
                                                                                     slot. SL decided (level 1 only). Separating statement FALSE AS STATED (base 1, r = 17, the shadow). Found: the depth
                                                                                     law (least depth of the slot gears attained twice), MEASURED. No converging law; stop object: the depth profile of the
                                                                                     floor-stop slot. Next: DL.
+                                                                                    - S140, the walk read by depth, base left out (child of S139; the depth law from S139). FACT. PROVED (`proofs/LineSK101Depth`):
+                                                                                      
+the depth law (least depth attained twice) and two gears; the members of a column have its level as depth, so a
+                                                                                      
+step lands on the lattice of the gear's depth; strict descent in the window (`step_down`); 36x^2 + 1 has slot the
+                                                                                      
+members of x; the floor-cell step to the floor columns of level k - 1. MEASURED: 1,009 window walks end below their
+                                                                                      
+start; shapes (members of columns w_i 3^(k-c), 3^c | sum e_i w_i) are slots of depth >= k, the floor cells are order
+                                                                                      
+1; shape walks end at level k - c only at a member column (19/19). LT clause FALSE AS STATED (e = 20, w = 208).
+                                                                                      
+Stop object: twin columns of the lattice of level e as walk ends. Next: the reverse step from a twin column.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3340,6 +3353,15 @@
   statement (base 1, r = 17, the shadow), my X clause (bases 5, 9 at 89), my J (level 2, bases 1, 2). Found: the depth
   law, MEASURED k = 1..4. The four stop objects are the floor split of the slot. No converging law; stop object the
   depth profile of the floor-stop slot. Next: DL.
+- 2026-12-13, session 140 (`work/S/session140.md`). The walk read by depth, base left out. Session 139 record points
+  applied (H1 (a) hypothesis and the k = 6 instance; table X in two readings; (5, 7, -); pow_level as the definition;
+  DL second half). PROVED in the kernel (`proofs/LineSK101Depth`, 16 theorems; audit 1393 theorems, 0 errors):
+  pm_mul, pm_cancel, pm_neg, pm_prod, depth_mono, depth_pair, least_twice, two_depth, member_level, member_level',
+  member_prod, gear_level, lattice_above, step_down, floor_col, cell_walk. Check: D1..D4 0 exceptions (2,964 slots,
+  2,514 steps); least stay 23, least rise 83; k = 6 instance stays then drops; window walks end below the start
+  (1,009); rows rise outside the window (13,751 to level 3). Shapes 560, 0 exceptions; floor cells = order-1 shapes.
+  FALSE AS STATED: my LT clause (e = 20, w = 208). Stop object: twin columns of the lattice of level e as walk ends.
+  Next: the reverse step from a twin column of level e to the tower primes whose slot holds one of its members.
 
 ## Law register
 

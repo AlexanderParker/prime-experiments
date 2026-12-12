@@ -101,6 +101,7 @@ import LineSK97Floor
 import LineSK98Slot
 import LineSK99Reach
 import LineSK100Part
+import LineSK101Depth
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1582,3 +1583,20 @@ import LineSK100Part
 #print axioms LineS.slot_step
 #print axioms LineS.twin_slot_gear
 #print axioms LineS.pow_level_minus
+-- LineSK101Depth: 16 theorems
+#print axioms LineS.pm_mul
+#print axioms LineS.pm_cancel
+#print axioms LineS.pm_neg
+#print axioms LineS.pm_prod
+#print axioms LineS.depth_mono
+#print axioms LineS.depth_pair
+#print axioms LineS.least_twice
+#print axioms LineS.two_depth
+#print axioms LineS.member_level
+#print axioms LineS.member_level'
+#print axioms LineS.member_prod
+#print axioms LineS.gear_level
+#print axioms LineS.lattice_above
+#print axioms LineS.step_down
+#print axioms LineS.floor_col
+#print axioms LineS.cell_walk

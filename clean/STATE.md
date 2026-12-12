@@ -4,13 +4,13 @@ Updated: 2026-12-13. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 139).
+**S** (worked on the owner's go; records in `work/S/`, latest session 140).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK100`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C31.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK101`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C32.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1487,3 +1487,19 @@ now stands, the next test.)
   - No converging law: the laws reach A only through a complete J. Stop object: the depth profile of the floor-stop
     slot. Next: DL, the depth law in the kernel (valuation in (Z/N_k)*/{+-1}) and on the 93 floor-stop rows (is a slot
     gear of depth d a row of the same base at level d).
+- 2026-12-13, session 140, line S (`work/S/session140.md`; kernel `proofs/LineSK101Depth`, 16 theorems, audit 1393
+  theorems, 0 errors, 0 sorryAx). The walk read by depth, base left out.
+  - PROVED: the depth law (`depth_pair`, `least_twice`), two gears (`two_depth`), the members of a column have the
+    column's level as depth (`member_level`, `member_level'`, `gear_level`), 36x^2 + 1 has slot the two members of x
+    (`member_prod`), strict descent in the window (`step_down`), the floor-cell step to the floor columns of level
+    k - 1 (`floor_col`, `cell_walk`).
+  - Check: D1 2,964 slots, D2 2,070, D3 2,964, D4 2,514 steps, all 0 exceptions; least stay 23, least rise 83;
+    k = 6, r = 19,123,127 stays at level 6 then drops to 0; 1,009 window walks (k = 1..4) all end below their start;
+    rows rise outside the window (r = 13,751, level 1, ends at level 3). Peer counts, DL second half and table X
+    direct reading reproduced. Shapes: 560, 0 exceptions; the floor-cell families are the order-1 shapes; 19 of 19
+    shape walks ending at level k - c end at a member column. FALSE AS STATED: my LT clause (least w < 200; e = 20,
+    w = 208).
+  - Stop object: twin columns of the lattice of level e as walk ends (a walk ending at level e gives twins >= F_e;
+    every e <= 30 has one). Next: the reverse step, from a twin column of level e to the tower primes (36x^2 + 1, the
+    shapes of order c at level e + c) whose slot holds one of its members, and whether every window walk ends below
+    its starting level.

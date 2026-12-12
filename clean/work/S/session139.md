@@ -171,7 +171,8 @@ Axioms: 10 on propext / Classical.choice / Quot.sound, 6 on propext / Quot.sound
 Counts: level 2: 16 / 12 / 15; level 3: 28 / 32 / 47 (12 floor stops with two gears). The record point's counts are
 reproduced independently.
 
-Two-gear floor stops as inverse pairs (g, h, sign): level 1: (5, 11, +), (7, 13, +); level 2: (5, 11, +), (7, 23, -),
+Two-gear floor stops as inverse pairs (g, h, sign): level 1: (5, 7, -), (5, 11, +), (7, 13, +) (the pair (5, 7, -),
+r = 37, added on the record point of the session 140 brief); level 2: (5, 11, +), (7, 23, -),
 (13, 29, -), (19, 37, +), (29, 41, +), (31, 47, -); level 3: (7, 23, -), (5, 97, -), (11, 59, +), (7, 139, +),
 (31, 47, -), (13, 137, -), (43, 113, -), (53, 107, +), (71, 89, +), (97, 157, +), (103, 151, +), (137, 149, +). In
 each, h = g^(-1) mod N_k for sign + and N_k - g^(-1) for sign -.
@@ -235,6 +236,11 @@ gear at or above F_k, of exponent 1: two such gears give |s| >= F_k^2 (`two_big`
 |s| = F_k^2 with F_k a prime gear; that gear is no tower prime of level k (`slot_no_deep`, K97: a gear +-1 mod N_k
 with a cofactor other than +-1 needs |s| >= F_k^2). Check A: 0 exceptions; the one slot equal to F_k^2 in the windows
 (k = 3) has F_3 = 7 * 23 and is a floor stop.
+Record point (session 140 brief): the clause "one gear at or above F_k, of exponent 1, no tower prime of level k" holds
+under the hypothesis |s| < F_k^2; the tower prime r < F_k^2 does not give it. Instance: k = 6, F_6 = 4,373 prime,
+r = 4,373^2 - 2 = 19,123,127 prime, r = -1 mod N_6, r < F_6^2, slot 19,123,129 = 4,373^2: the gear F_6 = -1 mod N_6 is a
+tower prime of level 6, of exponent 2. (For k = 1..400, F_k and F_k^2 - 2 are both prime only at k = 6, peer's check.)
+H1 (a) is PROVED with the hypothesis |s| < F_k^2.
 
 (b) PROVED. A floor-stop slot is not prime and not +-1, so it has two or more gears with multiplicity; none is +-1
 mod N_k (`class_floor`, K97); their classes multiply to s = 1 mod N_k (`mirror_slot_class`, K75), that is to the sign
@@ -304,10 +310,22 @@ STATED: base 1 (X^2 - 4 = 32, no base gear), level 1, - leg: the shadow 6 * 19 r
 19 is a twin slot ((114 | 17) = -1). Restated and decided: a law removes a twin slot only when its J is one gear; for
 K98 that gear is a base gear (below F_k under the hypothesis, so never); for the shadow it is a single gear of
 y (3y -+ 1), which occurs at level 1 only among bases 1..12 (J has two or more gears at levels 2..6). MEASURED: 9 twin
-removals, all at level 1.
+removals, all at level 1. Reading (record point, session 140 brief): the restated statement holds in the slot-held
+reading (a law removes a tower prime because all of J lies in the slot). In the direct reading (each law's character
+(F | r) against its value, which reads the slot modulo every gear of J through (g | r) = ((2 - s) | g), with r mod 24)
+the laws remove twin tower primes at every base: see (d).
 
-(d) Table X (section 4.4 and the output): at level 1 the cells reach the four floor stops at bases 3, 7, 9 (and 5 by
-a class); at level 2 every base leaves 6 to 12 of the 12 floor stops on each leg.
+(d) Table X has two readings (record point, session 140 brief).
+- Slot-held reading (section 4.4 and the output): a law removes a tower prime when every gear of J divides the slot.
+  At level 1 the cells reach the four floor stops at bases 3, 7, 9 (and 5 by a class); at level 2 every base leaves
+  6 to 12 of the 12 floor stops on each leg.
+- Direct reading (peer's check, reproduced in `session140b_out.txt`, section X2): for each tower prime of the window
+  and each of the seven fixed squares, the character (F | r) against the law's value. Each base 1..12 and leg leaves
+  0 to 6 of the 12 floor stops and 0 to 4 of the 16 twin tower primes at level 2, and 0 to 3 of the 4 floor stops and
+  0 to 5 of the 12 twin tower primes at level 1. On the true rows of levels 1..6 among the 177: 1,029 tests, 0 failures.
+  A gear g of J outside the slot still has its character read from the slot, (g | r) = (r* | g) = ((2 - s) | g); each
+  law is a condition on the slot modulo the gears of J with r mod 24, and "the slot holds all of J" is the case
+  s = 0 modulo each gear of J.
 
 ## 6. The mechanism
 
@@ -344,8 +362,10 @@ No converging family. The candidates:
   inside the gears below F_k at levels 1 and 2 only (bases 1..12, levels 1..6): from level 3 the shadow reaches no
   floor-stop slot at these bases. J test FALSE AS STATED at level 2 (bases 1, 2), with no recurrence at 3..6.
 - (iii) Depth carried to the second step. `deep_slot` puts the second step back on the lattice when the slot gear is
-  +-1 mod N_k; `slot_no_deep` needs |s| >= F_k^2 for it. The kernel gives it at no row; in the windows no slot gear is
-  deep (check A).
+  +-1 mod N_k; `slot_no_deep` needs |s| >= F_k^2 for it. The kernel gives it at no row; in the windows k = 1..4 no slot
+  gear is deep (check A). Record point (session 140 brief): at k = 6, r = 19,123,127 (r < F_6^2, slot F_6^2 = 4,373^2)
+  the second step returns to the lattice of level 6, at the column 729 of the gear 4,373, whose other member is
+  4,375 = 5^4 * 7.
 - (iv) The mirror. The twin kind is closed under the mirror (`sink_neg`, K96: both members prime, each the other's
   slot). The floor stop as a column is mirror-symmetric too (`stop_neg`); the floor-stop tower prime's slot is
   composite, so the mirror of the tower prime is no tower prime. For the two legs of one level, `opposite_slot` (K82)
@@ -408,7 +428,14 @@ levels.
   MEASURED (k = 1..4, 306 slots, 0 exceptions).
 - **L100.9 (the legs miss the floor).** No gear of a leg value of level k lies in a floor-stop slot of level k. PROVED
   from `prime_floor` (K85) and the definition (WRITTEN as the one-line assembly).
-- **L99.5, - leg.** PROVED (`pow_level_minus`).
+- **L99.5, - leg.** PROVED (`pow_level_minus`). Record point (session 140 brief): in `pow_level` and
+  `pow_level_minus` the terms y^(3^j) cancel and the conclusion is the hypothesis rearranged; they define the
+  polynomial z^(3^j) - T^j(z) -+ 1. The content of L99.5 (that this polynomial is a 3^j-th power class at the row) is
+  `pow_class` (K99).
+- **DL, second half (session 140 brief, decided by primes-ce; reproduced in `session140b_out.txt`).** On the 93
+  floor-stop rows, a slot gear g of depth d that is a row of the same base at level d (g | T^d(6n) -+ 1; at d = 0,
+  g | 6n -+ 1): 45 gears (depth 0: 34, 1: 8, 2: 3); not: 163 (141, 20, 2). Per row: all gears 2, some 36, none 55. No
+  fixed relation, as predicted. DECIDED.
 
 ## 10. Open items
 
