@@ -4,13 +4,13 @@ Updated: 2026-12-12. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 133).
+**S** (worked on the owner's go; records in `work/S/`, latest session 134).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK94`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C25.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK95`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C26.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1407,3 +1407,19 @@ now stands, the next test.)
   - Check (18w, w <= 60): 16 aligned at level 1 as predicted; tower images aligned at 2 numbered 5, not 3 (108 and
     270 reached level 3 through their own fresh supports).
   - Next: RS (session133.md section 5): the ray support law, and the depth of the first-appearance primes.
+- 2026-12-12, session 134, line S (`work/S/session134.md`; kernel `proofs/LineSK95Period`, 48 theorems, audit 1270
+  lines, 0 errors). The ray M_j = 6 * 3^j * w and what it carries from position to position.
+  - A gear's strikes on a ray are none or one class mod its period P_q (the order of 9 mod q), PROVED. It meets the
+    ray of w iff 6w = +-3^j mod q: 2 P_q classes, the orbit of 6^(-1) under w -> 3w and the mirror; it meets every
+    ray it does not divide iff 2 P_q = q - 1 (PROVED; below 100: 5, 7, 11, 17, 19, 23, 29, 31, 43, 47, 53, 59, 71, 79,
+    83, 89).
+  - A gear striking position j is fresh iff P_q > j, recurring iff q | 9^d - 1 for some d <= j; every gear
+    q <= 2j + 2 is recurring (PROVED). P_q | (q - 1)/2; the period's 3-part is at most the depth's and otherwise free
+    (PROVED, with 19 and 73 as the instance). For every B a ray met by no gear of period <= B (PROVED; least for
+    B = 6: w = 770). A twin position's members block the positions i + t P (PROVED).
+  - Check (8 rays, j <= 12, every factorization complete): all predictions held except one: w = 35 has a twin center
+    at j = 11 (37200869, 37200871), inside the window, predicted none.
+  - No law of the ray makes twin positions (WRITTEN over four candidates). The stop object: the fresh gears of a
+    window position, which are the line's two-class teeth at scale j.
+  - Next: RC (session134.md section 5): the carried covering of a ray; which w leave infinitely many positions free
+    of every carried gear, and whether those positions reach the window.

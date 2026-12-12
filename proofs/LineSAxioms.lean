@@ -95,6 +95,7 @@ import LineSK91Floor
 import LineSK92Block
 import LineSK93Gears
 import LineSK94Carry
+import LineSK95Period
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1415,3 +1416,52 @@ import LineSK94Carry
 #print axioms LineS.double_drop
 #print axioms LineS.edge_aligned
 #print axioms LineS.box_edge
+-- LineSK95Period: 48 theorems
+#print axioms LineS.nine_pow
+#print axioms LineS.pos_sq
+#print axioms LineS.ray_shift
+#print axioms LineS.dist_square
+#print axioms LineS.dist_law
+#print axioms LineS.dist_back
+#print axioms LineS.cop_three
+#print axioms LineS.gear_not_six
+#print axioms LineS.period_dvd
+#print axioms LineS.fermat_half
+#print axioms LineS.period_of_prime
+#print axioms LineS.period_half
+#print axioms LineS.period_sub_one
+#print axioms LineS.strike_class
+#print axioms LineS.first_lt_period
+#print axioms LineS.first_iff
+#print axioms LineS.recur_iff
+#print axioms LineS.period_le_half
+#print axioms LineS.meets_pm
+#print axioms LineS.meets_neg
+#print axioms LineS.meets_mod
+#print axioms LineS.meets_three
+#print axioms LineS.meets_pow
+#print axioms LineS.zmod_nine
+#print axioms LineS.zmod_ne
+#print axioms LineS.orbit_roots
+#print axioms LineS.meets_iff_orbit
+#print axioms LineS.meets_iff_pow
+#print axioms LineS.meets_every_iff
+#print axioms LineS.period_three
+#print axioms LineS.period_minus
+#print axioms LineS.period_deep
+#print axioms LineS.cube_test
+#print axioms LineS.three_part
+#print axioms LineS.period_cube
+#print axioms LineS.cube_root_one
+#print axioms LineS.period_free
+#print axioms LineS.tdr_sq
+#print axioms LineS.row_three
+#print axioms LineS.class_free
+#print axioms LineS.cleared_coprime
+#print axioms LineS.cleared_window
+#print axioms LineS.cleared_exists
+#print axioms LineS.member_strikes
+#print axioms LineS.member_first
+#print axioms LineS.member_period
+#print axioms LineS.twin_blocks
+#print axioms LineS.window_member

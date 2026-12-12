@@ -28,6 +28,18 @@ The peer rebuilt LineSK93Gears (294 lines, 20 theorems, 2 definitions, exit 0) a
 0 errors). It reproduced Q1-Q4 and the closed form for T^k(6) at k = 1..4. It counts the twin centers in the window of
 scale j, for j = 1..9, as 6, 8, 14, 26, 61, 127, 316, 789, 1930.
 
+### 0.1 Record points from the check of this session (applied in session 134)
+
+- The peer rebuilt LineSK94Carry (509 lines, 39 theorems, 2 definitions, exit 0) and the audit through K94 (1222
+  lines, 0 errors, 0 sorryAx), and reproduced R1-R4 by a direct count of bases. Its fresh-or-carried check (M = 18w,
+  w <= 1500, tower values set aside): T(M) aligned at level 2 for 9 of 139 twin centers and 97 of 1351 other centers,
+  against 12.9 and 135.1 expected from independent classes. This agrees with the adjudication in section 6.1.
+- The J2 statement of the brief, "twin iff aligned at some k with M + 1 < F_k^2", was the brief's own; `twin_out`
+  refutes it as stated.
+- Labels added in place: the M + 1 side of the inherit case (L94.3), the "M mod K_c" sentence as a reading (L94.3),
+  the level formula and base counts (L94.2), and "no step does both" (section 4) as WRITTEN.
+- Prior art for the ray added in section 2.1 (covering sets).
+
 ## 1. Definitions
 
 - Center M = 6w, members M - 1 and M + 1, T(x) = x^3 - 3x, F_k = 6 * 3^k - 1, as before.
@@ -85,7 +97,9 @@ scale j, for j = 1..9, as 6, 8, 14, 26, 61, 127, 316, 789, 1930.
     when M = T^k(X) exactly. For an aligned M that is not a tower value, the level of T(M) is decided by its fresh
     support. v_3(T(M)) = v_3(M) + 1, and T(M) ~ M^3 leaves the floor square.
   - Ray: the support is fresh, the cap rises by one, and the size stays under the floor square: M + 1 < F_k^2 gives
-    3M + 1 < F_(k+1)^2.
+    3M + 1 < F_(k+1)^2. Prior art for the ray, one line: covering sets for k * b^n -+ 1 (Sierpinski and Riesel for
+    base 2; Brunner, Caldwell, Krywaruczenko and Lownsdale 2009 for every base; Brier for both signs at once), of which
+    `ray_cover` (K88) is an instance for the pair of members.
   - Mirror: the same support, level and size. It is no step forward.
   - Doubling: (M^2)^2 - 1 = (M^2 - 1)(M^2 + 1). The left member of M^2 is the product of M's members, so it is deep
     at k iff M is aligned at k. The right member M^2 + 1 is fresh. M^2 is never a twin center.
@@ -282,8 +296,8 @@ in one of two ways:
 
 - **Steps that raise the level:** the tower step, at tower values only.
 - **Steps that keep the size under the floor square:** the ray step (and the mirror).
-- **No step does both.** The only places where they meet are the two bases X = 3, 6 at level 1, through
-  `window_tower`.
+- **No step does both.** WRITTEN over the listed steps, like the Part 4 decision; the kernel holds the support laws
+  and the step laws. The only places where they meet are the two bases X = 3, 6 at level 1, through `window_tower`.
 - The ray is the one window-keeping step that raises the cap. Its image's level is decided by a support that M does
   not have (`ray_coprime`).
 
@@ -372,13 +386,19 @@ is the line's narrowest restatement. Alignment above the floor square is abundan
 - **L94.1 (J1).** For 6 \| M, M is aligned at k iff both members are deep at k, with no size condition. PROVED:
   `aligned_iff_deep` (Hensel: `tdr_coprime`, `hensel_pow`; CRT: `deep_root_nat`).
 - **L94.2 (J2).**
+  - The level formula, level(M) = min over the support of v_3(q^2 - 1) - 1, and the base counts (3^omega at level 1,
+    9^omega at level 2) are WRITTEN (from J1 and the definition of deep) and computed (R2, R3, and the peer's direct
+    count of bases), not kernel theorems.
   - A deep number is +-1 mod 3^(k+1), and alignment at k forces 3^(k+1) \| M. PROVED: `deep_mod`, `aligned_three`.
   - A twin center has level v_3(M) - 1. PROVED: `twin_level`.
   - Aligned with M + 1 < F_k^2 gives a twin center. PROVED: `aligned_twin`.
   - "A twin center is aligned at some k with M + 1 < F_k^2" is FALSE AS STATED at 42 (`twin_out`).
 - **L94.3 (J3, supports).** For an integer polynomial step c, the image's support meets M's either by inheriting a
   member (c(+-1)^2 = 1, and then no twin image with larger members) or only in primes of (c(1)^2 - 1)(c(-1)^2 - 1).
-  PROVED: `poly_support`, `poly_inherit`, `inherit_twin`, `fresh_twin`.
+  PROVED: `poly_support`, `poly_inherit`, `fresh_twin`. The inherit case is in the kernel on the M - 1 side
+  (c(1)^2 = 1: `inherit_twin`). The M + 1 side (c(-1)^2 = 1) is WRITTEN: the same argument with M + 1 and c(-1).
+  - "M's twin property reaches c(M) only through M mod K_c" is a reading of `fresh_twin`, WRITTEN. The kernel
+    statement says only that the two supports are coprime.
 - **L94.4 (J3, steps).**
   - Tower: fresh support, cap +1, aligned at k + 1 at tower values only. PROVED: `tower_square`, `tower_coprime`,
     `tower_three_up`, `tower_value_aligned`, `tower_drop`.

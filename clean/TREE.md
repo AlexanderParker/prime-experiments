@@ -2159,6 +2159,16 @@
                                                                           member (no twin image) or has a support coprime
                                                                           to M's outside a fixed integer. No listed step
                                                                           makes. STRONG. Next: RS, the ray supports.
+                                                                        - Session 134 (`work/S/session134.md`): the ray
+                                                                          and its periods. PROVED (`LineSK95Period`, 48
+                                                                          theorems): a gear strikes one class of positions
+                                                                          mod P_q (order of 9); meets 2 P_q classes of w,
+                                                                          every ray iff 2 P_q = q - 1; fresh at j iff
+                                                                          P_q > j, recurring iff q | 9^d - 1, d <= j; period
+                                                                          3-part bounded by depth, else free; cleared rays;
+                                                                          twin members block i + t P. No ray law makes: the
+                                                                          fresh gears are the line's teeth at scale j.
+                                                                          STRONG. Next: RC, the carried covering of a ray.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3229,6 +3239,18 @@
   3^omega, 0 exceptions; tower images aligned at 2: 5, predicted 3, refuted at 108 and 270 (fresh supports reached
   level 3). Converging answer: no listed step or polynomial composition makes; the stop object is the support of the
   image against M's. Next: RS.
+- 2026-12-12, session 134 (`work/S/session134.md`). The ray, and what it carries from position to position. Session
+  133 record labelled (inherit M + 1 side, the K_c reading, the level formula and base counts, "no step does both"
+  WRITTEN; covering-set prior art). PROVED in the kernel (`proofs/LineSK95Period`, 48 theorems, 2 definitions; audit
+  1270 lines, 0 errors): R1 dist_law, dist_back, period_dvd, strike_class (one class of positions mod P_q); R2
+  orbit_roots, meets_iff_orbit, meets_iff_pow, meets_every_iff (2 P_q classes; every ray iff 2 P_q = q - 1); R3
+  first_iff, recur_iff, period_le_half (fresh iff P_q > j; history = one fixed integer per position); R4
+  period_minus, period_three, period_deep, period_cube, cube_root_one, row_three, period_free; R5 cleared_exists,
+  cleared_window, class_free; twin_blocks, member_period, window_member. Check (rays 1, 5, 7, 11, 35, 385, 401, 770;
+  j <= 12; complete factorizations): w_6 = 770 as predicted; 405 strikes, 83 recurring, 0 exceptions to R1; 52 deep
+  window first appearances = 52 prime members; C5, C6 (2260 primes) 0 exceptions; twin positions held on 7 rays,
+  refuted at w = 35 (a twin center at j = 11, predicted none). Converging answer: no ray law makes; the stop object is
+  the fresh gears of a window position, the line's teeth at scale j. Next: RC.
 
 ## Law register
 
