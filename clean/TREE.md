@@ -2191,6 +2191,12 @@
                                                                               statement; a slot factor +-1 mod N_k pairs with a cofactor of its class and needs a slot >= F_k^2; a tower prime's
                                                                               slot is 1 mod N_k again. Check: floorSink at 23 of 23 trees, 40 floor stops (one prime member, 2 to 5 gears below
                                                                               F_k). No converging law; stop object: the smooth slot of a tower prime. Next: LW, the largest-row walk.
+                                                                              - S137, the slot law (child of S136, from its stop object: the smooth slot of a tower prime). FACT. PROVED
+                                                                                (`proofs/LineSK98Slot`): T^k(X) +- 2 = (X +- 2) times a square; every row reads X + 2 and X - 2 by its leg; a gear
+                                                                                in the slot has its character at the row fixed by reciprocity; where X^2 - 4, X + 2 or X - 2 is one gear times a
+                                                                                square, side or leg cells close (base 3 gear 5 side +; base 11 gear 17 side -; base 7 gear 11 - leg); several gears
+                                                                                close joint classes only. Check: 177 rows, 0 exceptions; no fixed lower-leg character. LW of S136 FALSE AS STATED.
+                                                                                No converging law; stop object: the open gear (outside X^2 - 4). Next: CL, the 3-power characters.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3294,6 +3300,15 @@
   n <= 3, all legs factored): floorSink 23 of 23; level 3 one step at n = 1 only (both predicted); 17 floor-stop rows,
   29 floor stops over the 20 trees, 40 with level 3; least gears 2. Converses of the links OPEN. No converging law:
   the floor is carried by class at the rows and by size after; stop object the smooth slot of a tower prime. Next: LW.
+
+- 2026-12-13, session 137 (`work/S/session137.md`). The slot law. Session 136 record points applied (signed counts;
+  LW FALSE AS STATED, 6 instances; floorSink fails at (1, 34), (1, 2600), (2, 11); the F3 (b) sentence FALSE AS STATED;
+  deep_slot by its first case). PROVED in the kernel (`proofs/LineSK98Slot`, 21 theorems; audit 1327 blocks, 0
+  errors): tower_add_two, tower_sub_two, leg_plus, leg_minus, side_law, three_char, slot_one_four, slot_three_four,
+  side_cell, side_cell_eight, side_cell_three, plus_cell, minus_cell, minus_leg_three, base_three_cell,
+  base_eleven_cell. Check: 177 rows of bases 1..12, 0 exceptions to the leg law, 0 of 352 slot-law pairs; closed cells
+  exactly (3, 5, +), (11, 17, -), leg cells (3, 5, +), (7, 11, -); lower-leg characters not fixed; 22 floor-stop rows,
+  0 with a closed-class gear. No converging law: the tower fixes the characters of X +- 2 only. Next: CL.
 
 ## Law register
 

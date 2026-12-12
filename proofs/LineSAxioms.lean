@@ -98,6 +98,7 @@ import LineSK94Carry
 import LineSK95Period
 import LineSK96Sink
 import LineSK97Floor
+import LineSK98Slot
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1510,3 +1511,25 @@ import LineSK97Floor
 #print axioms LineS.col_of_prime
 #print axioms LineS.leg_step
 #print axioms LineS.leg_not_stop
+-- LineSK98Slot: 21 theorems
+#print axioms LineS.tower_add_two
+#print axioms LineS.tower_sub_two
+#print axioms LineS.ls_congr
+#print axioms LineS.ls_square
+#print axioms LineS.leg_plus
+#print axioms LineS.leg_minus
+#print axioms LineS.side_law
+#print axioms LineS.slot_ls
+#print axioms LineS.slot_one_four
+#print axioms LineS.slot_three_four
+#print axioms LineS.side_cell
+#print axioms LineS.two_eight
+#print axioms LineS.side_cell_eight
+#print axioms LineS.plus_cell
+#print axioms LineS.minus_cell
+#print axioms LineS.base_three_cell
+#print axioms LineS.base_eleven_cell
+#print axioms LineS.three_char
+#print axioms LineS.neg_one_sq
+#print axioms LineS.side_cell_three
+#print axioms LineS.minus_leg_three

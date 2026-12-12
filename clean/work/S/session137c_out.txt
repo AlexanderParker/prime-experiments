@@ -1,0 +1,425 @@
+﻿# Session 137: the three trees, LW, and the floor-stop rows against the closed cells
+
+| k | n | floorSink | LW ends at | floor-stop rows | with a closed-class gear |
+|---|---|---|---|---|---|
+| 1 | 1 | yes | twin column | 0 | 0 |
+| 1 | 2 | yes | floor stop | 1 | 0 |
+| 1 | 3 | yes | twin column | 1 | 0 |
+| 1 | 4 | yes | twin column | 0 | 0 |
+| 1 | 5 | yes | twin column | 0 | 0 |
+| 1 | 6 | yes | twin column | 1 | 0 |
+| 1 | 7 | yes | twin column | 1 | 0 |
+| 1 | 8 | yes | floor stop | 1 | 0 |
+| 1 | 9 | yes | twin column | 0 | 0 |
+| 1 | 10 | yes | twin column | 1 | 0 |
+| 2 | 1 | yes | twin column | 1 | 0 |
+| 2 | 2 | yes | twin column | 2 | 0 |
+| 2 | 3 | yes | floor stop | 1 | 0 |
+| 2 | 4 | yes | twin column | 0 | 0 |
+| 2 | 5 | yes | floor stop | 1 | 0 |
+| 2 | 6 | yes | twin column | 2 | 0 |
+| 2 | 7 | yes | floor stop | 0 | 0 |
+| 2 | 8 | yes | twin column | 2 | 0 |
+| 2 | 9 | yes | floor stop | 0 | 0 |
+| 2 | 10 | yes | twin column | 2 | 0 |
+| 3 | 1 | yes | twin column | 2 | 0 |
+| 3 | 2 | yes | twin column | 0 | 0 |
+| 3 | 3 | yes | twin column | 1 | 0 |
+| 1 | 34 | no | floor stop | 0 | 0 |
+| 1 | 2600 | no | floor stop | 2 | 0 |
+| 2 | 11 | no | floor stop | 0 | 0 |
+
+LW ends at a floor stop at: [(1, 2), (1, 8), (2, 3), (2, 5), (2, 7), (2, 9), (1, 34), (1, 2600), (2, 11)] (9 of 26)
+floor-stop rows: 22 ; with a gear of the slot in a closed class: 0
+
+## k=1 n=1  F_k=17
+Y = 198;  Y - 1 = 197;  Y + 1 = 199
+  33  (-197 = prime; 199 = prime)  TWIN COLUMN
+  floorSink: yes; twin columns: [33]; floor stops: []
+  LW from the largest row 199: -33; ends at a twin column
+
+## k=1 n=2  F_k=17
+Y = 1692;  Y - 1 = 19 * 89;  Y + 1 = 1693
+  282  (-1691 = 19 * 89; 1693 = prime)  
+    15  (-89 = prime; 91 = 7 * 13)  FLOOR STOP
+    -3  (19 = prime; -17 = prime)  TWIN COLUMN
+  floorSink: yes; twin columns: [-3]; floor stops: [15]
+  LW from the largest row 1693: -282 -> 15; ends at a floor stop
+  floor-stop row 89 (leg -, side -, r mod 8 = 1): slot 91 = 7 * 13; gears of the slot in a closed class: none
+
+## k=1 n=3  F_k=17
+Y = 5778;  Y - 1 = 53 * 109;  Y + 1 = 5779
+  963  (-5777 = 53 * 109; 5779 = prime)  
+    -18  (109 = prime; -107 = prime)  TWIN COLUMN
+    9  (-53 = prime; 55 = 5 * 11)  FLOOR STOP
+  floorSink: yes; twin columns: [-18]; floor stops: [9]
+  LW from the largest row 5779: -963 -> -18; ends at a twin column
+  floor-stop row 53 (leg -, side -, r mod 8 = 5): slot 55 = 5 * 11; gears of the slot in a closed class: none
+
+## k=1 n=4  F_k=17
+Y = 13752;  Y - 1 = 13751;  Y + 1 = 17 * 809
+  2292  (-13751 = prime; 13753 = 17 * 809)  
+    135  (-809 = prime; 811 = prime)  TWIN COLUMN
+    3  (-17 = prime; 19 = prime)  TWIN COLUMN
+  floorSink: yes; twin columns: [3, 135]; floor stops: []
+  LW from the largest row 13751: 2292 -> 135; ends at a twin column
+
+## k=1 n=5  F_k=17
+Y = 26910;  Y - 1 = 71 * 379;  Y + 1 = 17 * 1583
+  4485  (-26909 = 71 * 379; 26911 = 17 * 1583)  
+    264  (-1583 = prime; 1585 = 5 * 317)  
+      53  (-317 = prime; 319 = 11 * 29)  
+        5  (-29 = prime; 31 = prime)  TWIN COLUMN
+    -63  (379 = prime; -377 = 13 * 29)  
+      5  (-29 = prime; 31 = prime)  TWIN COLUMN (seen above)
+    12  (-71 = prime; 73 = prime)  TWIN COLUMN
+    3  (-17 = prime; 19 = prime)  TWIN COLUMN
+  floorSink: yes; twin columns: [3, 5, 12]; floor stops: []
+  LW from the largest row 1583: 264 -> 53 -> 5; ends at a twin column
+
+## k=1 n=6  F_k=17
+Y = 46548;  Y - 1 = 89 * 523;  Y + 1 = 46549
+  7758  (-46547 = 89 * 523; 46549 = prime)  
+    -87  (523 = prime; -521 = prime)  TWIN COLUMN
+    15  (-89 = prime; 91 = 7 * 13)  FLOOR STOP
+  floorSink: yes; twin columns: [-87]; floor stops: [15]
+  LW from the largest row 46549: -7758 -> -87; ends at a twin column
+  floor-stop row 89 (leg -, side -, r mod 8 = 1): slot 91 = 7 * 13; gears of the slot in a closed class: none
+
+## k=1 n=7  F_k=17
+Y = 73962;  Y - 1 = 73961;  Y + 1 = 37 * 1999
+  12327  (-73961 = prime; 73963 = 37 * 1999)  
+    -333  (1999 = prime; -1997 = prime)  TWIN COLUMN
+    -6  (37 = prime; -35 = 5 * 7)  FLOOR STOP
+  floorSink: yes; twin columns: [-333]; floor stops: [-6]
+  LW from the largest row 73961: 12327 -> -333; ends at a twin column
+  floor-stop row 37 (leg +, side +, r mod 8 = 5): slot -35 = 5 * 7; gears of the slot in a closed class: none
+
+## k=1 n=8  F_k=17
+Y = 110448;  Y - 1 = 19 * 5813;  Y + 1 = 17 * 73 * 89
+  18408  (-110447 = 19 * 5813; 110449 = 17 * 73 * 89)  
+    969  (-5813 = prime; 5815 = 5 * 1163)  
+      194  (-1163 = prime; 1165 = 5 * 233)  
+        39  (-233 = prime; 235 = 5 * 47)  
+          8  (-47 = prime; 49 = 7^2)  FLOOR STOP
+    15  (-89 = prime; 91 = 7 * 13)  FLOOR STOP
+    -12  (73 = prime; -71 = prime)  TWIN COLUMN
+    3  (-17 = prime; 19 = prime)  TWIN COLUMN
+    -3  (19 = prime; -17 = prime)  TWIN COLUMN
+  floorSink: yes; twin columns: [3, -3, -12]; floor stops: [8, 15]
+  LW from the largest row 5813: 969 -> 194 -> 39 -> 8; ends at a floor stop
+  floor-stop row 89 (leg +, side -, r mod 8 = 1): slot 91 = 7 * 13; gears of the slot in a closed class: none
+
+## k=1 n=9  F_k=17
+Y = 157302;  Y - 1 = 17 * 19 * 487;  Y + 1 = 157303
+  26217  (-157301 = 17 * 19 * 487; 157303 = prime)  
+    -81  (487 = prime; -485 = 5 * 97)  
+      -16  (97 = prime; -95 = 5 * 19)  
+        -3  (19 = prime; -17 = prime)  TWIN COLUMN
+    3  (-17 = prime; 19 = prime)  TWIN COLUMN
+    -3  (19 = prime; -17 = prime)  TWIN COLUMN (seen above)
+  floorSink: yes; twin columns: [-3, 3]; floor stops: []
+  LW from the largest row 157303: -26217 -> -81 -> -16 -> -3; ends at a twin column
+
+## k=1 n=10  F_k=17
+Y = 215820;  Y - 1 = 107 * 2017;  Y + 1 = 19 * 37 * 307
+  35970  (-215819 = 107 * 2017; 215821 = 19 * 37 * 307)  
+    -336  (2017 = prime; -2015 = 5 * 13 * 31)  
+      -5  (31 = prime; -29 = prime)  TWIN COLUMN
+    -51  (307 = prime; -305 = 5 * 61)  
+      -10  (61 = prime; -59 = prime)  TWIN COLUMN
+    18  (-107 = prime; 109 = prime)  TWIN COLUMN
+    -6  (37 = prime; -35 = 5 * 7)  FLOOR STOP
+    -3  (19 = prime; -17 = prime)  TWIN COLUMN
+  floorSink: yes; twin columns: [-3, -5, -10, 18]; floor stops: [-6]
+  LW from the largest row 2017: -336 -> -5; ends at a twin column
+  floor-stop row 37 (leg +, side +, r mod 8 = 5): slot -35 = 5 * 7; gears of the slot in a closed class: none
+
+## k=2 n=1  F_k=53
+Y = 7761798;  Y - 1 = 53 * 146449;  Y + 1 = 7761799
+  1293633  (-7761797 = 53 * 146449; 7761799 = prime)  
+    -24408  (146449 = prime; -146447 = 7 * 20921)  
+      3487  (-20921 = prime; 20923 = 7^3 * 61)  
+        -10  (61 = prime; -59 = prime)  TWIN COLUMN
+    9  (-53 = prime; 55 = 5 * 11)  FLOOR STOP
+  floorSink: yes; twin columns: [-10]; floor stops: [9]
+  LW from the largest row 7761799: -1293633 -> -24408 -> 3487 -> -10; ends at a twin column
+  floor-stop row 53 (leg -, side -, r mod 8 = 5): slot 55 = 5 * 11; gears of the slot in a closed class: none
+
+## k=2 n=2  F_k=53
+Y = 4843960812;  Y - 1 = 53 * 1889 * 48383;  Y + 1 = 163 * 29717551
+  807326802  (-4843960811 = 53 * 1889 * 48383; 4843960813 = 163 * 29717551)  
+    -4952925  (29717551 = prime; -29717549 = 37 * 757 * 1061)  
+      177  (-1061 = prime; 1063 = prime)  TWIN COLUMN
+      -126  (757 = prime; -755 = 5 * 151)  
+        -25  (151 = prime; -149 = prime)  TWIN COLUMN
+    8064  (-48383 = prime; 48385 = 5 * 9677)  
+      1613  (-9677 = prime; 9679 = prime)  TWIN COLUMN
+    315  (-1889 = prime; 1891 = 31 * 61)  
+      -10  (61 = prime; -59 = prime)  TWIN COLUMN
+    -27  (163 = prime; -161 = 7 * 23)  FLOOR STOP
+    9  (-53 = prime; 55 = 5 * 11)  FLOOR STOP
+  floorSink: yes; twin columns: [-10, -25, 177, 1613]; floor stops: [9, -27]
+  LW from the largest row 29717551: -4952925 -> 177; ends at a twin column
+  floor-stop row 53 (leg -, side -, r mod 8 = 5): slot 55 = 5 * 11; gears of the slot in a closed class: none
+  floor-stop row 163 (leg +, side +, r mod 8 = 3): slot -161 = 7 * 23; gears of the slot in a closed class: none
+
+## k=2 n=3  F_k=53
+Y = 192900153618;  Y - 1 = 2269 * 4373 * 19441;  Y + 1 = 3079 * 62650261
+  32150025603  (-192900153617 = 2269 * 4373 * 19441; 192900153619 = 3079 * 62650261)  
+    -10441710  (62650261 = prime; -62650259 = 7 * 8950037)  
+      1491673  (-8950037 = prime; 8950039 = 7 * 421 * 3037)  
+        -506  (3037 = prime; -3035 = 5 * 607)  
+          -101  (607 = prime; -605 = 5 * 11^2)  FLOOR STOP
+        -70  (421 = prime; -419 = prime)  TWIN COLUMN
+    -3240  (19441 = prime; -19439 = 7 * 2777)  
+      463  (-2777 = prime; 2779 = 7 * 397)  
+        -66  (397 = prime; -395 = 5 * 79)  
+          -13  (79 = prime; -77 = 7 * 11)  FLOOR STOP
+    729  (-4373 = prime; 4375 = 5^4 * 7)  FLOOR STOP
+    -513  (3079 = prime; -3077 = 17 * 181)  
+      -30  (181 = prime; -179 = prime)  TWIN COLUMN
+    -378  (2269 = prime; -2267 = prime)  TWIN COLUMN
+  floorSink: yes; twin columns: [-30, -70, -378]; floor stops: [-13, -101, 729]
+  LW from the largest row 62650261: -10441710 -> 1491673 -> -506 -> -101; ends at a floor stop
+  floor-stop row 4373 (leg -, side -, r mod 8 = 5): slot 4375 = 5^4 * 7; gears of the slot in a closed class: none
+
+## k=2 n=4  F_k=53
+Y = 2600743873752;  Y - 1 = 109 * 23860035539;  Y + 1 = 2600743873753
+  433457312292  (-2600743873751 = 109 * 23860035539; 2600743873753 = prime)  
+    3976672590  (-23860035539 = prime; 23860035541 = 113 * 1381 * 152897)  
+      25483  (-152897 = prime; 152899 = prime)  TWIN COLUMN
+      -230  (1381 = prime; -1379 = 7 * 197)  
+        33  (-197 = prime; 199 = prime)  TWIN COLUMN
+      19  (-113 = prime; 115 = 5 * 23)  FLOOR STOP
+    -18  (109 = prime; -107 = prime)  TWIN COLUMN
+  floorSink: yes; twin columns: [-18, 33, 25483]; floor stops: [19]
+  LW from the largest row 2600743873753: -433457312292 -> 3976672590 -> 25483; ends at a twin column
+
+## k=2 n=5  F_k=53
+Y = 19486825290270;  Y - 1 = 53 * 12959 * 28372247;  Y + 1 = 10639 * 1831640689
+  3247804215045  (-19486825290269 = 53 * 12959 * 28372247; 19486825290271 = 10639 * 1831640689)  
+    -305273448  (1831640689 = prime; -1831640687 = 109 * 1277 * 13159)  
+      -2193  (13159 = prime; -13157 = 59 * 223)  
+        -37  (223 = prime; -221 = 13 * 17)  FLOOR STOP
+        10  (-59 = prime; 61 = prime)  TWIN COLUMN
+      213  (-1277 = prime; 1279 = prime)  TWIN COLUMN
+      -18  (109 = prime; -107 = prime)  TWIN COLUMN
+    4728708  (-28372247 = prime; 28372249 = prime)  TWIN COLUMN
+    2160  (-12959 = prime; 12961 = 13 * 997)  
+      -166  (997 = prime; -995 = 5 * 199)  
+        -33  (199 = prime; -197 = prime)  TWIN COLUMN
+    -1773  (10639 = prime; -10637 = 11 * 967)  
+      -161  (967 = prime; -965 = 5 * 193)  
+        -32  (193 = prime; -191 = prime)  TWIN COLUMN
+    9  (-53 = prime; 55 = 5 * 11)  FLOOR STOP
+  floorSink: yes; twin columns: [10, -18, -32, -33, 213, 4728708]; floor stops: [9, -37]
+  LW from the largest row 1831640689: -305273448 -> -2193 -> -37; ends at a floor stop
+  floor-stop row 53 (leg -, side -, r mod 8 = 5): slot 55 = 5 * 11; gears of the slot in a closed class: none
+
+## k=2 n=6  F_k=53
+Y = 100856310378948;  Y - 1 = 109 * 1567 * 590483249;  Y + 1 = 53 * 163 * 11674535291
+  16809385063158  (-100856310378947 = 109 * 1567 * 590483249; 100856310378949 = 53 * 163 * 11674535291)  
+    1945755882  (-11674535291 = prime; 11674535293 = 23 * 73 * 6953267)  
+      1158878  (-6953267 = prime; 6953269 = 31 * 224299)  
+        -37383  (224299 = prime; -224297 = 61 * 3677)  
+          613  (-3677 = prime; 3679 = 13 * 283)  
+            -47  (283 = prime; -281 = prime)  TWIN COLUMN
+          -10  (61 = prime; -59 = prime)  TWIN COLUMN
+      -12  (73 = prime; -71 = prime)  TWIN COLUMN
+    98413875  (-590483249 = prime; 590483251 = prime)  TWIN COLUMN
+    -261  (1567 = prime; -1565 = 5 * 313)  
+      -52  (313 = prime; -311 = prime)  TWIN COLUMN
+    -27  (163 = prime; -161 = 7 * 23)  FLOOR STOP
+    -18  (109 = prime; -107 = prime)  TWIN COLUMN
+    9  (-53 = prime; 55 = 5 * 11)  FLOOR STOP
+  floorSink: yes; twin columns: [-10, -12, -18, -47, -52, 98413875]; floor stops: [9, -27]
+  LW from the largest row 11674535291: 1945755882 -> 1158878 -> -37383 -> 613 -> -47; ends at a twin column
+  floor-stop row 53 (leg +, side -, r mod 8 = 5): slot 55 = 5 * 11; gears of the slot in a closed class: none
+  floor-stop row 163 (leg +, side +, r mod 8 = 3): slot -161 = 7 * 23; gears of the slot in a closed class: none
+
+## k=2 n=7  F_k=53
+Y = 404600056291242;  Y - 1 = 487 * 830800936943;  Y + 1 = 404600056291243
+  67433342715207  (-404600056291241 = 487 * 830800936943; 404600056291243 = prime)  
+    138466822824  (-830800936943 = prime; 830800936945 = 5 * 7 * 23737169627)  
+      3956194938  (-23737169627 = prime; 23737169629 = 173 * 4241 * 32353)  
+        -5392  (32353 = prime; -32351 = 11 * 17 * 173)  
+          29  (-173 = prime; 175 = 5^2 * 7)  FLOOR STOP
+        707  (-4241 = prime; 4243 = prime)  TWIN COLUMN
+        29  (-173 = prime; 175 = 5^2 * 7)  FLOOR STOP (seen above)
+    -81  (487 = prime; -485 = 5 * 97)  
+      -16  (97 = prime; -95 = 5 * 19)  FLOOR STOP
+  floorSink: yes; twin columns: [707]; floor stops: [-16, 29]
+  LW from the largest row 404600056291243: -67433342715207 -> 138466822824 -> 3956194938 -> -5392 -> 29; ends at a floor stop
+
+## k=2 n=8  F_k=53
+Y = 1347328721904048;  Y - 1 = 53 * 2377 * 10694697787;  Y + 1 = 1347328721904049
+  224554786984008  (-1347328721904047 = 53 * 2377 * 10694697787; 1347328721904049 = prime)  
+    -1782449631  (10694697787 = prime; -10694697785 = 5 * 67 * 179 * 178349)  
+      29725  (-178349 = prime; 178351 = prime)  TWIN COLUMN
+      30  (-179 = prime; 181 = prime)  TWIN COLUMN
+      -11  (67 = prime; -65 = 5 * 13)  FLOOR STOP
+    -396  (2377 = prime; -2375 = 5^3 * 19)  FLOOR STOP
+    9  (-53 = prime; 55 = 5 * 11)  FLOOR STOP
+  floorSink: yes; twin columns: [30, 29725]; floor stops: [9, -11, -396]
+  LW from the largest row 1347328721904049: -224554786984008 -> -1782449631 -> 29725; ends at a twin column
+  floor-stop row 53 (leg -, side -, r mod 8 = 5): slot 55 = 5 * 11; gears of the slot in a closed class: none
+  floor-stop row 2377 (leg -, side +, r mod 8 = 1): slot -2375 = 5^3 * 19; gears of the slot in a closed class: none
+
+## k=2 n=9  F_k=53
+Y = 3892267978155702;  Y - 1 = 1440883 * 2701307447;  Y + 1 = 3892267978155703
+  648711329692617  (-3892267978155701 = 1440883 * 2701307447; 3892267978155703 = prime)  
+    450217908  (-2701307447 = prime; 2701307449 = 4451 * 606899)  
+      101150  (-606899 = prime; 606901 = 23 * 26387)  
+        4398  (-26387 = prime; 26389 = 11 * 2399)  
+          400  (-2399 = prime; 2401 = 7^4)  FLOOR STOP
+      742  (-4451 = prime; 4453 = 61 * 73)  
+        -12  (73 = prime; -71 = prime)  TWIN COLUMN
+        -10  (61 = prime; -59 = prime)  TWIN COLUMN
+    -240147  (1440883 = prime; -1440881 = 13 * 23 * 61 * 79)  
+      -13  (79 = prime; -77 = 7 * 11)  FLOOR STOP
+      -10  (61 = prime; -59 = prime)  TWIN COLUMN (seen above)
+  floorSink: yes; twin columns: [-10, -12]; floor stops: [-13, 400]
+  LW from the largest row 3892267978155703: -648711329692617 -> 450217908 -> 101150 -> 4398 -> 400; ends at a floor stop
+
+## k=2 n=10  F_k=53
+Y = 10052522748720540;  Y - 1 = 757 * 32833 * 404453519;  Y + 1 = 53 * 163 * 1163621107619
+  1675420458120090  (-10052522748720539 = 757 * 32833 * 404453519; 10052522748720541 = 53 * 163 * 1163621107619)  
+    193936851270  (-1163621107619 = prime; 1163621107621 = 7 * 97 * 103 * 3467 * 4799)  
+      800  (-4799 = prime; 4801 = prime)  TWIN COLUMN
+      578  (-3467 = prime; 3469 = prime)  TWIN COLUMN
+      -17  (103 = prime; -101 = prime)  TWIN COLUMN
+      -16  (97 = prime; -95 = 5 * 19)  FLOOR STOP
+    67408920  (-404453519 = prime; 404453521 = 9829 * 41149)  
+      -6858  (41149 = prime; -41147 = 23 * 1789)  
+        -298  (1789 = prime; -1787 = prime)  TWIN COLUMN
+      -1638  (9829 = prime; -9827 = 31 * 317)  
+        53  (-317 = prime; 319 = 11 * 29)  FLOOR STOP
+    -5472  (32833 = prime; -32831 = prime)  TWIN COLUMN
+    -126  (757 = prime; -755 = 5 * 151)  
+      -25  (151 = prime; -149 = prime)  TWIN COLUMN
+    -27  (163 = prime; -161 = 7 * 23)  FLOOR STOP
+    9  (-53 = prime; 55 = 5 * 11)  FLOOR STOP
+  floorSink: yes; twin columns: [-17, -25, -298, 578, 800, -5472]; floor stops: [9, -16, -27, 53]
+  LW from the largest row 1163621107619: 193936851270 -> 800; ends at a twin column
+  floor-stop row 53 (leg +, side -, r mod 8 = 5): slot 55 = 5 * 11; gears of the slot in a closed class: none
+  floor-stop row 163 (leg +, side +, r mod 8 = 3): slot -161 = 7 * 23; gears of the slot in a closed class: none
+
+## k=3 n=1  F_k=161
+Y = 467613464999866416198;  Y - 1 = 10853 * 244781 * 176018980229;  Y + 1 = 487 * 32887 * 47791 * 610924681
+  77935577499977736033  (-467613464999866416197 = 10853 * 244781 * 176018980229; 467613464999866416199 = 487 * 32887 * 47791 * 610924681)  
+    29336496705  (-176018980229 = prime; 176018980231 = prime)  TWIN COLUMN
+    -101820780  (610924681 = prime; -610924679 = prime)  TWIN COLUMN
+    40797  (-244781 = prime; 244783 = 7 * 11^2 * 17^2)  FLOOR STOP
+    -7965  (47791 = prime; -47789 = 7 * 6827)  
+      1138  (-6827 = prime; 6829 = prime)  TWIN COLUMN
+    -5481  (32887 = prime; -32885 = 5 * 6577)  
+      -1096  (6577 = prime; -6575 = 5^2 * 263)  
+        44  (-263 = prime; 265 = 5 * 53)  FLOOR STOP
+    1809  (-10853 = prime; 10855 = 5 * 13 * 167)  
+      28  (-167 = prime; 169 = 13^2)  FLOOR STOP
+    -81  (487 = prime; -485 = 5 * 97)  FLOOR STOP
+  floorSink: yes; twin columns: [1138, -101820780, 29336496705]; floor stops: [28, 44, -81, 40797]
+  LW from the largest row 176018980229: 29336496705; ends at a twin column
+  floor-stop row 244781 (leg -, side -, r mod 8 = 5): slot 244783 = 7 * 11^2 * 17^2; gears of the slot in a closed class: none
+  floor-stop row 487 (leg +, side +, r mod 8 = 7): slot -485 = 5 * 97; gears of the slot in a closed class: none
+
+## k=3 n=2  F_k=161
+Y = 113658485045119218671490224892;  Y - 1 = 113658485045119218671490224891;  Y + 1 = 885977 * 128286044722514488154309
+  18943080840853203111915037482  (-113658485045119218671490224891 = prime; 113658485045119218671490224893 = 885977 * 128286044722514488154309)  
+    21381007453752414692385  (-128286044722514488154309 = prime; 128286044722514488154311 = 79 * 17807 * 130488737 * 698857351)  
+      -116476225  (698857351 = prime; -698857349 = 179 * 191 * 20441)  
+        3407  (-20441 = prime; 20443 = prime)  TWIN COLUMN
+        32  (-191 = prime; 193 = prime)  TWIN COLUMN
+        30  (-179 = prime; 181 = prime)  TWIN COLUMN
+      21748123  (-130488737 = prime; 130488739 = 397 * 328687)  
+        -54781  (328687 = prime; -328685 = 5 * 7 * 9391)  
+          -1565  (9391 = prime; -9389 = 41 * 229)  
+            -38  (229 = prime; -227 = prime)  TWIN COLUMN
+        -66  (397 = prime; -395 = 5 * 79)  FLOOR STOP
+      2968  (-17807 = prime; 17809 = 11 * 1619)  
+        270  (-1619 = prime; 1621 = prime)  TWIN COLUMN
+    147663  (-885977 = prime; 885979 = 29 * 137 * 223)  
+      -37  (223 = prime; -221 = 13 * 17)  FLOOR STOP
+  floorSink: yes; twin columns: [30, 32, -38, 270, 3407]; floor stops: [-37, -66]
+  LW from the largest row 113658485045119218671490224891: 18943080840853203111915037482 -> 21381007453752414692385 -> -116476225 -> 3407; ends at a twin column
+
+## k=3 n=3  F_k=161
+Y = 7177905237579946589743592924684178;  Y - 1 = 448607550257 * 16000411124306403070561;  Y + 1 = 59779 * 120074026624398979403194983601
+  1196317539596657764957265487447363  (-7177905237579946589743592924684177 = 448607550257 * 16000411124306403070561; 7177905237579946589743592924684179 = 59779 * 120074026624398979403194983601)  
+    -20012337770733163233865830600  (120074026624398979403194983601 = prime; -120074026624398979403194983599 = 74802643 * 2517386947 * 637649694119)  
+      106274949020  (-637649694119 = prime; 637649694121 = 11 * 57968154011)  
+        9661359002  (-57968154011 = prime; 57968154013 = 7 * 11^2 * 47 * 1456157)  
+          242693  (-1456157 = prime; 1456159 = prime)  TWIN COLUMN
+      -419564491  (2517386947 = prime; -2517386945 = 5 * 17 * 37 * 800441)  
+        133407  (-800441 = prime; 800443 = 7 * 41 * 2789)  
+          465  (-2789 = prime; 2791 = prime)  TWIN COLUMN
+      -12467107  (74802643 = prime; -74802641 = 37 * 2021693)  
+        336949  (-2021693 = prime; 2021695 = 5 * 13 * 19 * 1637)  
+          273  (-1637 = prime; 1639 = 11 * 149)  FLOOR STOP
+    -2666735187384400511760  (16000411124306403070561 = prime; -16000411124306403070559 = 154039531 * 103872110103389)  
+      17312018350565  (-103872110103389 = prime; 103872110103391 = 7 * 1409 * 6529 * 1613033)  
+        268839  (-1613033 = prime; 1613035 = 5 * 322607)  
+          53768  (-322607 = prime; 322609 = 7 * 17 * 2711)  
+            452  (-2711 = prime; 2713 = prime)  TWIN COLUMN
+        -1088  (6529 = prime; -6527 = 61 * 107)  FLOOR STOP
+        235  (-1409 = prime; 1411 = 17 * 83)  FLOOR STOP
+      -25673255  (154039531 = prime; -154039529 = 7 * 22005647)  
+        3667608  (-22005647 = prime; 22005649 = prime)  TWIN COLUMN
+    74767925043  (-448607550257 = prime; 448607550259 = 11 * 17 * 29 * 59 * 1402087)  
+      -233681  (1402087 = prime; -1402085 = 5 * 61 * 4597)  
+        -766  (4597 = prime; -4595 = 5 * 919)  
+          -153  (919 = prime; -917 = 7 * 131)  FLOOR STOP
+    -9963  (59779 = prime; -59777 = 23^2 * 113)  FLOOR STOP
+  floorSink: yes; twin columns: [452, 465, 242693, 3667608]; floor stops: [-153, 235, 273, -1088, -9963]
+  LW from the largest row 120074026624398979403194983601: -20012337770733163233865830600 -> 106274949020 -> 9661359002 -> 242693; ends at a twin column
+  floor-stop row 59779 (leg +, side +, r mod 8 = 3): slot -59777 = 23^2 * 113; gears of the slot in a closed class: none
+
+## k=1 n=34  F_k=17
+Y = 8489052;  Y - 1 = 397 * 21383;  Y + 1 = 8489053
+  1414842  (-8489051 = 397 * 21383; 8489053 = prime)  
+    3564  (-21383 = prime; 21385 = 5 * 7 * 13 * 47)  
+      8  (-47 = prime; 49 = 7^2)  FLOOR STOP
+    -66  (397 = prime; -395 = 5 * 79)  
+      -13  (79 = prime; -77 = 7 * 11)  FLOOR STOP
+  floorSink: no; twin columns: []; floor stops: [8, -13]
+  LW from the largest row 8489053: -1414842 -> 3564 -> 8; ends at a floor stop
+
+## k=1 n=2600  F_k=17
+Y = 3796415953200;  Y - 1 = 53 * 6841 * 10470763;  Y + 1 = 37 * 102605836573
+  632735992200  (-3796415953199 = 53 * 6841 * 10470763; 3796415953201 = 37 * 102605836573)  
+    -17100972762  (102605836573 = prime; -102605836571 = 7 * 127 * 115417139)  
+      19236190  (-115417139 = prime; 115417141 = 7 * 2647 * 6229)  
+        -1038  (6229 = prime; -6227 = 13 * 479)  
+          80  (-479 = prime; 481 = 13 * 37)  
+            -6  (37 = prime; -35 = 5 * 7)  FLOOR STOP
+        -441  (2647 = prime; -2645 = 5 * 23^2)  
+          4  (-23 = prime; 25 = 5^2)  FLOOR STOP
+      -21  (127 = prime; -125 = 5^3)  FLOOR STOP
+    -1745127  (10470763 = prime; -10470761 = 7^6 * 89)  
+      15  (-89 = prime; 91 = 7 * 13)  FLOOR STOP
+    -1140  (6841 = prime; -6839 = 7 * 977)  
+      163  (-977 = prime; 979 = 11 * 89)  
+        15  (-89 = prime; 91 = 7 * 13)  FLOOR STOP (seen above)
+    9  (-53 = prime; 55 = 5 * 11)  FLOOR STOP
+    -6  (37 = prime; -35 = 5 * 7)  FLOOR STOP (seen above)
+  floorSink: no; twin columns: []; floor stops: [4, -6, 9, 15, -21]
+  LW from the largest row 102605836573: -17100972762 -> 19236190 -> -1038 -> 80 -> -6; ends at a floor stop
+  floor-stop row 53 (leg -, side -, r mod 8 = 5): slot 55 = 5 * 11; gears of the slot in a closed class: none
+  floor-stop row 37 (leg +, side +, r mod 8 = 5): slot -35 = 5 * 7; gears of the slot in a closed class: none
+
+## k=2 n=11  F_k=53
+Y = 23713617371845698;  Y - 1 = 3814561 * 6216604577;  Y + 1 = 23713617371845699
+  3952269561974283  (-23713617371845697 = 3814561 * 6216604577; 23713617371845699 = prime)  
+    1036100763  (-6216604577 = prime; 6216604579 = 97 * 64088707)  
+      -10681451  (64088707 = prime; -64088705 = 5 * 43 * 298087)  
+        -49681  (298087 = prime; -298085 = 5 * 59617)  
+          -9936  (59617 = prime; -59615 = 5 * 11923)  
+            -1987  (11923 = prime; -11921 = 7 * 13 * 131)  
+              22  (-131 = prime; 133 = 7 * 19)  FLOOR STOP
+      -16  (97 = prime; -95 = 5 * 19)  FLOOR STOP
+    -635760  (3814561 = prime; -3814559 = 7 * 544937)  
+      90823  (-544937 = prime; 544939 = 19 * 23 * 29 * 43)  FLOOR STOP
+  floorSink: no; twin columns: []; floor stops: [-16, 22, 90823]
+  LW from the largest row 23713617371845699: -3952269561974283 -> 1036100763 -> -10681451 -> -49681 -> -9936 -> -1987 -> 22; ends at a floor stop
+

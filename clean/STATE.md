@@ -4,13 +4,13 @@ Updated: 2026-12-12. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 136).
+**S** (worked on the owner's go; records in `work/S/`, latest session 137).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK97`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C28.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK98`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C29.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1449,3 +1449,14 @@ now stands, the next test.)
     gears below F_k; 20 in the tower, all rows.
   - No converging law: the stop object is the smooth slot of a tower prime. Next: LW, the largest-row walk (from the
     largest row, step to the largest prime factor each time; does it end at a twin column above the floor at every k).
+- 2026-12-13, session 137, line S (`work/S/session137.md`; kernel `proofs/LineSK98Slot`, 21 theorems, audit 1327
+  blocks, 0 errors). The slot law.
+  - PROVED: T^k(X) +- 2 = (X +- 2) times a square; every row reads X + 2 and X - 2 by its leg ((1, (-3|r)) on the + leg,
+    ((3|r), (-1|r)) on the - leg); a gear g in the slot has (g|r) = (2|g), times e(-1|r) when g = 3 mod 4. Where X^2 - 4,
+    X + 2 or X - 2 is one gear times a square, cells close: base 3 gear 5 side +, base 11 gear 17 side -, base 3 gear 5
+    + leg, base 7 gear 11 - leg. Several gears: joint classes only.
+  - Check: 177 rows of bases 1..12 (below 3 * 10^6, levels 1..14), 0 exceptions to the leg law and to 352 slot-law
+    pairs; closed cells exactly as predicted; no fixed lower-leg character. Record: floorSink fails at (1, 34), (1, 2600),
+    (2, 11); LW FALSE AS STATED (9 of 26 trees end at a floor stop).
+  - No converging law: the tower fixes the characters of X +- 2 only, the same at every level. Stop object: the open
+    gear (outside X^2 - 4). Next: CL, the 3-power characters of the tower at its rows.

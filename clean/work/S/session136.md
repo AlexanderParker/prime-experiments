@@ -396,3 +396,25 @@ row's slot; the test reads whether the largest row's walk ever meets a smooth sl
   `work/S/session136c.py`, `session136c_out.txt` (the 40 floor stops); `work/S/session136_axioms.txt`.
 - `C:/dev/primes/proofs/LineSK97Floor.lean` (and its object file).
 - `work/S/session135.md`: record points of section 0.1 applied.
+
+## 12. Record points from the check of session 136 (applied in session 137)
+
+- The node label. The node and twin counts of the table in section 4 are by signed column (x and -x counted apart).
+  By unsigned column two rows differ: k = 1, n = 8 has 8 nodes and 2 twin columns (signed: 9 and 3); k = 1, n = 9 has
+  4 nodes and 1 twin column (signed: 5 and 2; the pair 17 / 19 is the columns 3 and -3).
+- LW, as posed in section 7, is FALSE AS STATED. The walk from the largest row, stepping each time to the largest
+  prime factor of the composite member, ends at a twin column above the floor at 17 of the 23 trees and at a floor
+  stop at six: (k, n) = (1, 2) column 15 (89; 91 = 7 * 13), (1, 8) column 8 (47; 49 = 7^2), (2, 3) column 101 (607;
+  605 = 5 * 11^2), (2, 5) column 37 (223; 221 = 13 * 17), (2, 7) column 29 (173; 175 = 5^2 * 7), (2, 9) column 400
+  (2399; 2401 = 7^4). My reading of LW is the same; the six instances are reproduced in `session137c_out.txt`.
+- floorSink n k is not universal. It fails at level 1 for n = 34 and n = 2600 (n <= 3000) and at level 2 for n = 11
+  (n <= 30). The three trees are reproduced in full in `session137c_out.txt` and recorded in `session137.md`
+  section 4.3. The statement that can hold at every base is floorFree n (unboundedly many levels).
+- F3 (b): the sentence "No law in K50 to K97 keeps any gear below F_k out of a slot" is FALSE AS STATED. Instance:
+  base 3, gear 5, side +. side_clear (K93) fixes the character of X^2 - 4 = 320 = 5 * 8^2 at every row by its side;
+  gear 5 in the slot fixes r mod 5, and reciprocity turns that into the character of 5 at r. Session 137 puts the law
+  in the kernel (`side_cell`, LineSK98Slot).
+- `deep_slot`: with 6 | N the second case of its hypothesis (N | (1 - 6z) + 1) never occurs; the statement is its
+  first case.
+- Recurring stop primes: beside 53, 163, 89 and 37, the primes 223, 97 and 79 each end walks in 2 of the 23 trees;
+  they are not in the tower.
