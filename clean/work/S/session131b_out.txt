@@ -1,0 +1,61 @@
+# P1: ray of w = 401, scales 0..24: gears of G dividing a member (and q^2 <= M + 1), and the blocker
+j=0 j mod 6=0 | G-gears [5, 13] | size ok True | blocker 5
+j=1 j mod 6=1 | G-gears [7] | size ok True | blocker 7
+j=2 j mod 6=2 | G-gears [5] | size ok True | blocker 5
+j=3 j mod 6=3 | G-gears [13] | size ok True | blocker 13
+j=4 j mod 6=4 | G-gears [5, 7] | size ok True | blocker 5
+j=5 j mod 6=5 | G-gears [73] | size ok True | blocker 73
+j=6 j mod 6=0 | G-gears [5, 13] | size ok True | blocker 5
+j=7 j mod 6=1 | G-gears [7] | size ok True | blocker 7
+j=8 j mod 6=2 | G-gears [5] | size ok True | blocker 5
+j=9 j mod 6=3 | G-gears [13] | size ok True | blocker 11
+j=10 j mod 6=4 | G-gears [5, 7] | size ok True | blocker 5
+j=11 j mod 6=5 | G-gears [73] | size ok True | blocker 31
+j=12 j mod 6=0 | G-gears [5, 13] | size ok True | blocker 5
+j=13 j mod 6=1 | G-gears [7] | size ok True | blocker 7
+j=14 j mod 6=2 | G-gears [5] | size ok True | blocker 5
+j=15 j mod 6=3 | G-gears [13] | size ok True | blocker 13
+j=16 j mod 6=4 | G-gears [5, 7] | size ok True | blocker 5
+j=17 j mod 6=5 | G-gears [73] | size ok True | blocker 61
+j=18 j mod 6=0 | G-gears [5, 13] | size ok True | blocker 5
+j=19 j mod 6=1 | G-gears [7] | size ok True | blocker 7
+j=20 j mod 6=2 | G-gears [5] | size ok True | blocker 5
+j=21 j mod 6=3 | G-gears [13] | size ok True | blocker 13
+j=22 j mod 6=4 | G-gears [5, 7] | size ok True | blocker 5
+j=23 j mod 6=5 | G-gears [73] | size ok True | blocker 73
+j=24 j mod 6=0 | G-gears [5, 13] | size ok True | blocker 5
+# strike-set word period: 6; scales with no G-gear: []
+# P2: towers of n = 1..12, levels 1..30: levels at which q divides T^k(6n) -+ 1
+n=1 | 5: [] | 7: [] | 13: [] | 73: []
+n=2 | 5: [] | 7: [] | 13: [] | 73: []
+n=3 | 5: [] | 7: [] | 13: [] | 73: []
+n=4 | 5: [] | 7: [] | 13: [] | 73: []
+n=5 | 5: [] | 7: [] | 13: [] | 73: []
+n=6 | 5: [] | 7: [] | 13: [] | 73: []
+n=7 | 5: [] | 7: [] | 13: [] | 73: []
+n=8 | 5: [] | 7: [] | 13: [] | 73: [1]
+n=9 | 5: [] | 7: [] | 13: [] | 73: []
+n=10 | 5: [] | 7: [] | 13: [] | 73: []
+n=11 | 5: [] | 7: [] | 13: [] | 73: []
+n=12 | 5: [] | 7: [] | 13: [] | 73: []
+# bases with 73 at some level >= 1: 1
+# P3: centers M = 6 * 33215 * t, t = 1..12 (members factored completely)
+t=1 M=199290 | M-1 = 199289 | M+1 = 17 * 19 * 617 | G-gears [] | blocker 17
+t=2 M=398580 | M-1 = 211 * 1889 | M+1 = 398581 | G-gears [] | blocker 211
+t=3 M=597870 | M-1 = 597869 | M+1 = 547 * 1093 | G-gears [] | blocker 547
+t=4 M=797160 | M-1 = 11 * 72469 | M+1 = 797161 | G-gears [] | blocker 11
+t=5 M=996450 | M-1 = 151 * 6599 | M+1 = 59 * 16889 | G-gears [] | blocker 59
+t=6 M=1195740 | M-1 = 101 * 11839 | M+1 = 1195741 | G-gears [] | blocker 101
+t=7 M=1395030 | M-1 = 1395029 | M+1 = 11 * 31 * 4091 | G-gears [] | blocker 11
+t=8 M=1594320 | M-1 = 359 * 4441 | M+1 = 197 * 8093 | G-gears [] | blocker 197
+t=9 M=1793610 | M-1 = 23 * 77983 | M+1 = 1793611 | G-gears [] | blocker 23
+t=10 M=1992900 | M-1 = 71 * 28069 | M+1 = 991 * 2011 | G-gears [] | blocker 71
+t=11 M=2192190 | M-1 = 967 * 2267 | M+1 = 157 * 13963 | G-gears [] | blocker 157
+t=12 M=2391480 | M-1 = 83 * 28813 | M+1 = 457 * 5233 | G-gears [] | blocker 83
+# with no blocker: 0 of 12
+# P4: first 5 centers M = 6 * 33215 * t with M - 1 prime
+t=1 M=199290 | M-1 prime | M+1 = 17 * 19 * 617 | blocker 17 on M+1 | in G False
+t=3 M=597870 | M-1 prime | M+1 = 547 * 1093 | blocker 547 on M+1 | in G False
+t=7 M=1395030 | M-1 prime | M+1 = 11 * 31 * 4091 | blocker 11 on M+1 | in G False
+t=13 M=2590770 | M-1 prime | M+1 = 2590771 | blocker none on - | in G False
+t=19 M=3786510 | M-1 prime | M+1 = 3786511 | blocker none on - | in G False

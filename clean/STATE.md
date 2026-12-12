@@ -4,13 +4,13 @@ Updated: 2026-12-12. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 130).
+**S** (worked on the owner's go; records in `work/S/`, latest session 131).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK91`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C22.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK92`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C23.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1373,3 +1373,13 @@ now stands, the next test.)
   - No law in K50-K91 places window rows at unboundedly many levels of one base. The stop object is the small
     primitive divisor of the Lucas sequence of 3n + sqrt(9n^2 - 1) at the indices 3^e, 2 * 3^e.
   - Next: FC, completeness at the floor in the kernel.
+
+- 2026-12-12, session 131, line S (`work/S/session131.md`; kernel `proofs/LineSK92Block`, 16 theorems, audit 1163
+  lines, 0 errors). The blocker of a set of centers.
+  - No finite gear list blocks the line at any depth, even on centers with one member prime (Dirichlet); none blocks a
+    tower (one level per gear); a list blocks a ray iff it divides a member at every scale, never for w = 0 mod the
+    list. A blocked line has infinitely many blockers (all PROVED).
+  - Local indistinguishability: the set of centers with M + 1 composite shares every finite-gear law and is blocked
+    (written proof). A converging law must use a gear range that grows with the center; the only such law in
+    K50-K92 is depth, which reaches sqrt(M + 1) only in the window.
+  - Next: LI-D (session131.md section 5): LI in the kernel, then depth carried to a second coordinate.

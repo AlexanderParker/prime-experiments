@@ -84,14 +84,14 @@ Bases n = 1..12, levels j = 1..8. The candidates tried are p = N_j * c + s, s = 
 |---|---|---|
 | N1 | PROVED (window_order) | PROVED, `window_order` |
 | N2 | holds; 0 exceptions | holds (written); 0 exceptions in 3371 (p, k) |
-| N3 | PROVED (floor_cap, floor_side, floor_window); completeness checked | PROVED as predicted; completeness 0 exceptions at all 11 floor primes with j <= 8 |
+| N3 | PROVED (floor_cap, floor_side, floor_window); completeness checked | PROVED as predicted; completeness 0 exceptions at all 11 floor primes with j <= 8 (9 of scales 1..8, plus 5 and 7 at scale 0) |
 | N4 | cert_loc PROVED; Loc(n) unbounded OPEN | `cert_loc` PROVED; Loc(n) unbounded OPEN |
 | C1 | no base 1..12 without a level-1 window row | held |
 | C2 | (9, 2) none | held |
 | C3 | none-count in [14, 34] | held: 21 |
-| C4 | floor prime row is the least window row | held: 34 of 34 |
+| C4 | floor prime row is the least window row | held: 32 of 32 pairs (base, level); the 34 of the first record counted (base, level, prime) (correction, session 131) |
 | C5 | 0 exceptions | held: 0 in 3371 |
-| C6 | 0 exceptions | held: 0 at 11 floor primes |
+| C6 | 0 exceptions | held: 0 at 11 floor primes (scales 0..8; 9 at scales 1..8) |
 
 ## 2. Results
 
@@ -128,7 +128,7 @@ K91 has 1147 lines, 0 errors and 0 sorryAx, and all 7 theorems use the three sta
   - For p = N_j + 1 the sides exchange.
   - Kernel: `floor_cap`, `floor_side`, `floor_window`. Completeness, that every correct-side class is a row, is
     written: the torus has order 2 * 3^(j+1), so every u other than +-1 has order 3^e or 2 * 3^e. Check: 0 exceptions
-    at the 11 floor primes with j <= 8.
+    at the 11 floor primes with j <= 8. Convention: "11" counts scales 0..8 (5 and 7 are the floor primes of scale 0); the floor primes of scales 1..8 number 9, and all 9 are among them.
   - Floor primes for j = 1..12: 17, 19 (j = 1); 53; 163; 487; 1459; 4373; 13121; 39367; none at j = 9 and 10; 1062881
     (j = 11); none at j = 12.
 - **N4.** certFree n gives Loc(n) unbounded: PROVED (`cert_loc`). "Loc(n) is unbounded for every n >= 1" is not
@@ -156,10 +156,10 @@ per level.
 
 - **None:** 21 of 96 pairs. By level: 0, 2, 6, 3, 2, 3, 4, 1.
 - **Floor primes:**
-  - In 34 cases a floor prime of the same scale is a row at level j, and each time it is the least window row (C4).
+  - Correction (session 131, from the check by the peer): in 32 pairs (base, level) a floor prime of the same scale is a row at level j, and in all 32 the least window row is a same-scale floor prime (C4). The first record said "in 34 cases ... each time it is the least"; 34 counts triples (base, level, prime), and at level 1 the bases 8 and 9 have both 17 and 19 as rows, where 19 is a row and not the least. C4 as pre-registered ("N_j - 1 comes first when both are") holds.
   - Floor primes of a higher scale also appear as least rows at lower levels, exactly in the range of `floor_window`:
     39367 (scale 8) at level 7 for bases 1 and 7; 4373 (scale 6) at level 4 for base 6 and level 5 for bases 1 and 7;
-    487 (scale 4) at level 3 for base 1 and level 2 for base 7; 1459 (scale 5) at level 4 for base 3.
+    487 (scale 4) at level 3 for base 1 and level 2 for base 7; 1459 (scale 5) at level 4 for base 3; 53 (scale 2) at level 1 for base 3 (added in session 131). As (base, level, prime, scale): (1, 3, 487, 4), (1, 5, 4373, 6), (1, 7, 39367, 8), (3, 1, 53, 2), (3, 4, 1459, 5), (6, 4, 4373, 6), (7, 2, 487, 4), (7, 5, 4373, 6), (7, 7, 39367, 8).
 - **Cofactors:** the least row has c <= 3 in 47 of the 75 entries that have one.
 
 ## 3. Mechanism (Part 3)
@@ -229,7 +229,7 @@ No law in K50-K91 puts a window row at unboundedly many levels of one base. The 
      the argument. Its written proof is complete and its check has 0 exceptions. The order law it rests on is in the
      kernel (K58, `window_order`).
 3. **The floor route.**
-   - Counterpoint: the table shows floor primes as least rows in 34 cases, so the floor primes look like the supply.
+   - Counterpoint: the table shows floor primes as least rows in 32 pairs (base, level), so the floor primes look like the supply.
    - Adjudication: they are the first candidates by size, which is why they lead when they serve (C4 is forced by
      depth). They serve a fixed base at one level each and exist only at some scales (none at j = 9, 10, 12). The
      route is recorded with its two open inputs, not as a law.

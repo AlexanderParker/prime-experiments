@@ -2131,6 +2131,16 @@
                                                                           window iff j <= 2k+1; certFree gives locFree.
                                                                           STRONG. Next: FC, completeness at the floor in
                                                                           the kernel.
+                                                                        - Session 131 (`work/S/session131.md`): the
+                                                                          blocker of a set of centers. PROVED
+                                                                          (`LineSK92Block`, 16 theorems): no finite gear
+                                                                          list blocks the line (Dirichlet), a tower
+                                                                          (row_once) or a ray with w = 0 mod the list; a
+                                                                          blocked line has infinitely many blockers. Local
+                                                                          indistinguishability: the composite-member set
+                                                                          shares every finite-gear law and is blocked.
+                                                                          STRONG. Next: LI-D, depth carried to a second
+                                                                          coordinate.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3174,6 +3184,14 @@
   levels 1..8, 21 pairs with no window row; floor primes are the least row in all 34 cases they serve. Converging
   answer: no law in K50-K91 puts window rows at unboundedly many levels of one base; the stop object is the small
   primitive divisor of the Lucas sequence of eps_n = 3n + sqrt(9n^2 - 1) along the indices 3^e, 2 * 3^e. Next: FC.
+- 2026-12-12, session 131 (`work/S/session131.md`). The unstick round on C19-C22 from the blocker side. Session 130
+  record corrected (C4: 32 pairs, not 34 triples; (3, 1, 53, 2) added; 11 floor primes = scales 0..8). PROVED in the
+  kernel (`proofs/LineSK92Block`, 16 theorems, 6 definitions, imports Mathlib PrimesInAP; audit 1163 lines, 0 errors):
+  B1 line_escape / line_unblocked, B2 tower_levels / tower_unblocked, B3 ray_blocked_iff with period, class and zero
+  class, B4 blocker_outside. Check with G = {5, 7, 13, 73}: ray of 401 word period 6, every scale struck; towers 1..12:
+  5, 7, 13 at no level, 73 at level 1 of base 8 only; centers 6 * 33215 * t, t = 1..12: no G strike, 0 twins; t = 13
+  and 19 are twin centers. Converging answer: no finite-gear law forbids blocking (the composite-member set shares
+  them and is blocked); the one growing-range law is depth, which reaches sqrt(M + 1) only in the window. Next: LI-D.
 
 ## Law register
 

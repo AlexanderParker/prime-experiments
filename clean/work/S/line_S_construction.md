@@ -229,6 +229,7 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
 | C20 | Every leg and every T^j(X), X in 3Z, is a deep twin open below the floor; windowFree is exactly deep twins below F_j^2 at unboundedly many scales; exact tower values reach the window only at scale 1 (18, 198) | `tower_deep`, `window_deep`, `window_tower`, LineSK89Deep | a law for the window from scale 2 on must use centers that are tower values only modulo M^2 - 1; depth is supplied at every prime, the coupling of the two members is not |
 | C21 | A prime is a row of one base at one level at most; every finite set of distinct twin columns is carried by one base; windowFree and certFree at some base differ exactly in the order of "for every r" and "there is a base" | `row_once`, `finite_rows`, `window_finite`, `cert_finite`, LineSK90Base | the Chinese remainder step decides every finite stage and no infinite one; a law for one base must locate the window part W_j(n) of its own legs |
 | C22 | A prime p is a window row of base n at level j iff the point u of 6n at p has order 3^(j+1) or 2 * 3^(j+1) and p < F_j^2; a floor prime 6 * 3^j -+ 1 is a row only at levels <= j, on one side, and a window row exactly at levels k with j <= 2k + 1 | `window_order`, `floor_cap`, `floor_side`, `floor_window`, LineSK91Floor | a law for the located part must place the order of one point at primes below F_j^2 at unboundedly many levels; one prime serves one level of a base, and the conditions at different primes are joined freely |
+| C23 | No finite gear list blocks the line (even on centers with one member prime), a tower, or a ray with w = 0 mod the list; a list blocks a ray iff it divides a member at every scale; a blocked line has infinitely many blockers | `line_escape`, `line_unblocked`, `tower_unblocked`, `ray_blocked_iff`, `blocker_outside`, LineSK92Block | every law modulo finitely many gears is shared by the blocked set of centers with M + 1 composite; a law that forbids blocking must use a gear range growing with the center, and the only one in the kernel is depth |
 
 ## 15. The shape of a law, and the missing object
 
@@ -326,3 +327,8 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
   - The floor primes 6 * 3^j -+ 1 serve one side each, at levels <= j, and are window rows at levels k >= (j - 1)/2.
   - The located statement Loc(n) unbounded is the small primitive divisor of the Lucas sequence of
     3n + sqrt(9n^2 - 1) along the indices 3^e and 2 * 3^e.
+- Session 131 (K92): the blocker side (C23).
+  - Finite gear lists block neither the line, nor a tower, nor a ray in the zero class of the list.
+  - The four stop objects C19-C22 negate to sets blocked by infinitely many gears from a range that grows with the
+    center. Every finite-gear law is shared by a blocked set (local indistinguishability).
+  - Depth is the one growing-range law; it reaches sqrt(M + 1) only in the window, which is why the window returns.
