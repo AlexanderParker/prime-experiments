@@ -2211,18 +2211,17 @@
                                                                                     law (least depth of the slot gears attained twice), MEASURED. No converging law; stop object: the depth profile of the
                                                                                     floor-stop slot. Next: DL.
                                                                                     - S140, the walk read by depth, base left out (child of S139; the depth law from S139). FACT. PROVED (`proofs/LineSK101Depth`):
-                                                                                      
-the depth law (least depth attained twice) and two gears; the members of a column have its level as depth, so a
-                                                                                      
-step lands on the lattice of the gear's depth; strict descent in the window (`step_down`); 36x^2 + 1 has slot the
-                                                                                      
-members of x; the floor-cell step to the floor columns of level k - 1. MEASURED: 1,009 window walks end below their
-                                                                                      
-start; shapes (members of columns w_i 3^(k-c), 3^c | sum e_i w_i) are slots of depth >= k, the floor cells are order
-                                                                                      
-1; shape walks end at level k - c only at a member column (19/19). LT clause FALSE AS STATED (e = 20, w = 208).
-                                                                                      
-Stop object: twin columns of the lattice of level e as walk ends. Next: the reverse step from a twin column.
+                                                                                      the depth law (least depth attained twice) and two gears; the members of a column have its level as depth, so a
+                                                                                      step lands on the lattice of the gear's depth; strict descent in the window (`step_down`); 36x^2 + 1 has slot the
+                                                                                      members of x; the floor-cell step to the floor columns of level k - 1. MEASURED: 1,009 window walks end below their
+                                                                                      start; shapes (members of columns w_i 3^(k-c), 3^c | sum e_i w_i) are slots of depth >= k, the floor cells are order
+                                                                                      1; shape walks end at level k - c only at a member column (19/19). LT clause FALSE AS STATED (e = 20, w = 208).
+                                                                                      Stop object: twin columns of the lattice of level e as walk ends. Next: the reverse step from a twin column.
+                                                                                      - S141, the unstick round, part 3 (child of S140; `work/S/unstick_S.md` sections 7 to 10). FACT. Weak point: the
+                                                                                        level read from a given object (12 of 14 sections); companions: alignment at one base (7), teeth (6; the reverse
+                                                                                        walk is the strike set, a re-reading). Selected: the keep tree of a base. PROVED (`proofs/LineSK102Keep`): a kept
+                                                                                        step costs F_k. Test: keepSink != floorSink at 5 of 26 trees; KS2 FALSE AS STATED (keepSink <=> a row with a
+                                                                                        prime slot at every tree). Next: the prime slot of a row with the alignment at the same base.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3362,6 +3361,12 @@ Stop object: twin columns of the lattice of level e as walk ends. Next: the reve
   (1,009); rows rise outside the window (13,751 to level 3). Shapes 560, 0 exceptions; floor cells = order-1 shapes.
   FALSE AS STATED: my LT clause (e = 20, w = 208). Stop object: twin columns of the lattice of level e as walk ends.
   Next: the reverse step from a twin column of level e to the tower primes whose slot holds one of its members.
+- 2026-12-13, session 141 (`work/S/session141.md`, Part 3 of `work/S/unstick_S.md`). The unstick round on C19-C32 and
+  the stop objects of sessions 128-140. Session 140 record points applied. Weak points: [L] the level read from a given
+  object (12 of 14 sections), [A] alignment at one base (7), [T] teeth (6). Selected the keep tree of a base. PROVED
+  (`proofs/LineSK102Keep`, 3 theorems; audit 1396 theorems, 0 errors): keep_gear, keep_both, keep_step. Test on 26
+  trees: gate passed; the keep tree differs from the floor tree at 5; KS2 FALSE AS STATED. Next: the prime slot of a
+  row with the alignment at the same base.
 
 ## Law register
 

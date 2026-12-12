@@ -483,3 +483,469 @@ Constraints the ray must respect:
 - C18: the maps preserve closed and open, so a ray law must come from the residues mod p.
 - The prior art for covering sets (Sierpinski, Riesel) is a construction for one member. The twin form needs one of
   two members per scale.
+
+# Part 3 (session 141): C19-C32 and the stop objects of sessions 128-140
+
+Since Part 2 the box stands in seven forms. `windowFree`, `baseFree`, `levelFree n`, `certFree n`, `locFree n`
+(K91), `floorFree n` and `highSink n` (K97) feed the twin statement `twinUnb`. Sessions 128 to 134 worked the
+regime and the ray. Sessions 135 to 140 built the walk:
+- a strike is a step down the reach graph, and every walk ends at a twin column (K96);
+- floor walks end at a twin column or a floor stop (K97);
+- the slot of a tower prime is the other member of its column (K100);
+- the level of a column is the depth of its members, and inside the window the walk only descends (K101).
+
+Each session ended at a reading of one object. Session 135 read the four fences K92 to K95 together; this part reads
+all of them, from C19 on.
+
+Notation:
+- N_j = 2 * 3^(j+1) and F_j = N_j - 1 = 6 * 3^j - 1.
+- The column x has members 1 -+ 6x and level v_3(x).
+- The depth d(a) is the largest j with a = +-1 mod N_j.
+- The tag after each idea names its family for section 8:
+  - [L] the level read from a given object;
+  - [A] two members or two legs carried by one base (the alignment and the mirror);
+  - [T] the teeth of a fixed prime (the reverse walk and the ray);
+  - [M] incidence and linear algebra;
+  - [C] characters of fixed numbers;
+  - [S] size and scale.
+
+## 7. Per constraint and stop object
+
+### C19 (K88, session 127): one congruence, and the covering of a ray
+
+- **Object**: a twin column of the regime, read as one congruence (M^2 - 1) | T^k(X) - M at one base, together with
+  the rays that a finite gear set blocks.
+- **Approaches**:
+  - S127 `aligned_iff`: in the regime, twin iff aligned (Hensel at simple roots, joined by CRT).
+  - S127 `ray_cover`: {5, 7, 13, 73} blocks every w = 401 mod 33215.
+- **What it shows**: alignment costs nothing beyond twin primality, so it is another form of the box, and a covering
+  only blocks. Untouched: for one base, which twin columns are aligned with it; the rays that no finite set covers.
+- **Shadow**: A(n), the twin columns aligned with a fixed base n, ordered by level; the uncovered rays.
+- **Ideas**:
+  - 19a. *Quantifier: fix the base, read A(n) across levels* [A].
+    - (i) Lemma: M is in A(n) at level k iff both members are window rows of n at level k with opposite legs
+      (`window_order` at each member, `tc_iter_neg` for the sign). Counts as a kernel statement.
+    - (ii) For n <= 12 and k <= 2, read A(n) from the complete leg factorizations (`session141b_out.txt`). Counts as
+      a table: which bases have an aligned twin column at a small level.
+  - 19b. *Complement: the uncovered rays* [T].
+    - (i) Lemma: every finite list misses a class mod 3 of rays at every scale. Prior: `ray_zero_free` (K92) gives
+      the zero class.
+    - (ii) Compute the uncovered w <= 10^4 under the gears below 100 and read them as a set of classes. Counts if the
+      set is a finite union of classes.
+
+### C20 (K89, session 128) and its stop object: the fibre of a window center modulo M^2 - 1
+
+- **Object**: the deep twins that the tower fills at every level. Stop object: the fibre of a window center M,
+  {X : (M^2 - 1) | T^j(X) - M}, since exact tower values reach the window only at scale 1.
+- **Approaches**:
+  - S128 (K89): `tower_deep`, `window_deep`, `window_tower`, `member_deep`, `congr_deep`.
+  - Measured: the exact tower values in the window are 18 and 198.
+- **What it shows**: depth is supplied at every prime; the coupling of the two members is not. Untouched: the fibre,
+  and where its least element lies.
+- **Shadow**: the fibre over M read from the base side, that is the set A(n) of 19a; the first step of the walk from
+  the leg column, which keeps the level for free.
+- **Ideas**:
+  - 20a. *Composition with C27: the leg column's first step keeps the level* [L].
+    - (i) Lemma: every prime factor of a level-k leg has its column on the lattice of level >= k (`tower_deep`,
+      `gear_level`). WRITTEN here; the kernel holds both pieces.
+    - (ii) Measure the keep tree of the leg column (session 141, section 9). Counts if the level survives a second
+      step anywhere.
+  - 20b. *Scale: the least element of the fibre* [S].
+    - (i) Lemma: the fibre is a union of (2 * 3^j)^2 classes mod M^2 - 1 (`deep_root` at each member). Counts as a
+      count.
+    - (ii) Compute the least |X| in the fibre for the window twins with j <= 4. Counts if it is below M^2 by a
+      structural factor.
+  - 128s. *Inverse: the base's image, not the center's fibre* [A].
+    - (i) Give the set of (j, M) whose fibre holds a fixed n; it is A(n) (19a).
+    - (ii) As 19a (ii).
+
+### C21 (K90, session 129) and its stop object: W_j(n)
+
+- **Object**: one base carrying finitely many twin columns (CRT), against one base for every level. Stop object:
+  W_j(n), the prime factors of the leg pair of n at level j in [F_j, F_j^2).
+- **Approaches**:
+  - S129 (K90): `row_once`, `finite_rows`, `window_finite`, `cert_finite`. A row depends only on n mod p, and the
+    rows join freely.
+- **What it shows**: the CRT step decides every finite stage and no infinite one. Untouched: W_j(n) at one fixed n as
+  j moves.
+- **Shadow**: the order of the quantifiers ("for every r a base" against "a base for every r"); the set of levels at
+  which a fixed base has a window row.
+- **Ideas**:
+  - 21a. *Quantifier: fixed n, moving j: the window rows as a sequence* [L].
+    - (i) Lemma: W_j(n) is nonempty iff the point of 6n has a primitive prime divisor below F_j^2 at index 3^(j+1)
+      (C22). Another form; counts only as a bridge.
+    - (ii) Measure |W_j(n)| for n <= 12 and j <= 4 from the legs. Counts if nonzero at every (n, j).
+  - 21b. *Mirror: the two legs of n as one column* [A].
+    - (i) Lemma: the leg column is a column of level k + v_3(n) with both members deep at k (`tower_deep`), so its
+      rows and their slots stay on lattices >= k (K101).
+    - (ii) Read the leg columns of n <= 12 through the keep tree (section 9). Counts as the first test.
+  - 129s. *Set algebra: W_j(n) over all n as a fibre bundle over the primes* [M].
+    - (i) For each prime p in [F_j, F_j^2) the bases with p in W_j(n) are 2 * 3^j classes mod p (`window_order`).
+      Lemma: the union over p covers every n mod every finite product. That is `crt_free`; prior art.
+    - (ii) Compute the incidence matrix (bases mod P against primes p) and its rank. Counts if it has a kernel
+      vector, a base class avoided by every window prime.
+
+### C22 (K91, session 130) and its stop object: the located statement Loc(n)
+
+- **Object**: a window row of n at level j is a prime p < F_j^2 at which the point of 6n has order 3^(j+1) or
+  2 * 3^(j+1). Stop object: Loc(n), small primitive divisors of the Lucas sequence of 3n + sqrt(9n^2 - 1) along the
+  indices 3^e and 2 * 3^e.
+- **Approaches**:
+  - S130 (K91): `window_order`, `floor_cap`, `floor_side`, `floor_window`, `cert_row_win`, `cert_loc`.
+  - Floor primes serve one side each.
+- **What it shows**: a law for the located part must place the order of one point at primes below F_j^2 at
+  unboundedly many levels. Untouched: how primitive divisors at index 3^(j+1) sit relative to F_j^2.
+- **Shadow**: the primitive part of the Lucas value at index 3^(j+1) and its least prime; the floor primes as the
+  first candidates.
+- **Ideas**:
+  - 22a. *The level of the primitive divisors* [L].
+    - (i) Lemma: every primitive prime divisor at index 3^(j+1) has depth >= j. This is `tower_deep` read through
+      `window_order`; WRITTEN here.
+    - (ii) Measure the least primitive divisor against F_j^2 for n <= 12 and j <= 3. Counts as a table only.
+  - 22b. *Composition with C28: the floor primes are the floor numbers* [T].
+    - (i) The floor primes 6 * 3^j -+ 1 are the members of the column 3^j (`floor_col`, K101). Lemma: the column
+      3^j is a window row column of n at level k iff n is in the 2 * 3^k classes of `window_order` at both members.
+    - (ii) For j <= 30, list the j with the column 3^j twin (C1 of session 140: (5, 7), (17, 19) only up to j = 2,
+      then none to j = 30 in LT). Counts as the ray of w = 1.
+  - 130s. *Characters and roots of unity: the Lucas index as a 3-adic order* [C].
+    - (i) The point u of 6n in the torus has order 3^(j+1) at p iff u^(3^j) is a primitive cube root of unity mod p.
+      Lemma: then p splits the cubic field Q(zeta_9 + zeta_9^(-1)) at the level's index. Prior art (cyclotomic
+      splitting).
+    - (ii) No computation; recorded as prior art.
+
+### C23 (K92, session 131) and its stop object: the blocked sets of infinitely many gears
+
+- **Object**: centers blocked by finite gear lists. Stop object: the four stop objects C19-C22 negated are sets
+  blocked by infinitely many gears from a range that grows with the center.
+- **Approaches**:
+  - S131 (K92): `line_escape`, `line_unblocked`, `tower_unblocked`, `ray_blocked_iff`, `blocker_outside`.
+  - S135 (fence K92): E92.1, the strike as a step, became K96.
+- **What it shows**: every finite-gear law is shared by a blocked set (local indistinguishability). Depth is the one
+  growing-range law. Untouched: a growing range other than depth.
+- **Shadow**: a gear range indexed by the object itself: the members' own factors (the walk) or the level (depth).
+- **Ideas**:
+  - 23a. *The walk as the growing range* [L].
+    - (i) Done in K96: `strike_descends`, `twin_sink`. The end is forced, so the walk is a growing-range law of its
+      own. PROVED (prior).
+    - (ii) Combine with depth: the keep tree (section 9).
+  - 23b. *Complement: the twin centers as the unblocked set of a growing range* [T].
+    - (i) Lemma: a center is twin iff no gear q with q^2 <= M + 1 strikes it (`twin_iff_gears`). PROVED (prior).
+    - (ii) Not taken: it is the definition.
+  - 131s. *Order theory: the blocked sets ordered by inclusion of gear ranges* [M].
+    - (i) Lemma: the blocked set of the range [5, B] is periodic mod the primorial, and the unblocked set has a
+      least element above any bound (`nat_escape`). PROVED (prior).
+    - (ii) Not taken.
+
+### C24 (K93, session 132) and its stop object: the incidence m | leg(X) and the aligned center
+
+- **Object**: all-gears laws, the side law and the stacked side law. Stop object: the incidence m | leg(X), and the
+  aligned center (both members on one base), the one incidence not read from m.
+- **Approaches**:
+  - S132 (K93): `d_blocked`, `d_classes`, `twin_iff_gears`, `side_clear`, `basin_clear`, `stack_iff`.
+  - S133 (K94): the aligned center, `aligned_iff_deep`.
+- **What it shows**: fixed-modulus reads cannot separate the line from the line without its twin centers (A1). The
+  stack of the side law on a member is its primality. Untouched: the incidence read along one base's levels.
+- **Shadow**: the bipartite incidence graph (members, legs); its connected pieces at one base.
+- **Ideas**:
+  - 24a. *Linear algebra: the incidence matrix at one base, levels as columns* [M].
+    - (i) Lemma: the incidence of the gears below F_k with the legs of n at levels 1..k has one 1 per gear
+      (`gear_one_leg`, C7): a matching, rank = number of gears met. PROVED (prior).
+    - (ii) Not taken.
+  - 24b. *The aligned center as the walk's end at one base* [A].
+    - (i) Lemma: an end of a kept walk from the leg column of n is a twin column aligned at level k (both members
+      deep at k), carried by some base (`aligned_iff_deep`). WRITTEN here.
+    - (ii) Check at the trees whether the carrying base can be n itself. At (n, k) = (2, 1) the end (17, 19) has 19
+      on the left leg of n = 2 and 17 on no leg of n = 2; the pair is carried on both legs by n = 8 (19 | 110,447,
+      17 | 110,449). Counts as instances.
+  - 132s. *Bitwise: the stacked side law as a mask over the gears* [M].
+    - (i) For a member m, the side-law mask is the bit string of the gears q <= sqrt(m) with (q | m)-type
+      conditions. Lemma: the AND of the two members' masks is zero iff twin. A restatement of `twin_iff_gears`.
+    - (ii) Not taken: a restatement.
+
+### C25 (K94, session 133) and its stop object: the ray support
+
+- **Object**: alignment as a property of the support of M^2 - 1, and the steps M -> c(M). Stop object: the ray
+  support law (positions i < j share only the primes of 9^(j-i) - 1).
+- **Approaches**:
+  - S133 (K94): `aligned_iff_deep`, `poly_support`, `poly_inherit`, `fresh_twin`, `tower_drop`, `ray_drop`,
+    `double_deep`, `double_not_prime`.
+  - S134 (K95): `dist_law`, `dist_back`.
+- **What it shows**: a polynomial step that carries a twin center either inherits a member (never twin) or has a
+  fresh support (M read modulo a fixed integer). Untouched: steps that are not polynomial, such as the walk (a
+  divisor step) and its inverse.
+- **Shadow**: the divisor step, which inherits by construction, so the walk is the inheriting step; the doubling
+  M -> M^2 run backwards.
+- **Ideas**:
+  - 25a. *Inverse: the walk is the inheriting step run downward* [L].
+    - (i) The doubling column -6x^2 has the members of x inside its member (`member_prod`, K101). Lemma: the walk from
+      36x^2 + 1 ends at x when x is twin. PROVED (K101 plus K96).
+    - (ii) Measure, for twin x of level e, the least level-raising inheriting step whose tower prime is prime (the
+      shapes, session 140). Counts as instances only.
+  - 25b. *Mirror: the alignment of -M* [A].
+    - (i) Lemma: M aligned at X iff -M aligned at -X (`tc_iter_neg`). PROVED (prior, `aligned_neg`).
+    - (ii) Not taken.
+  - 133s. *Scale: the ray support across positions* [T].
+    - (i) The support of position j meets that of i only in 9^(j-i) - 1 (`dist_law`). PROVED (prior).
+    - (ii) Not taken; carried into C26.
+
+### C26 (K95, session 134) and its stop object: the carried covering of a ray
+
+- **Object**: a gear's strikes on a ray are one class mod its period P_q (the order of 9), fresh against
+  recurring. Stop object: RC, which w leave infinitely many positions free of carried gears.
+- **Approaches**:
+  - S134 (K95): `strike_class`, `meets_iff_orbit`, `first_iff`, `recur_iff`, `period_le_half`, `cleared_exists`,
+    `twin_blocks`.
+  - S135 (fence K95): E95.1 (RC) and E95.2 (the fresh gear as the next column).
+- **What it shows**: the fresh gears at a window position are the line's two-class teeth at scale j. A law on a ray
+  reaches them only through w mod q. Untouched: the fresh gear's own column (E95.2).
+- **Shadow**: the step from the position to the column of the fresh gear, which is the walk again.
+- **Ideas**:
+  - 26a. *The reverse walk is the tooth* [T].
+    - (i) The columns that step to a column with prime member p are the strikes of p. On the lattice of level k they
+      are 3^k w with w = -+(N_k)^(-1) mod p, the ray tooth of p at scale k. This is K86 `offset_tooth` with K96
+      `strike_descends`. PROVED (prior); recorded as a re-reading, not new.
+    - (ii) Not taken.
+  - 26b. *The level of the fresh gear* [L].
+    - (i) Lemma: a fresh gear q at position j of a ray has depth < j when q < F_j (`class_floor`). PROVED (K97).
+    - (ii) Read the depth of fresh gears above F_j at window positions. Counts as a table.
+  - 134s. *Set algebra: the carried covering as the history integer* [S].
+    - (i) The carried gears at position j divide one fixed integer prod_{d <= j} (9^d - 1). Lemma: the
+      carried-free positions are the positions coprime to it. A restatement of `recur_iff`.
+    - (ii) Not taken.
+
+### C27 (K96, session 135) and its stop objects: the wall St(M) and the sink height
+
+- **Object**: a strike is a step down the reach graph; the walk ends at a twin column, the only end points. Stop
+  objects: St(M) (the gears q | M^2 - 1 with q^2 <= M + 1, the out-steps of one column) and the sink height of a row.
+- **Approaches**:
+  - S135 (K96): `strike_descends`, `down_step`, `twin_sink`, `twin_sink_lt`, `leg_sink`.
+  - S136: SH became F3, inside the floor walk.
+- **What it shows**: the end is forced and no gear can stop the walk, only lower it. Untouched: the height of the
+  end.
+- **Shadow**: the height of the end as a function of the start: its level (session 140) or its size (floor, K97).
+- **Ideas**:
+  - 27a. *Coordinate: height by level, not by size* [L].
+    - (i) The end's level is the depth of its members (`member_level`, K101), and a step changes the level by the
+      gear's depth (`gear_level`). PROVED (K101).
+    - (ii) Measure the greatest end level H from given objects (rows of a base; session 141b prints H).
+  - 27b. *Restriction: walks that keep the level* [L].
+    - (i) Lemma: a kept step costs a factor F_k (`keep_step`, this session).
+    - (ii) The keep tree test (section 9).
+  - 135s. *Mirror: the two members' out-steps as a pair* [A].
+    - (i) St(M) splits into the gears of M - 1 and of M + 1. Lemma: the two sets are disjoint (gcd 2). PROVED,
+      trivial.
+    - (ii) Not taken.
+
+### C28 (K97, session 136) and its stop object: the floor stop
+
+- **Object**: floor walks end at a twin column or a floor stop, and floorSink fails iff every maximal floor walk
+  from the leg ends at a floor stop. Stop object: the floor stop, a smooth slot of a tower prime (gears below F_k,
+  product 1 mod N_k).
+- **Approaches**:
+  - S136 (K97): `floor_end`, `floor_dichotomy`, `leg_not_stop`, `slot_no_deep`, `deep_slot`, `class_floor`.
+  - S137: LW FALSE AS STATED (six trees); floorSink fails at (1, 34), (1, 2600), (2, 11).
+- **What it shows**: the floor is carried by class at the first step and by size after. Untouched: the floor read by
+  level instead of size.
+- **Shadow**: the depth profile of the slot (session 139); the level-keeping subtree.
+- **Ideas**:
+  - 28a. *Coordinate: the floor by level (keep tree inside the floor tree)* [L].
+    - (i) Lemma: a gear of depth >= k is >= F_k (`keep_gear`), so the keep tree lies inside the floor tree. PROVED
+      (this session).
+    - (ii) KS1: compare keepSink and floorSink at the trees (section 10).
+  - 28b. *Complement: where floorSink fails* [S].
+    - (i) Lemma: at a failing tree every row's slot is composite with all floor gears leading to floor stops.
+      Definition.
+    - (ii) Read the three failing trees by depth (section 10: H = 0 at (1, 34) and (1, 2600), 1 at (2, 11)).
+  - 136s. *Set algebra: the floor stop's slot as a product of two classes* [M].
+    - (i) A two-gear floor stop is an inverse pair g h = sigma mod N_k (`inv_unique`, K100). PROVED (K100).
+    - (ii) Not taken.
+
+### C29 (K98, session 137) and its stop object: the open gear
+
+- **Object**: the tower keeps X + 2 and X - 2 up to squares, and every row reads their characters by its leg. Stop
+  object: the open gear, a gear below F_k outside X^2 - 4, whose characters the tower does not fix.
+- **Approaches**:
+  - S137 (K98): `leg_plus`, `leg_minus`, `side_law`, `slot_ls`, `side_cell`, `plus_cell`, `minus_cell`.
+  - Measured: 177 rows, 0 exceptions; closed cells (3, 5, +), (11, 17, -).
+- **What it shows**: a fixed number per base gives at most three closed cells. Untouched: numbers that grow with the
+  level.
+- **Shadow**: characters of numbers that grow with the level (session 138: the shadow, the 3-power characters).
+- **Ideas**:
+  - 29a. *Scale: characters of growing numbers* [C]. Done in S138 (K99); the shadow is new at each level.
+    Recorded.
+  - 29b. *Inverse: the gears that the slot law closes, read by depth* [L].
+    - (i) Lemma: a closed gear g of X^2 - 4 lies below F_k only at levels with F_k > g, and has depth < k there.
+      WRITTEN.
+    - (ii) Not taken.
+  - 137s. *Characters: the open gear's character as a function of the level* [C].
+    - (i) (g | r) = (r* | g) = ((2 - s) | g): read from the slot modulo g (session 139, record point 2).
+    - (ii) Not taken.
+
+### C30 (K99, session 138) and its stop object: the odd part of a fixed square
+
+- **Object**: every character the tower fixes is one identity N = c y^d read at a row. Stop object: the odd part of a
+  fixed square (the gears of odd exponent of X + 2, X - 2 and the shadow), J.
+- **Approaches**:
+  - S138 (K99): `pow_class`, `sq_plus_add`, `shadow_plus`, `cube_plus`, `pow_level`, `root_depth`, `slot_pow`.
+  - S139: SL decided (level 1 only).
+- **What it shows**: the laws reach the slot only jointly over J; order 3 does not reach the slot. Untouched: none on
+  the slot's own gears.
+- **Shadow**: the slot's own factorization (session 139: the floor split).
+- **Ideas**:
+  - 30a. *Not a character: the slot's gears by depth* [L]. Taken in S139 and S140 (the depth law).
+  - 30b. *Roots of unity: the 3-power characters at the slot through its depth* [C].
+    - (i) A slot gear of depth d has 3-power residue symbols of order up to 3^(d+1). Lemma: their product over the
+      slot is fixed by s mod N_k. WRITTEN; follows from the multiplicativity of the residue symbol.
+    - (ii) Not taken.
+  - 138s. *Set algebra: J as a set of gears met by the slot* [C].
+    - (i) The direct reading: each law is a condition on s mod the gears of J (session 139 record point).
+    - (ii) Not taken.
+
+### C31 (K100, session 139) and its stop object: the depth profile of the floor-stop slot
+
+- **Object**: the slot of a tower prime is the other member of its lattice column; floor stop iff above the floor,
+  not twin, and every gear below F_k. Stop object: the depth profile of the floor-stop slot.
+- **Approaches**:
+  - S139 (K100): `slot_member`, `stop_iff`, `inv_unique`, `cell_stop`, `twin_slot_gear`.
+  - S140 (K101): `depth_pair`, `least_twice`, `two_depth`, `step_down`.
+- **What it shows**: the least depth pairs, and below F_k^2 every gear is shallow. Untouched: slots above F_k^2,
+  which can hold a gear of the slot's own depth.
+- **Shadow**: the deep part of a slot (its gears of depth >= k), and its cofactor.
+- **Ideas**:
+  - 31a. *Split by depth: shallow part times deep part* [L].
+    - (i) Lemma: a slot of depth >= k is A * B with B the product of its gears of depth >= k. Then A = +-1 mod N_k
+      (`pm_prod`, `pm_cancel`), and A, B are each +-1 or >= F_k (`keep_gear`). WRITTEN from the kernel pieces.
+    - (ii) Read B at the rows of the trees: the kept steps (section 10).
+  - 31b. *Mirror: the floor stop's two members* [A].
+    - (i) `stop_neg` (K100): the floor stop is mirror-symmetric. PROVED (prior).
+    - (ii) Not taken.
+  - 139s. *Order theory: the depth profile as a multiset ordered by dominance* [L].
+    - (i) D1: the least element occurs twice unless it equals the slot depth. PROVED (K101).
+    - (ii) Not taken further.
+
+### C32 (K101, session 140) and its stop object: the twin columns of the lattice of level e as walk ends
+
+- **Object**: the level of a column is the depth of its members; inside the window a step goes strictly down.
+  Stop object: the twin columns of level e as the ends of walks from a given object (record point: from itself,
+  this is `twinUnb`; content needs a given object).
+- **Approaches**:
+  - S140 (K101): `member_level`, `gear_level`, `step_down`, `member_prod`, `floor_col`, `cell_walk`.
+  - Shapes: 560, 0 exceptions.
+  - primes-ce: k = 5..9, 0 window walks end at level k or above.
+- **What it shows**: in the window a walk cannot keep its level, and from a shape the end level is set by a twin
+  member column. Untouched: walks from objects above F_k^2, above all the legs.
+- **Shadow**: the leg column of one base as the given object; its kept walks.
+- **Ideas**:
+  - 32a. *Given object: the leg column of one base* [L].
+    - (i) Lemma: keepFree n => highSink n, and levelFree n => keepFree n (section 9). WRITTEN.
+    - (ii) The keep tree test (section 10).
+  - 32b. *Reverse: the predecessors of a twin column at level k* [T].
+    - (i) Lemma: the tower primes r of level >= k whose slot holds the member p are the primes in one class mod
+      p * N_k (r = 1 mod N_k, r = 2 mod p). By Dirichlet (`Nat.forall_exists_prime_gt_and_zmodEq`) there are
+      infinitely many, at every k. WRITTEN; kernel-ready.
+    - (ii) Not taken: they are tower primes of some base, never of a given one (C21).
+  - 140s. *Scale: the window's descent against the leg's size* [S].
+    - (i) A kept walk from a row r has at most log|r| / log F_k steps (`keep_step`). PROVED (this session).
+    - (ii) Not taken.
+
+## 8. Read together (C19-C32 and the stop objects 128-140)
+
+The ideas fall into six families. A section is one constraint with the stop object of its session (C19 has none of
+its own; the ray of session 127 was Part 2's selection), so there are 14 sections and 27 objects. Counts are the
+sections that carry at least one idea of the family.
+
+- **[L] The level read from a given object.** Ideas 20a, 21a, 22a, 23a, 25a, 26b, 27a, 27b, 28a, 29b, 30a, 31a, 32a,
+  139s. **12 of 14 sections**: C20 to C23 and C25 to C32. Among the stop objects, the sink height (135), the floor
+  stop (136), the depth profile (139) and the walk ends (140) are themselves level objects.
+  - Its law has a modulus that grows with the level (N_k), and its first object is the leg column, which the tower
+    fills at depth k for free (C20).
+  - It is the population B of Part 1 (one object fixed, the level moving). Part 2 read it through the column (the
+    ray); here it is read through the walk.
+- **[A] Two members or two legs carried by one base.** 19a, 128s, 21b, 24b, 25b, 135s, 31b; also the owner's
+  direction (left and right mirror walks aligning). **7 sections**: C19, C20, C21, C24, C25, C27, C31.
+- **[T] The teeth of a fixed prime.** 19b, 22b, 23b, 133s, 26a, 32b. **6 sections**: C19, C22, C23, C25, C26, C32.
+  26a shows that the reverse walk is the strike set, the ray tooth of Part 2 (K86 offset_tooth with K96). It is a
+  re-reading and is closed in one line.
+- **[S] Size and scale.** 20b, 134s, 28b, 140s. **4 sections**.
+- **[M] Incidence and linear algebra.** 129s, 131s, 24a, 132s, 136s. **4 sections**; each is a restatement of a
+  proved law.
+- **[C] Characters of fixed numbers.** 130s, 29a, 137s, 30b, 138s. **3 sections**. They read fixed numbers per base
+  and reach finitely many cells (C29, C30).
+
+The weak point: **[L], the level read from a given object.**
+- Twelve of the fourteen sections point at it.
+- Its modulus N_k grows with the level, and its first step is supplied by the tower (the rows of a level-k leg are
+  deep at k).
+- [A] is its companion: a kept end is a twin column aligned at level k (`aligned_iff_deep`).
+
+## 9. The selection: the keep tree of a base
+
+**Object, in its own coordinate.** Fix a base n and a level k.
+- The leg column y = T^k(6n) / 6 lies on the lattice of level k + v_3(n). Its members are the two legs.
+- A row is a prime factor of a composite leg; it has depth >= k.
+- A kept step goes from a prime p of depth >= k to a gear g of the slot 2 - p* with d(g) >= k.
+- The keep tree K_k(n) is everything reached from the rows by kept steps.
+- keepSink n k: K_k(n) holds a prime with a prime slot, that is a twin column of level >= k. Each member of that
+  column is >= F_k (`keep_gear`).
+- keepFree n: keepSink n k at unboundedly many k.
+
+**The structural law it rests on** (`LineSK102Keep`, PROVED):
+- `keep_gear`: a gear of depth >= k is >= F_k.
+- `keep_both`: in a slot of depth >= k, a gear of depth >= k leaves a cofactor of depth >= k.
+- `keep_step`: F_k * |g| <= |s|, so a kept step costs a factor F_k.
+
+Hence:
+- a kept walk from r has at most log|r| / log F_k steps;
+- it can continue only from primes >= F_k^2 - 2 (`step_down`);
+- its end is a twin column of level >= k, aligned at k (`aligned_iff_deep`), so some base carries it on both legs.
+
+**What it would give, if keepFree n held:**
+- `twinUnb`, with twins of every level from one base;
+- `highSink n` (a kept end is above the floor);
+- the twin statement.
+
+It is implied by `levelFree n` (a row with a prime slot is a kept walk of length 1). It adds nothing to `baseFree`
+and does not touch `windowFree`. It is a form of the box whose existence step is "some kept walk ends" in place of
+"some row's slot is prime".
+
+**Constraints it must respect:**
+- C21: the base is fixed, so this is the infinite form.
+- C23: the kept step reads depth, the growing-range law.
+- C27, C28: the keep tree lies inside the floor tree, so keepSink fails wherever floorSink fails; the statement is
+  for unboundedly many k.
+- C31, C32: a kept step needs a slot >= F_k^2; a level-k leg's rows are not bounded by F_k^2.
+- C20: the first kept step is free.
+- C25: the end is aligned at k, but not necessarily with n.
+
+## 10. The first test (pre-registered in `session141.md` section 2; script `session141b.py`)
+
+Trees: n = 1..12 at k = 1, 2, plus (34, 1) and (2600, 1): 26 trees. Every factorization is complete (no cap). The
+largest number factored is the leg 51,908,474,528,769,673 (n = 12, k = 2), which is prime.
+
+| id | prediction | result | verdict |
+|---|---|---|---|
+| KS0 | floorSink false at (2, 11), (1, 34), (1, 2600), true at the other 23 | as predicted | gate passed |
+| KS1 | keepSink != floorSink at some tree | 5 trees, all at k = 2: n = 1, 2, 7, 8, 9 (floorSink true, keepSink false) | as predicted |
+| KS2 | some tree with keepSink and no row of a prime slot | none: keepSink <=> rowTwin at all 26 trees | FALSE AS STATED |
+| KS3 | F_k * g <= |s| at every kept step with a cofactor | 10 kept steps, 0 exceptions | as predicted |
+
+Instances:
+- (1, 1): both legs are prime (197, 199), so the leg column is itself twin.
+- (4, 1): rows 17 and 809 have prime slots, giving kept ends (17, 19) at level 1 and (809, 811) at level 3. H = 3.
+- (5, 2): the one kept walk of length 2. Row 1,831,640,689 has slot 1,831,640,687 = 109 * 1,277 * 13,159.
+  - The gear 109 has depth 2 and its slot 107 is prime, so the walk ends at (107, 109), level 2.
+  - The cofactor 1,277 * 13,159 = 16,804,043 is -1 mod 54. Its two gears have depth 0 and pair by D1, and it is far
+    above F_2 = 53 (`keep_step`).
+  - The same tree has a row with a prime slot (28,372,247), so KS2 does not count it.
+- (1, 2), (2, 2), (7, 2), (8, 2), (9, 2): floorSink true, keepSink false. The floor ends there have level 0 or 1 with
+  members above F_2 = 53, so the floor is kept by size, not by level.
+- H (greatest end level of any walk from the rows): 3 at (4, 1), (3, 2), (12, 2); 0 at (1, 2), (34, 1), (2600, 1).
+
+**Decision.**
+- KS1 holds: the level is a finer object than the floor. Five of the 23 floor-sink trees keep the floor only by
+  size.
+- KS2 is FALSE AS STATED: at every tree with keepSink, some row has a prime slot. At these sizes keepSink is the
+  one-step statement, the prime slot of a row (the box itself). A kept walk of length 2 occurs once ((5, 2)), never
+  alone.
+- As pre-registered, the next object is the prime slot of a row (levelFree), read by depth. Section 11 of
+  `session141.md` gives the next test.

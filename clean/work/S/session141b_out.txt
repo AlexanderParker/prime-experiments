@@ -1,0 +1,245 @@
+# Session 141: the keep tree of a base
+
+## (n, k) = (1, 1): legs 197 = {197: 1}, 199 = {199: 1}
+leg column twin: True; rows (0): 
+rows with a prime slot: none
+floor ends (0): none
+kept ends (0): none
+H (greatest end level of any walk from the rows): None
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (2, 1): legs 1691 = {19: 1, 89: 1}, 1693 = {1693: 1}
+leg column twin: False; rows (2): 19(1), 89(1)
+rows with a prime slot: 19 (slot -17, level 1)
+floor ends (1): 19(level 1, pair [17, 19])
+kept ends (1): 19(level 1, pair [17, 19])
+H (greatest end level of any walk from the rows): 1
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (3, 1): legs 5777 = {53: 1, 109: 1}, 5779 = {5779: 1}
+leg column twin: False; rows (2): 53(2), 109(2)
+rows with a prime slot: 109 (slot -107, level 2)
+floor ends (1): 109(level 2, pair [107, 109])
+kept ends (1): 109(level 2, pair [107, 109])
+H (greatest end level of any walk from the rows): 2
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (4, 1): legs 13751 = {13751: 1}, 13753 = {17: 1, 809: 1}
+leg column twin: False; rows (2): 17(1), 809(3)
+rows with a prime slot: 17 (slot 19, level 1), 809 (slot 811, level 3)
+floor ends (2): 17(level 1, pair [17, 19]), 809(level 3, pair [809, 811])
+kept ends (2): 17(level 1, pair [17, 19]), 809(level 3, pair [809, 811])
+H (greatest end level of any walk from the rows): 3
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (5, 1): legs 26909 = {71: 1, 379: 1}, 26911 = {17: 1, 1583: 1}
+leg column twin: False; rows (4): 17(1), 71(1), 379(2), 1583(1)
+rows with a prime slot: 17 (slot 19, level 1), 71 (slot 73, level 1)
+floor ends (3): 17(level 1, pair [17, 19]), 29(level 0, pair [29, 31]), 71(level 1, pair [71, 73])
+kept ends (2): 17(level 1, pair [17, 19]), 71(level 1, pair [71, 73])
+H (greatest end level of any walk from the rows): 1
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (6, 1): legs 46547 = {89: 1, 523: 1}, 46549 = {46549: 1}
+leg column twin: False; rows (2): 89(1), 523(1)
+rows with a prime slot: 523 (slot -521, level 1)
+floor ends (1): 523(level 1, pair [521, 523])
+kept ends (1): 523(level 1, pair [521, 523])
+H (greatest end level of any walk from the rows): 1
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (7, 1): legs 73961 = {73961: 1}, 73963 = {37: 1, 1999: 1}
+leg column twin: False; rows (2): 37(1), 1999(2)
+rows with a prime slot: 1999 (slot -1997, level 2)
+floor ends (1): 1999(level 2, pair [1997, 1999])
+kept ends (1): 1999(level 2, pair [1997, 1999])
+H (greatest end level of any walk from the rows): 2
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (8, 1): legs 110447 = {19: 1, 5813: 1}, 110449 = {17: 1, 73: 1, 89: 1}
+leg column twin: False; rows (5): 17(1), 19(1), 73(1), 89(1), 5813(1)
+rows with a prime slot: 17 (slot 19, level 1), 19 (slot -17, level 1), 73 (slot -71, level 1)
+floor ends (3): 17(level 1, pair [17, 19]), 19(level 1, pair [17, 19]), 73(level 1, pair [71, 73])
+kept ends (3): 17(level 1, pair [17, 19]), 19(level 1, pair [17, 19]), 73(level 1, pair [71, 73])
+H (greatest end level of any walk from the rows): 1
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (9, 1): legs 157301 = {17: 1, 19: 1, 487: 1}, 157303 = {157303: 1}
+leg column twin: False; rows (3): 17(1), 19(1), 487(4)
+rows with a prime slot: 17 (slot 19, level 1), 19 (slot -17, level 1)
+floor ends (2): 17(level 1, pair [17, 19]), 19(level 1, pair [17, 19])
+kept ends (2): 17(level 1, pair [17, 19]), 19(level 1, pair [17, 19])
+H (greatest end level of any walk from the rows): 1
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (10, 1): legs 215819 = {107: 1, 2017: 1}, 215821 = {19: 1, 37: 1, 307: 1}
+leg column twin: False; rows (5): 19(1), 37(1), 107(2), 307(1), 2017(1)
+rows with a prime slot: 19 (slot -17, level 1), 107 (slot 109, level 2)
+floor ends (4): 19(level 1, pair [17, 19]), 31(level 0, pair [29, 31]), 61(level 0, pair [59, 61]), 107(level 2, pair [107, 109])
+kept ends (2): 19(level 1, pair [17, 19]), 107(level 2, pair [107, 109])
+H (greatest end level of any walk from the rows): 2
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (11, 1): legs 287297 = {287297: 1}, 287299 = {19: 1, 15121: 1}
+leg column twin: False; rows (2): 19(1), 15121(2)
+rows with a prime slot: 19 (slot -17, level 1)
+floor ends (1): 19(level 1, pair [17, 19])
+kept ends (1): 19(level 1, pair [17, 19])
+H (greatest end level of any walk from the rows): 1
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (12, 1): legs 373031 = {17: 1, 21943: 1}, 373033 = {233: 1, 1601: 1}
+leg column twin: False; rows (4): 17(1), 233(1), 1601(1), 21943(1)
+rows with a prime slot: 17 (slot 19, level 1)
+floor ends (2): 17(level 1, pair [17, 19]), 229(level 0, pair [227, 229])
+kept ends (1): 17(level 1, pair [17, 19])
+H (greatest end level of any walk from the rows): 1
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (1, 2): legs 7761797 = {53: 1, 146449: 1}, 7761799 = {7761799: 1}
+leg column twin: False; rows (2): 53(2), 146449(3)
+rows with a prime slot: none
+floor ends (1): 61(level 0, pair [59, 61])
+kept ends (0): none
+H (greatest end level of any walk from the rows): 0
+floorSink True, keepSink False, rowTwin False
+
+## (n, k) = (2, 2): legs 4843960811 = {53: 1, 1889: 1, 48383: 1}, 4843960813 = {163: 1, 29717551: 1}
+leg column twin: False; rows (5): 53(2), 163(3), 1889(2), 48383(2), 29717551(2)
+rows with a prime slot: none
+floor ends (4): 61(level 0, pair [59, 61]), 151(level 0, pair [149, 151]), 1061(level 1, pair [1061, 1063]), 9677(level 0, pair [9677, 9679])
+kept ends (0): none
+H (greatest end level of any walk from the rows): 1
+floorSink True, keepSink False, rowTwin False
+
+## (n, k) = (3, 2): legs 192900153617 = {2269: 1, 4373: 1, 19441: 1}, 192900153619 = {3079: 1, 62650261: 1}
+leg column twin: False; rows (5): 2269(3), 3079(3), 4373(6), 19441(4), 62650261(5)
+rows with a prime slot: 2269 (slot -2267, level 3)
+floor ends (3): 181(level 1, pair [179, 181]), 421(level 0, pair [419, 421]), 2269(level 3, pair [2267, 2269])
+kept ends (1): 2269(level 3, pair [2267, 2269])
+H (greatest end level of any walk from the rows): 3
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (4, 2): legs 2600743873751 = {109: 1, 23860035539: 1}, 2600743873753 = {2600743873753: 1}
+leg column twin: False; rows (2): 109(2), 23860035539(3)
+rows with a prime slot: 109 (slot -107, level 2)
+floor ends (3): 109(level 2, pair [107, 109]), 197(level 1, pair [197, 199]), 152897(level 0, pair [152897, 152899])
+kept ends (1): 109(level 2, pair [107, 109])
+H (greatest end level of any walk from the rows): 2
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (5, 2): legs 19486825290269 = {53: 1, 12959: 1, 28372247: 1}, 19486825290271 = {10639: 1, 1831640689: 1}
+leg column twin: False; rows (5): 53(2), 10639(2), 12959(3), 28372247(2), 1831640689(4)
+rows with a prime slot: 28372247 (slot 28372249, level 2)
+floor ends (6): 59(level 0, pair [59, 61]), 109(level 2, pair [107, 109]), 193(level 0, pair [191, 193]), 199(level 1, pair [197, 199]), 1277(level 1, pair [1277, 1279]), 28372247(level 2, pair [28372247, 28372249])
+kept ends (2): 109(level 2, pair [107, 109]), 28372247(level 2, pair [28372247, 28372249])
+H (greatest end level of any walk from the rows): 2
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (6, 2): legs 100856310378947 = {109: 1, 1567: 1, 590483249: 1}, 100856310378949 = {53: 1, 163: 1, 11674535291: 1}
+leg column twin: False; rows (6): 53(2), 109(2), 163(3), 1567(2), 590483249(2), 11674535291(2)
+rows with a prime slot: 109 (slot -107, level 2), 590483249 (slot 590483251, level 2)
+floor ends (6): 61(level 0, pair [59, 61]), 73(level 1, pair [71, 73]), 109(level 2, pair [107, 109]), 283(level 0, pair [281, 283]), 313(level 0, pair [311, 313]), 590483249(level 2, pair [590483249, 590483251])
+kept ends (2): 109(level 2, pair [107, 109]), 590483249(level 2, pair [590483249, 590483251])
+H (greatest end level of any walk from the rows): 2
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (7, 2): legs 404600056291241 = {487: 1, 830800936943: 1}, 404600056291243 = {404600056291243: 1}
+leg column twin: False; rows (2): 487(4), 830800936943(2)
+rows with a prime slot: none
+floor ends (1): 4241(level 0, pair [4241, 4243])
+kept ends (0): none
+H (greatest end level of any walk from the rows): 1
+floorSink True, keepSink False, rowTwin False
+
+## (n, k) = (8, 2): legs 1347328721904047 = {53: 1, 2377: 1, 10694697787: 1}, 1347328721904049 = {1347328721904049: 1}
+leg column twin: False; rows (3): 53(2), 2377(2), 10694697787(4)
+rows with a prime slot: none
+floor ends (2): 179(level 1, pair [179, 181]), 178349(level 0, pair [178349, 178351])
+kept ends (0): none
+H (greatest end level of any walk from the rows): 1
+floorSink True, keepSink False, rowTwin False
+
+## (n, k) = (9, 2): legs 3892267978155701 = {1440883: 1, 2701307447: 1}, 3892267978155703 = {3892267978155703: 1}
+leg column twin: False; rows (2): 1440883(2), 2701307447(2)
+rows with a prime slot: none
+floor ends (2): 61(level 0, pair [59, 61]), 73(level 1, pair [71, 73])
+kept ends (0): none
+H (greatest end level of any walk from the rows): 1
+floorSink True, keepSink False, rowTwin False
+
+## (n, k) = (10, 2): legs 10052522748720539 = {757: 1, 32833: 1, 404453519: 1}, 10052522748720541 = {53: 1, 163: 1, 1163621107619: 1}
+leg column twin: False; rows (6): 53(2), 163(3), 757(2), 32833(2), 404453519(2), 1163621107619(2)
+rows with a prime slot: 32833 (slot -32831, level 2)
+floor ends (6): 103(level 0, pair [101, 103]), 151(level 0, pair [149, 151]), 1789(level 0, pair [1787, 1789]), 3467(level 0, pair [3467, 3469]), 4799(level 0, pair [4799, 4801]), 32833(level 2, pair [32831, 32833])
+kept ends (1): 32833(level 2, pair [32831, 32833])
+H (greatest end level of any walk from the rows): 2
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (11, 2): legs 23713617371845697 = {3814561: 1, 6216604577: 1}, 23713617371845699 = {23713617371845699: 1}
+leg column twin: False; rows (2): 3814561(2), 6216604577(2)
+rows with a prime slot: none
+floor ends (0): none
+kept ends (0): none
+H (greatest end level of any walk from the rows): 1
+floorSink False, keepSink False, rowTwin False
+
+## (n, k) = (12, 2): legs 51908474528769671 = {53: 1, 27541: 1, 35561714527: 1}, 51908474528769673 = {51908474528769673: 1}
+leg column twin: False; rows (3): 53(2), 27541(3), 35561714527(2)
+rows with a prime slot: 27541 (slot -27539, level 3)
+floor ends (3): 149(level 0, pair [149, 151]), 311(level 0, pair [311, 313]), 27541(level 3, pair [27539, 27541])
+kept ends (1): 27541(level 3, pair [27539, 27541])
+H (greatest end level of any walk from the rows): 3
+floorSink True, keepSink True, rowTwin True
+
+## (n, k) = (34, 1): legs 8489051 = {397: 1, 21383: 1}, 8489053 = {8489053: 1}
+leg column twin: False; rows (2): 397(1), 21383(4)
+rows with a prime slot: none
+floor ends (0): none
+kept ends (0): none
+H (greatest end level of any walk from the rows): 0
+floorSink False, keepSink False, rowTwin False
+
+## (n, k) = (2600, 1): legs 3796415953199 = {53: 1, 6841: 1, 10470763: 1}, 3796415953201 = {37: 1, 102605836573: 1}
+leg column twin: False; rows (5): 37(1), 53(2), 6841(1), 10470763(2), 102605836573(1)
+rows with a prime slot: none
+floor ends (0): none
+kept ends (0): none
+H (greatest end level of any walk from the rows): 0
+floorSink False, keepSink False, rowTwin False
+
+## Summary
+
+| n | k | floorSink | keepSink | rowTwin |
+|---|---|---|---|---|
+| 1 | 1 | True | True | True |
+| 2 | 1 | True | True | True |
+| 3 | 1 | True | True | True |
+| 4 | 1 | True | True | True |
+| 5 | 1 | True | True | True |
+| 6 | 1 | True | True | True |
+| 7 | 1 | True | True | True |
+| 8 | 1 | True | True | True |
+| 9 | 1 | True | True | True |
+| 10 | 1 | True | True | True |
+| 11 | 1 | True | True | True |
+| 12 | 1 | True | True | True |
+| 1 | 2 | True | False | False |
+| 2 | 2 | True | False | False |
+| 3 | 2 | True | True | True |
+| 4 | 2 | True | True | True |
+| 5 | 2 | True | True | True |
+| 6 | 2 | True | True | True |
+| 7 | 2 | True | False | False |
+| 8 | 2 | True | False | False |
+| 9 | 2 | True | False | False |
+| 10 | 2 | True | True | True |
+| 11 | 2 | False | False | False |
+| 12 | 2 | True | True | True |
+| 34 | 1 | False | False | False |
+| 2600 | 1 | False | False | False |
+
+KS0: floorSink false at [(11, 2), (34, 1), (2600, 1)]; true at 23 trees
+KS1: trees with keepSink != floorSink: [(1, 2), (2, 2), (7, 2), (8, 2), (9, 2)]
+KS2: trees with keepSink and no row of a prime slot: []; keepSink != rowTwin: []
+KS3: kept steps with a cofactor other than 1: 10, exceptions to F_k * g <= |s|: 0

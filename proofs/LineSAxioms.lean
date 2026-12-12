@@ -102,6 +102,7 @@ import LineSK98Slot
 import LineSK99Reach
 import LineSK100Part
 import LineSK101Depth
+import LineSK102Keep
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1600,3 +1601,7 @@ import LineSK101Depth
 #print axioms LineS.step_down
 #print axioms LineS.floor_col
 #print axioms LineS.cell_walk
+-- LineSK102Keep: 3 theorems
+#print axioms LineS.keep_gear
+#print axioms LineS.keep_both
+#print axioms LineS.keep_step

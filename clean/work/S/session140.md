@@ -110,7 +110,7 @@ hypothesis k >= 2c + 1 written there is more than needed; k >= 2c - 1 suffices.)
 | id | prediction | result | verdict |
 |---|---|---|---|
 | K | `LineSK101Depth` builds, 16 theorems, no sorryAx | builds, 0 errors; audit 1,393 theorems, sorryAx 0 | as predicted |
-| D1 | 0 exceptions | 2,964 slot tests, 0 exceptions | as predicted |
+| D1 | 0 exceptions | 2,964 slot tests, 0 exceptions (counts D1..D4 count a prime once per walk through it; distinct counts, primes-ce: 458 distinct primes with a composite slot on the window and row walks, 0 exceptions; 296 two-gear slots, 54 with a gear above the slot's level; 1,049 distinct steps, 214 stay, 64 rise, none below F_D^2; every prime below 200,000 with a composite slot at its own level: 13,664, 0 exceptions) | as predicted |
 | D2 | 0 exceptions | 2,070 two-gear slots, 0 exceptions; 319 of them hold one gear above the slot's depth | as predicted |
 | D3 | 0 exceptions | 2,964 tests, 0 exceptions | as predicted |
 | D4 | 0 exceptions; k = 6 instance stays | 2,514 steps, 0 exceptions (605 stay, 192 rise, all at |s| >= F_d^2); 19,123,127 (6) -> 4,373 (6) -> 5 or 7 (0) | as predicted |
@@ -199,7 +199,8 @@ LT: the least twin column on the lattice of level e, e = 0..30: w = 1, 1, 2, 5, 
 
 D1. PROVED (`depth_pair`, `least_twice`, from `pm_cancel`, `pm_prod`). K89 `deep` and K94 `deep_mul` give the
 closure (a product of gears all of depth >= j is deep at j) and nothing about a single shallow factor; the law is new
-in K101. General form: any modulus, any list. Mechanism: at N_(d+1), the factors of depth > d are all +-1, so their
+in K101. General form: `pm_cancel`, `pm_mul`, `pm_prod` hold at any modulus N and any list; `depth_pair`,
+`least_twice`, `two_depth` are stated for the moduli N_j = 2 * 3^(j+1) (record point, session 141 brief). Mechanism: at N_(d+1), the factors of depth > d are all +-1, so their
 product is +-1; the product of everything is +-1 (depth >= k > d); cancelling leaves the last factor +-1 at N_(d+1).
 A factor of least depth d < k cannot stand alone.
 
@@ -224,12 +225,14 @@ D4. PROVED.
   level below k; in the lattice reading every step is "above its own floor", and the floor stop is the statement
   that it lands below the floor of level k.
 
-D5. (a) PROVED: drop when |s| < F_D^2 (`step_down`); stay or rise needs |s| >= F_D^2. Least stay 23 (slot 25,
+D5 (record point, session 141 brief: (a), (b), (c) are WRITTEN; the kernel holds the pieces `step_down`,
+`member_level`, `member_level'`, `class_floor`, `two_depth`, `pm_prod`, and the assemblies below are written).
+(a) WRITTEN from `step_down`: drop when |s| < F_D^2; stay or rise needs |s| >= F_D^2. Least stay 23 (slot 25,
 gear 5); least rise 83 (slot 85 = 5 * 17, gear 17 of depth 1). The rise is decided by the slot holding a gear
 +-1 mod N_(D+1); at a two-gear slot, by D2, the partner then has depth exactly D (83: 5 has depth 0 = D).
-(b) PROVED: the end is a twin column x of level e = v_3(x); both members have depth e (`member_level`) and are at least
+(b) WRITTEN from `member_level`, `class_floor`: the end is a twin column x of level e = v_3(x); both members have depth e (`member_level`) and are at least
 F_e (`class_floor`, or 6 * 3^e - 1 <= |1 -+ 6x| directly from 3^e <= |x|).
-(c) PROVED (D1, D2, `pm_prod`, `member_level'`): at a slot of depth exactly D the least gear depth is at most D
+(c) WRITTEN from `least_twice`, `two_depth`, `pm_prod`, `member_level'`: at a slot of depth exactly D the least gear depth is at most D
 (all above D would give the slot depth > D); if it is below D it occurs at least twice. Forbidden: a slot with one
 gear of depth < D and all others of depth > D; a two-gear slot with depths (d, d') with d != d' unless the smaller
 is D; a slot with all gears above D. So a rise from a two-gear slot always has a partner step that stays (D5c), and a
@@ -283,7 +286,11 @@ Which theorem each reaches:
   `twinUnb`: a twin column of level e has members >= F_e (D5b). It is reached by a walk from a shape of order c at
   level e + c exactly when a member column is twin (SH3), and from 36x^2 + 1 when that is prime. Stop object: the
   twin columns of the lattice of level e (LT: present at every e <= 30, least w up to 865). Next test: on the lattice
-  of level e, the twin columns x = 3^e w against the shapes: for which w the column is a member of a shape of order
+  of level e, the twin columns x = 3^e w against the shapes.
+  Record point (session 141 brief): every twin column is the end of the walk from itself, so "for every e some walk
+  ends at level >= e" is "twin columns exist at levels >= e for every e", which is `twinUnb` itself; the walk adds no
+  condition. Content lies in a walk from a given object (a row of one base, a shape, a tower prime of level k) whose
+  end level grows. The statement is recorded with that reading. Next test as written before: for which w the column is a member of a shape of order
   c whose r is prime, so that the twin column is an end; and the reverse step, from a twin column of level e to
   the tower primes of level > e whose slot holds a member of that column, by `member_prod` and D2.
 
@@ -317,7 +324,10 @@ Which theorem each reaches:
 
 ## 10. Open items
 
-- OPEN: every walk from a tower prime of level k below F_k^2 ends below level k. Next test: write the bound on the
+- OPEN: every walk from a tower prime of level k below F_k^2 ends below level k. MEASURED by primes-ce at k = 5..9:
+  527, 1,357, 3,725, 10,122, 28,017 sources with a composite slot, 0 with a walk ending at level k or above; greatest
+  end level 3, 4, 5, 6, 7 (k - 2 from k = 4 on). Rows ending above their start: base 4, 13,751 (level 1) to 809
+  (level 3); base 7, 73,961 (level 1) to 1,999 (level 2). Next test: write the bound on the
   later steps (each prime is at most (previous slot)/5) against F_d^2 for the current depth, and decide whether a
   later step can rise back to k.
 - OPEN: L101.7 into the kernel (the shape product mod N_k). Next test: `shape_two` for two members, then a list form.

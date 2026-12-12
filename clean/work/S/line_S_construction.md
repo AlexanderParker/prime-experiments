@@ -411,3 +411,12 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
     the four floor-cell families; walks from shapes end at level k - c only at a twin member column (19 of 19).
   - Stop object: twin columns of the lattice of level e as walk ends (present at e = 0..30). Next test: the reverse
     step from a twin column of level e to the tower primes whose slot holds one of its members.
+- Session 141 (K102): the unstick round, part 3 (`unstick_S.md` sections 7 to 10).
+  - C19 to C32 and the stop objects of sessions 128 to 140 read together. The weak point is [L], the level read from
+    a given object (12 of 14 sections); its companions are the alignment at one base (7) and the teeth (6). The reverse
+    walk is the strike set (the ray tooth), a re-reading.
+  - Selected: the keep tree of a base (walks from the leg column on gears of depth >= k). PROVED: a kept step costs a
+    factor F_k (`keep_step`); the cofactor is deep too (`keep_both`). levelFree n => keepFree n => highSink n.
+  - Test on 26 trees: the keep tree is a different object from the floor tree (5 trees at k = 2 keep the floor by size
+    only); keepSink <=> some row has a prime slot at every tree (KS2 FALSE AS STATED); one kept walk of length 2 at
+    (5, 2). Next test: the prime slot of a row read with the alignment at the same base.

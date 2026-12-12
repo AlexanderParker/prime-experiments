@@ -4,12 +4,12 @@ Updated: 2026-12-13. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 140).
+**S** (worked on the owner's go; records in `work/S/`, latest session 141).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK101`, audited in
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK102`, audited in
   `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C32.
 - Next test: the last session note below.
 
@@ -1503,3 +1503,14 @@ now stands, the next test.)
     every e <= 30 has one). Next: the reverse step, from a twin column of level e to the tower primes (36x^2 + 1, the
     shapes of order c at level e + c) whose slot holds one of its members, and whether every window walk ends below
     its starting level.
+- 2026-12-13, session 141, line S (`work/S/session141.md`; Part 3 of `work/S/unstick_S.md`; kernel
+  `proofs/LineSK102Keep`, 3 theorems, audit 1396 theorems, 0 errors, 0 sorryAx). The unstick round on C19-C32 and the
+  stop objects of sessions 128 to 140.
+  - Weak points: [L] the level read from a given object (12 of 14 sections), [A] two members or legs at one base (7),
+    [T] the teeth of a fixed prime (6; the reverse walk is the strike set, a re-reading), [S] (4), [M] (4), [C] (3).
+  - Selected: the keep tree of a base. PROVED `keep_gear`, `keep_both`, `keep_step` (a kept step costs F_k).
+  - Test (26 trees, n <= 12 at k = 1, 2, and (34, 1), (2600, 1)): floorSink gate passed; keepSink != floorSink at 5
+    trees; KS2 FALSE AS STATED (keepSink <=> a row with a prime slot at every tree); 10 kept steps, 0 exceptions to
+    `keep_step`; one kept walk of length 2 at (5, 2).
+  - Next: the prime slot of a row read with the alignment at the same base (is the slot a row of n on the opposite
+    leg; instances (2, 1) no, (8, 1) yes); the trees at k = 3 for kept walks of length >= 2.
