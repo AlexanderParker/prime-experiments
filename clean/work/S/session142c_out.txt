@@ -1,0 +1,1200 @@
+# Session 142, KW2: the keep-only bases at level 1, n = 1..3000, every kept walk that ends (session142b.py)
+
+Per base: the legs with their complete factorizations; per walk: the row (its leg), the slot of each prime
+with its complete factorization, D and E, the depth of each kept gear, the twin column reached (z, members,
+level) and the walk length (number of kept steps).
+
+## n = 35: legs 9260369 = 9260369, 9260371 = 937 * 9883
+- length 1: row 937 on leg +; 937(d1) slot -935 = -5 * 11 * 17, D = 17, E = -55; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 9260369 on leg -; 9260369(d1) slot 9260371 = 937 * 9883, D = 9260371, E = 1; -> 937(d1) slot -935 = -5 * 11 * 17, D = 17, E = -55; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 44: legs 18398951 = 163 * 112877, 18398953 = 37 * 497269
+- length 1: row 112877 on leg -; 112877(d1) slot 112879 = 13 * 19 * 457, D = 19, E = 5941; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 497269 on leg +; 497269(d1) slot -497267 = -17 * 29251, D = 497267, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 75: legs 91123649 = 5527 * 16487, 91123651 = 91123651
+- length 1: row 5527 on leg -; 5527(d1) slot -5525 = -5^2 * 13 * 17, D = 17, E = -325; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 91123651 on leg +; 91123651(d2) slot -91123649 = -5527 * 16487, D = 91123649, E = -1; -> 5527(d1) slot -5525 = -5^2 * 13 * 17, D = 17, E = -325; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 82: legs 119094011 = 7001 * 17011, 119094013 = 119094013
+- length 1: row 17011 on leg -; 17011(d4) slot -17009 = -73 * 233, D = 17009, E = -1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 119094013 on leg +; 119094013(d1) slot -119094011 = -7001 * 17011, D = 119094011, E = -1; -> 17011(d4) slot -17009 = -73 * 233, D = 17009, E = -1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [12], from leg +: [12]
+
+## n = 83: legs 123504497 = 123504497, 123504499 = 89 * 1387691
+- length 1: row 1387691 on leg +; 1387691(d3) slot 1387693 = 17 * 81629, D = 1387693, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 1387691 on leg +; 1387691(d3) slot 1387693 = 17 * 81629, D = 1387693, E = 1; -> 81629(d1) slot 81631 = 11 * 41 * 181, D = 181, E = 451; -> end 181(d1), twin column z = 30 (179, 181), level 1
+- length 2: row 123504497 on leg -; 123504497(d1) slot 123504499 = 89 * 1387691, D = 123504499, E = 1; -> 1387691(d3) slot 1387693 = 17 * 81629, D = 1387693, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 3: row 123504497 on leg -; 123504497(d1) slot 123504499 = 89 * 1387691, D = 123504499, E = 1; -> 1387691(d3) slot 1387693 = 17 * 81629, D = 1387693, E = 1; -> 81629(d1) slot 81631 = 11 * 41 * 181, D = 181, E = 451; -> end 181(d1), twin column z = 30 (179, 181), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 30], from leg +: [3, 30]
+
+## n = 102: legs 229219091 = 4663 * 49157, 229219093 = 229219093
+- length 1: row 49157 on leg -; 49157(d1) slot 49159 = 11 * 41 * 109, D = 109, E = 451; -> end 109(d2), twin column z = 18 (107, 109), level 2
+- length 2: row 229219093 on leg +; 229219093(d2) slot -229219091 = -4663 * 49157, D = 229219091, E = -1; -> 49157(d1) slot 49159 = 11 * 41 * 109, D = 109, E = 451; -> end 109(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [18], from leg +: [18]
+
+## n = 129: legs 463682501 = 463682501, 463682503 = 1493 * 310571
+- length 1: row 310571 on leg +; 310571(d1) slot 310573 = 17 * 18269, D = 310573, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 463682501 on leg -; 463682501(d2) slot 463682503 = 1493 * 310571, D = 463682503, E = 1; -> 310571(d1) slot 310573 = 17 * 18269, D = 310573, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 130: legs 474549659 = 613 * 774143, 474549661 = 701 * 676961
+- length 1: row 701 on leg +; 701(d2) slot 703 = 19 * 37, D = 703, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 774143 on leg -; 774143(d2) slot 774145 = 5 * 107 * 1447, D = 107, E = 7235; -> end 107(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [18], from leg +: [3]
+
+## n = 134: legs 519716051 = 7919 * 65629, 519716053 = 233 * 2230541
+- length 1: row 65629 on leg -; 65629(d1) slot -65627 = -29 * 31 * 73, D = 73, E = -899; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 1: row 2230541 on leg +; 2230541(d1) slot 2230543 = 7 * 19 * 31 * 541, D = 10279, E = 217; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [12], from leg +: [3]
+
+## n = 151: legs 743674697 = 1907 * 389971, 743674699 = 773 * 962063
+- length 1: row 389971 on leg -; 389971(d1) slot -389969 = -271 * 1439, D = 389969, E = -1; -> end 271(d2), twin column z = 45 (269, 271), level 2
+- length 1: row 962063 on leg +; 962063(d2) slot 962065 = 5 * 13 * 19^2 * 41, D = 361, E = 2665; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [45], from leg +: [3]
+
+## n = 156: legs 820023047 = 820023047, 820023049 = 53 * 15472133
+- length 2: row 15472133 on leg +; 15472133(d3) slot 15472135 = 5 * 7 * 442061, D = 442061, E = 35; -> 442061(d1) slot 442063 = 89 * 4967, D = 442063, E = 1; -> end 4967(d2), twin column z = 828 (4967, 4969), level 2
+- length 3: row 820023047 on leg -; 820023047(d2) slot 820023049 = 53 * 15472133, D = 820023049, E = 1; -> 15472133(d3) slot 15472135 = 5 * 7 * 442061, D = 442061, E = 35; -> 442061(d1) slot 442063 = 89 * 4967, D = 442063, E = 1; -> end 4967(d2), twin column z = 828 (4967, 4969), level 2
+  shortest walk 2; twin columns reached from leg -: [828], from leg +: [828]
+
+## n = 172: legs 1099101671 = 631 * 1741841, 1099101673 = 89 * 1801 * 6857
+- length 1: row 631 on leg -; 631(d1) slot -629 = -17 * 37, D = 629, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 6857 on leg +; 6857(d2) slot 6859 = 19^3, D = 6859, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 1741841 on leg -; 1741841(d1) slot 1741843 = 71 * 24533, D = 1741843, E = 1; -> end 71(d1), twin column z = 12 (71, 73), level 1
+- length 3: row 1741841 on leg -; 1741841(d1) slot 1741843 = 71 * 24533, D = 1741843, E = 1; -> 24533(d1) slot 24535 = 5 * 7 * 701, D = 701, E = 35; -> 701(d2) slot 703 = 19 * 37, D = 703, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 12], from leg +: [3]
+
+## n = 186: legs 1389925547 = 30223 * 45989, 1389925549 = 89 * 2213 * 7057
+- length 1: row 7057 on leg +; 7057(d1) slot -7055 = -5 * 17 * 83, D = 17, E = -415; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 187: legs 1412464481 = 14401 * 98081, 1412464483 = 5471 * 258173
+- length 1: row 14401 on leg -; 14401(d1) slot -14399 = -7 * 11^2 * 17, D = 17, E = -847; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 193: legs 1552832837 = 5381 * 288577, 1552832839 = 31177 * 49807
+- length 1: row 288577 on leg -; 288577(d2) slot -288575 = -5^2 * 7 * 17 * 97, D = 17, E = -16975; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 202: legs 1780356491 = 37 * 3041 * 15823, 1780356493 = 1780356493
+- length 1: row 3041 on leg -; 3041(d1) slot 3043 = 17 * 179, D = 3043, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 3041 on leg -; 3041(d1) slot 3043 = 17 * 179, D = 3043, E = 1; -> end 179(d1), twin column z = 30 (179, 181), level 1
+- length 2: row 1780356493 on leg +; 1780356493(d1) slot -1780356491 = -37 * 3041 * 15823, D = 1780356491, E = -1; -> 3041(d1) slot 3043 = 17 * 179, D = 3043, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 1780356493 on leg +; 1780356493(d1) slot -1780356491 = -37 * 3041 * 15823, D = 1780356491, E = -1; -> 3041(d1) slot 3043 = 17 * 179, D = 3043, E = 1; -> end 179(d1), twin column z = 30 (179, 181), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 30], from leg +: [3, 30]
+
+## n = 214: legs 2116870451 = 2116870451, 2116870453 = 719 * 1423 * 2069
+- length 1: row 2069 on leg +; 2069(d1) slot 2071 = 19 * 109, D = 2071, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 2069 on leg +; 2069(d1) slot 2071 = 19 * 109, D = 2071, E = 1; -> end 109(d2), twin column z = 18 (107, 109), level 2
+- length 2: row 2116870451 on leg -; 2116870451(d1) slot 2116870453 = 719 * 1423 * 2069, D = 2116870453, E = 1; -> 2069(d1) slot 2071 = 19 * 109, D = 2071, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 2116870451 on leg -; 2116870451(d1) slot 2116870453 = 719 * 1423 * 2069, D = 2116870453, E = 1; -> 2069(d1) slot 2071 = 19 * 109, D = 2071, E = 1; -> end 109(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [3, 18], from leg +: [3, 18]
+
+## n = 222: legs 2363262371 = 2363262371, 2363262373 = 467 * 701 * 7219
+- length 1: row 701 on leg +; 701(d2) slot 703 = 19 * 37, D = 703, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 2363262371 on leg -; 2363262371(d2) slot 2363262373 = 467 * 701 * 7219, D = 2363262373, E = 1; -> 701(d2) slot 703 = 19 * 37, D = 703, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 253: legs 3497959277 = 5347 * 654191, 3497959279 = 7867 * 444637
+- length 1: row 444637 on leg +; 444637(d2) slot -444635 = -5 * 17 * 5231, D = 17, E = -26155; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 261: legs 3840384797 = 3840384797, 3840384799 = 89 * 43150391
+- length 1: row 43150391 on leg +; 43150391(d1) slot 43150393 = 11 * 13 * 301751, D = 301751, E = 143; -> end 301751(d2), twin column z = 50292 (301751, 301753), level 2
+- length 2: row 3840384797 on leg -; 3840384797(d3) slot 3840384799 = 89 * 43150391, D = 3840384799, E = 1; -> 43150391(d1) slot 43150393 = 11 * 13 * 301751, D = 301751, E = 143; -> end 301751(d2), twin column z = 50292 (301751, 301753), level 2
+  shortest walk 1; twin columns reached from leg -: [50292], from leg +: [50292]
+
+## n = 265: legs 4019674229 = 3637 * 1105217, 4019674231 = 89 * 45164879
+- length 1: row 45164879 on leg +; 45164879(d1) slot 45164881 = 19 * 73 * 32563, D = 45164881, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 45164879 on leg +; 45164879(d1) slot 45164881 = 19 * 73 * 32563, D = 45164881, E = 1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 1: row 45164879 on leg +; 45164879(d1) slot 45164881 = 19 * 73 * 32563, D = 45164881, E = 1; -> end 32563(d4), twin column z = 5427 (32561, 32563), level 4
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3, 12, 5427]
+
+## n = 266: legs 4065351947 = 38287 * 106181, 4065351949 = 37 * 557 * 197261
+- length 1: row 38287 on leg -; 38287(d2) slot -38285 = -5 * 13 * 19 * 31, D = 19, E = -2015; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 106181 on leg -; 106181(d1) slot 106183 = 7^2 * 11 * 197, D = 197, E = 539; -> end 197(d1), twin column z = 33 (197, 199), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 33], from leg +: []
+
+## n = 269: legs 4204458701 = 89 * 3691 * 12799, 4204458703 = 37 * 113634019
+- length 1: row 3691 on leg -; 3691(d1) slot -3689 = -7 * 17 * 31, D = 17, E = -217; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 282: legs 4843960811 = 53 * 1889 * 48383, 4843960813 = 163 * 29717551
+- length 1: row 29717551 on leg +; 29717551(d2) slot -29717549 = -37 * 757 * 1061, D = 29717549, E = -1; -> end 1061(d1), twin column z = 177 (1061, 1063), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [177]
+
+## n = 288: legs 5159775167 = 5159775167, 5159775169 = 32779 * 157411
+- length 1: row 32779 on leg +; 32779(d2) slot -32777 = -73 * 449, D = 32777, E = -1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 1: row 157411 on leg +; 157411(d2) slot -157409 = -7 * 113 * 199, D = 199, E = -791; -> end 199(d1), twin column z = 33 (197, 199), level 1
+- length 2: row 5159775167 on leg -; 5159775167(d3) slot 5159775169 = 32779 * 157411, D = 5159775169, E = 1; -> 32779(d2) slot -32777 = -73 * 449, D = 32777, E = -1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 5159775167 on leg -; 5159775167(d3) slot 5159775169 = 32779 * 157411, D = 5159775169, E = 1; -> 157411(d2) slot -157409 = -7 * 113 * 199, D = 199, E = -791; -> end 199(d1), twin column z = 33 (197, 199), level 1
+  shortest walk 1; twin columns reached from leg -: [12, 33], from leg +: [12, 33]
+
+## n = 291: legs 5322703697 = 557 * 9556021, 5322703699 = 541 * 9838639
+- length 1: row 9838639 on leg +; 9838639(d2) slot -9838637 = -19 * 517823, D = 9838637, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 9838639 on leg +; 9838639(d2) slot -9838637 = -19 * 517823, D = 9838637, E = -1; -> 517823(d1) slot 517825 = 5^2 * 7 * 11 * 269, D = 269, E = 1925; -> end 269(d2), twin column z = 45 (269, 271), level 2
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3, 45]
+
+## n = 303: legs 6008709977 = 6008709977, 6008709979 = 37 * 127 * 1278721
+- length 1: row 1278721 on leg +; 1278721(d2) slot -1278719 = -13 * 19 * 31 * 167, D = 19, E = -67301; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 6008709977 on leg -; 6008709977(d2) slot 6008709979 = 37 * 127 * 1278721, D = 6008709979, E = 1; -> 1278721(d2) slot -1278719 = -13 * 19 * 31 * 167, D = 19, E = -67301; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 307: legs 6249834161 = 4013 * 1557397, 6249834163 = 6249834163
+- length 1: row 4013 on leg -; 4013(d1) slot 4015 = 5 * 11 * 73, D = 73, E = 55; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 1557397 on leg -; 1557397(d1) slot -1557395 = -5 * 7 * 44497, D = 44497, E = -35; -> 44497(d2) slot -44495 = -5 * 11 * 809, D = 809, E = -55; -> end 809(d3), twin column z = 135 (809, 811), level 3
+- length 2: row 6249834163 on leg +; 6249834163(d1) slot -6249834161 = -4013 * 1557397, D = 6249834161, E = -1; -> 4013(d1) slot 4015 = 5 * 11 * 73, D = 73, E = 55; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 3: row 6249834163 on leg +; 6249834163(d1) slot -6249834161 = -4013 * 1557397, D = 6249834161, E = -1; -> 1557397(d1) slot -1557395 = -5 * 7 * 44497, D = 44497, E = -35; -> 44497(d2) slot -44495 = -5 * 11 * 809, D = 809, E = -55; -> end 809(d3), twin column z = 135 (809, 811), level 3
+  shortest walk 1; twin columns reached from leg -: [12, 135], from leg +: [12, 135]
+
+## n = 316: legs 6815765447 = 6815765447, 6815765449 = 37 * 4177 * 44101
+- length 1: row 44101 on leg +; 44101(d1) slot -44099 = -11 * 19 * 211, D = 19, E = -2321; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 6815765447 on leg -; 6815765447(d1) slot 6815765449 = 37 * 4177 * 44101, D = 6815765449, E = 1; -> 44101(d1) slot -44099 = -11 * 19 * 211, D = 19, E = -2321; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 317: legs 6880677101 = 6880677101, 6880677103 = 307 * 22412629
+- length 1: row 22412629 on leg +; 22412629(d1) slot -22412627 = -1277 * 17551, D = 22412627, E = -1; -> end 1277(d1), twin column z = 213 (1277, 1279), level 1
+- length 2: row 22412629 on leg +; 22412629(d1) slot -22412627 = -1277 * 17551, D = 22412627, E = -1; -> 17551(d2) slot -17549 = -7 * 23 * 109, D = 109, E = -161; -> end 109(d2), twin column z = 18 (107, 109), level 2
+- length 2: row 6880677101 on leg -; 6880677101(d1) slot 6880677103 = 307 * 22412629, D = 6880677103, E = 1; -> 22412629(d1) slot -22412627 = -1277 * 17551, D = 22412627, E = -1; -> end 1277(d1), twin column z = 213 (1277, 1279), level 1
+- length 3: row 6880677101 on leg -; 6880677101(d1) slot 6880677103 = 307 * 22412629, D = 6880677103, E = 1; -> 22412629(d1) slot -22412627 = -1277 * 17551, D = 22412627, E = -1; -> 17551(d2) slot -17549 = -7 * 23 * 109, D = 109, E = -161; -> end 109(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [18, 213], from leg +: [18, 213]
+
+## n = 320: legs 7077882239 = 7077882239, 7077882241 = 233 * 2161 * 14057
+- length 1: row 2161 on leg +; 2161(d2) slot -2159 = -17 * 127, D = 2159, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 14057 on leg +; 14057(d1) slot 14059 = 17 * 827, D = 14059, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 14057 on leg +; 14057(d1) slot 14059 = 17 * 827, D = 14059, E = 1; -> end 827(d1), twin column z = 138 (827, 829), level 1
+- length 2: row 7077882239 on leg -; 7077882239(d1) slot 7077882241 = 233 * 2161 * 14057, D = 7077882241, E = 1; -> 2161(d2) slot -2159 = -17 * 127, D = 2159, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 7077882239 on leg -; 7077882239(d1) slot 7077882241 = 233 * 2161 * 14057, D = 7077882241, E = 1; -> 14057(d1) slot 14059 = 17 * 827, D = 14059, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 7077882239 on leg -; 7077882239(d1) slot 7077882241 = 233 * 2161 * 14057, D = 7077882241, E = 1; -> 14057(d1) slot 14059 = 17 * 827, D = 14059, E = 1; -> end 827(d1), twin column z = 138 (827, 829), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 138], from leg +: [3, 138]
+
+## n = 358: legs 9910659347 = 89 * 111355723, 9910659349 = 6247 * 1586467
+- length 1: row 1586467 on leg +; 1586467(d3) slot -1586465 = -5 * 181 * 1753, D = 181, E = -8765; -> end 181(d1), twin column z = 30 (179, 181), level 1
+- length 1: row 111355723 on leg -; 111355723(d4) slot -111355721 = -179 * 397 * 1567, D = 111355721, E = -1; -> end 179(d1), twin column z = 30 (179, 181), level 1
+  shortest walk 1; twin columns reached from leg -: [30], from leg +: [30]
+
+## n = 375: legs 11390618249 = 11390618249, 11390618251 = 557 * 20449943
+- length 2: row 20449943 on leg +; 20449943(d1) slot 20449945 = 5 * 61 * 67049, D = 67049, E = 305; -> 67049(d1) slot 67051 = 19 * 3529, D = 67051, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 20449943 on leg +; 20449943(d1) slot 20449945 = 5 * 61 * 67049, D = 67049, E = 305; -> 67049(d1) slot 67051 = 19 * 3529, D = 67051, E = 1; -> end 3529(d1), twin column z = 588 (3527, 3529), level 1
+- length 3: row 11390618249 on leg -; 11390618249(d2) slot 11390618251 = 557 * 20449943, D = 11390618251, E = 1; -> 20449943(d1) slot 20449945 = 5 * 61 * 67049, D = 67049, E = 305; -> 67049(d1) slot 67051 = 19 * 3529, D = 67051, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 3: row 11390618249 on leg -; 11390618249(d2) slot 11390618251 = 557 * 20449943, D = 11390618251, E = 1; -> 20449943(d1) slot 20449945 = 5 * 61 * 67049, D = 67049, E = 305; -> 67049(d1) slot 67051 = 19 * 3529, D = 67051, E = 1; -> end 3529(d1), twin column z = 588 (3527, 3529), level 1
+  shortest walk 2; twin columns reached from leg -: [3, 588], from leg +: [3, 588]
+
+## n = 411: legs 14996123297 = 127 * 118079711, 14996123299 = 3691 * 4062889
+- length 1: row 3691 on leg +; 3691(d1) slot -3689 = -7 * 17 * 31, D = 17, E = -217; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 440: legs 18399736079 = 20089 * 915911, 18399736081 = 18399736081
+- length 2: row 915911 on leg -; 915911(d1) slot 915913 = 541 * 1693, D = 915913, E = 1; -> 1693(d1) slot -1691 = -19 * 89, D = 1691, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 3: row 18399736081 on leg +; 18399736081(d1) slot -18399736079 = -20089 * 915911, D = 18399736079, E = -1; -> 915911(d1) slot 915913 = 541 * 1693, D = 915913, E = 1; -> 1693(d1) slot -1691 = -19 * 89, D = 1691, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 2; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 459: legs 20887748801 = 127 * 1171 * 140453, 20887748803 = 613 * 631 * 54001
+- length 1: row 631 on leg +; 631(d1) slot -629 = -17 * 37, D = 629, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 140453 on leg -; 140453(d4) slot 140455 = 5 * 7 * 4013, D = 4013, E = 35; -> 4013(d1) slot 4015 = 5 * 11 * 73, D = 73, E = 55; -> end 73(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [12], from leg +: [3]
+
+## n = 462: legs 21299995331 = 16253 * 1310527, 21299995333 = 93059 * 228887
+- length 1: row 1310527 on leg -; 1310527(d2) slot -1310525 = -5^2 * 19 * 31 * 89, D = 1691, E = -775; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 474: legs 23003219051 = 37 * 16759 * 37097, 23003219053 = 53 * 434023001
+- length 3: row 434023001 on leg +; 434023001(d2) slot 434023003 = 613 * 708031, D = 434023003, E = 1; -> 708031(d1) slot -708029 = -7 * 41 * 2467, D = 2467, E = -287; -> 2467(d1) slot -2465 = -5 * 17 * 29, D = 17, E = -145; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 3; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 479: legs 23738875001 = 701 * 33864301, 23738875003 = 8677 * 2735839
+- length 1: row 701 on leg -; 701(d2) slot 703 = 19 * 37, D = 703, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 487: legs 24948272681 = 24948272681, 24948272683 = 379 * 1783 * 36919
+- length 1: row 36919 on leg +; 36919(d1) slot -36917 = -19 * 29 * 67, D = 19, E = -1943; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 24948272681 on leg -; 24948272681(d1) slot 24948272683 = 379 * 1783 * 36919, D = 24948272683, E = 1; -> 36919(d1) slot -36917 = -19 * 29 * 67, D = 19, E = -1943; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 490: legs 25412175179 = 25412175179, 25412175181 = 15031 * 1690651
+- length 1: row 15031 on leg +; 15031(d1) slot -15029 = -7 * 19 * 113, D = 19, E = -791; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 25412175179 on leg -; 25412175179(d1) slot 25412175181 = 15031 * 1690651, D = 25412175181, E = 1; -> 15031(d1) slot -15029 = -7 * 19 * 113, D = 19, E = -791; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 494: legs 26039608451 = 53 * 491313367, 26039608453 = 16921 * 1538893
+- length 1: row 1538893 on leg +; 1538893(d2) slot -1538891 = -17 * 90523, D = 1538891, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 509: legs 28484392301 = 28484392301, 28484392303 = 397 * 71749099
+- length 1: row 71749099 on leg +; 71749099(d2) slot -71749097 = -7 * 31 * 330641, D = 330641, E = -217; -> end 330641(d3), twin column z = 55107 (330641, 330643), level 3
+- length 2: row 28484392301 on leg -; 28484392301(d1) slot 28484392303 = 397 * 71749099, D = 28484392303, E = 1; -> 71749099(d2) slot -71749097 = -7 * 31 * 330641, D = 330641, E = -217; -> end 330641(d3), twin column z = 55107 (330641, 330643), level 3
+  shortest walk 1; twin columns reached from leg -: [55107], from leg +: [55107]
+
+## n = 544: legs 34773653951 = 34773653951, 34773653953 = 78643 * 442171
+- length 1: row 78643 on leg +; 78643(d1) slot -78641 = -19 * 4139, D = 78641, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 34773653951 on leg -; 34773653951(d1) slot 34773653953 = 78643 * 442171, D = 34773653953, E = 1; -> 78643(d1) slot -78641 = -19 * 4139, D = 78641, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 546: legs 35158598747 = 45377 * 774811, 35158598749 = 35158598749
+- length 1: row 774811 on leg -; 774811(d1) slot -774809 = -7 * 17^2 * 383, D = 289, E = -2681; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 35158598749 on leg +; 35158598749(d2) slot -35158598747 = -45377 * 774811, D = 35158598747, E = -1; -> 774811(d1) slot -774809 = -7 * 17^2 * 383, D = 289, E = -2681; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 551: legs 36133366697 = 127747 * 282851, 36133366699 = 36133366699
+- length 1: row 127747 on leg -; 127747(d1) slot -127745 = -5 * 29 * 881, D = 881, E = -145; -> end 881(d1), twin column z = 147 (881, 883), level 1
+- length 1: row 282851 on leg -; 282851(d5) slot 282853 = 19 * 14887, D = 282853, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 36133366699 on leg +; 36133366699(d1) slot -36133366697 = -127747 * 282851, D = 36133366697, E = -1; -> 127747(d1) slot -127745 = -5 * 29 * 881, D = 881, E = -145; -> end 881(d1), twin column z = 147 (881, 883), level 1
+- length 2: row 36133366699 on leg +; 36133366699(d1) slot -36133366697 = -127747 * 282851, D = 36133366697, E = -1; -> 282851(d5) slot 282853 = 19 * 14887, D = 282853, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 147], from leg +: [3, 147]
+
+## n = 555: legs 36926027009 = 163 * 226540043, 36926027011 = 36926027011
+- length 1: row 226540043 on leg -; 226540043(d2) slot 226540045 = 5 * 17 * 2665177, D = 17, E = 13325885; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 36926027011 on leg +; 36926027011(d2) slot -36926027009 = -163 * 226540043, D = 36926027009, E = -1; -> 226540043(d2) slot 226540045 = 5 * 17 * 2665177, D = 17, E = 13325885; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 571: legs 40212582497 = 701 * 57364597, 40212582499 = 40212582499
+- length 1: row 701 on leg -; 701(d2) slot 703 = 19 * 37, D = 703, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 40212582499 on leg +; 40212582499(d1) slot -40212582497 = -701 * 57364597, D = 40212582497, E = -1; -> 701(d2) slot 703 = 19 * 37, D = 703, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 575: legs 41063614649 = 41063614649, 41063614651 = 37 * 24029 * 46187
+- length 1: row 46187 on leg +; 46187(d1) slot 46189 = 11 * 13 * 17 * 19, D = 323, E = 143; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 46187 on leg +; 46187(d1) slot 46189 = 11 * 13 * 17 * 19, D = 323, E = 143; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 41063614649 on leg -; 41063614649(d1) slot 41063614651 = 37 * 24029 * 46187, D = 41063614651, E = 1; -> 46187(d1) slot 46189 = 11 * 13 * 17 * 19, D = 323, E = 143; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 41063614649 on leg -; 41063614649(d1) slot 41063614651 = 37 * 24029 * 46187, D = 41063614651, E = 1; -> 46187(d1) slot 46189 = 11 * 13 * 17 * 19, D = 323, E = 143; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 585: legs 43243540469 = 37 * 1168744337, 43243540471 = 7703 * 5613857
+- length 1: row 5613857 on leg +; 5613857(d1) slot 5613859 = 17 * 330227, D = 5613859, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 5613857 on leg +; 5613857(d1) slot 5613859 = 17 * 330227, D = 5613859, E = 1; -> end 330227(d1), twin column z = 55038 (330227, 330229), level 1
+- length 1: row 1168744337 on leg -; 1168744337(d1) slot 1168744339 = 7 * 17 * 9821381, D = 17, E = 68749667; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3, 55038]
+
+## n = 588: legs 43912243367 = 2609 * 16831063, 43912243369 = 1693 * 25937533
+- length 1: row 1693 on leg +; 1693(d1) slot -1691 = -19 * 89, D = 1691, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 16831063 on leg -; 16831063(d1) slot -16831061 = -13 * 269 * 4813, D = 269, E = -62569; -> end 269(d2), twin column z = 45 (269, 271), level 2
+- length 1: row 25937533 on leg +; 25937533(d1) slot -25937531 = -109 * 237959, D = 25937531, E = -1; -> end 109(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [45], from leg +: [3, 18]
+
+## n = 595: legs 45499282289 = 45499282289, 45499282291 = 251 * 181272041
+- length 1: row 181272041 on leg +; 181272041(d1) slot 181272043 = 157 * 181 * 6379, D = 181, E = 1001503; -> end 181(d1), twin column z = 30 (179, 181), level 1
+- length 2: row 45499282289 on leg -; 45499282289(d1) slot 45499282291 = 251 * 181272041, D = 45499282291, E = 1; -> 181272041(d1) slot 181272043 = 157 * 181 * 6379, D = 181, E = 1001503; -> end 181(d1), twin column z = 30 (179, 181), level 1
+  shortest walk 1; twin columns reached from leg -: [30], from leg +: [30]
+
+## n = 602: legs 47124106091 = 47124106091, 47124106093 = 37 * 5939 * 214451
+- length 1: row 214451 on leg +; 214451(d1) slot 214453 = 19 * 11287, D = 214453, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 47124106091 on leg -; 47124106091(d1) slot 47124106093 = 37 * 5939 * 214451, D = 47124106093, E = 1; -> 214451(d1) slot 214453 = 19 * 11287, D = 214453, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 605: legs 47832136109 = 198323 * 241183, 47832136111 = 127 * 647 * 582119
+- length 1: row 241183 on leg -; 241183(d1) slot -241181 = -433 * 557, D = 241181, E = -1; -> end 433(d2), twin column z = 72 (431, 433), level 2
+- length 1: row 582119 on leg +; 582119(d2) slot 582121 = 37 * 15733, D = 582121, E = 1; -> end 15733(d1), twin column z = 2622 (15731, 15733), level 1
+  shortest walk 1; twin columns reached from leg -: [72], from leg +: [2622]
+
+## n = 609: legs 48787159301 = 37 * 1318571873, 48787159303 = 6841 * 7131583
+- length 1: row 7131583 on leg +; 7131583(d1) slot -7131581 = -31^2 * 41 * 181, D = 181, E = -39401; -> end 181(d1), twin column z = 30 (179, 181), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [30]
+
+## n = 612: legs 49511709431 = 233 * 212496607, 49511709433 = 37 * 1338154309
+- length 1: row 1338154309 on leg +; 1338154309(d1) slot -1338154307 = -7 * 3919 * 48779, D = 48779, E = -27433; -> end 48779(d1), twin column z = 8130 (48779, 48781), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [8130]
+
+## n = 615: legs 50243397929 = 89 * 564532561, 50243397931 = 50243397931
+- length 1: row 564532561 on leg -; 564532561(d1) slot -564532559 = -23689 * 23831, D = 564532559, E = -1; -> end 23689(d1), twin column z = 3948 (23687, 23689), level 1
+- length 1: row 564532561 on leg -; 564532561(d1) slot -564532559 = -23689 * 23831, D = 564532559, E = -1; -> end 23831(d1), twin column z = 3972 (23831, 23833), level 1
+- length 2: row 50243397931 on leg +; 50243397931(d2) slot -50243397929 = -89 * 564532561, D = 50243397929, E = -1; -> 564532561(d1) slot -564532559 = -23689 * 23831, D = 564532559, E = -1; -> end 23689(d1), twin column z = 3948 (23687, 23689), level 1
+- length 2: row 50243397931 on leg +; 50243397931(d2) slot -50243397929 = -89 * 564532561, D = 50243397929, E = -1; -> 564532561(d1) slot -564532559 = -23689 * 23831, D = 564532559, E = -1; -> end 23831(d1), twin column z = 3972 (23831, 23833), level 1
+  shortest walk 1; twin columns reached from leg -: [3948, 3972], from leg +: [3948, 3972]
+
+## n = 631: legs 54267740297 = 647 * 971 * 86381, 54267740299 = 89 * 2557 * 238463
+- length 1: row 2557 on leg +; 2557(d1) slot -2555 = -5 * 7 * 73, D = 73, E = -35; -> end 73(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [12]
+
+## n = 680: legs 67917299759 = 67917299759, 67917299761 = 359 * 6389 * 29611
+- length 1: row 359 on leg +; 359(d1) slot 361 = 19^2, D = 361, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 67917299759 on leg -; 67917299759(d1) slot 67917299761 = 359 * 6389 * 29611, D = 67917299761, E = 1; -> 359(d1) slot 361 = 19^2, D = 361, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 683: legs 68820176897 = 37 * 1493 * 1245817, 68820176899 = 195697 * 351667
+- length 1: row 351667 on leg +; 351667(d1) slot -351665 = -5 * 61 * 1153, D = 1153, E = -305; -> end 1153(d1), twin column z = 192 (1151, 1153), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [192]
+
+## n = 698: legs 73454760107 = 73454760107, 73454760109 = 25523 * 2877983
+- length 1: row 2877983 on leg +; 2877983(d2) slot 2877985 = 5 * 11^2 * 67 * 71, D = 71, E = 40535; -> end 71(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 73454760107 on leg -; 73454760107(d1) slot 73454760109 = 25523 * 2877983, D = 73454760109, E = 1; -> 2877983(d2) slot 2877985 = 5 * 11^2 * 67 * 71, D = 71, E = 40535; -> end 71(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [12], from leg +: [12]
+
+## n = 734: legs 85416518051 = 3313 * 25782227, 85416518053 = 2377 * 35934589
+- length 1: row 2377 on leg +; 2377(d2) slot -2375 = -5^3 * 19, D = 19, E = -125; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 745: legs 89314609589 = 53 * 2017 * 835489, 89314609591 = 89314609591
+- length 1: row 835489 on leg -; 835489(d2) slot -835487 = -19 * 43973, D = 835487, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 89314609591 on leg +; 89314609591(d1) slot -89314609589 = -53 * 2017 * 835489, D = 89314609589, E = -1; -> 835489(d2) slot -835487 = -19 * 43973, D = 835487, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 755: legs 92959663409 = 92143 * 1008863, 92959663411 = 2017 * 5507 * 8369
+- length 1: row 1008863 on leg -; 1008863(d1) slot 1008865 = 5 * 11 * 13 * 17 * 83, D = 17, E = 59345; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 780: legs 102503217959 = 57097 * 1795247, 102503217961 = 102503217961
+- length 1: row 57097 on leg -; 57097(d1) slot -57095 = -5 * 19 * 601, D = 19, E = -3005; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 102503217961 on leg +; 102503217961(d2) slot -102503217959 = -57097 * 1795247, D = 102503217959, E = -1; -> 57097(d1) slot -57095 = -5 * 19 * 601, D = 19, E = -3005; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 793: legs 107714273237 = 89 * 1210272733, 107714273239 = 10691 * 10075229
+- length 1: row 10691 on leg +; 10691(d4) slot 10693 = 17^2 * 37, D = 10693, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 1210272733 on leg -; 1210272733(d2) slot -1210272731 = -523 * 2314097, D = 1210272731, E = -1; -> end 523(d1), twin column z = 87 (521, 523), level 1
+  shortest walk 1; twin columns reached from leg -: [87], from leg +: [3]
+
+## n = 799: legs 110177783801 = 110177783801, 110177783803 = 89 * 1237952627
+- length 1: row 1237952627 on leg +; 1237952627(d1) slot 1237952629 = 113 * 433 * 25301, D = 433, E = 2859013; -> end 433(d2), twin column z = 72 (431, 433), level 2
+- length 2: row 110177783801 on leg -; 110177783801(d1) slot 110177783803 = 89 * 1237952627, D = 110177783803, E = 1; -> 1237952627(d1) slot 1237952629 = 113 * 433 * 25301, D = 433, E = 2859013; -> end 433(d2), twin column z = 72 (431, 433), level 2
+  shortest walk 1; twin columns reached from leg -: [72], from leg +: [72]
+
+## n = 832: legs 124400944511 = 991 * 125530721, 124400944513 = 541 * 683 * 336671
+- length 1: row 336671 on leg +; 336671(d1) slot 336673 = 197 * 1709, D = 336673, E = 1; -> end 197(d1), twin column z = 33 (197, 199), level 1
+- length 1: row 125530721 on leg -; 125530721(d3) slot 125530723 = 271 * 463213, D = 125530723, E = 1; -> end 271(d2), twin column z = 45 (269, 271), level 2
+  shortest walk 1; twin columns reached from leg -: [45], from leg +: [33]
+
+## n = 839: legs 127567364201 = 127567364201, 127567364203 = 2897 * 44034299
+- length 1: row 44034299 on leg +; 44034299(d2) slot 44034301 = 17 * 193 * 13421, D = 17, E = 2590253; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 127567364201 on leg -; 127567364201(d1) slot 127567364203 = 2897 * 44034299, D = 127567364203, E = 1; -> 44034299(d2) slot 44034301 = 17 * 193 * 13421, D = 17, E = 2590253; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 867: legs 140770286801 = 300779 * 468019, 140770286803 = 140770286803
+- length 1: row 300779 on leg -; 300779(d2) slot 300781 = 13 * 17 * 1361, D = 17, E = 17693; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 468019 on leg -; 468019(d6) slot -468017 = -11 * 157 * 271, D = 271, E = -1727; -> end 271(d2), twin column z = 45 (269, 271), level 2
+- length 2: row 140770286803 on leg +; 140770286803(d2) slot -140770286801 = -300779 * 468019, D = 140770286801, E = -1; -> 300779(d2) slot 300781 = 13 * 17 * 1361, D = 17, E = 17693; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 140770286803 on leg +; 140770286803(d2) slot -140770286801 = -300779 * 468019, D = 140770286801, E = -1; -> 468019(d6) slot -468017 = -11 * 157 * 271, D = 271, E = -1727; -> end 271(d2), twin column z = 45 (269, 271), level 2
+  shortest walk 1; twin columns reached from leg -: [3, 45], from leg +: [3, 45]
+
+## n = 870: legs 142236632339 = 26801 * 5307139, 142236632341 = 127 * 1119973483
+- length 1: row 5307139 on leg -; 5307139(d1) slot -5307137 = -11 * 19 * 67 * 379, D = 7201, E = -737; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 1119973483 on leg +; 1119973483(d1) slot -1119973481 = -11 * 17 * 47 * 61 * 2089, D = 35513, E = -31537; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 1119973483 on leg +; 1119973483(d1) slot -1119973481 = -11 * 17 * 47 * 61 * 2089, D = 35513, E = -31537; -> end 2089(d1), twin column z = 348 (2087, 2089), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3, 348]
+
+## n = 877: legs 145697628941 = 145697628941, 145697628943 = 2069 * 70419347
+- length 1: row 2069 on leg +; 2069(d1) slot 2071 = 19 * 109, D = 2071, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 2069 on leg +; 2069(d1) slot 2071 = 19 * 109, D = 2071, E = 1; -> end 109(d2), twin column z = 18 (107, 109), level 2
+- length 2: row 145697628941 on leg -; 145697628941(d1) slot 145697628943 = 2069 * 70419347, D = 145697628943, E = 1; -> 2069(d1) slot 2071 = 19 * 109, D = 2071, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 145697628941 on leg -; 145697628941(d1) slot 145697628943 = 2069 * 70419347, D = 145697628943, E = 1; -> 2069(d1) slot 2071 = 19 * 109, D = 2071, E = 1; -> end 109(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [3, 18], from leg +: [3, 18]
+
+## n = 881: legs 147700317797 = 37 * 53 * 163 * 462079, 147700317799 = 147700317799
+- length 1: row 462079 on leg -; 462079(d2) slot -462077 = -7 * 11 * 17 * 353, D = 17, E = -27181; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 147700317799 on leg +; 147700317799(d1) slot -147700317797 = -37 * 53 * 163 * 462079, D = 147700317797, E = -1; -> 462079(d2) slot -462077 = -7 * 11 * 17 * 353, D = 17, E = -27181; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 900: legs 157463983799 = 251 * 1549 * 405001, 157463983801 = 48131 * 3271571
+- length 1: row 1549 on leg -; 1549(d1) slot -1547 = -7 * 13 * 17, D = 17, E = -91; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 932: legs 174864417911 = 3923 * 44574157, 174864417913 = 37 * 557 * 8484857
+- length 1: row 44574157 on leg -; 44574157(d1) slot -44574155 = -5 * 71 * 241 * 521, D = 36991, E = -1205; -> end 71(d1), twin column z = 12 (71, 73), level 1
+- length 1: row 44574157 on leg -; 44574157(d1) slot -44574155 = -5 * 71 * 241 * 521, D = 36991, E = -1205; -> end 521(d1), twin column z = 87 (521, 523), level 1
+  shortest walk 1; twin columns reached from leg -: [12, 87], from leg +: []
+
+## n = 938: legs 178263416267 = 178263416267, 178263416269 = 127 * 1403648947
+- length 1: row 1403648947 on leg +; 1403648947(d2) slot -1403648945 = -5 * 17 * 23 * 717979, D = 17, E = -82567585; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 178263416267 on leg -; 178263416267(d1) slot 178263416269 = 127 * 1403648947, D = 178263416269, E = 1; -> 1403648947(d2) slot -1403648945 = -5 * 17 * 23 * 717979, D = 17, E = -82567585; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 972: legs 198359272871 = 198359272871, 198359272873 = 37 * 937 * 5721517
+- length 1: row 937 on leg +; 937(d1) slot -935 = -5 * 11 * 17, D = 17, E = -55; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 198359272871 on leg -; 198359272871(d6) slot 198359272873 = 37 * 937 * 5721517, D = 198359272873, E = 1; -> 937(d1) slot -935 = -5 * 11 * 17, D = 17, E = -55; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 1019: legs 228547391201 = 307 * 2719 * 273797, 228547391203 = 37 * 233 * 26510543
+- length 1: row 2719 on leg -; 2719(d1) slot -2717 = -11 * 13 * 19, D = 19, E = -143; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 1026: legs 233289825947 = 37 * 2179 * 2893589, 233289825949 = 233289825949
+- length 1: row 2893589 on leg -; 2893589(d2) slot 2893591 = 29 * 113 * 883, D = 883, E = 3277; -> end 883(d1), twin column z = 147 (881, 883), level 1
+- length 2: row 233289825949 on leg +; 233289825949(d4) slot -233289825947 = -37 * 2179 * 2893589, D = 233289825947, E = -1; -> 2893589(d2) slot 2893591 = 29 * 113 * 883, D = 883, E = 3277; -> end 883(d1), twin column z = 147 (881, 883), level 1
+  shortest walk 1; twin columns reached from leg -: [147], from leg +: [147]
+
+## n = 1038: legs 241571545667 = 14797 * 16325711, 241571545669 = 241571545669
+- length 1: row 14797 on leg -; 14797(d2) slot -14795 = -5 * 11 * 269, D = 269, E = -55; -> end 269(d2), twin column z = 45 (269, 271), level 2
+- length 2: row 241571545669 on leg +; 241571545669(d2) slot -241571545667 = -14797 * 16325711, D = 241571545667, E = -1; -> 14797(d2) slot -14795 = -5 * 11 * 269, D = 269, E = -55; -> end 269(d2), twin column z = 45 (269, 271), level 2
+  shortest walk 1; twin columns reached from leg -: [45], from leg +: [45]
+
+## n = 1057: legs 255081334661 = 255081334661, 255081334663 = 53 * 19727 * 243973
+- length 1: row 19727 on leg +; 19727(d1) slot 19729 = 109 * 181, D = 19729, E = 1; -> end 109(d2), twin column z = 18 (107, 109), level 2
+- length 1: row 19727 on leg +; 19727(d1) slot 19729 = 109 * 181, D = 19729, E = 1; -> end 181(d1), twin column z = 30 (179, 181), level 1
+- length 2: row 255081334661 on leg -; 255081334661(d1) slot 255081334663 = 53 * 19727 * 243973, D = 255081334663, E = 1; -> 19727(d1) slot 19729 = 109 * 181, D = 19729, E = 1; -> end 109(d2), twin column z = 18 (107, 109), level 2
+- length 2: row 255081334661 on leg -; 255081334661(d1) slot 255081334663 = 53 * 19727 * 243973, D = 255081334663, E = 1; -> 19727(d1) slot 19729 = 109 * 181, D = 19729, E = 1; -> end 181(d1), twin column z = 30 (179, 181), level 1
+  shortest walk 1; twin columns reached from leg -: [18, 30], from leg +: [18, 30]
+
+## n = 1069: legs 263868066701 = 9739 * 27093959, 263868066703 = 263868066703
+- length 1: row 9739 on leg -; 9739(d1) slot -9737 = -7 * 13 * 107, D = 107, E = -91; -> end 107(d2), twin column z = 18 (107, 109), level 2
+- length 2: row 263868066703 on leg +; 263868066703(d1) slot -263868066701 = -9739 * 27093959, D = 263868066701, E = -1; -> 9739(d1) slot -9737 = -7 * 13 * 107, D = 107, E = -91; -> end 107(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [18], from leg +: [18]
+
+## n = 1077: legs 269836583741 = 53 * 5091256297, 269836583743 = 413783 * 652121
+- length 1: row 652121 on leg +; 652121(d1) slot 652123 = 29 * 113 * 199, D = 199, E = 3277; -> end 199(d1), twin column z = 33 (197, 199), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [33]
+
+## n = 1098: legs 285930669707 = 89909 * 3180223, 285930669709 = 327007 * 874387
+- length 1: row 327007 on leg +; 327007(d1) slot -327005 = -5 * 7 * 9343, D = 9343, E = -35; -> end 9343(d2), twin column z = 1557 (9341, 9343), level 2
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [1557]
+
+## n = 1124: legs 306727458551 = 306727458551, 306727458553 = 127 * 2415176839
+- length 2: row 2415176839 on leg +; 2415176839(d3) slot -2415176837 = -449 * 1747 * 3079, D = 2415176837, E = -1; -> 3079(d3) slot -3077 = -17 * 181, D = 3077, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 2415176839 on leg +; 2415176839(d3) slot -2415176837 = -449 * 1747 * 3079, D = 2415176837, E = -1; -> 3079(d3) slot -3077 = -17 * 181, D = 3077, E = -1; -> end 181(d1), twin column z = 30 (179, 181), level 1
+- length 3: row 306727458551 on leg -; 306727458551(d1) slot 306727458553 = 127 * 2415176839, D = 306727458553, E = 1; -> 2415176839(d3) slot -2415176837 = -449 * 1747 * 3079, D = 2415176837, E = -1; -> 3079(d3) slot -3077 = -17 * 181, D = 3077, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 3: row 306727458551 on leg -; 306727458551(d1) slot 306727458553 = 127 * 2415176839, D = 306727458553, E = 1; -> 2415176839(d3) slot -2415176837 = -449 * 1747 * 3079, D = 2415176837, E = -1; -> 3079(d3) slot -3077 = -17 * 181, D = 3077, E = -1; -> end 181(d1), twin column z = 30 (179, 181), level 1
+  shortest walk 2; twin columns reached from leg -: [3, 30], from leg +: [3, 30]
+
+## n = 1162: legs 338900421131 = 127 * 251 * 10631503, 338900421133 = 338900421133
+- length 1: row 10631503 on leg -; 10631503(d1) slot -10631501 = -73 * 145637, D = 10631501, E = -1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 10631503 on leg -; 10631503(d1) slot -10631501 = -73 * 145637, D = 10631501, E = -1; -> 145637(d3) slot 145639 = 13 * 17 * 659, D = 17, E = 8567; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 338900421133 on leg +; 338900421133(d1) slot -338900421131 = -127 * 251 * 10631503, D = 338900421131, E = -1; -> 10631503(d1) slot -10631501 = -73 * 145637, D = 10631501, E = -1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 3: row 338900421133 on leg +; 338900421133(d1) slot -338900421131 = -127 * 251 * 10631503, D = 338900421131, E = -1; -> 10631503(d1) slot -10631501 = -73 * 145637, D = 10631501, E = -1; -> 145637(d3) slot 145639 = 13 * 17 * 659, D = 17, E = 8567; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 12], from leg +: [3, 12]
+
+## n = 1163: legs 339776132417 = 89 * 3817709353, 339776132419 = 53 * 6410870423
+- length 1: row 3817709353 on leg -; 3817709353(d1) slot -3817709351 = -4483 * 851597, D = 3817709351, E = -1; -> end 4483(d2), twin column z = 747 (4481, 4483), level 2
+- length 1: row 6410870423 on leg +; 6410870423(d1) slot 6410870425 = 5^2 * 17 * 109 * 138389, D = 1853, E = 3459725; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 6410870423 on leg +; 6410870423(d1) slot 6410870425 = 5^2 * 17 * 109 * 138389, D = 1853, E = 3459725; -> end 109(d2), twin column z = 18 (107, 109), level 2
+- length 2: row 3817709353 on leg -; 3817709353(d1) slot -3817709351 = -4483 * 851597, D = 3817709351, E = -1; -> 851597(d1) slot 851599 = 7 * 19^2 * 337, D = 361, E = 2359; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 747], from leg +: [3, 18]
+
+## n = 1175: legs 350402603849 = 350402603849, 350402603851 = 18973 * 18468487
+- length 2: row 18468487 on leg +; 18468487(d5) slot -18468485 = -5 * 7 * 527671, D = 527671, E = -35; -> 527671(d1) slot -527669 = -47 * 103 * 109, D = 109, E = -4841; -> end 109(d2), twin column z = 18 (107, 109), level 2
+- length 3: row 350402603849 on leg -; 350402603849(d1) slot 350402603851 = 18973 * 18468487, D = 350402603851, E = 1; -> 18468487(d5) slot -18468485 = -5 * 7 * 527671, D = 527671, E = -35; -> 527671(d1) slot -527669 = -47 * 103 * 109, D = 109, E = -4841; -> end 109(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 2; twin columns reached from leg -: [18], from leg +: [18]
+
+## n = 1192: legs 365832674351 = 2069 * 176816179, 365832674353 = 127 * 12979 * 221941
+- length 1: row 2069 on leg -; 2069(d1) slot 2071 = 19 * 109, D = 2071, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 2069 on leg -; 2069(d1) slot 2071 = 19 * 109, D = 2071, E = 1; -> end 109(d2), twin column z = 18 (107, 109), level 2
+- length 1: row 12979 on leg +; 12979(d1) slot -12977 = -19 * 683, D = 12977, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 221941 on leg +; 221941(d3) slot -221939 = -19 * 11681, D = 221939, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 18], from leg +: [3]
+
+## n = 1213: legs 385510427117 = 218087 * 1767691, 385510427119 = 178793 * 2156183
+- length 1: row 1767691 on leg -; 1767691(d2) slot -1767689 = -7 * 11^2 * 2087, D = 2087, E = -847; -> end 2087(d1), twin column z = 348 (2087, 2089), level 1
+  shortest walk 1; twin columns reached from leg -: [348], from leg +: []
+
+## n = 1231: legs 402928406297 = 402928406297, 402928406299 = 37 * 10889956927
+- length 1: row 10889956927 on leg +; 10889956927(d2) slot -10889956925 = -5^2 * 71 * 6135187, D = 71, E = -153379675; -> end 71(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 402928406297 on leg -; 402928406297(d1) slot 402928406299 = 37 * 10889956927, D = 402928406299, E = 1; -> 10889956927(d2) slot -10889956925 = -5^2 * 71 * 6135187, D = 71, E = -153379675; -> end 71(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [12], from leg +: [12]
+
+## n = 1238: legs 409841244467 = 37 * 89 * 124458319, 409841244469 = 163 * 307 * 2447 * 3347
+- length 1: row 3347 on leg +; 3347(d2) slot 3349 = 17 * 197, D = 3349, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 3347 on leg +; 3347(d2) slot 3349 = 17 * 197, D = 3349, E = 1; -> end 197(d1), twin column z = 33 (197, 199), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3, 33]
+
+## n = 1241: legs 412827930197 = 412827930197, 412827930199 = 37 * 11157511627
+- length 1: row 11157511627 on leg +; 11157511627(d1) slot -11157511625 = -5^3 * 13 * 73 * 94057, D = 73, E = -152842625; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 412827930197 on leg -; 412827930197(d1) slot 412827930199 = 37 * 11157511627, D = 412827930199, E = 1; -> 11157511627(d1) slot -11157511625 = -5^3 * 13 * 73 * 94057, D = 73, E = -152842625; -> end 73(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [12], from leg +: [12]
+
+## n = 1259: legs 431053244801 = 329977 * 1306313, 431053244803 = 1601 * 269240003
+- length 1: row 329977 on leg -; 329977(d1) slot -329975 = -5^2 * 67 * 197, D = 197, E = -1675; -> end 197(d1), twin column z = 33 (197, 199), level 1
+  shortest walk 1; twin columns reached from leg -: [33], from leg +: []
+
+## n = 1276: legs 448751333447 = 594449 * 754903, 448751333449 = 51427 * 8725987
+- length 1: row 51427 on leg +; 51427(d1) slot -51425 = -5^2 * 11^2 * 17, D = 17, E = -3025; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 594449 on leg -; 594449(d1) slot 594451 = 11 * 13 * 4157, D = 4157, E = 143; -> end 4157(d2), twin column z = 693 (4157, 4159), level 2
+  shortest walk 1; twin columns reached from leg -: [693], from leg +: [3]
+
+## n = 1277: legs 449807218541 = 449807218541, 449807218543 = 561419 * 801197
+- length 1: row 801197 on leg +; 801197(d2) slot 801199 = 7^2 * 83 * 197, D = 197, E = 4067; -> end 197(d1), twin column z = 33 (197, 199), level 1
+- length 2: row 449807218541 on leg -; 449807218541(d1) slot 449807218543 = 561419 * 801197, D = 449807218543, E = 1; -> 801197(d2) slot 801199 = 7^2 * 83 * 197, D = 197, E = 4067; -> end 197(d1), twin column z = 33 (197, 199), level 1
+  shortest walk 1; twin columns reached from leg -: [33], from leg +: [33]
+
+## n = 1278: legs 450864758627 = 647 * 696854341, 450864758629 = 37 * 1709 * 7130213
+- length 1: row 696854341 on leg -; 696854341(d3) slot -696854339 = -79 * 179 * 49279, D = 179, E = -3893041; -> end 179(d1), twin column z = 30 (179, 181), level 1
+  shortest walk 1; twin columns reached from leg -: [30], from leg +: []
+
+## n = 1285: legs 458313987869 = 37 * 12386864537, 458313987871 = 1907 * 240332453
+- length 1: row 240332453 on leg +; 240332453(d2) slot 240332455 = 5 * 11 * 1619 * 2699, D = 4369681, E = 55; -> end 1619(d3), twin column z = 270 (1619, 1621), level 3
+- length 2: row 240332453 on leg +; 240332453(d2) slot 240332455 = 5 * 11 * 1619 * 2699, D = 4369681, E = 55; -> 2699(d2) slot 2701 = 37 * 73, D = 2701, E = 1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [12, 270]
+
+## n = 1291: legs 464763973697 = 464763973697, 464763973699 = 6121 * 75929419
+- length 1: row 75929419 on leg +; 75929419(d1) slot -75929417 = -23 * 41 * 73 * 1103, D = 73, E = -1040129; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 464763973697 on leg -; 464763973697(d1) slot 464763973699 = 6121 * 75929419, D = 464763973699, E = 1; -> 75929419(d1) slot -75929417 = -23 * 41 * 73 * 1103, D = 73, E = -1040129; -> end 73(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [12], from leg +: [12]
+
+## n = 1308: legs 483366960647 = 683 * 26513 * 26693, 483366960649 = 53 * 9120131333
+- length 1: row 26693 on leg -; 26693(d1) slot 26695 = 5 * 19 * 281, D = 19, E = 1405; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 1312: legs 487815095231 = 37 * 12763 * 1033001, 487815095233 = 19819 * 24613507
+- length 1: row 19819 on leg +; 19819(d2) slot -19817 = -7 * 19 * 149, D = 19, E = -1043; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 1033001 on leg -; 1033001(d1) slot 1033003 = 37 * 27919, D = 1033003, E = 1; -> end 27919(d2), twin column z = 4653 (27917, 27919), level 2
+  shortest walk 1; twin columns reached from leg -: [4653], from leg +: [3]
+
+## n = 1325: legs 502459851149 = 37 * 26981 * 503317, 502459851151 = 502459851151
+- length 1: row 503317 on leg -; 503317(d1) slot -503315 = -5 * 43 * 2341, D = 2341, E = -215; -> end 2341(d1), twin column z = 390 (2339, 2341), level 1
+- length 2: row 502459851151 on leg +; 502459851151(d1) slot -502459851149 = -37 * 26981 * 503317, D = 502459851149, E = -1; -> 503317(d1) slot -503315 = -5 * 43 * 2341, D = 2341, E = -215; -> end 2341(d1), twin column z = 390 (2339, 2341), level 1
+  shortest walk 1; twin columns reached from leg -: [390], from leg +: [390]
+
+## n = 1329: legs 507024182501 = 13913 * 36442477, 507024182503 = 89 * 5696900927
+- length 1: row 36442477 on leg -; 36442477(d1) slot -36442475 = -5^2 * 17 * 19 * 4513, D = 323, E = -112825; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 36442477 on leg -; 36442477(d1) slot -36442475 = -5^2 * 17 * 19 * 4513, D = 323, E = -112825; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 5696900927 on leg +; 5696900927(d1) slot 5696900929 = 19^2 * 15780889, D = 5696900929, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 5696900927 on leg +; 5696900927(d1) slot 5696900929 = 19^2 * 15780889, D = 5696900929, E = 1; -> 15780889(d1) slot -15780887 = -19 * 173 * 4801, D = 19, E = -830573; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 1349: legs 530260870301 = 37 * 14331374873, 530260870303 = 541 * 980149483
+- length 2: row 980149483 on leg +; 980149483(d1) slot -980149481 = -163 * 6013187, D = 980149481, E = -1; -> 6013187(d1) slot 6013189 = 7 * 13^3 * 17 * 23, D = 17, E = 353717; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 2; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 1361: legs 544537893797 = 360071 * 1512307, 544537893799 = 53 * 4447 * 2310389
+- length 1: row 1512307 on leg -; 1512307(d1) slot -1512305 = -5 * 19 * 15919, D = 19, E = -79595; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 1383: legs 571373734697 = 571373734697, 571373734699 = 1367 * 417976397
+- length 1: row 417976397 on leg +; 417976397(d1) slot 417976399 = 17 * 24586847, D = 417976399, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 571373734697 on leg -; 571373734697(d2) slot 571373734699 = 1367 * 417976397, D = 571373734699, E = 1; -> 417976397(d1) slot 417976399 = 17 * 24586847, D = 417976399, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 1411: legs 606784913297 = 53 * 11448771949, 606784913299 = 221797 * 2735767
+- length 2: row 221797 on leg +; 221797(d1) slot -221795 = -5 * 7 * 6337, D = 6337, E = -35; -> 6337(d1) slot -6335 = -5 * 7 * 181, D = 181, E = -35; -> end 181(d1), twin column z = 30 (179, 181), level 1
+  shortest walk 2; twin columns reached from leg -: [], from leg +: [30]
+
+## n = 1412: legs 608075944631 = 255149 * 2383219, 608075944633 = 608075944633
+- length 1: row 255149 on leg -; 255149(d5) slot 255151 = 13 * 19 * 1033, D = 19, E = 13429; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 2383219 on leg -; 2383219(d1) slot -2383217 = -883 * 2699, D = 2383217, E = -1; -> end 883(d1), twin column z = 147 (881, 883), level 1
+- length 2: row 2383219 on leg -; 2383219(d1) slot -2383217 = -883 * 2699, D = 2383217, E = -1; -> 2699(d2) slot 2701 = 37 * 73, D = 2701, E = 1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 608075944633 on leg +; 608075944633(d1) slot -608075944631 = -255149 * 2383219, D = 608075944631, E = -1; -> 255149(d5) slot 255151 = 13 * 19 * 1033, D = 19, E = 13429; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 608075944633 on leg +; 608075944633(d1) slot -608075944631 = -255149 * 2383219, D = 608075944631, E = -1; -> 2383219(d1) slot -2383217 = -883 * 2699, D = 2383217, E = -1; -> end 883(d1), twin column z = 147 (881, 883), level 1
+- length 3: row 608075944633 on leg +; 608075944633(d1) slot -608075944631 = -255149 * 2383219, D = 608075944631, E = -1; -> 2383219(d1) slot -2383217 = -883 * 2699, D = 2383217, E = -1; -> 2699(d2) slot 2701 = 37 * 73, D = 2701, E = 1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 12, 147], from leg +: [3, 12, 147]
+
+## n = 1426: legs 626343117947 = 89 * 7037563123, 626343117949 = 37 * 3023 * 5599799
+- length 1: row 7037563123 on leg -; 7037563123(d2) slot -7037563121 = -19 * 41 * 443 * 20393, D = 387467, E = -18163; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 1428: legs 628982200727 = 628982200727, 628982200729 = 53 * 11867588693
+- length 2: row 11867588693 on leg +; 11867588693(d2) slot 11867588695 = 5 * 137 * 17324947, D = 17324947, E = 685; -> 17324947(d1) slot -17324945 = -5 * 11 * 269 * 1171, D = 314999, E = -55; -> end 269(d2), twin column z = 45 (269, 271), level 2
+- length 3: row 628982200727 on leg -; 628982200727(d2) slot 628982200729 = 53 * 11867588693, D = 628982200729, E = 1; -> 11867588693(d2) slot 11867588695 = 5 * 137 * 17324947, D = 17324947, E = 685; -> 17324947(d1) slot -17324945 = -5 * 11 * 269 * 1171, D = 314999, E = -55; -> end 269(d2), twin column z = 45 (269, 271), level 2
+  shortest walk 2; twin columns reached from leg -: [45], from leg +: [45]
+
+## n = 1443: legs 649012000337 = 693523 * 935819, 649012000339 = 649012000339
+- length 1: row 935819 on leg -; 935819(d2) slot 935821 = 53 * 17657, D = 935821, E = 1; -> end 17657(d3), twin column z = 2943 (17657, 17659), level 3
+- length 2: row 649012000339 on leg +; 649012000339(d2) slot -649012000337 = -693523 * 935819, D = 649012000337, E = -1; -> 935819(d2) slot 935821 = 53 * 17657, D = 935821, E = 1; -> end 17657(d3), twin column z = 2943 (17657, 17659), level 3
+  shortest walk 1; twin columns reached from leg -: [2943], from leg +: [2943]
+
+## n = 1445: legs 651714336989 = 101627 * 6412807, 651714336991 = 519587 * 1254293
+- length 1: row 519587 on leg +; 519587(d2) slot 519589 = 7 * 199 * 373, D = 199, E = 2611; -> end 199(d1), twin column z = 33 (197, 199), level 1
+- length 1: row 1254293 on leg +; 1254293(d1) slot 1254295 = 5 * 7 * 35837, D = 35837, E = 35; -> end 35837(d1), twin column z = 5973 (35837, 35839), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [33, 5973]
+
+## n = 1460: legs 672221349719 = 37 * 757 * 2609 * 9199, 672221349721 = 363691 * 1848331
+- length 1: row 9199 on leg -; 9199(d1) slot -9197 = -17 * 541, D = 9197, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 1463: legs 676373700617 = 10079 * 67107223, 676373700619 = 37 * 18280370287
+- length 1: row 10079 on leg -; 10079(d1) slot 10081 = 17 * 593, D = 10081, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 67107223 on leg -; 67107223(d1) slot -67107221 = -19 * 73 * 48383, D = 67107221, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 67107223 on leg -; 67107223(d1) slot -67107221 = -19 * 73 * 48383, D = 67107221, E = -1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 10079 on leg -; 10079(d1) slot 10081 = 17 * 593, D = 10081, E = 1; -> 593(d2) slot 595 = 5 * 7 * 17, D = 17, E = 35; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 12], from leg +: []
+
+## n = 1478: legs 697392121427 = 184843 * 3772889, 697392121429 = 697392121429
+- length 1: row 184843 on leg -; 184843(d3) slot -184841 = -17 * 83 * 131, D = 17, E = -10873; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 697392121429 on leg +; 697392121429(d1) slot -697392121427 = -184843 * 3772889, D = 697392121427, E = -1; -> 184843(d3) slot -184841 = -17 * 83 * 131, D = 17, E = -10873; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 1481: legs 701647383797 = 701647383797, 701647383799 = 53 * 13238629883
+- length 2: row 13238629883 on leg +; 13238629883(d1) slot 13238629885 = 5 * 13 * 149 * 1366921, D = 1366921, E = 9685; -> 1366921(d1) slot -1366919 = -17 * 80407, D = 1366919, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 3: row 701647383797 on leg -; 701647383797(d1) slot 701647383799 = 53 * 13238629883, D = 701647383799, E = 1; -> 13238629883(d1) slot 13238629885 = 5 * 13 * 149 * 1366921, D = 1366921, E = 9685; -> 1366921(d1) slot -1366919 = -17 * 80407, D = 1366919, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 2; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 1506: legs 737783011547 = 6733 * 109577159, 737783011549 = 737783011549
+- length 1: row 109577159 on leg -; 109577159(d1) slot 109577161 = 19 * 73 * 199 * 397, D = 109577161, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 109577159 on leg -; 109577159(d1) slot 109577161 = 19 * 73 * 199 * 397, D = 109577161, E = 1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 1: row 109577159 on leg -; 109577159(d1) slot 109577161 = 19 * 73 * 199 * 397, D = 109577161, E = 1; -> end 199(d1), twin column z = 33 (197, 199), level 1
+- length 2: row 737783011549 on leg +; 737783011549(d2) slot -737783011547 = -6733 * 109577159, D = 737783011547, E = -1; -> 109577159(d1) slot 109577161 = 19 * 73 * 199 * 397, D = 109577161, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 737783011549 on leg +; 737783011549(d2) slot -737783011547 = -6733 * 109577159, D = 737783011547, E = -1; -> 109577159(d1) slot 109577161 = 19 * 73 * 199 * 397, D = 109577161, E = 1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 737783011549 on leg +; 737783011549(d2) slot -737783011547 = -6733 * 109577159, D = 737783011547, E = -1; -> 109577159(d1) slot 109577161 = 19 * 73 * 199 * 397, D = 109577161, E = 1; -> end 199(d1), twin column z = 33 (197, 199), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 12, 33], from leg +: [3, 12, 33]
+
+## n = 1524: legs 764554830551 = 202627 * 3773213, 764554830553 = 37 * 20663644069
+- length 1: row 202627 on leg -; 202627(d1) slot -202625 = -5^3 * 1621, D = 1621, E = -125; -> end 1621(d3), twin column z = 270 (1619, 1621), level 3
+- length 2: row 3773213 on leg -; 3773213(d1) slot 3773215 = 5 * 313 * 2411, D = 2411, E = 1565; -> 2411(d1) slot 2413 = 19 * 127, D = 2413, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 270], from leg +: []
+
+## n = 1533: legs 778180242797 = 163 * 5507 * 866917, 778180242799 = 1297 * 599984767
+- length 1: row 866917 on leg -; 866917(d2) slot -866915 = -5 * 7 * 17 * 31 * 47, D = 17, E = -50995; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 1562: legs 823183818731 = 1657 * 496791683, 823183818733 = 5813 * 141610841
+- length 1: row 141610841 on leg +; 141610841(d3) slot 141610843 = 11 * 41 * 313993, D = 313993, E = 451; -> end 313993(d1), twin column z = 52332 (313991, 313993), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [52332]
+
+## n = 1564: legs 826349906951 = 43291 * 19088261, 826349906953 = 37 * 163 * 3547 * 38629
+- length 1: row 38629 on leg +; 38629(d1) slot -38627 = -19^2 * 107, D = 38627, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 38629 on leg +; 38629(d1) slot -38627 = -19^2 * 107, D = 38627, E = -1; -> end 107(d2), twin column z = 18 (107, 109), level 2
+- length 1: row 43291 on leg -; 43291(d1) slot -43289 = -73 * 593, D = 43289, E = -1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 1: row 19088261 on leg -; 19088261(d1) slot 19088263 = 17 * 37 * 30347, D = 19088263, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 43291 on leg -; 43291(d1) slot -43289 = -73 * 593, D = 43289, E = -1; -> 593(d2) slot 595 = 5 * 7 * 17, D = 17, E = 35; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 12], from leg +: [3, 18]
+
+## n = 1565: legs 827935990829 = 120277 * 6883577, 827935990831 = 9973 * 83017747
+- length 1: row 120277 on leg -; 120277(d1) slot -120275 = -5^2 * 17 * 283, D = 17, E = -7075; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 83017747 on leg +; 83017747(d1) slot -83017745 = -5 * 19 * 47 * 18593, D = 353267, E = -235; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 6883577 on leg -; 6883577(d1) slot 6883579 = 631 * 10909, D = 6883579, E = 1; -> 631(d1) slot -629 = -17 * 37, D = 629, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 1570: legs 835896859739 = 53 * 15771638863, 835896859741 = 3347 * 249745103
+- length 1: row 3347 on leg +; 3347(d2) slot 3349 = 17 * 197, D = 3349, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 3347 on leg +; 3347(d2) slot 3349 = 17 * 197, D = 3349, E = 1; -> end 197(d1), twin column z = 33 (197, 199), level 1
+- length 1: row 249745103 on leg +; 249745103(d1) slot 249745105 = 5 * 431 * 115891, D = 431, E = 579455; -> end 431(d2), twin column z = 72 (431, 433), level 2
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3, 33, 72]
+
+## n = 1574: legs 842302172051 = 727777 * 1157363, 842302172053 = 37 * 22764923569
+- length 1: row 22764923569 on leg +; 22764923569(d1) slot -22764923567 = -17 * 4129 * 324319, D = 17, E = -1339113151; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 1580: legs 851971363559 = 851971363559, 851971363561 = 2557 * 333191773
+- length 1: row 2557 on leg +; 2557(d1) slot -2555 = -5 * 7 * 73, D = 73, E = -35; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 1: row 333191773 on leg +; 333191773(d2) slot -333191771 = -11^2 * 19 * 37 * 3917, D = 703, E = -473957; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 851971363559 on leg -; 851971363559(d1) slot 851971363561 = 2557 * 333191773, D = 851971363561, E = 1; -> 2557(d1) slot -2555 = -5 * 7 * 73, D = 73, E = -35; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 851971363559 on leg -; 851971363559(d1) slot 851971363561 = 2557 * 333191773, D = 851971363561, E = 1; -> 333191773(d2) slot -333191771 = -11^2 * 19 * 37 * 3917, D = 703, E = -473957; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 12], from leg +: [3, 12]
+
+## n = 1596: legs 878117026247 = 878117026247, 878117026249 = 89 * 7057 * 1398113
+- length 1: row 7057 on leg +; 7057(d1) slot -7055 = -5 * 17 * 83, D = 17, E = -415; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 1398113 on leg +; 1398113(d2) slot 1398115 = 5 * 19 * 14717, D = 19, E = 73585; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 878117026247 on leg -; 878117026247(d2) slot 878117026249 = 89 * 7057 * 1398113, D = 878117026249, E = 1; -> 7057(d1) slot -7055 = -5 * 17 * 83, D = 17, E = -415; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 878117026247 on leg -; 878117026247(d2) slot 878117026249 = 89 * 7057 * 1398113, D = 878117026249, E = 1; -> 1398113(d2) slot 1398115 = 5 * 19 * 14717, D = 19, E = 73585; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 1599: legs 883078127801 = 883078127801, 883078127803 = 251 * 3518239553
+- length 1: row 3518239553 on leg +; 3518239553(d1) slot 3518239555 = 5 * 101 * 6966811, D = 6966811, E = 505; -> end 6966811(d4), twin column z = 1161135 (6966809, 6966811), level 4
+- length 2: row 883078127801 on leg -; 883078127801(d2) slot 883078127803 = 251 * 3518239553, D = 883078127803, E = 1; -> 3518239553(d1) slot 3518239555 = 5 * 101 * 6966811, D = 6966811, E = 505; -> end 6966811(d4), twin column z = 1161135 (6966809, 6966811), level 4
+  shortest walk 1; twin columns reached from leg -: [1161135], from leg +: [1161135]
+
+## n = 1630: legs 935441322659 = 1171 * 798839729, 935441322661 = 4283 * 218407967
+- length 2: row 798839729 on leg -; 798839729(d1) slot 798839731 = 37 * 21590263, D = 798839731, E = 1; -> 21590263(d1) slot -21590261 = -7 * 11 * 23 * 73 * 167, D = 73, E = -295757; -> end 73(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 2; twin columns reached from leg -: [12], from leg +: []
+
+## n = 1631: legs 937164050297 = 937164050297, 937164050299 = 2897 * 323494667
+- length 1: row 323494667 on leg +; 323494667(d2) slot 323494669 = 53 * 109 * 55997, D = 323494669, E = 1; -> end 109(d2), twin column z = 18 (107, 109), level 2
+- length 2: row 937164050297 on leg -; 937164050297(d1) slot 937164050299 = 2897 * 323494667, D = 937164050299, E = 1; -> 323494667(d2) slot 323494669 = 53 * 109 * 55997, D = 323494669, E = 1; -> end 109(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [18], from leg +: [18]
+
+## n = 1639: legs 951022076201 = 919 * 1034844479, 951022076203 = 951022076203
+- length 1: row 1034844479 on leg -; 1034844479(d1) slot 1034844481 = 11 * 19 * 4951409, D = 19, E = 54465499; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 951022076203 on leg +; 951022076203(d1) slot -951022076201 = -919 * 1034844479, D = 951022076201, E = -1; -> 1034844479(d1) slot 1034844481 = 11 * 19 * 4951409, D = 19, E = 54465499; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 1666: legs 998800449947 = 397 * 2699 * 932149, 998800449949 = 21617 * 46204397
+- length 1: row 2699 on leg -; 2699(d2) slot 2701 = 37 * 73, D = 2701, E = 1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [12], from leg +: []
+
+## n = 1677: legs 1018715528141 = 4013 * 5923 * 42859, 1018715528143 = 1018715528143
+- length 1: row 4013 on leg -; 4013(d1) slot 4015 = 5 * 11 * 73, D = 73, E = 55; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 1: row 42859 on leg -; 42859(d1) slot -42857 = -17 * 2521, D = 42857, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 1018715528143 on leg +; 1018715528143(d2) slot -1018715528141 = -4013 * 5923 * 42859, D = 1018715528141, E = -1; -> 4013(d1) slot 4015 = 5 * 11 * 73, D = 73, E = 55; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 1018715528143 on leg +; 1018715528143(d2) slot -1018715528141 = -4013 * 5923 * 42859, D = 1018715528141, E = -1; -> 42859(d1) slot -42857 = -17 * 2521, D = 42857, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 12], from leg +: [3, 12]
+
+## n = 1715: legs 1089547358129 = 953 * 1143281593, 1089547358131 = 26783 * 40680557
+- length 1: row 1143281593 on leg -; 1143281593(d1) slot -1143281591 = -83 * 743 * 18539, D = 18539, E = -61669; -> end 18539(d1), twin column z = 3090 (18539, 18541), level 1
+  shortest walk 1; twin columns reached from leg -: [3090], from leg +: []
+
+## n = 1716: legs 1091454383447 = 2161 * 505069127, 1091454383449 = 53 * 15661 * 1314953
+- length 1: row 2161 on leg -; 2161(d2) slot -2159 = -17 * 127, D = 2159, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 1314953 on leg +; 1314953(d3) slot 1314955 = 5 * 79 * 3329, D = 3329, E = 395; -> end 3329(d1), twin column z = 555 (3329, 3331), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [555]
+
+## n = 1723: legs 1104865903457 = 1104865903457, 1104865903459 = 359 * 54503 * 56467
+- length 1: row 359 on leg +; 359(d1) slot 361 = 19^2, D = 361, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 1104865903457 on leg -; 1104865903457(d1) slot 1104865903459 = 359 * 54503 * 56467, D = 1104865903459, E = 1; -> 359(d1) slot 361 = 19^2, D = 361, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 1732: legs 1122270125111 = 37 * 30331625003, 1122270125113 = 53 * 59183 * 357787
+- length 1: row 59183 on leg +; 59183(d2) slot 59185 = 5 * 7 * 19 * 89, D = 1691, E = 35; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 1749: legs 1155641602301 = 5581 * 207067121, 1155641602303 = 37 * 163 * 191616913
+- length 1: row 191616913 on leg +; 191616913(d1) slot -191616911 = -17 * 89^2 * 1423, D = 191616911, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 207067121 on leg -; 207067121(d1) slot 207067123 = 17 * 61 * 199679, D = 17, E = 12180419; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 1762: legs 1181602637531 = 48673 * 24276347, 1181602637533 = 1223 * 966150971
+- length 1: row 48673 on leg -; 48673(d1) slot -48671 = -7 * 17 * 409, D = 17, E = -2863; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 1783: legs 1224356156297 = 1224356156297, 1224356156299 = 37 * 33090706927
+- length 1: row 33090706927 on leg +; 33090706927(d3) slot -33090706925 = -5^2 * 3583 * 369419, D = 3583, E = -9235475; -> end 3583(d1), twin column z = 597 (3581, 3583), level 1
+- length 2: row 1224356156297 on leg -; 1224356156297(d1) slot 1224356156299 = 37 * 33090706927, D = 1224356156299, E = 1; -> 33090706927(d3) slot -33090706925 = -5^2 * 3583 * 369419, D = 3583, E = -9235475; -> end 3583(d1), twin column z = 597 (3581, 3583), level 1
+  shortest walk 1; twin columns reached from leg -: [597], from leg +: [597]
+
+## n = 1785: legs 1228480878869 = 1092419 * 1124551, 1228480878871 = 53 * 2287 * 10135061
+- length 1: row 1124551 on leg -; 1124551(d2) slot -1124549 = -199 * 5651, D = 1124549, E = -1; -> end 199(d1), twin column z = 33 (197, 199), level 1
+- length 1: row 1124551 on leg -; 1124551(d2) slot -1124549 = -199 * 5651, D = 1124549, E = -1; -> end 5651(d1), twin column z = 942 (5651, 5653), level 1
+  shortest walk 1; twin columns reached from leg -: [33, 942], from leg +: []
+
+## n = 1808: legs 1276582887647 = 127 * 10051833761, 1276582887649 = 27017 * 47251097
+- length 1: row 10051833761 on leg -; 10051833761(d1) slot 10051833763 = 17 * 591284339, D = 10051833763, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 10051833761 on leg -; 10051833761(d1) slot 10051833763 = 17 * 591284339, D = 10051833763, E = 1; -> end 591284339(d2), twin column z = 98547390 (591284339, 591284341), level 2
+- length 2: row 47251097 on leg +; 47251097(d1) slot 47251099 = 7 * 31 * 217747, D = 217747, E = 217; -> 217747(d1) slot -217745 = -5 * 11 * 37 * 107, D = 3959, E = -55; -> end 107(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [3, 98547390], from leg +: [18]
+
+## n = 1818: legs 1297882500587 = 12113 * 107147899, 1297882500589 = 1297882500589
+- length 1: row 107147899 on leg -; 107147899(d1) slot -107147897 = -19 * 311 * 18133, D = 19, E = -5639363; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 1297882500589 on leg +; 1297882500589(d3) slot -1297882500587 = -12113 * 107147899, D = 1297882500587, E = -1; -> 107147899(d1) slot -107147897 = -19 * 311 * 18133, D = 19, E = -5639363; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 1837: legs 1339001949581 = 163 * 8214735887, 1339001949583 = 94321 * 14196223
+- length 1: row 8214735887 on leg -; 8214735887(d1) slot 8214735889 = 1871 * 4390559, D = 8214735889, E = 1; -> end 1871(d1), twin column z = 312 (1871, 1873), level 1
+- length 2: row 8214735887 on leg -; 8214735887(d1) slot 8214735889 = 1871 * 4390559, D = 8214735889, E = 1; -> 4390559(d1) slot 4390561 = 7 * 31 * 20233, D = 20233, E = 217; -> end 20233(d1), twin column z = 3372 (20231, 20233), level 1
+  shortest walk 1; twin columns reached from leg -: [312, 3372], from leg +: []
+
+## n = 1843: legs 1352165173937 = 37 * 36545004701, 1352165173939 = 2719^2 * 182899
+- length 1: row 2719 on leg +; 2719(d1) slot -2717 = -11 * 13 * 19, D = 19, E = -143; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 182899 on leg +; 182899(d3) slot -182897 = -11 * 13 * 1279, D = 1279, E = -143; -> end 1279(d1), twin column z = 213 (1277, 1279), level 1
+- length 1: row 36545004701 on leg -; 36545004701(d1) slot 36545004703 = 17 * 2149706159, D = 36545004703, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3, 213]
+
+## n = 1859: legs 1387688246801 = 163 * 8513424827, 1387688246803 = 381509 * 3637367
+- length 1: row 8513424827 on leg -; 8513424827(d1) slot 8513424829 = 7 * 13 * 19 * 4923901, D = 93554119, E = 91; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 8513424827 on leg -; 8513424827(d1) slot 8513424829 = 7 * 13 * 19 * 4923901, D = 93554119, E = 91; -> end 4923901(d1), twin column z = 820650 (4923899, 4923901), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 820650], from leg +: []
+
+## n = 1869: legs 1410203034701 = 7507 * 187851743, 1410203034703 = 4463 * 315976481
+- length 1: row 4463 on leg +; 4463(d1) slot 4465 = 5 * 19 * 47, D = 19, E = 235; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 7507 on leg -; 7507(d2) slot -7505 = -5 * 19 * 79, D = 19, E = -395; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 187851743 on leg -; 187851743(d2) slot 187851745 = 5 * 3331 * 11279, D = 3331, E = 56395; -> end 3331(d1), twin column z = 555 (3329, 3331), level 1
+- length 1: row 315976481 on leg +; 315976481(d1) slot 315976483 = 71 * 4450373, D = 315976483, E = 1; -> end 71(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 555], from leg +: [3, 12]
+
+## n = 1877: legs 1428389202941 = 37 * 38605113593, 1428389202943 = 89 * 16049316887
+- length 1: row 38605113593 on leg -; 38605113593(d2) slot 38605113595 = 5 * 17 * 31 * 14650897, D = 17, E = 2270889035; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 1881: legs 1437540627797 = 701 * 23327 * 87911, 1437540627799 = 1437540627799
+- length 1: row 701 on leg -; 701(d2) slot 703 = 19 * 37, D = 703, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 87911 on leg -; 87911(d2) slot 87913 = 7 * 19 * 661, D = 19, E = 4627; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 1437540627799 on leg +; 1437540627799(d3) slot -1437540627797 = -701 * 23327 * 87911, D = 1437540627797, E = -1; -> 701(d2) slot 703 = 19 * 37, D = 703, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 1437540627799 on leg +; 1437540627799(d3) slot -1437540627797 = -701 * 23327 * 87911, D = 1437540627797, E = -1; -> 87911(d2) slot 87913 = 7 * 19 * 661, D = 19, E = 4627; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 1887: legs 1451340924281 = 12583 * 115341407, 1451340924283 = 3709 * 391302487
+- length 2: row 115341407 on leg -; 115341407(d4) slot 115341409 = 53 * 2176253, D = 115341409, E = 1; -> 2176253(d2) slot 2176255 = 5 * 17 * 25603, D = 17, E = 128015; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 2; twin columns reached from leg -: [3], from leg +: []
+
+## n = 1905: legs 1493271172709 = 757 * 1187 * 1661851, 1493271172711 = 53 * 359 * 78481693
+- length 1: row 359 on leg +; 359(d1) slot 361 = 19^2, D = 361, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 1661851 on leg -; 1661851(d2) slot -1661849 = -7 * 199 * 1193, D = 199, E = -8351; -> end 199(d1), twin column z = 33 (197, 199), level 1
+- length 1: row 78481693 on leg +; 78481693(d1) slot -78481691 = -3331 * 23561, D = 78481691, E = -1; -> end 3331(d1), twin column z = 555 (3329, 3331), level 1
+- length 1: row 78481693 on leg +; 78481693(d1) slot -78481691 = -3331 * 23561, D = 78481691, E = -1; -> end 23561(d1), twin column z = 3927 (23561, 23563), level 1
+  shortest walk 1; twin columns reached from leg -: [33], from leg +: [3, 555, 3927]
+
+## n = 1914: legs 1514535793451 = 37 * 40933399823, 1514535793453 = 541 * 3761 * 744353
+- length 1: row 3761 on leg +; 3761(d1) slot 3763 = 53 * 71, D = 3763, E = 1; -> end 71(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [12]
+
+## n = 1944: legs 1586874287951 = 1586874287951, 1586874287953 = 37 * 53 * 809216873
+- length 2: row 809216873 on leg +; 809216873(d1) slot 809216875 = 5^4 * 701 * 1847, D = 701, E = 1154375; -> 701(d2) slot 703 = 19 * 37, D = 703, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 3: row 1586874287951 on leg -; 1586874287951(d6) slot 1586874287953 = 37 * 53 * 809216873, D = 1586874287953, E = 1; -> 809216873(d1) slot 809216875 = 5^4 * 701 * 1847, D = 701, E = 1154375; -> 701(d2) slot 703 = 19 * 37, D = 703, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 2; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 1952: legs 1606546060991 = 1549 * 1037150459, 1606546060993 = 89 * 1439 * 12544183
+- length 1: row 1549 on leg -; 1549(d1) slot -1547 = -7 * 13 * 17, D = 17, E = -91; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 12544183 on leg +; 12544183(d1) slot -12544181 = -13 * 17 * 31 * 1831, D = 17, E = -737893; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 1957: legs 1618923095261 = 487 * 18899 * 175897, 1618923095263 = 647 * 2502199529
+- length 1: row 2502199529 on leg +; 2502199529(d1) slot 2502199531 = 13 * 109 * 1765843, D = 109, E = 22955959; -> end 109(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [18]
+
+## n = 1958: legs 1621406105747 = 1621406105747, 1621406105749 = 53 * 30592568033
+- length 1: row 30592568033 on leg +; 30592568033(d1) slot 30592568035 = 5 * 293 * 4519 * 4621, D = 4519, E = 6769765; -> end 4519(d1), twin column z = 753 (4517, 4519), level 1
+- length 2: row 1621406105747 on leg -; 1621406105747(d1) slot 1621406105749 = 53 * 30592568033, D = 1621406105749, E = 1; -> 30592568033(d1) slot 30592568035 = 5 * 293 * 4519 * 4621, D = 4519, E = 6769765; -> end 4519(d1), twin column z = 753 (4517, 4519), level 1
+  shortest walk 1; twin columns reached from leg -: [753], from leg +: [753]
+
+## n = 1973: legs 1658956496957 = 701 * 8243 * 287099, 1658956496959 = 1801 * 921130759
+- length 1: row 701 on leg -; 701(d2) slot 703 = 19 * 37, D = 703, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 8243 on leg -; 8243(d1) slot 8245 = 5 * 17 * 97, D = 17, E = 485; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 287099 on leg -; 287099(d1) slot 287101 = 53 * 5417, D = 287101, E = 1; -> end 5417(d1), twin column z = 903 (5417, 5419), level 1
+- length 1: row 921130759 on leg +; 921130759(d2) slot -921130757 = -79 * 283 * 41201, D = 41201, E = -22357; -> end 41201(d2), twin column z = 6867 (41201, 41203), level 2
+  shortest walk 1; twin columns reached from leg -: [3, 903], from leg +: [6867]
+
+## n = 2007: legs 1746207541961 = 1746207541961, 1746207541963 = 2017 * 865744939
+- length 1: row 865744939 on leg +; 865744939(d1) slot -865744937 = -19 * 59 * 772297, D = 19, E = -45565523; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 1746207541961 on leg -; 1746207541961(d3) slot 1746207541963 = 2017 * 865744939, D = 1746207541963, E = 1; -> 865744939(d1) slot -865744937 = -19 * 59 * 772297, D = 19, E = -45565523; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2026: legs 1796271855947 = 3727 * 481961861, 1796271855949 = 12689 * 141561341
+- length 1: row 141561341 on leg +; 141561341(d1) slot 141561343 = 7^2 * 11 * 19 * 23 * 601, D = 19, E = 7450597; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 2033: legs 1814955069797 = 1747 * 1038898151, 1814955069799 = 1814955069799
+- length 2: row 1038898151 on leg -; 1038898151(d1) slot 1038898153 = 10259 * 101267, D = 1038898153, E = 1; -> 101267(d1) slot 101269 = 7 * 17 * 23 * 37, D = 629, E = 161; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 3: row 1814955069799 on leg +; 1814955069799(d1) slot -1814955069797 = -1747 * 1038898151, D = 1814955069797, E = -1; -> 1038898151(d1) slot 1038898153 = 10259 * 101267, D = 1038898153, E = 1; -> 101267(d1) slot 101269 = 7 * 17 * 23 * 37, D = 629, E = 161; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 2; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2040: legs 1833767387279 = 1833767387279, 1833767387281 = 937 * 2179 * 898147
+- length 1: row 937 on leg +; 937(d1) slot -935 = -5 * 11 * 17, D = 17, E = -55; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 1833767387279 on leg -; 1833767387279(d2) slot 1833767387281 = 937 * 2179 * 898147, D = 1833767387281, E = 1; -> 937(d1) slot -935 = -5 * 11 * 17, D = 17, E = -55; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2046: legs 1849995323747 = 354961 * 5211827, 1849995323749 = 557 * 773 * 4296709
+- length 1: row 4296709 on leg +; 4296709(d1) slot -4296707 = -71 * 73 * 829, D = 4296707, E = -1; -> end 71(d1), twin column z = 12 (71, 73), level 1
+- length 1: row 4296709 on leg +; 4296709(d1) slot -4296707 = -71 * 73 * 829, D = 4296707, E = -1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 1: row 4296709 on leg +; 4296709(d1) slot -4296707 = -71 * 73 * 829, D = 4296707, E = -1; -> end 829(d1), twin column z = 138 (827, 829), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [12, 138]
+
+## n = 2058: legs 1882737851147 = 1907 * 2897 * 340793, 1882737851149 = 1882737851149
+- length 1: row 340793 on leg -; 340793(d2) slot 340795 = 5 * 7^2 * 13 * 107, D = 107, E = 3185; -> end 107(d2), twin column z = 18 (107, 109), level 2
+- length 2: row 1882737851149 on leg +; 1882737851149(d2) slot -1882737851147 = -1907 * 2897 * 340793, D = 1882737851147, E = -1; -> 340793(d2) slot 340795 = 5 * 7^2 * 13 * 107, D = 107, E = 3185; -> end 107(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [18], from leg +: [18]
+
+## n = 2084: legs 1955000562551 = 53 * 36886803067, 1955000562553 = 1955000562553
+- length 1: row 36886803067 on leg -; 36886803067(d1) slot -36886803065 = -5 * 7 * 17 * 61994627, D = 1053908659, E = -35; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 36886803067 on leg -; 36886803067(d1) slot -36886803065 = -5 * 7 * 17 * 61994627, D = 1053908659, E = -35; -> end 61994627(d1), twin column z = 10332438 (61994627, 61994629), level 1
+- length 2: row 1955000562553 on leg +; 1955000562553(d1) slot -1955000562551 = -53 * 36886803067, D = 1955000562551, E = -1; -> 36886803067(d1) slot -36886803065 = -5 * 7 * 17 * 61994627, D = 1053908659, E = -35; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 1955000562553 on leg +; 1955000562553(d1) slot -1955000562551 = -53 * 36886803067, D = 1955000562551, E = -1; -> 36886803067(d1) slot -36886803065 = -5 * 7 * 17 * 61994627, D = 1053908659, E = -35; -> end 61994627(d1), twin column z = 10332438 (61994627, 61994629), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 10332438], from leg +: [3, 10332438]
+
+## n = 2089: legs 1969105851701 = 37 * 53219077073, 1969105851703 = 15877 * 124022539
+- length 2: row 124022539 on leg +; 124022539(d1) slot -124022537 = -31 * 1307 * 3061, D = 3061, E = -40517; -> 3061(d1) slot -3059 = -7 * 19 * 23, D = 19, E = -161; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 2; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 2124: legs 2069747088551 = 631 * 3280106321, 2069747088553 = 2069747088553
+- length 1: row 631 on leg -; 631(d1) slot -629 = -17 * 37, D = 629, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 2069747088553 on leg +; 2069747088553(d3) slot -2069747088551 = -631 * 3280106321, D = 2069747088551, E = -1; -> 631(d1) slot -629 = -17 * 37, D = 629, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2132: legs 2093222258711 = 5563 * 376275797, 2093222258713 = 2357 * 888087509
+- length 1: row 376275797 on leg -; 376275797(d1) slot 376275799 = 31 * 73 * 166273, D = 73, E = 5154463; -> end 73(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [12], from leg +: []
+
+## n = 2142: legs 2122814975651 = 89 * 23851853659, 2122814975653 = 449 * 4727872997
+- length 1: row 4727872997 on leg +; 4727872997(d1) slot 4727872999 = 19 * 248835421, D = 4727872999, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 23851853659 on leg -; 23851853659(d1) slot -23851853657 = -167 * 181 * 789091, D = 181, E = -131778197; -> end 181(d1), twin column z = 30 (179, 181), level 1
+- length 2: row 4727872997 on leg +; 4727872997(d1) slot 4727872999 = 19 * 248835421, D = 4727872999, E = 1; -> 248835421(d1) slot -248835419 = -7 * 19 * 31 * 60353, D = 1146707, E = -217; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [30], from leg +: [3]
+
+## n = 2153: legs 2155687645877 = 53 * 8513 * 4777793, 2155687645879 = 37 * 449 * 1459 * 88937
+- length 1: row 88937 on leg +; 88937(d5) slot 88939 = 19 * 31 * 151, D = 19, E = 4681; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 2173: legs 2216322331757 = 37 * 503 * 5039 * 23633, 2216322331759 = 2216322331759
+- length 1: row 5039 on leg -; 5039(d1) slot 5041 = 71^2, D = 5041, E = 1; -> end 71(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 2216322331759 on leg +; 2216322331759(d1) slot -2216322331757 = -37 * 503 * 5039 * 23633, D = 2216322331757, E = -1; -> 5039(d1) slot 5041 = 71^2, D = 5041, E = 1; -> end 71(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [12], from leg +: [12]
+
+## n = 2192: legs 2274968528351 = 359 * 6336959689, 2274968528353 = 89189 * 25507277
+- length 1: row 359 on leg -; 359(d1) slot 361 = 19^2, D = 361, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 6336959689 on leg -; 6336959689(d1) slot -6336959687 = -181 * 35010827, D = 6336959687, E = -1; -> end 181(d1), twin column z = 30 (179, 181), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 30], from leg +: []
+
+## n = 2226: legs 2382479781947 = 359 * 6636433933, 2382479781949 = 2382479781949
+- length 1: row 359 on leg -; 359(d1) slot 361 = 19^2, D = 361, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 2382479781949 on leg +; 2382479781949(d2) slot -2382479781947 = -359 * 6636433933, D = 2382479781947, E = -1; -> 359(d1) slot 361 = 19^2, D = 361, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2229: legs 2392125437501 = 53 * 45134442217, 2392125437503 = 163 * 7937 * 1849013
+- length 1: row 7937 on leg +; 7937(d3) slot 7939 = 17 * 467, D = 7939, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 2238: legs 2421218538467 = 2421218538467, 2421218538469 = 163 * 1009 * 14721607
+- length 1: row 1009 on leg +; 1009(d1) slot -1007 = -19 * 53, D = 1007, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 2421218538467 on leg -; 2421218538467(d2) slot 2421218538469 = 163 * 1009 * 14721607, D = 2421218538469, E = 1; -> 1009(d1) slot -1007 = -19 * 53, D = 1007, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2243: legs 2437482827537 = 53 * 233 * 197383013, 2437482827539 = 2437482827539
+- length 2: row 197383013 on leg -; 197383013(d2) slot 197383015 = 5 * 593 * 66571, D = 593, E = 332855; -> 593(d2) slot 595 = 5 * 7 * 17, D = 17, E = 35; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 3: row 2437482827539 on leg +; 2437482827539(d1) slot -2437482827537 = -53 * 233 * 197383013, D = 2437482827537, E = -1; -> 197383013(d2) slot 197383015 = 5 * 593 * 66571, D = 593, E = 332855; -> 593(d2) slot 595 = 5 * 7 * 17, D = 17, E = 35; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 2; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2247: legs 2450546575721 = 37 * 307 * 14653 * 14723, 2450546575723 = 2450546575723
+- length 1: row 14723 on leg -; 14723(d1) slot 14725 = 5^2 * 19 * 31, D = 19, E = 775; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 2450546575723 on leg +; 2450546575723(d2) slot -2450546575721 = -37 * 307 * 14653 * 14723, D = 2450546575721, E = -1; -> 14723(d1) slot 14725 = 5^2 * 19 * 31, D = 19, E = 775; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2264: legs 2506588319951 = 971 * 2581450381, 2506588319953 = 37 * 359 * 188706491
+- length 1: row 359 on leg +; 359(d1) slot 361 = 19^2, D = 361, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 2581450381 on leg -; 2581450381(d1) slot -2581450379 = -23 * 109 * 1029697, D = 109, E = -23683031; -> end 109(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [18], from leg +: [3]
+
+## n = 2281: legs 2563478031797 = 2563478031797, 2563478031799 = 1693 * 1514163043
+- length 1: row 1693 on leg +; 1693(d1) slot -1691 = -19 * 89, D = 1691, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 2563478031797 on leg -; 2563478031797(d1) slot 2563478031799 = 1693 * 1514163043, D = 2563478031799, E = 1; -> 1693(d1) slot -1691 = -19 * 89, D = 1691, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2312: legs 2669421989231 = 53 * 557 * 90424511, 2669421989233 = 89 * 29993505497
+- length 1: row 90424511 on leg -; 90424511(d3) slot 90424513 = 17 * 5319089, D = 90424513, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 90424511 on leg -; 90424511(d3) slot 90424513 = 17 * 5319089, D = 90424513, E = 1; -> 5319089(d1) slot 5319091 = 109 * 48799, D = 5319091, E = 1; -> end 109(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [3, 18], from leg +: []
+
+## n = 2313: legs 2672887270517 = 2672887270517, 2672887270519 = 251 * 10648953269
+- length 1: row 10648953269 on leg +; 10648953269(d1) slot 10648953271 = 11 * 109 * 8881529, D = 109, E = 97696819; -> end 109(d2), twin column z = 18 (107, 109), level 2
+- length 2: row 2672887270517 on leg -; 2672887270517(d3) slot 2672887270519 = 251 * 10648953269, D = 2672887270519, E = 1; -> 10648953269(d1) slot 10648953271 = 11 * 109 * 8881529, D = 109, E = 97696819; -> end 109(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [18], from leg +: [18]
+
+## n = 2352: legs 2810384210591 = 38593 * 72821087, 2810384210593 = 53^2 * 251 * 631 * 6317
+- length 1: row 631 on leg +; 631(d1) slot -629 = -17 * 37, D = 629, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 6317 on leg +; 6317(d4) slot 6319 = 71 * 89, D = 6319, E = 1; -> end 71(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3, 12]
+
+## n = 2362: legs 2846383573931 = 21221 * 134130511, 2846383573933 = 2846383573933
+- length 1: row 21221 on leg -; 21221(d3) slot 21223 = 19 * 1117, D = 21223, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 2846383573933 on leg +; 2846383573933(d1) slot -2846383573931 = -21221 * 134130511, D = 2846383573931, E = -1; -> 21221(d3) slot 21223 = 19 * 1117, D = 21223, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2370: legs 2875403405339 = 2875403405339, 2875403405341 = 105929 * 27144629
+- length 1: row 27144629 on leg +; 27144629(d1) slot 27144631 = 17 * 1596743, D = 27144631, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 2875403405339 on leg -; 2875403405339(d2) slot 2875403405341 = 105929 * 27144629, D = 2875403405341, E = 1; -> 27144629(d1) slot 27144631 = 17 * 1596743, D = 27144631, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2374: legs 2889986996051 = 17047 * 169530533, 2889986996053 = 2889986996053
+- length 2: row 169530533 on leg -; 169530533(d1) slot 169530535 = 5 * 1321 * 25667, D = 25667, E = 6605; -> 25667(d1) slot 25669 = 7 * 19 * 193, D = 19, E = 1351; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 3: row 2889986996053 on leg +; 2889986996053(d1) slot -2889986996051 = -17047 * 169530533, D = 2889986996051, E = -1; -> 169530533(d1) slot 169530535 = 5 * 1321 * 25667, D = 25667, E = 6605; -> 25667(d1) slot 25669 = 7 * 19 * 193, D = 19, E = 1351; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 2; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2378: legs 2904619814027 = 2904619814027, 2904619814029 = 37^2 * 26171 * 81071
+- length 1: row 81071 on leg +; 81071(d1) slot 81073 = 17 * 19 * 251, D = 81073, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 81071 on leg +; 81071(d1) slot 81073 = 17 * 19 * 251, D = 81073, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 2904619814027 on leg -; 2904619814027(d1) slot 2904619814029 = 37^2 * 26171 * 81071, D = 2904619814029, E = 1; -> 81071(d1) slot 81073 = 17 * 19 * 251, D = 81073, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 2904619814027 on leg -; 2904619814027(d1) slot 2904619814029 = 37^2 * 26171 * 81071, D = 2904619814029, E = 1; -> 81071(d1) slot 81073 = 17 * 19 * 251, D = 81073, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2390: legs 2948814460979 = 2948814460979, 2948814460981 = 106721 * 27631061
+- length 1: row 106721 on leg +; 106721(d1) slot 106723 = 19 * 41 * 137, D = 19, E = 5617; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 2948814460979 on leg -; 2948814460979(d1) slot 2948814460981 = 106721 * 27631061, D = 2948814460981, E = 1; -> 106721(d1) slot 106723 = 19 * 41 * 137, D = 19, E = 5617; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2399: legs 2982253031801 = 2982253031801, 2982253031803 = 863 * 2213 * 1561537
+- length 1: row 1561537 on leg +; 1561537(d1) slot -1561535 = -5 * 17 * 18371, D = 17, E = -91855; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 2982253031801 on leg -; 2982253031801(d1) slot 2982253031803 = 863 * 2213 * 1561537, D = 2982253031803, E = 1; -> 1561537(d1) slot -1561535 = -5 * 17 * 18371, D = 17, E = -91855; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2407: legs 3012187595561 = 64223 * 46902007, 3012187595563 = 3012187595563
+- length 2: row 46902007 on leg -; 46902007(d1) slot -46902005 = -5 * 47 * 199583, D = 199583, E = -235; -> 199583(d3) slot 199585 = 5 * 179 * 223, D = 179, E = 1115; -> end 179(d1), twin column z = 30 (179, 181), level 1
+- length 3: row 3012187595563 on leg +; 3012187595563(d1) slot -3012187595561 = -64223 * 46902007, D = 3012187595561, E = -1; -> 46902007(d1) slot -46902005 = -5 * 47 * 199583, D = 199583, E = -235; -> 199583(d3) slot 199585 = 5 * 179 * 223, D = 179, E = 1115; -> end 179(d1), twin column z = 30 (179, 181), level 1
+  shortest walk 2; twin columns reached from leg -: [30], from leg +: [30]
+
+## n = 2438: legs 3130075757267 = 541 * 5785722287, 3130075757269 = 114229 * 27401761
+- length 1: row 5785722287 on leg -; 5785722287(d1) slot 5785722289 = 23 * 79 * 109 * 131 * 223, D = 109, E = 53080021; -> end 109(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [18], from leg +: []
+
+## n = 2445: legs 3157114518989 = 3727 * 9829 * 86183, 3157114518991 = 1456057 * 2168263
+- length 1: row 2168263 on leg +; 2168263(d2) slot -2168261 = -19 * 139 * 821, D = 19, E = -114119; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 2450: legs 3176522955899 = 3079 * 1031673581, 3176522955901 = 593 * 5356699757
+- length 1: row 593 on leg +; 593(d2) slot 595 = 5 * 7 * 17, D = 17, E = 35; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 3079 on leg -; 3079(d3) slot -3077 = -17 * 181, D = 3077, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 3079 on leg -; 3079(d3) slot -3077 = -17 * 181, D = 3077, E = -1; -> end 181(d1), twin column z = 30 (179, 181), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 30], from leg +: [3]
+
+## n = 2455: legs 3196010772809 = 53 * 701 * 86022953, 3196010772811 = 541 * 5907598471
+- length 1: row 701 on leg -; 701(d2) slot 703 = 19 * 37, D = 703, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 2463: legs 3227356794617 = 1367 * 2360904751, 3227356794619 = 686359 * 4702141
+- length 1: row 686359 on leg +; 686359(d1) slot -686357 = -7 * 71 * 1381, D = 71, E = -9667; -> end 71(d1), twin column z = 12 (71, 73), level 1
+- length 1: row 4702141 on leg +; 4702141(d1) slot -4702139 = -13 * 19 * 19037, D = 19, E = -247481; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3, 12]
+
+## n = 2475: legs 3274759080449 = 3274759080449, 3274759080451 = 359 * 9121891589
+- length 1: row 359 on leg +; 359(d1) slot 361 = 19^2, D = 361, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 3274759080449 on leg -; 3274759080449(d3) slot 3274759080451 = 359 * 9121891589, D = 3274759080451, E = 1; -> 359(d1) slot 361 = 19^2, D = 361, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2493: legs 3346729261037 = 29179 * 114696503, 3346729261039 = 3346729261039
+- length 1: row 29179 on leg -; 29179(d1) slot -29177 = -163 * 179, D = 29177, E = -1; -> end 179(d1), twin column z = 30 (179, 181), level 1
+- length 1: row 114696503 on leg -; 114696503(d1) slot 114696505 = 5 * 7^2 * 11^2 * 53 * 73, D = 3869, E = 29645; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 3346729261039 on leg +; 3346729261039(d3) slot -3346729261037 = -29179 * 114696503, D = 3346729261037, E = -1; -> 29179(d1) slot -29177 = -163 * 179, D = 29177, E = -1; -> end 179(d1), twin column z = 30 (179, 181), level 1
+- length 2: row 3346729261039 on leg +; 3346729261039(d3) slot -3346729261037 = -29179 * 114696503, D = 3346729261037, E = -1; -> 114696503(d1) slot 114696505 = 5 * 7^2 * 11^2 * 53 * 73, D = 3869, E = 29645; -> end 73(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [12, 30], from leg +: [12, 30]
+
+## n = 2543: legs 3552162507737 = 37 * 87083 * 1102447, 3552162507739 = 3552162507739
+- length 1: row 1102447 on leg -; 1102447(d1) slot -1102445 = -5 * 79 * 2791, D = 2791, E = -395; -> end 2791(d1), twin column z = 465 (2789, 2791), level 1
+- length 2: row 3552162507739 on leg +; 3552162507739(d1) slot -3552162507737 = -37 * 87083 * 1102447, D = 3552162507737, E = -1; -> 1102447(d1) slot -1102445 = -5 * 79 * 2791, D = 2791, E = -395; -> end 2791(d1), twin column z = 465 (2789, 2791), level 1
+  shortest walk 1; twin columns reached from leg -: [465], from leg +: [465]
+
+## n = 2553: legs 3594232691477 = 24551 * 146398627, 3594232691479 = 3457 * 1039697047
+- length 1: row 1039697047 on leg +; 1039697047(d3) slot -1039697045 = -5 * 109 * 1907701, D = 109, E = -9538505; -> end 109(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [18]
+
+## n = 2564: legs 3640892096951 = 1191923 * 3054637, 3640892096953 = 53 * 163 * 251 * 1679077
+- length 1: row 3054637 on leg -; 3054637(d1) slot -3054635 = -5 * 179 * 3413, D = 179, E = -17065; -> end 179(d1), twin column z = 30 (179, 181), level 1
+  shortest walk 1; twin columns reached from leg -: [30], from leg +: []
+
+## n = 2566: legs 3649418772947 = 1259 * 2898664633, 3649418772949 = 38321 * 95232869
+- length 1: row 38321 on leg +; 38321(d1) slot 38323 = 19 * 2017, D = 38323, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 2569: legs 3662233731701 = 3662233731701, 3662233731703 = 5077 * 721338139
+- length 2: row 721338139 on leg +; 721338139(d1) slot -721338137 = -13^2 * 139 * 30707, D = 30707, E = -23491; -> 30707(d1) slot 30709 = 7 * 41 * 107, D = 107, E = 287; -> end 107(d2), twin column z = 18 (107, 109), level 2
+- length 3: row 3662233731701 on leg -; 3662233731701(d1) slot 3662233731703 = 5077 * 721338139, D = 3662233731703, E = 1; -> 721338139(d1) slot -721338137 = -13^2 * 139 * 30707, D = 30707, E = -23491; -> 30707(d1) slot 30709 = 7 * 41 * 107, D = 107, E = 287; -> end 107(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 2; twin columns reached from leg -: [18], from leg +: [18]
+
+## n = 2590: legs 3752779417379 = 869021 * 4318399, 3752779417381 = 3752779417381
+- length 1: row 869021 on leg -; 869021(d2) slot 869023 = 17^2 * 31 * 97, D = 289, E = 3007; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 4318399 on leg -; 4318399(d1) slot -4318397 = -2017 * 2141, D = 4318397, E = -1; -> end 2141(d1), twin column z = 357 (2141, 2143), level 1
+- length 2: row 3752779417381 on leg +; 3752779417381(d1) slot -3752779417379 = -869021 * 4318399, D = 3752779417379, E = -1; -> 869021(d2) slot 869023 = 17^2 * 31 * 97, D = 289, E = 3007; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 3752779417381 on leg +; 3752779417381(d1) slot -3752779417379 = -869021 * 4318399, D = 3752779417379, E = -1; -> 4318399(d1) slot -4318397 = -2017 * 2141, D = 4318397, E = -1; -> end 2141(d1), twin column z = 357 (2141, 2143), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 357], from leg +: [3, 357]
+
+## n = 2603: legs 3809572562177 = 37313 * 102097729, 3809572562179 = 251 * 557 * 3833 * 7109
+- length 1: row 37313 on leg -; 37313(d2) slot 37315 = 5 * 17 * 439, D = 17, E = 2195; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 102097729 on leg -; 102097729(d1) slot -102097727 = -73 * 1398599, D = 102097727, E = -1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 12], from leg +: []
+
+## n = 2617: legs 3871372081301 = 37 * 104631677873, 3871372081303 = 53 * 73044756251
+- length 2: row 73044756251 on leg +; 73044756251(d1) slot 73044756253 = 7 * 42611 * 244889, D = 244889, E = 298277; -> 244889(d2) slot 244891 = 19 * 12889, D = 244891, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 2; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 2634: legs 3947308391051 = 3947308391051, 3947308391053 = 37^2 * 15031 * 191827
+- length 1: row 15031 on leg +; 15031(d1) slot -15029 = -7 * 19 * 113, D = 19, E = -791; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 3947308391051 on leg -; 3947308391051(d2) slot 3947308391053 = 37^2 * 15031 * 191827, D = 3947308391053, E = 1; -> 15031(d1) slot -15029 = -7 * 19 * 113, D = 19, E = -791; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2642: legs 3983384102651 = 577 * 6903611963, 3983384102653 = 3983384102653
+- length 1: row 6903611963 on leg -; 6903611963(d2) slot 6903611965 = 5 * 29 * 269 * 379 * 467, D = 47611117, E = 145; -> end 269(d2), twin column z = 45 (269, 271), level 2
+- length 2: row 3983384102653 on leg +; 3983384102653(d1) slot -3983384102651 = -577 * 6903611963, D = 3983384102651, E = -1; -> 6903611963(d2) slot 6903611965 = 5 * 29 * 269 * 379 * 467, D = 47611117, E = 145; -> end 269(d2), twin column z = 45 (269, 271), level 2
+  shortest walk 1; twin columns reached from leg -: [45], from leg +: [45]
+
+## n = 2667: legs 4097536144001 = 53 * 397 * 194740561, 4097536144003 = 919 * 4458690037
+- length 1: row 194740561 on leg -; 194740561(d1) slot -194740559 = -13^2 * 17 * 67783, D = 17, E = -11455327; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 2676: legs 4139158655447 = 89 * 503 * 92460041, 4139158655449 = 18593 * 222619193
+- length 1: row 92460041 on leg -; 92460041(d4) slot 92460043 = 13 * 41^2 * 4231, D = 4231, E = 21853; -> end 4231(d1), twin column z = 705 (4229, 4231), level 1
+- length 2: row 222619193 on leg +; 222619193(d1) slot 222619195 = 5 * 37 * 61 * 19727, D = 729899, E = 305; -> 19727(d1) slot 19729 = 109 * 181, D = 19729, E = 1; -> end 109(d2), twin column z = 18 (107, 109), level 2
+- length 2: row 222619193 on leg +; 222619193(d1) slot 222619195 = 5 * 37 * 61 * 19727, D = 729899, E = 305; -> 19727(d1) slot 19729 = 109 * 181, D = 19729, E = 1; -> end 181(d1), twin column z = 30 (179, 181), level 1
+  shortest walk 1; twin columns reached from leg -: [705], from leg +: [18, 30]
+
+## n = 2730: legs 4394826022859 = 9539 * 460721881, 4394826022861 = 286381 * 15346081
+- length 1: row 286381 on leg +; 286381(d1) slot -286379 = -73 * 3923, D = 286379, E = -1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 1: row 460721881 on leg -; 460721881(d1) slot -460721879 = -17 * 41 * 331 * 1997, D = 33949, E = -13571; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 460721881 on leg -; 460721881(d1) slot -460721879 = -17 * 41 * 331 * 1997, D = 33949, E = -13571; -> end 1997(d2), twin column z = 333 (1997, 1999), level 2
+  shortest walk 1; twin columns reached from leg -: [3, 333], from leg +: [12]
+
+## n = 2740: legs 4443297934679 = 11447 * 388162657, 4443297934681 = 739 * 7741 * 776719
+- length 1: row 7741 on leg +; 7741(d1) slot -7739 = -71 * 109, D = 7739, E = -1; -> end 71(d1), twin column z = 12 (71, 73), level 1
+- length 1: row 7741 on leg +; 7741(d1) slot -7739 = -71 * 109, D = 7739, E = -1; -> end 109(d2), twin column z = 18 (107, 109), level 2
+- length 1: row 11447 on leg -; 11447(d2) slot 11449 = 107^2, D = 11449, E = 1; -> end 107(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [18], from leg +: [12, 18]
+
+## n = 2751: legs 4497027232697 = 89 * 42533 * 1187981, 4497027232699 = 4497027232699
+- length 1: row 42533 on leg -; 42533(d1) slot 42535 = 5 * 47 * 181, D = 181, E = 235; -> end 181(d1), twin column z = 30 (179, 181), level 1
+- length 2: row 4497027232699 on leg +; 4497027232699(d2) slot -4497027232697 = -89 * 42533 * 1187981, D = 4497027232697, E = -1; -> 42533(d1) slot 42535 = 5 * 47 * 181, D = 181, E = 235; -> end 181(d1), twin column z = 30 (179, 181), level 1
+  shortest walk 1; twin columns reached from leg -: [30], from leg +: [30]
+
+## n = 2755: legs 4516672027409 = 37 * 631 * 3779 * 51193, 4516672027411 = 49627 * 91012393
+- length 1: row 631 on leg -; 631(d1) slot -629 = -17 * 37, D = 629, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 3779 on leg -; 3779(d2) slot 3781 = 19 * 199, D = 3781, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 3779 on leg -; 3779(d2) slot 3781 = 19 * 199, D = 3781, E = 1; -> end 199(d1), twin column z = 33 (197, 199), level 1
+- length 1: row 51193 on leg -; 51193(d3) slot -51191 = -7 * 71 * 103, D = 71, E = -721; -> end 71(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 91012393 on leg +; 91012393(d1) slot -91012391 = -127 * 716633, D = 91012391, E = -1; -> 716633(d2) slot 716635 = 5 * 17 * 8431, D = 17, E = 42155; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 12, 33], from leg +: [3]
+
+## n = 2761: legs 4546246359797 = 89 * 487 * 6823 * 15373, 4546246359799 = 379 * 11995372981
+- length 1: row 6823 on leg -; 6823(d1) slot -6821 = -19 * 359, D = 6821, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 15373 on leg -; 15373(d1) slot -15371 = -19 * 809, D = 15371, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 15373 on leg -; 15373(d1) slot -15371 = -19 * 809, D = 15371, E = -1; -> end 809(d3), twin column z = 135 (809, 811), level 3
+- length 2: row 6823 on leg -; 6823(d1) slot -6821 = -19 * 359, D = 6821, E = -1; -> 359(d1) slot 361 = 19^2, D = 361, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 135], from leg +: []
+
+## n = 2770: legs 4590849478139 = 4590849478139, 4590849478141 = 487 * 9426795643
+- length 1: row 9426795643 on leg +; 9426795643(d1) slot -9426795641 = -19 * 191 * 2597629, D = 19, E = -496147139; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 4590849478139 on leg -; 4590849478139(d1) slot 4590849478141 = 487 * 9426795643, D = 4590849478141, E = 1; -> 9426795643(d1) slot -9426795641 = -19 * 191 * 2597629, D = 19, E = -496147139; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2798: legs 4731478565507 = 1693 * 2794730399, 4731478565509 = 4731478565509
+- length 1: row 1693 on leg -; 1693(d1) slot -1691 = -19 * 89, D = 1691, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 2794730399 on leg -; 2794730399(d1) slot 2794730401 = 179 * 1787 * 8737, D = 179, E = 15613019; -> end 179(d1), twin column z = 30 (179, 181), level 1
+- length 2: row 4731478565509 on leg +; 4731478565509(d1) slot -4731478565507 = -1693 * 2794730399, D = 4731478565507, E = -1; -> 1693(d1) slot -1691 = -19 * 89, D = 1691, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 4731478565509 on leg +; 4731478565509(d1) slot -4731478565507 = -1693 * 2794730399, D = 4731478565507, E = -1; -> 2794730399(d1) slot 2794730401 = 179 * 1787 * 8737, D = 179, E = 15613019; -> end 179(d1), twin column z = 30 (179, 181), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 30], from leg +: [3, 30]
+
+## n = 2805: legs 4767078936509 = 37 * 128839971257, 4767078936511 = 91909 * 51867379
+- length 1: row 91909 on leg +; 91909(d2) slot -91907 = -73 * 1259, D = 91907, E = -1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+- length 1: row 51867379 on leg +; 51867379(d4) slot -51867377 = -37 * 1401821, D = 51867377, E = -1; -> end 1401821(d1), twin column z = 233637 (1401821, 1401823), level 1
+- length 1: row 128839971257 on leg -; 128839971257(d1) slot 128839971259 = 2269 * 56782711, D = 128839971259, E = 1; -> end 2269(d3), twin column z = 378 (2267, 2269), level 3
+  shortest walk 1; twin columns reached from leg -: [378], from leg +: [12, 233637]
+
+## n = 2806: legs 4772179234547 = 342037 * 13952231, 4772179234549 = 53 * 90041117633
+- length 2: row 90041117633 on leg +; 90041117633(d1) slot 90041117635 = 5 * 7 * 2572603361, D = 2572603361, E = 35; -> 2572603361(d2) slot 2572603363 = 11 * 19 * 211 * 58337, D = 1108403, E = 2321; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 2; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 2808: legs 4782390741647 = 3347 * 5059 * 282439, 4782390741649 = 233 * 8369 * 2452537
+- length 1: row 3347 on leg -; 3347(d2) slot 3349 = 17 * 197, D = 3349, E = 1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 3347 on leg -; 3347(d2) slot 3349 = 17 * 197, D = 3349, E = 1; -> end 197(d1), twin column z = 33 (197, 199), level 1
+- length 1: row 282439 on leg -; 282439(d1) slot -282437 = -53 * 73^2, D = 282437, E = -1; -> end 73(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 12, 33], from leg +: []
+
+## n = 2846: legs 4979186963747 = 153739 * 32387273, 4979186963749 = 89 * 937 * 59707493
+- length 1: row 937 on leg +; 937(d1) slot -935 = -5 * 11 * 17, D = 17, E = -55; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 2857: legs 5037145175861 = 397 * 1493 * 8498341, 5037145175863 = 503 * 10014205121
+- length 1: row 8498341 on leg -; 8498341(d1) slot -8498339 = -19 * 23 * 19447, D = 19, E = -447281; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: []
+
+## n = 2874: legs 5127598811051 = 776233 * 6605747, 5127598811053 = 12583 * 407502091
+- length 1: row 776233 on leg -; 776233(d1) slot -776231 = -431 * 1801, D = 776231, E = -1; -> end 431(d2), twin column z = 72 (431, 433), level 2
+- length 1: row 6605747 on leg -; 6605747(d1) slot 6605749 = 19 * 347671, D = 6605749, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 72], from leg +: []
+
+## n = 2875: legs 5132953073249 = 44893 * 114337493, 5132953073251 = 91943 * 55827557
+- length 1: row 91943 on leg +; 91943(d1) slot 91945 = 5 * 7 * 37 * 71, D = 2627, E = 35; -> end 71(d1), twin column z = 12 (71, 73), level 1
+- length 1: row 114337493 on leg -; 114337493(d3) slot 114337495 = 5 * 17 * 281 * 4787, D = 81379, E = 1405; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 114337493 on leg -; 114337493(d3) slot 114337495 = 5 * 17 * 281 * 4787, D = 81379, E = 1405; -> end 4787(d1), twin column z = 798 (4787, 4789), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 798], from leg +: [12]
+
+## n = 2883: legs 5175921415697 = 1009 * 5129753633, 5175921415699 = 233 * 22214255003
+- length 1: row 1009 on leg -; 1009(d1) slot -1007 = -19 * 53, D = 1007, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 5129753633 on leg -; 5129753633(d1) slot 5129753635 = 5 * 4517 * 227131, D = 4517, E = 1135655; -> end 4517(d1), twin column z = 753 (4517, 4519), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 753], from leg +: []
+
+## n = 2884: legs 5181309258551 = 1478051 * 3505501, 5181309258553 = 5181309258553
+- length 1: row 3505501 on leg -; 3505501(d1) slot -3505499 = -23 * 173 * 881, D = 881, E = -3979; -> end 881(d1), twin column z = 147 (881, 883), level 1
+- length 2: row 5181309258553 on leg +; 5181309258553(d1) slot -5181309258551 = -1478051 * 3505501, D = 5181309258551, E = -1; -> 3505501(d1) slot -3505499 = -23 * 173 * 881, D = 881, E = -3979; -> end 881(d1), twin column z = 147 (881, 883), level 1
+  shortest walk 1; twin columns reached from leg -: [147], from leg +: [147]
+
+## n = 2891: legs 5219128885697 = 1147987 * 4546331, 5219128885699 = 127 * 397 * 103515121
+- length 1: row 1147987 on leg -; 1147987(d2) slot -1147985 = -5 * 439 * 523, D = 523, E = -2195; -> end 523(d1), twin column z = 87 (521, 523), level 1
+  shortest walk 1; twin columns reached from leg -: [87], from leg +: []
+
+## n = 2900: legs 5268023947799 = 1979 * 2661962581, 5268023947801 = 15749 * 334498949
+- length 1: row 15749 on leg +; 15749(d1) slot 15751 = 19 * 829, D = 15751, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 15749 on leg +; 15749(d1) slot 15751 = 19 * 829, D = 15751, E = 1; -> end 829(d1), twin column z = 138 (827, 829), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3, 138]
+
+## n = 2907: legs 5306263862561 = 2447 * 2168477263, 5306263862563 = 1087001 * 4881563
+- length 1: row 4881563 on leg +; 4881563(d1) slot 4881565 = 5 * 13^2 * 53 * 109, D = 5777, E = 845; -> end 109(d2), twin column z = 18 (107, 109), level 2
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [18]
+
+## n = 2914: legs 5344688383451 = 14347 * 372530033, 5344688383453 = 5344688383453
+- length 1: row 14347 on leg -; 14347(d1) slot -14345 = -5 * 19 * 151, D = 19, E = -755; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 5344688383453 on leg +; 5344688383453(d1) slot -5344688383451 = -14347 * 372530033, D = 5344688383451, E = -1; -> 14347(d1) slot -14345 = -5 * 19 * 151, D = 19, E = -755; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2931: legs 5438776373297 = 487 * 971 * 11501461, 5438776373299 = 89 * 2753 * 22197547
+- length 1: row 2753 on leg +; 2753(d3) slot 2755 = 5 * 19 * 29, D = 19, E = 145; -> end 19(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 2978: legs 5704634542427 = 163 * 34997757929, 5704634542429 = 5704634542429
+- length 1: row 34997757929 on leg -; 34997757929(d1) slot 34997757931 = 17 * 29 * 3607 * 19681, D = 17, E = 2058691643; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 5704634542429 on leg +; 5704634542429(d1) slot -5704634542427 = -163 * 34997757929, D = 5704634542427, E = -1; -> 34997757929(d1) slot 34997757931 = 17 * 29 * 3607 * 19681, D = 17, E = 2058691643; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [3], from leg +: [3]
+
+## n = 2982: legs 5727652542611 = 307 * 18656848673, 5727652542613 = 359 * 15954463907
+- length 1: row 359 on leg +; 359(d1) slot 361 = 19^2, D = 361, E = 1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 1: row 15954463907 on leg +; 15954463907(d1) slot 15954463909 = 17 * 67 * 14007431, D = 17, E = 938497877; -> end 17(d1), twin column z = 3 (17, 19), level 1
+  shortest walk 1; twin columns reached from leg -: [], from leg +: [3]
+
+## n = 2990: legs 5773874130179 = 37 * 358109 * 435763, 5773874130181 = 5773874130181
+- length 1: row 435763 on leg -; 435763(d1) slot -435761 = -17 * 25633, D = 435761, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 435763 on leg -; 435763(d1) slot -435761 = -17 * 25633, D = 435761, E = -1; -> 25633(d1) slot -25631 = -19^2 * 71, D = 25631, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 2: row 435763 on leg -; 435763(d1) slot -435761 = -17 * 25633, D = 435761, E = -1; -> 25633(d1) slot -25631 = -19^2 * 71, D = 25631, E = -1; -> end 71(d1), twin column z = 12 (71, 73), level 1
+- length 2: row 5773874130181 on leg +; 5773874130181(d1) slot -5773874130179 = -37 * 358109 * 435763, D = 5773874130179, E = -1; -> 435763(d1) slot -435761 = -17 * 25633, D = 435761, E = -1; -> end 17(d1), twin column z = 3 (17, 19), level 1
+- length 3: row 5773874130181 on leg +; 5773874130181(d1) slot -5773874130179 = -37 * 358109 * 435763, D = 5773874130179, E = -1; -> 435763(d1) slot -435761 = -17 * 25633, D = 435761, E = -1; -> 25633(d1) slot -25631 = -19^2 * 71, D = 25631, E = -1; -> end 19(d1), twin column z = 3 (17, 19), level 1
+- length 3: row 5773874130181 on leg +; 5773874130181(d1) slot -5773874130179 = -37 * 358109 * 435763, D = 5773874130179, E = -1; -> 435763(d1) slot -435761 = -17 * 25633, D = 435761, E = -1; -> 25633(d1) slot -25631 = -19^2 * 71, D = 25631, E = -1; -> end 71(d1), twin column z = 12 (71, 73), level 1
+  shortest walk 1; twin columns reached from leg -: [3, 12], from leg +: [3, 12]
+

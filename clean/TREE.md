@@ -1190,10 +1190,10 @@
     p >= 3L + 1); K4 `LineSK4ThmFZ` (theorems F, Z, Z_B, Z2 and their instance forms `exceeds_of_Z_tooth`,
     `exceeds_of_Z_twin`); K5 `LineSK5Step` (the conditional step B6); K6 `LineSK6Band` (the band identity, both
     teeth); K7 `LineSK7Identities`, `LineSK7RowClosure`, `LineSK7EasyRow` ((I1), (I2), (I3), C0 for q >= 101
-    conditional on the two Rosser–Schoenfeld bounds, C2 both sides of z = 1, C3, the recursions of T and D
+    conditional on the two Rosserâ€“Schoenfeld bounds, C2 both sides of z = 1, C3, the recursions of T and D
     through an easy row). The owner's `LeftPrimeWalk` rebuilt and audited, nothing to correct. Findings (the
     hypotheses the kernel needed): the left side of lemma K by induction on the rows in the union form
-    P(all struck or S > s) >= max(0, 1 - δ e^s)^v at every real s; the share 1 - 2/p needs p coprime to 6;
+    P(all struck or S > s) >= max(0, 1 - Î´ e^s)^v at every real s; the share 1 - 2/p needs p coprime to 6;
     the A_R bound at every z > 0; (I1), (I2) at any total mass with U_0 = 0; the easy-row recursions of T and D
     hold count by count. The ledger of sessions 50 to 57 sorts every PROVED entry into kernel, written only, and
     resting on computed counts or published bounds (section 4). Next test: the sign steps written only (OS and
@@ -1305,7 +1305,7 @@
     at least twice, so no free row is spare; below q some rows strike once or not at all. PROVED in the kernel
     (`LineSK25Order`, 4 theorems, 364 in 27 files): `chainProd_eq`, `chainProd_order` (H1, first part: the product
     of the chain factors along any order is the covering of the set). MEASURED, the test family (search over 587
-    sets F of primes 7..53 with prod F <= 2e5, rows {5} ∪ F): 677 negative windows in 225 sets, every one with the
+    sets F of primes 7..53 with prod F <= 2e5, rows {5} âˆª F): 677 negative windows in 225 sets, every one with the
     row 7 (0 of 362 sets without it): the row 7 is the only free row with the link distance 2, and the classes
     2, 3, 4 of the row 5 begin with two fixed columns 2 apart (F = {7}: s = ln(4/7) = -0.5596 at L = 3); two more
     at L = 15 ({7, 11, 17}, {7, 11, 19}, class 2). On eleven test sets (210 windows with a negative left-to-right
@@ -1440,7 +1440,7 @@
     target zone. PROVED in the kernel (`LineSK35Descent`, 5 theorems): in the window zone aligned iff twin primes
     above q; the descent. Written: C(q) for every q >= 7; FW at z_min(q) (about 1.5 sqrt q) at one tuple implies
     n*(q) <= L2(q); every tuple is the real tuple from an origin, and the top tuples start at aligned columns; the
-    height lemma. FALSE AS STATED: ordering by the row-wise distances (q = 11, t = ±1); the pairwise form of (J)
+    height lemma. FALSE AS STATED: ordering by the row-wise distances (q = 11, t = Â±1); the pairwise form of (J)
     (q = 31, a = 0, row 7 phase 3). T3 at q = 31 (FW(31)) by count and exact search, 0 covers. Next test: (K).
     Session 75 (`work/S/session75.md`), owner's line: one alignment followed as rows are added, with no window
     condition. PROVED in the kernel (`LineSK36Life`, 8 theorems): B1 blockers, B5 own column or a large cofactor,
@@ -2222,6 +2222,13 @@
                                                                                         walk is the strike set, a re-reading). Selected: the keep tree of a base. PROVED (`proofs/LineSK102Keep`): a kept
                                                                                         step costs F_k. Test: keepSink != floorSink at 5 of 26 trees; KS2 FALSE AS STATED (keepSink <=> a row with a
                                                                                         prime slot at every tree). Next: the prime slot of a row with the alignment at the same base.
+                                                                                        - S142, the mechanism of the keep tree (child of S141; `work/S/session142.md`, `proofs/LineSK103Shallow`). ROOT.
+                                                                                          PROVED: both parts of a slot of depth k are at depth k; a single shallow prime power in the shallow part has its
+                                                                                          exponent divisible by 3 (pow_keep); the two teeth of a twin column at a slot (slot_tooth). Level 1, n <= 3000: 230
+                                                                                          keep-only bases, 209 by one step, 21 by two or three. The reach is the row's column on two teeth, not a class of
+                                                                                          the base. The legs' walks are tied by K82's cross-leg step, by construction only at a prime leg (107 of 124
+                                                                                          meetings). Five level-2 stops: D = 1. ROOT: the gap is the split of the leg. Next: the residue 2 of a leg modulo
+                                                                                          the rows of the other leg, carried by one row or spread.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -2667,7 +2674,7 @@
 - 2026-11-29, session 58 (`work/S/session58.md`), kernel session. PROVED in the kernel, 147 theorems in nine
   files `proofs/LineSK1Machine` .. `LineSK7EasyRow`, each compiled alone with one thread, standard axioms only:
   the machine and its period, A_R and A2_R, D, lemma K and K2 with tails, theorems F, Z, Z_B, Z2 with instance
-  forms, the step B6, the band identity, (I1), (I2), (I3), C0 for q >= 101 (conditional on Rosser–Schoenfeld),
+  forms, the step B6, the band identity, (I1), (I2), (I3), C0 for q >= 101 (conditional on Rosserâ€“Schoenfeld),
   C2, C3, the easy-row recursions of T and D. Findings: lemma K's left side in union form by induction on rows;
   p coprime to 6 for the twin share; A_R at every z > 0; the recursions count by count. Ledger in section 4.
   Next: the written sign steps in Lean; the open node stays the twin covering on 5..19 to 5..29.
@@ -2713,7 +2720,7 @@
 
 - 2026-11-29, session 63 (`work/S/session63.md`). PROVED in the kernel (`proofs/LineSK25Order`, 4 theorems, 364
   in all): the class covering does not depend on the order of the chain (H1, first part). MEASURED on a test
-  family of row sets {5} ∪ F with negative left-to-right prefixes (all need the row 7, link distance 2): an
+  family of row sets {5} âˆª F with negative left-to-right prefixes (all need the row 7, link distance 2): an
   order with every prefix >= 0 exists exactly where the window is >= 0, the greedy order finds it, T3h holds in
   it (176 of 176). FALSE AS STATED: every fixed order rule; T3h-W as T3h for some order (48 cells). H2 held on a
   weak test. Ledger in section 6. Next: T3h in the greedy order on 5..19 to 5..29, L >= q; H2 on a family reaching
@@ -3367,6 +3374,13 @@
   (`proofs/LineSK102Keep`, 3 theorems; audit 1396 theorems, 0 errors): keep_gear, keep_both, keep_step. Test on 26
   trees: gate passed; the keep tree differs from the floor tree at 5; KS2 FALSE AS STATED. Next: the prime slot of a
   row with the alignment at the same base.
+- 2026-12-13, session 142 (`work/S/session142.md`). The mechanism of the keep tree. PROVED (`proofs/LineSK103Shallow`,
+  6 theorems; audit 1402 theorems, 0 errors): pow_lift, pow_keep_one, pow_keep, shallow_single, slot_single,
+  slot_tooth. KW1(b) as first stated FALSE AS STATED (7^3 = 1 mod 18). Level 1, n <= 3000: 209 of the 230 keep-only
+  bases by one step, 21 by two or three; the reach is carried by the row's column (S3b FALSE AS STATED in range at
+  the class 41 mod 71, reached at n = 3023); the reach rates, P4 and M2 FALSE AS STATED (partner rows and prime
+  legs, K82). Verdict ROOT for the keep tree as a route. Next: the residue 2 of a leg modulo the rows of the other
+  leg.
 
 ## Law register
 

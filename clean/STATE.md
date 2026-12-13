@@ -4,13 +4,13 @@ Updated: 2026-12-13. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 141).
+**S** (worked on the owner's go; records in `work/S/`, latest session 142).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK102`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C32.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK103`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C33.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1514,3 +1514,22 @@ now stands, the next test.)
     `keep_step`; one kept walk of length 2 at (5, 2).
   - Next: the prime slot of a row read with the alignment at the same base (is the slot a row of n on the opposite
     leg; instances (2, 1) no, (8, 1) yes); the trees at k = 3 for kept walks of length >= 2.
+  - Record point (session 142): KS2 is false at the 26 trees and true at level 1 from base 35 (230 of n <= 3000);
+    the length-2 walk at (12, 1), 21943 -> 593 -> 17, is added; the kept steps number 43 with prime legs as rows,
+    10 without. The two next tests above are dropped (a re-derivation of C25, and a bigger table).
+- 2026-12-13, session 142, line S (`work/S/session142.md`; kernel `proofs/LineSK103Shallow`, 6 theorems, audit 1402
+  theorems, 0 errors, 0 sorryAx). The mechanism of the keep tree.
+  - PROVED: a slot of depth k splits as D * E with both parts at depth k; a single shallow prime power in E has its
+    exponent divisible by 3 (`pow_keep`, `shallow_single`, `slot_single`); KW1(b) as first stated FALSE AS STATED
+    (7^3 = 343 = 1 mod 18). The two teeth (`slot_tooth`): the column x reaches the twin column z iff
+    x = -z mod |1 - 6z| or x = z mod |1 + 6z|.
+  - Level 1, n <= 3000 (gate 2,601 / 230 / 169 passed): of the 230 keep-only bases 209 have a one-step walk, 20 two
+    steps, one three (n = 474); every walk printed in `work/S/session142c_out.txt`. 0 exceptions to the shallow-part
+    laws over 7,634 slots (42 shallow parts are single cubes or a sixth power).
+  - The reach of a twin column is carried by the row's column, not by n mod q (class 41 mod 71 has no reaching base
+    <= 3000 and is reached at n = 3023 and 18643; FALSE AS STATED for the range). The excess reach where q divides a
+    leg is K82's cross-leg step (0 exceptions). Mirror: 124 of the 230 meet across legs, 107 by a prime leg.
+  - The five level-2 stops (n = 1, 2, 7, 8, 9) are D = 1 at every prime other than a prime leg.
+  - Converging question: no law forces it; the keep tree is ROOT as a route (its gap is the split of the leg).
+  - Next: the residue 2 of a leg modulo each row of the other leg (L* + L'* = 2): is it carried by one row (a kept
+    cross step, r* = 2 mod d) at every level where neither leg is prime? A statement one base refutes.

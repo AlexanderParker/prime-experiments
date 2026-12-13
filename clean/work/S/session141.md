@@ -147,28 +147,27 @@ The one kept walk of length 2 is at (5, 2): 1,831,640,689 -> 109 -> end (107, 10
 - KS1 holds. The keep tree is a different object from the floor tree: at five level-2 trees the floor is reached
   only through twin columns of level <= 1 whose members are above F_2 = 53, so size keeps the floor and the level
   does not.
-- KS2 FALSE AS STATED. At every tree with keepSink some row has a prime slot.
-  - Counterpoint: the trees are at k <= 2, where rows are small (legs up to 5 * 10^16). A kept second step needs a
-    prime >= F_k^2 - 2 holding a gear of depth >= k with a cofactor >= F_k. At larger k the rows grow like
-    X^(3^k), so this could change.
-  - Adjudication: the statement is refuted at the trees as stated. Whether keepSink n k can hold without a prime
-    row slot at larger k is OPEN. The one instance of a kept second step, (5, 2), shows that it occurs.
+- KS2 FALSE AS STATED at the 26 trees: at every tree with keepSink some row has a prime slot. The statement KS2
+  stands for is true at level 1 from base 35 (record point of session 142, primes-ce's check): at level 1,
+  n = 1..3000, 2,601 bases have a twin at the leg or a row with a prime slot, 230 have neither but have a twin
+  column in the keep tree, and 169 have none of these. The first is (35, 17).
+  - Counterpoint (as first written): the trees are at k <= 2, where rows are small (legs up to 5 * 10^16).
+  - Adjudication (corrected in session 142): row size is not what decided it. The 26 trees are the first twelve
+    bases plus two others, and the first keep-only base is 35. KS2 is false at the 26 trees and true at level 1.
+- Kept walks of length 2 at the trees: (5, 2), 1,831,640,689 -> 109 -> end (107, 109), and (12, 1),
+  21943 -> 593 -> 17 -> end (17, 19). The slot of 21943 is -21941 = -(37 * 593); the slot of 593 is
+  595 = 5 * 7 * 17. The first draft named only (5, 2); the script listed the ends, not the walks, and the walk at
+  (12, 1) ends at a column that a row (17) already reaches.
 - The selection stands: [L] is the weak point most sections point at. Its first object, the keep tree, coincides at
   these sizes with the prime slot of a row. The next object is that slot, read by depth and alignment ([L] with
   [A]).
 
 ## 6. Open items
 
-- OPEN: keepSink n k without a row of a prime slot, at some (n, k). Next test: the trees at k = 3 for n <= 3,
-  whose legs reach 10^33 (session 136 factored them), read for kept walks of length >= 2.
-- OPEN, the next test, from KS2: the prime slot of a row read with [A]. For each row of base n at level k with a
-  prime slot, is the slot itself a row of n on the opposite leg (the twin column aligned with n, A(n) of idea 19a)?
-  At the trees: (2, 1) no ((17, 19); 17 divides no leg of base 2); (8, 1) yes (19 | 110,447, 17 | 110,449).
-  - Statement to test: for a row r of n at level k with a prime slot s, s is a row of n at level k exactly when
-    n mod s lies in the 2 * 3^k classes of `window_order`.
-  - Theory: the two members' conditions are independent classes of n mod r and mod s, joined by CRT (C21). So the
-    aligned rows of a fixed base are the ones whose two classes meet at n.
-  - What would refute: an aligned pair at a base outside the predicted class.
+- CLOSED (decided, session 142 record point): keepSink n k without a row of a prime slot. It holds at level 1, at
+  230 of the bases 1..3000, the first at n = 35.
+- DROPPED (session 142 record point): the trees at k = 3 (a bigger table), and the prime slot of a row read with
+  [A] (a re-derivation of the aligned centre of session 133, C25, `aligned_iff_deep`).
 - WRITTEN, kernel-ready: the reverse step (idea 32b). For every prime p >= 5 and every k there are infinitely many
   tower primes r of level >= k whose slot holds p: r = 1 mod N_k and r = 2 mod p, by Dirichlet (Mathlib
   `Nat.forall_exists_prime_gt_and_zmodEq`). It supplies tower primes of some base, never of a given one (C21).

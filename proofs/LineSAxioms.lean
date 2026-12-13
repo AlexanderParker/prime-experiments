@@ -103,6 +103,7 @@ import LineSK99Reach
 import LineSK100Part
 import LineSK101Depth
 import LineSK102Keep
+import LineSK103Shallow
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1605,3 +1606,10 @@ import LineSK102Keep
 #print axioms LineS.keep_gear
 #print axioms LineS.keep_both
 #print axioms LineS.keep_step
+-- LineSK103Shallow: 6 theorems
+#print axioms LineS.pow_lift
+#print axioms LineS.pow_keep_one
+#print axioms LineS.pow_keep
+#print axioms LineS.shallow_single
+#print axioms LineS.slot_single
+#print axioms LineS.slot_tooth

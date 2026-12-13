@@ -1,0 +1,29 @@
+# Session 142, follow-up checks (session142d.py)
+
+## 1. The 230 keep-only bases
+keep-only bases: 230; with a prime leg: 107
+common twin column reached from both legs, walks from a prime leg left out: 17 of 230: 44 [3], 172 [3], 358 [30], 585 [3], 870 [3], 1163 [3], 1192 [3], 1329 [3], 1564 [3], 1565 [3], 1749 [3], 1843 [3], 1869 [3], 1952 [3], 2450 [3], 2740 [18], 2755 [3]
+
+## 2. Reach of q from the level-1 rows, n <= 3000, split by the reaching row
+| q | partner | bases with the partner as a row | bases reached by another row | bases reached in all |
+|---|---|---|---|---|
+| 17 | 19 | 948 | 699 | 1466 |
+| 19 | 17 | 1059 | 624 | 1491 |
+| 71 | 73 | 246 | 127 | 364 |
+| 73 | 71 | 254 | 139 | 386 |
+least non-partner prime of depth >= 1 whose slot holds q: 17: 593 (slot 595 = 5 * 7 * 17), 19: 359 (slot 361 = 19^2), 71: 3761 (slot 3763 = 53 * 71), 73: 2557 (slot -2555 = -5 * 7 * 73)
+
+## 3. The class 41 mod 71
+classes n mod 73 with 73 a row of level 1: [8, 22, 30, 43, 51, 65] (6 classes)
+least n = 41 mod 71 with 73 a row: n = 3023; rows [19, 73, 5237, 43237, 1779983, 3352373]; rows reaching 71: [73]
+classes n mod 3761 with 3761 a row of level 1: [162, 1752, 1847, 1914, 2009, 3599] (6 classes)
+least n = 41 mod 71 with 3761 a row: n = 18643; rows [3761, 7127, 20323, 252919, 776449, 18310913]; rows reaching 71: [3761]
+
+## 4. The excess reach where q divides a leg, read through the cofactor column (K82 opposite_slot)
+For n with q | one leg L, a row r of the other leg L' with r* (1 - 6t) = L'* reaches q exactly when q | t.
+| q | bases with q dividing a leg | reached by a row of the other leg | of these, by a prime other leg (t = 0) | by a row with q dividing t, t != 0 | other reaches | K82 exceptions |
+|---|---|---|---|---|---|---|
+| 17 | 1059 | 457 | 216 | 251 | 172 | 0 |
+| 19 | 948 | 412 | 180 | 247 | 146 | 0 |
+| 71 | 254 | 59 | 47 | 12 | 13 | 0 |
+| 73 | 246 | 60 | 46 | 14 | 12 | 0 |
