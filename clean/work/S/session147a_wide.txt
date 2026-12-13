@@ -1,0 +1,104 @@
+# Session 147, wide check at level 1, bases 1..3000 (session147a.py wide)
+
+WS over all 3,000 trees: 31368 columns of level >= 1 with both members below F_1^2 = 289, exceptions 0.
+WL hypothesis set (twin column of level >= 1 in R_1(n), none in D_1(n)): 97 bases; WL holds at 93, FALSE at 4: 232, 354, 2209, 2628
+
+| n | distance | nearest landings (level, own window) | WL |
+|---|---|---|---|
+| 18 | 3 | 3 (level 1, in) | holds |
+| 33 | 4 | 3 (level 1, in) | holds |
+| 34 | 3 | 12 (level 1, in) | holds |
+| 79 | 5 | 3 (level 1, in) | holds |
+| 91 | 3 | 3 (level 1, in), 12 (level 1, in) | holds |
+| 101 | 3 | 3 (level 1, in), 12 (level 1, in) | holds |
+| 146 | 3 | 3 (level 1, in) | holds |
+| 155 | 3 | 3 (level 1, in), 18 (level 2, in) | holds |
+| 171 | 3 | 3 (level 1, in) | holds |
+| 190 | 3 | 3 (level 1, in) | holds |
+| 232 | 3 | 192 (level 1, out) | FALSE |
+| 329 | 3 | 45 (level 2, in) | holds |
+| 347 | 3 | 33 (level 1, in) | holds |
+| 354 | 3 | 612 (level 2, out), 1668 (level 1, out) | FALSE |
+| 355 | 4 | 3 (level 1, in) | holds |
+| 356 | 3 | 3 (level 1, in) | holds |
+| 367 | 3 | 3 (level 1, in) | holds |
+| 368 | 5 | 3 (level 1, in), 12 (level 1, in) | holds |
+| 398 | 3 | 3 (level 1, in) | holds |
+| 456 | 3 | 3 (level 1, in) | holds |
+| 493 | 3 | 3 (level 1, in) | holds |
+| 510 | 5 | 3 (level 1, in) | holds |
+| 520 | 4 | 3 (level 1, in), 12 (level 1, in) | holds |
+| 626 | 3 | 3 (level 1, in), 3762 (level 2, out) | holds |
+| 628 | 3 | 3 (level 1, in) | holds |
+| 716 | 4 | 3 (level 1, in) | holds |
+| 725 | 7 | 3 (level 1, in) | holds |
+| 746 | 4 | 3 (level 1, in) | holds |
+| 779 | 3 | 18 (level 2, in) | holds |
+| 784 | 3 | 18 (level 2, in) | holds |
+| 840 | 4 | 45 (level 2, in) | holds |
+| 851 | 4 | 3 (level 1, in) | holds |
+| 935 | 3 | 12 (level 1, in), 30 (level 1, in) | holds |
+| 946 | 3 | 3 (level 1, in) | holds |
+| 970 | 5 | 3 (level 1, in) | holds |
+| 1064 | 4 | 12 (level 1, in), 147 (level 1, out) | holds |
+| 1140 | 3 | 3 (level 1, in), 192 (level 1, out) | holds |
+| 1155 | 3 | 3 (level 1, in) | holds |
+| 1184 | 3 | 3 (level 1, in) | holds |
+| 1204 | 3 | 12 (level 1, in) | holds |
+| 1258 | 3 | 3 (level 1, in) | holds |
+| 1316 | 3 | 3 (level 1, in), 18 (level 2, in) | holds |
+| 1345 | 4 | 33 (level 1, in) | holds |
+| 1388 | 3 | 3 (level 1, in) | holds |
+| 1422 | 3 | 3 (level 1, in), 7140 (level 1, out) | holds |
+| 1451 | 4 | 3 (level 1, in), 12 (level 1, in) | holds |
+| 1485 | 3 | 3 (level 1, in), 18 (level 2, in) | holds |
+| 1498 | 3 | 3 (level 1, in), 30 (level 1, in), 10017 (level 3, out) | holds |
+| 1514 | 3 | 18 (level 2, in), 45 (level 2, in) | holds |
+| 1553 | 3 | 45 (level 2, in) | holds |
+| 1558 | 4 | 3 (level 1, in) | holds |
+| 1597 | 3 | 3 (level 1, in) | holds |
+| 1600 | 4 | 3 (level 1, in), 688902 (level 1, out) | holds |
+| 1609 | 3 | 3 (level 1, in) | holds |
+| 1660 | 3 | 18 (level 2, in) | holds |
+| 1669 | 3 | 3 (level 1, in) | holds |
+| 1703 | 3 | 3 (level 1, in), 12 (level 1, in) | holds |
+| 1711 | 3 | 3 (level 1, in) | holds |
+| 1768 | 3 | 3 (level 1, in) | holds |
+| 1771 | 3 | 3 (level 1, in) | holds |
+| 1804 | 5 | 3 (level 1, in) | holds |
+| 1888 | 3 | 3 (level 1, in), 12 (level 1, in), 45 (level 2, in) | holds |
+| 1893 | 3 | 3 (level 1, in), 12 (level 1, in), 612 (level 2, out) | holds |
+| 1970 | 3 | 3 (level 1, in) | holds |
+| 2013 | 3 | 33 (level 1, in) | holds |
+| 2047 | 3 | 3 (level 1, in), 18 (level 2, in), 270 (level 3, in) | holds |
+| 2076 | 3 | 18 (level 2, in), 33 (level 1, in) | holds |
+| 2077 | 3 | 3 (level 1, in), 12 (level 1, in), 27717 (level 1, out) | holds |
+| 2131 | 6 | 3 (level 1, in) | holds |
+| 2179 | 3 | 3 (level 1, in), 12 (level 1, in), 18 (level 2, in) | holds |
+| 2204 | 3 | 3 (level 1, in) | holds |
+| 2207 | 3 | 3 (level 1, in) | holds |
+| 2209 | 3 | 1871130 (level 1, out) | FALSE |
+| 2224 | 4 | 3 (level 1, in), 1860 (level 1, out) | holds |
+| 2319 | 3 | 3 (level 1, in) | holds |
+| 2349 | 3 | 3 (level 1, in) | holds |
+| 2361 | 4 | 12 (level 1, in) | holds |
+| 2391 | 5 | 3 (level 1, in) | holds |
+| 2412 | 3 | 3 (level 1, in), 30 (level 1, in), 33 (level 1, in), 45 (level 2, in) | holds |
+| 2448 | 4 | 3 (level 1, in) | holds |
+| 2496 | 3 | 3 (level 1, in) | holds |
+| 2502 | 3 | 3 (level 1, in), 12 (level 1, in) | holds |
+| 2552 | 3 | 3 (level 1, in), 18 (level 2, in) | holds |
+| 2608 | 3 | 45 (level 2, in) | holds |
+| 2616 | 3 | 3 (level 1, in) | holds |
+| 2628 | 3 | 798 (level 1, out) | FALSE |
+| 2654 | 3 | 3 (level 1, in) | holds |
+| 2686 | 3 | 12 (level 1, in), 18 (level 2, in) | holds |
+| 2735 | 3 | 3 (level 1, in) | holds |
+| 2778 | 4 | 3 (level 1, in), 12 (level 1, in) | holds |
+| 2794 | 4 | 3 (level 1, in) | holds |
+| 2850 | 3 | 3 (level 1, in), 12 (level 1, in), 12873 (level 1, out), 38577 (level 1, out), 122682 (level 1, out) | holds |
+| 2862 | 3 | 12 (level 1, in) | holds |
+| 2863 | 3 | 18 (level 2, in), 135 (level 3, in) | holds |
+| 2893 | 3 | 3 (level 1, in) | holds |
+| 2901 | 3 | 18 (level 2, in) | holds |
+| 2923 | 3 | 12 (level 1, in) | holds |

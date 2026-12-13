@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 146).
+**S** (worked on the owner's go; records in `work/S/`, latest session 147).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1596,3 +1596,18 @@ now stands, the next test.)
     chain lands on a twin column of level >= k (deepSink restated through the detour).
   - Next: the partner chain of a return (gate: the eight failing level-1 bases and the six trees); pre-register
     first, with whether K50-K106 decide it.
+- Session 147 (`work/S/session147.md`; `work/S/unstick_S.md` Part 5, sections 16-20). No kernel file.
+  - Record point on S146: ST and RZ WRITTEN; RT FALSE AS STATED; the filter rejects RZ (Sh2, Sh4, Sh5); the
+    partner-chain test (Sh2) is not run.
+  - Filter first: deepSink through R_k(n), covering (b), RZ, the partner chain and ST are rejected. The section 14
+    selection passes (P1), but no earlier session used P1 in a step.
+  - BS (WRITTEN): a prime q = +-1 mod 3^(v+1) divides a level-v leg for exactly 3^v base classes mod q on each side
+    (u of order 2 * 3^(v+1) or 3^(v+1), where 6r = u + 1/u).
+  - LNC: at the landings 3, 12, 18, 45, 72, 1860 and 688902 of the 14 gate bases, no member is carried by the
+    tree's own base or by a column of the walk. The second member is under a leg iff it is prime; the two base
+    sets are joined only by the centre 6y.
+  - OWL (a nearest deep twin of R_k(n) lies in its own window) FALSE AS STATED at k = 1: n = 232, 354, 2209, 2628
+    of the 97 bases. OWL- (some own-window deep twin) FALSE AS STATED at 232: 192 = (1151, 1153) is its only one.
+  - Next: idea 16a(i), the cube-root window on the shared centre (the BLS test with the tower factor
+    F = 2 * 3^(v+1)). Run it at the out-of-window landings 192, 612, 798, 1668, 1860, 688902 and 1871130, and
+    pre-register the side condition as a law on y's offset from the window edge.

@@ -221,6 +221,13 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   R_k(n) of level < k has a member with a divisor of class 0 in G_k = Z/3^k whose partner chain at level >= k reaches
   a twin column [WRITTEN, S146]. The return is forced at >= 3^k prime factors (Davenport) [WRITTEN]; the twin landing
   is not produced by it.
+- The landing read by the window certificate (S147).
+  - A member q = +-1 mod 3^(v+1) is carried on a level-v leg by exactly 3^v base classes mod q on each side, the
+    elements of order 2 * 3^(v+1) or 3^(v+1) in u, where 6r = u + 1/u [WRITTEN, S147, law BS].
+  - At every landing read, neither the tree's own base nor a column of the walk carries a member [MEASURED].
+  - The second member is under a leg iff it is prime; the two base sets are joined only through the shared centre 6y.
+  - A nearest deep twin need not lie in its own window: OWL FALSE AS STATED at k = 1, n = 232, 354, 2209, 2628.
+    R_1(232) holds no own-window deep twin at all.
 
 ## 14. The constraints any law on the split must respect
 
@@ -493,3 +500,15 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   - RT (every shortest detour returns straight onto the twin column) FALSE AS STATED: n = 368 and seven more of the
     97 level-1 bases with a deep end only by detour; all failures are partner tails (289 = 17^2, 361 = 19^2, ...).
   - Filter: reject (classes mod N_k, products, twin existence). Next test: the partner chain of a return.
+  - Record point (S147 brief): ST and RZ WRITTEN; RT FALSE AS STATED; the filter rejects RZ (Sh2, Sh4, Sh5); the
+    partner-chain test is not run (Sh2).
+- Session 147: the filter applied first (unstick_S.md Part 5), then the landings read by regime_twin_iff at their
+  own level v.
+  - Every open item of sessions 143 to 146 is rejected, except the section 14 selection, which passes through P1 but
+    had never used it in a step.
+  - Base sets: 3^v classes per member on each side (BS, WRITTEN).
+  - At all 14 members of the 10 landings, the bases that carry the member are neither the tree's own base nor a
+    walk column. The second member is under a leg iff it is prime.
+  - OWL (a nearest deep twin lies in its own window) FALSE AS STATED: n = 232, 354, 2209, 2628 of the 97 level-1
+    bases. At 232 no own-window deep twin is in R_1(n) at all.
+  - Next test: the cube-root window on the shared centre (idea 16a(i)) at the landings outside their own window.

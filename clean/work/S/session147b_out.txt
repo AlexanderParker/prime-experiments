@@ -1,0 +1,47 @@
+# Session 147: the four WL failures read in full (session147b.py)
+
+## n = 232, leg column 449537352 = 2^3 * 3 * 11 * 29 * 71 * 827; R_1(n) has 13 columns
+- legs: 2697224111 = 2697224111[0]; 2697224113 = 37[0] * 53[0] * 1375433[0]
+- twin columns of level >= 1 (distance, column, level, own window): (3, 192, 1, out)
+- least distance of an own-window one: none
+- a shortest walk to 192:
+    column 449537352 (level 1): 2697224111 = 2697224111[0], 2697224113 = 37[0] * 53[0] * 1375433[0]
+    column 229239 (level 2): 1375433 = 1375433[0], 1375435 = 5[1] * 275087[2] entered through 1375433 = 1375433[0] dividing 2697224113
+    column 45848 (level 0): 275087 = 275087[2], 275089 = 239[1] * 1151[0] entered through 275087 = 275087[2] dividing 1375435
+    column 192 (level 1): 1151 = 1151[0], 1153 = 1153[0] entered through 1151 = 1151[0] dividing 275089
+
+## n = 354, leg column 1597026042 = 2 * 3^2 * 37 * 59 * 97 * 419; R_1(n) has 77 columns
+- legs: 9582156251 = 9582156251[0]; 9582156253 = 53[0] * 89[0] * 2031409[0]
+- twin columns of level >= 1 (distance, column, level, own window): (3, 612, 2, out); (3, 1668, 1, out); (4, 3, 1, in); (4, 12, 1, in)
+- least distance of an own-window one: 4 (column 3)
+- a shortest walk to 612:
+    column 1597026042 (level 2): 9582156251 = 9582156251[0], 9582156253 = 53[0] * 89[0] * 2031409[0]
+    column 30132567 (level 4): 180795401 = 89[0] * 2031409[0], 180795403 = 9851[1] * 18353[2] entered through 180795401 = 89[0] * 2031409[0] dividing 9582156253
+    column 3059 (level 0): 18353 = 18353[2], 18355 = 5[1] * 3671[0] entered through 18353 = 18353[2] dividing 180795403
+    column 612 (level 2): 3671 = 3671[0], 3673 = 3673[0] entered through 3671 = 3671[0] dividing 18355
+- a shortest walk to 1668:
+    column 1597026042 (level 2): 9582156251 = 9582156251[0], 9582156253 = 53[0] * 89[0] * 2031409[0]
+    column 338568 (level 1): 2031407 = 7[2] * 290201[1], 2031409 = 2031409[0] entered through 2031409 = 2031409[0] dividing 9582156253
+    column 48367 (level 0): 290201 = 290201[1], 290203 = 29[2] * 10007[0] entered through 290201 = 290201[1] dividing 2031407
+    column 1668 (level 1): 10007 = 10007[0], 10009 = 10009[0] entered through 10007 = 10007[0] dividing 290203
+
+## n = 2209, leg column 388051745217 = 3 * 47^2 * 58556171; R_1(n) has 109 columns
+- legs: 2328310471301 = 2328310471301[0]; 2328310471303 = 53[0] * 43930386251[0]
+- twin columns of level >= 1 (distance, column, level, own window): (3, 1871130, 1, out); (4, 3, 1, in); (5, 430260, 1, out); (7, 12, 1, in); (7, 45, 2, in); (8, 18, 2, in)
+- least distance of an own-window one: 4 (column 3)
+- a shortest walk to 1871130:
+    column 388051745217 (level 1): 2328310471301 = 2328310471301[0], 2328310471303 = 53[0] * 43930386251[0]
+    column 7321731042 (level 1): 43930386251 = 43930386251[0], 43930386253 = 13[1] * 2749[1] * 1229269[1] entered through 43930386251 = 43930386251[0] dividing 2328310471303
+    column 563210080 (level 0): 3379260479 = 7[2] * 43[2] * 11226779[0], 3379260481 = 2749[1] * 1229269[1] entered through 3379260481 = 2749[1] * 1229269[1] dividing 43930386253
+    column 1871130 (level 1): 11226779 = 11226779[0], 11226781 = 11226781[0] entered through 11226779 = 11226779[0] dividing 3379260479
+
+## n = 2628, leg column 653399169588 = 2^2 * 3^3 * 11 * 73 * 2243 * 3359; R_1(n) has 16 columns
+- legs: 3920395017527 = 1408987[0] * 2782421[0]; 3920395017529 = 3920395017529[0]
+- twin columns of level >= 1 (distance, column, level, own window): (3, 798, 1, out); (4, 3, 1, in)
+- least distance of an own-window one: 4 (column 3)
+- a shortest walk to 798:
+    column 653399169588 (level 3): 3920395017527 = 1408987[0] * 2782421[0], 3920395017529 = 3920395017529[0]
+    column 463737 (level 1): 2782421 = 2782421[0], 2782423 = 7[2] * 397489[1] entered through 2782421 = 2782421[0] dividing 3920395017527
+    column 66248 (level 0): 397487 = 83[2] * 4789[0], 397489 = 397489[1] entered through 397489 = 397489[1] dividing 2782423
+    column 798 (level 1): 4787 = 4787[0], 4789 = 4789[0] entered through 4789 = 4789[0] dividing 397487
+

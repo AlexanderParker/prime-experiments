@@ -1,0 +1,139 @@
+# Session 147: the landings read by the window certificate (session147a.py gate)
+
+S+(q), S-(q): the classes r mod q with T^v(6r) = +1, -1 mod q (sizes, least five). Every factorization complete (sympy factorint, no cap).
+
+### (n, k) = (34, 1); leg column 1414842; nearest twin columns of level >= 1: [12] at distance 3; WS: 6 columns of level >= 1 in the level-1 window, exceptions 0
+- landing 12: level 1, members (71, 73), F_1^2 = 289, own window: yes
+    member 71: |S+| = 3 (least [5, 16, 50]), |S-| = 3 (least [21, 55, 66]); own base n = 34 = 34 mod 71: in neither
+    member 73: |S+| = 3 (least [30, 51, 65]), |S-| = 3 (least [8, 22, 43]); own base n = 34 = 34 mod 73: in neither
+    walk 1414842 -> 3564 -> 509 -> 12 (levels 1, 4, 0, 1): level-1 tower points on it: 1414842 = T^1(6 * 34) / 6, carries no member
+
+### (n, k) = (2, 2); leg column 807326802; nearest twin columns of level >= 2: [18, 72] at distance 3; WS: 12 columns of level >= 2 in the level-2 window, exceptions 0
+- landing 18: level 2, members (107, 109), F_2^2 = 2809, own window: yes
+    member 107: |S+| = 9 (least [15, 37, 48, 55, 61]), |S-| = 9 (least [14, 30, 31, 34, 46]); own base n = 2 = 2 mod 107: in neither
+    member 109: |S+| = 9 (least [4, 6, 17, 50, 55]), |S-| = 9 (least [23, 26, 34, 49, 54]); own base n = 2 = 2 mod 109: in neither
+    walk 807326802 -> 15232581 -> 179207 -> 18 (levels 2, 2, 0, 2): level-2 tower points on it: 807326802 = T^2(6 * 2) / 6, carries no member
+- landing 72: level 2, members (431, 433), F_2^2 = 2809, own window: yes
+    member 431: |S+| = 9 (least [83, 106, 126, 139, 157]), |S-| = 9 (least [36, 121, 209, 245, 274]); own base n = 2 = 2 mod 431: in neither
+    member 433: |S+| = 9 (least [48, 133, 223, 240, 252]), |S-| = 9 (least [66, 112, 128, 157, 181]); own base n = 2 = 2 mod 433: in neither
+    walk 807326802 -> 15232581 -> 3046516 -> 72 (levels 2, 2, 0, 2): level-2 tower points on it: 807326802 = T^2(6 * 2) / 6, carries no member
+
+### (n, k) = (7, 2); leg column 67433342715207; nearest twin columns of level >= 2: [18] at distance 8; WS: 8 columns of level >= 2 in the level-2 window, exceptions 0
+- landing 18: level 2, members (107, 109), F_2^2 = 2809, own window: yes
+    member 107: |S+| = 9 (least [15, 37, 48, 55, 61]), |S-| = 9 (least [14, 30, 31, 34, 46]); own base n = 7 = 7 mod 107: in neither
+    member 109: |S+| = 9 (least [4, 6, 17, 50, 55]), |S-| = 9 (least [23, 26, 34, 49, 54]); own base n = 7 = 7 mod 109: in neither
+    walk 67433342715207 -> 138466822824 -> 3956194938 -> 22868179 -> 4573636 -> 351818 -> 20695 -> 91 -> 18 (levels 2, 2, 1, 0, 0, 0, 0, 0, 2): level-2 tower points on it: 67433342715207 = T^2(6 * 7) / 6, carries no member
+
+### (n, k) = (8, 2); leg column 224554786984008; nearest twin columns of level >= 2: [72] at distance 4; WS: 17 columns of level >= 2 in the level-2 window, exceptions 0
+- landing 72: level 2, members (431, 433), F_2^2 = 2809, own window: yes
+    member 431: |S+| = 9 (least [83, 106, 126, 139, 157]), |S-| = 9 (least [36, 121, 209, 245, 274]); own base n = 8 = 8 mod 431: in neither
+    member 433: |S+| = 9 (least [48, 133, 223, 240, 252]), |S-| = 9 (least [66, 112, 128, 157, 181]); own base n = 8 = 8 mod 433: in neither
+    walk 224554786984008 -> 4236882773283 -> 19524805407 -> 249477 -> 72 (levels 2, 2, 3, 1, 2): level-2 tower points on it: 224554786984008 = T^2(6 * 8) / 6, carries no member
+
+### (n, k) = (9, 2); leg column 648711329692617; nearest twin columns of level >= 2: [18, 45] at distance 3; WS: 7 columns of level >= 2 in the level-2 window, exceptions 0
+- landing 18: level 2, members (107, 109), F_2^2 = 2809, own window: yes
+    member 107: |S+| = 9 (least [15, 37, 48, 55, 61]), |S-| = 9 (least [14, 30, 31, 34, 46]); own base n = 9 = 9 mod 107: in neither
+    member 109: |S+| = 9 (least [4, 6, 17, 50, 55]), |S-| = 9 (least [23, 26, 34, 49, 54]); own base n = 9 = 9 mod 109: in neither
+    walk 648711329692617 -> 240147 -> 303 -> 18 (levels 4, 2, 1, 2): level-2 tower points on it: 648711329692617 = T^2(6 * 9) / 6, carries no member
+- landing 45: level 2, members (269, 271), F_2^2 = 2809, own window: yes
+    member 269: |S+| = 9 (least [20, 103, 111, 139, 146]), |S-| = 9 (least [27, 31, 80, 112, 123]); own base n = 9 = 9 mod 269: in neither
+    member 271: |S+| = 9 (least [61, 66, 77, 95, 97]), |S-| = 9 (least [37, 40, 156, 163, 174]); own base n = 9 = 9 mod 271: in neither
+    walk 648711329692617 -> 240147 -> 18473 -> 45 (levels 4, 2, 0, 2): level-2 tower points on it: 648711329692617 = T^2(6 * 9) / 6, carries no member
+
+### (n, k) = (11, 2); leg column 3952269561974283; nearest twin columns of level >= 2: [72] at distance 5; WS: 7 columns of level >= 2 in the level-2 window, exceptions 0
+- landing 72: level 2, members (431, 433), F_2^2 = 2809, own window: yes
+    member 431: |S+| = 9 (least [83, 106, 126, 139, 157]), |S-| = 9 (least [36, 121, 209, 245, 274]); own base n = 11 = 11 mod 431: in neither
+    member 433: |S+| = 9 (least [48, 133, 223, 240, 252]), |S-| = 9 (least [66, 112, 128, 157, 181]); own base n = 11 = 11 mod 433: in neither
+    walk 3952269561974283 -> 635760 -> 90823 -> 3949 -> 790 -> 72 (levels 2, 2, 0, 0, 0, 2): level-2 tower points on it: 3952269561974283 = T^2(6 * 11) / 6, carries no member
+
+### (n, k) = (368, 1); leg column 1794096048; nearest twin columns of level >= 1: [3, 12] at distance 5; WS: 4 columns of level >= 1 in the level-1 window, exceptions 0
+- landing 3: level 1, members (17, 19), F_1^2 = 289, own window: yes
+    member 17: |S+| = 3 (least [9, 12, 13]), |S-| = 3 (least [4, 5, 8]); own base n = 368 = 11 mod 17: in neither
+    member 19: |S+| = 3 (least [2, 8, 9]), |S-| = 3 (least [10, 11, 17]); own base n = 368 = 7 mod 19: in neither
+    walk 1794096048 -> 33850869 -> 6770174 -> 1354035 -> 25548 -> 3 (levels 1, 1, 0, 1, 1, 1): level-1 tower points on it: 1794096048 = T^1(6 * 368) / 6, carries no member
+- landing 12: level 1, members (71, 73), F_1^2 = 289, own window: yes
+    member 71: |S+| = 3 (least [5, 16, 50]), |S-| = 3 (least [21, 55, 66]); own base n = 368 = 13 mod 71: in neither
+    member 73: |S+| = 3 (least [30, 51, 65]), |S-| = 3 (least [8, 22, 43]); own base n = 368 = 3 mod 73: in neither
+    walk 1794096048 -> 33850869 -> 6770174 -> 1354035 -> 25548 -> 12 (levels 1, 1, 0, 1, 1, 1): level-1 tower points on it: 1794096048 = T^1(6 * 368) / 6, carries no member
+
+### (n, k) = (520, 1); leg column 5061886440; nearest twin columns of level >= 1: [3, 12] at distance 4; WS: 2 columns of level >= 1 in the level-1 window, exceptions 0
+- landing 3: level 1, members (17, 19), F_1^2 = 289, own window: yes
+    member 17: |S+| = 3 (least [9, 12, 13]), |S-| = 3 (least [4, 5, 8]); own base n = 520 = 10 mod 17: in neither
+    member 19: |S+| = 3 (least [2, 8, 9]), |S-| = 3 (least [10, 11, 17]); own base n = 520 = 7 mod 19: in neither
+    walk 5061886440 -> 222315 -> 17101 -> 3420 -> 3 (levels 1, 1, 0, 2, 1): level-1 tower points on it: 5061886440 = T^1(6 * 520) / 6, carries no member
+- landing 12: level 1, members (71, 73), F_1^2 = 289, own window: yes
+    member 71: |S+| = 3 (least [5, 16, 50]), |S-| = 3 (least [21, 55, 66]); own base n = 520 = 23 mod 71: in neither
+    member 73: |S+| = 3 (least [30, 51, 65]), |S-| = 3 (least [8, 22, 43]); own base n = 520 = 9 mod 73: in neither
+    walk 5061886440 -> 222315 -> 17101 -> 3420 -> 12 (levels 1, 1, 0, 2, 1): level-1 tower points on it: 5061886440 = T^1(6 * 520) / 6, carries no member
+
+### (n, k) = (746, 1); leg column 14945791458; nearest twin columns of level >= 1: [3] at distance 4; WS: 2 columns of level >= 1 in the level-1 window, exceptions 0
+- landing 3: level 1, members (17, 19), F_1^2 = 289, own window: yes
+    member 17: |S+| = 3 (least [9, 12, 13]), |S-| = 3 (least [4, 5, 8]); own base n = 746 = 15 mod 17: in neither
+    member 19: |S+| = 3 (least [2, 8, 9]), |S-| = 3 (least [10, 11, 17]); own base n = 746 = 5 mod 19: in neither
+    walk 14945791458 -> 1006383 -> 7240 -> 60 -> 3 (levels 1, 1, 0, 1, 1): level-1 tower points on it: 14945791458 = T^1(6 * 746) / 6, carries no member
+    walk 14945791458 -> 1006383 -> 7240 -> 20 -> 3 (levels 1, 1, 0, 0, 1): level-1 tower points on it: 14945791458 = T^1(6 * 746) / 6, carries no member
+
+### (n, k) = (840, 1); leg column 21337341480; nearest twin columns of level >= 1: [45] at distance 4; WS: 4 columns of level >= 1 in the level-1 window, exceptions 0
+- landing 45: level 2, members (269, 271), F_2^2 = 2809, own window: yes
+    member 269: |S+| = 9 (least [20, 103, 111, 139, 146]), |S-| = 9 (least [27, 31, 80, 112, 123]); own base n = 840 = 33 mod 269: in neither
+    member 271: |S+| = 9 (least [61, 66, 77, 95, 97]), |S-| = 9 (least [37, 40, 156, 163, 174]); own base n = 840 = 27 mod 271: in neither
+    walk 21337341480 -> 28873263 -> 4124752 -> 14679 -> 45 (levels 2, 1, 0, 2, 2): level-2 tower points on it: none
+
+### (n, k) = (851, 1); leg column 22186619283; nearest twin columns of level >= 1: [3] at distance 4; WS: 2 columns of level >= 1 in the level-1 window, exceptions 0
+- landing 3: level 1, members (17, 19), F_1^2 = 289, own window: yes
+    member 17: |S+| = 3 (least [9, 12, 13]), |S-| = 3 (least [4, 5, 8]); own base n = 851 = 1 mod 17: in neither
+    member 19: |S+| = 3 (least [2, 8, 9]), |S-| = 3 (least [10, 11, 17]); own base n = 851 = 15 mod 19: in neither
+    walk 22186619283 -> 418615458 -> 335 -> 48 -> 3 (levels 1, 1, 0, 1, 1): level-1 tower points on it: 22186619283 = T^1(6 * 851) / 6, carries no member
+
+### (n, k) = (1451, 1); leg column 109977722283; nearest twin columns of level >= 1: [3, 12] at distance 4; WS: 13 columns of level >= 1 in the level-1 window, exceptions 0
+- landing 3: level 1, members (17, 19), F_1^2 = 289, own window: yes
+    member 17: |S+| = 3 (least [9, 12, 13]), |S-| = 3 (least [4, 5, 8]); own base n = 1451 = 6 mod 17: in neither
+    member 19: |S+| = 3 (least [2, 8, 9]), |S-| = 3 (least [10, 11, 17]); own base n = 1451 = 7 mod 19: in neither
+    walk 109977722283 -> 6079812 -> 42516 -> 8503 -> 3 (levels 1, 1, 2, 0, 1): level-1 tower points on it: 109977722283 = T^1(6 * 1451) / 6, carries no member
+    walk 109977722283 -> 6079812 -> 42516 -> 136 -> 3 (levels 1, 1, 2, 0, 1): level-1 tower points on it: 109977722283 = T^1(6 * 1451) / 6, carries no member
+    walk 109977722283 -> 6079812 -> 467678 -> 111 -> 3 (levels 1, 1, 0, 1, 1): level-1 tower points on it: 109977722283 = T^1(6 * 1451) / 6, carries no member
+    walk 109977722283 -> 2075051364 -> 59287182 -> 2011 -> 3 (levels 1, 1, 1, 0, 1): level-1 tower points on it: 109977722283 = T^1(6 * 1451) / 6, carries no member
+- landing 12: level 1, members (71, 73), F_1^2 = 289, own window: yes
+    member 71: |S+| = 3 (least [5, 16, 50]), |S-| = 3 (least [21, 55, 66]); own base n = 1451 = 31 mod 71: in neither
+    member 73: |S+| = 3 (least [30, 51, 65]), |S-| = 3 (least [8, 22, 43]); own base n = 1451 = 64 mod 73: in neither
+    walk 109977722283 -> 2075051364 -> 415010273 -> 19892 -> 12 (levels 1, 1, 0, 0, 1): level-1 tower points on it: 109977722283 = T^1(6 * 1451) / 6, carries no member
+
+### (n, k) = (1600, 1); leg column 147455995200; nearest twin columns of level >= 1: [3, 688902] at distance 4; WS: 3 columns of level >= 1 in the level-1 window, exceptions 0
+- landing 3: level 1, members (17, 19), F_1^2 = 289, own window: yes
+    member 17: |S+| = 3 (least [9, 12, 13]), |S-| = 3 (least [4, 5, 8]); own base n = 1600 = 2 mod 17: in neither
+    member 19: |S+| = 3 (least [2, 8, 9]), |S-| = 3 (least [10, 11, 17]); own base n = 1600 = 4 mod 19: in neither
+    walk 147455995200 -> 1656808935 -> 9803603 -> 187 -> 3 (levels 1, 1, 0, 0, 1): level-1 tower points on it: 147455995200 = T^1(6 * 1600) / 6, carries no member
+- landing 688902: level 1, members (4133411, 4133413), F_1^2 = 289, own window: no
+    member 4133411: |S+| = 3 (least [685936, 1646241, 1801234]), |S-| = 3 (least [2332177, 2487170, 3447475]); own base n = 1600 = 1600 mod 4133411: in neither
+    member 4133413: |S+| = 3 (least [287430, 1699162, 2146821]), |S-| = 3 (least [1986592, 2434251, 3845983]); own base n = 1600 = 1600 mod 4133413: in neither
+    walk 147455995200 -> 1656808935 -> 127446841 -> 25489368 -> 688902 (levels 1, 1, 0, 2, 1): level-1 tower points on it: 147455995200 = T^1(6 * 1600) / 6, carries no member
+
+### (n, k) = (2224, 1); leg column 396010628592; nearest twin columns of level >= 1: [3, 1860] at distance 4; WS: 11 columns of level >= 1 in the level-1 window, exceptions 0
+- landing 3: level 1, members (17, 19), F_1^2 = 289, own window: yes
+    member 17: |S+| = 3 (least [9, 12, 13]), |S-| = 3 (least [4, 5, 8]); own base n = 2224 = 14 mod 17: in neither
+    member 19: |S+| = 3 (least [2, 8, 9]), |S-| = 3 (least [10, 11, 17]); own base n = 2224 = 1 mod 19: in neither
+    walk 396010628592 -> 271426065 -> 38775152 -> 16 -> 3 (levels 1, 1, 0, 0, 1): level-1 tower points on it: 396010628592 = T^1(6 * 2224) / 6, carries no member
+    walk 396010628592 -> 271426065 -> 38775152 -> 1685876 -> 3 (levels 1, 1, 0, 0, 1): level-1 tower points on it: 396010628592 = T^1(6 * 2224) / 6, carries no member
+    walk 396010628592 -> 271426065 -> 38775152 -> 399744 -> 3 (levels 1, 1, 0, 2, 1): level-1 tower points on it: 396010628592 = T^1(6 * 2224) / 6, carries no member
+- landing 1860: level 1, members (11159, 11161), F_1^2 = 289, own window: no
+    member 11159: |S+| = 3 (least [3566, 7926, 10826]), |S-| = 3 (least [333, 3233, 7593]); own base n = 2224 = 2224 mod 11159: in neither
+    member 11161: |S+| = 3 (least [6147, 7180, 8995]), |S-| = 3 (least [2166, 3981, 5014]); own base n = 2224 = 2224 mod 11161: in neither
+    walk 396010628592 -> 271426065 -> 3525014 -> 705003 -> 1860 (levels 1, 1, 0, 1, 1): level-1 tower points on it: 396010628592 = T^1(6 * 2224) / 6, carries no member
+
+## Summary
+| n | k | nearest landings (own window) | WS columns, exceptions | WL | own base carries a member | a tower point on a walk carries a member |
+|---|---|---|---|---|---|---|
+| 34 | 1 | 12 (yes) | 6, 0 | holds | no | no |
+| 2 | 2 | 18 (yes), 72 (yes) | 12, 0 | holds | no | no |
+| 7 | 2 | 18 (yes) | 8, 0 | holds | no | no |
+| 8 | 2 | 72 (yes) | 17, 0 | holds | no | no |
+| 9 | 2 | 18 (yes), 45 (yes) | 7, 0 | holds | no | no |
+| 11 | 2 | 72 (yes) | 7, 0 | holds | no | no |
+| 368 | 1 | 3 (yes), 12 (yes) | 4, 0 | holds | no | no |
+| 520 | 1 | 3 (yes), 12 (yes) | 2, 0 | holds | no | no |
+| 746 | 1 | 3 (yes) | 2, 0 | holds | no | no |
+| 840 | 1 | 45 (yes) | 4, 0 | holds | no | no |
+| 851 | 1 | 3 (yes) | 2, 0 | holds | no | no |
+| 1451 | 1 | 3 (yes), 12 (yes) | 13, 0 | holds | no | no |
+| 1600 | 1 | 3 (yes), 688902 (no) | 3, 0 | holds | no | no |
+| 2224 | 1 | 3 (yes), 1860 (no) | 11, 0 | holds | no | no |

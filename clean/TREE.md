@@ -2252,7 +2252,16 @@
                                                                                               - S146, the detour (child of S144, sibling of S145; `work/S/session146.md`). OPEN.
                                                                                                 Stops: minimal zero-sum class sequences in G_k = Z/3^k (Law ZS). RZ: return through a class-0 divisor, forced at
                                                                                                 >= 3^k factors. Partner law of shortest walks (cwalk step). RT (direct return) FALSE AS STATED: n = 368 and 7 more
-                                                                                                of 97 level-1 bases, all partner tails. Filter: reject. Next: the partner chain of a return.
+                                                                                                of 97 level-1 bases, all partner tails. Filter: reject. Next: the partner chain of a return. Record point
+                                                                                                (primes-ce, S147 brief): ST and RZ WRITTEN; RT FALSE AS STATED; the filter rejects RZ (Sh2, Sh4, Sh5); the
+                                                                                                partner-chain test reads classes modulo a fixed N_k (Sh2) and is not run.
+                                                                                              - S147, the landing read by the window certificate (child of S146; `work/S/session147.md`, `unstick_S.md` Part 5). OPEN.
+                                                                                                Filter first: every open item of S143-S146 rejected; the section 14 selection passes (P1) but was never used in a step.
+                                                                                                BS (WRITTEN): a member q = +-1 mod 3^(v+1) is under a level-v leg for exactly 3^v base classes mod q on each side.
+                                                                                                LNC: at all 14 members of the 10 landings, neither the own base nor a walk column carries the member; the second
+                                                                                                member is under a leg iff it is prime (joined to the first only by the centre 6y). OWL (nearest deep twin in its own
+                                                                                                window) FALSE AS STATED at k = 1: n = 232, 354, 2209, 2628; at 232 R_1(n) has no own-window deep twin. Next: the
+                                                                                                cube-root window on the shared centre (16a(i)) at the out-of-window landings.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3430,6 +3439,11 @@
   class sequences (26 at six trees, all level-1 stops; 0 exceptions). RZ (return through a class-0 divisor, forced
   at >= 3^k factors): 0 exceptions. Partner law of shortest walks. RT FALSE AS STATED, as predicted: 8 of 97 wide
   bases (first 368), all partner tails. No kernel file. Filter: reject. Verdict: S146 OPEN. Next: the partner chain.
+- 2026-12-14, session 147 (`work/S/session147.md`, `unstick_S.md` Part 5). Filter applied first to the open items of
+  S143-S146: all rejected except the section 14 selection (P1, never used in a step). BS (WRITTEN): 3^v base classes
+  per member on each side. LNC: no landing member carried by the own base or a walk column (14 members). WS (K101): 0
+  exceptions on 31,368 wide columns. OWL FALSE AS STATED as predicted: 232, 354, 2209, 2628 of 97 level-1 bases; OWL-
+  FALSE AS STATED at 232. No kernel file. Verdict: S147 OPEN. Next: the cube-root window on the shared centre.
 
 ## Law register
 

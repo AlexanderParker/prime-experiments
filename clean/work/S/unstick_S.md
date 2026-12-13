@@ -1179,3 +1179,124 @@ The two kinds, at the smallest instances:
 
 In both, a subproduct d of a member's gears lands on a column whose other member 2 - d* carries a deep twin member.
 The keep tree takes no subproduct and no column of level < k.
+
+# Part 5 (session 147): the filter first, the landings read by the certificate, the shadow and the selection
+
+Session 147 (`session147.md`) is a child of S146. Record point applied there:
+- ST and RZ are WRITTEN.
+- RT is FALSE AS STATED.
+- The filter rejects RZ (Sh2, Sh4, Sh5).
+- The partner-chain test reads classes modulo a fixed N_k (Sh2) and is not run.
+
+## 16. Filter table: the open items of sessions 143 to 146
+
+"Reaches the step" means the item's converging use reaches the step that keeps every gear up to the square root out
+of both members of the end.
+
+| item | converging use, one line | inputs | reaches the step? | verdict |
+|---|---|---|---|---|
+| deepSink / deepFree through R_k(n) (S144) | a twin column of level >= k in R_k(n) at unboundedly many k gives highSink n | Sh4 (divisibility), Sh5 (the end exists), Sh2 (level, no ceiling) | no: the tree reaches the end; its twin-ness comes from the line | reject (Sh2, Sh4, Sh5) |
+| covering, part (b) (S145) | B_k(n) > t_k at unboundedly many k | Sh6 (B is a size), Sh5 | no: covering reaches columns and makes no pair | reject (Sh5, Sh6) |
+| return law RZ (S146) | re-entry to level >= k through a class-0 divisor, forced at >= 3^k factors | Sh2, Sh4, Sh5 | no: the return lands on a deep column, twin or not | reject (Sh2, Sh4, Sh5) |
+| partner chain (S146 proposal) | the final run continues through class-0 divisors of partners | Sh2 | no: it is read at the fixed level k | reject (Sh2) |
+| ST (S146) | a stop's members are minimal zero-sum class sequences | Sh2, Sh4 (Davenport on a fixed group) | no: a stop is a non-twin end | reject (Sh2) |
+| section 14 selection | own-window deep ends at unboundedly many levels give highSink n and windowFree | P1 | yes, in its statement; sessions 143 to 146 never used P1 in a step (every end was factored, not certified) | pass as stated, unused |
+| ST read at the end's own level v, inside its window | a deep column below F_v^2 has no deep step (`step_down`); its members are prime iff each is under a leg (`regime_prime`) | P1 | yes | pass |
+
+## 17. The landings read by regime_twin_iff at the end's own level v
+
+**Each member.**
+- For a member q of a landing y of level v, S+(q) and S-(q) are the classes r mod q with T^v(6r) = +1 and -1 mod q.
+- Law BS (WRITTEN, `session147.md` section 7): for a prime q >= 5 with q = +-1 mod 3^(v+1), each set has exactly 3^v
+  classes. In the coordinate u (6r = u + 1/u) they are the elements of order 2 * 3^(v+1) and of order 3^(v+1),
+  taken up to inversion.
+- At all 14 members of the 10 landings (3, 12, 18, 45, 72, 1860, 688902 and their bases; table in `session147.md`
+  6.2), the sizes are 3 at level 1 and 9 at level 2.
+
+**The answer: "neither" for every member.**
+- No member's base set contains the tree's own base n.
+- The return column has level < k <= v, so it is never a level-v tower point (`level_six`, K54).
+- No walk column of level >= v other than the leg column is a level-v tower point.
+- The leg column carries no member of its landing.
+
+**What puts the second member under a leg once the first is there, in the construction's terms.**
+- S(p-) is non-empty iff p- is prime, and S(p+) iff p+ is prime (window: `regime_prime`; above it: `leg_class`, BS).
+- The two sets are residues modulo two different primes.
+- One tower point carries both members only on y's double tooth, m' = +-y mod 36y^2 - 1 (`tooth_law`, K64). The walk
+  does not reach that tooth.
+- The two members are joined only by the shared centre 6y.
+- The walk lands through one member (the return divisor d) and supplies no input for the other.
+- So the second member is under a leg iff it is prime: the open statement read at one column.
+
+## 18. Shadow: the neighbour map against the tower
+
+**The object the blocker outlines.**
+- The tower carries a deep prime p on a leg, through 3^v base classes mod p.
+- It carries nothing that moves from p to p + 2.
+- The pair is certified only when both members are under legs, and their two base sets are independent residues.
+
+**Idea 16a. The shared centre: one factored number certifies both members.**
+- Both members sit around 6y, and P1 already uses the factor 2 * 3^(v+1) of 6y for both: a Pocklington certificate
+  on p+ - 1 and a Lucas certificate on p- + 1, from one tower element.
+- The input is the factored part of the centre against the size of the members. That is an archimedean comparison,
+  not a residue.
+- (i) The cube-root window (Brillhart-Lehmer-Selfridge).
+  - Both members are certified when F = 2 * 3^(v+1) > (6y)^(1/3), plus one side test on each member written in base F.
+  - Counts if the side test reads as a law on y's offset from the window edge, giving a certified band past F_v^2.
+- (ii) The centre's full split.
+  - The walk factors every member it passes.
+  - Counts if the cofactor j of 6y = 2 * 3^(v+1) * j is split by the walk, with an element of the right order for
+    each of its primes. Then both members are certified at any size.
+
+**Idea 16b. The archimedean coordinate of the tower.**
+- A tower value is 2cosh(3^v theta). A column is a level-v tower point iff arccosh(3y) / 3^v is the angle of an
+  integer base: a position, not a residue.
+- (i) For each landing, the real base x_y with T^v(x_y) = 6y, and its offset from the nearest multiple of 6.
+  - Counts if a rule of the dynamics fixes the offsets.
+  - Fails if they spread like any column's.
+- (ii) The least tower point on y's double tooth, read as a real number against y.
+  - Counts if its distance from y is bounded in the tower coordinate.
+
+Neither idea is in the families [L], [A] or [T] of section 8.
+
+## 19. Selection: the window landing certified at its own level
+
+**Object.**
+- A column y of R_k(n) with level v >= k and both members below F_v^2. It is certified when each member divides a
+  level-v leg of some base; then y is a twin column (`twin_cert`, `regime_twin_iff`, K85).
+- Inside the window a deep column has no deep step (`step_down`), so the object is a twin column or a stop.
+
+**Input outside Sh1 to Sh6:** P1, used in the step that makes y twin.
+
+**What it gives.**
+- At unboundedly many k it gives deepSink n k, then deepFree n, highSink n, twinUnb and windowFree.
+- For levelFree n it gives the case of distance 1 only.
+
+**Constraints and how it respects them.**
+- C16, C17: the certificate is read at its own level.
+- C21: one base.
+- C23 and the filter: P1.
+- C27, C28: it asks for the window and the certificate, not for existence.
+- C32: `step_down` inside the window.
+- C33: any divisor may be used.
+- S144 6.2: it needs landings of growing level.
+
+## 20. Test (pre-registered in `session147.md` section 5; scripts `session147a.py`, `session147b.py`)
+
+| id | statement | result |
+|---|---|---|
+| WS | a column of level >= k with both members below F_k^2 has no step to level >= k | 0 exceptions (98 gate columns, 31,368 wide); PROVED (`step_down`, K101) |
+| LNC | no member of a landing is carried by the tree's own base or by a walk column | neither, at all 14 members; MEASURED |
+| OWL | a nearest deep twin of R_k(n) lies in its own window, where D_k(n) holds none | holds at the 14 gate bases; FALSE AS STATED at k = 1: n = 232, 354, 2209, 2628 of the 97 wide bases |
+| OWL- | R_k(n) holds an own-window deep twin whenever it holds a deep twin | FALSE AS STATED at n = 232: R_1(232) has 13 columns, its one deep twin 192 (1151, 1153) is above 289 |
+
+**The out-of-window walks.**
+- All share the shape leg column -> level >= 1 -> level 0 -> landing.
+- The landing member is the large deep cofactor of a member of the level-0 column: 275089 = 239 * 1151;
+  18355 = 5 * 3671; 290203 = 29 * 10007; 3379260479 = 7 * 43 * 11226779; 397487 = 83 * 4789.
+- The walk does not bound its size.
+
+**Decision.**
+- The selection keeps P1 but cannot rest on the window as stated.
+- The certificate has to reach past F_v^2. Next test: idea 16a(i), the cube-root window on the shared centre, at the
+  out-of-window landings 192, 612, 798, 1668, 1860, 688902 and 1871130. Its law is not decided by K50 to K106.
