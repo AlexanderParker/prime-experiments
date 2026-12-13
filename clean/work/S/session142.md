@@ -226,6 +226,9 @@ Fourteen of the 21 end at the column z = 3 (17, 19), whose members are the two s
 - Among the 230, a twin column is reached from both legs at 124 bases. 107 of the 230 have a prime leg.
 - With the walks that start at a prime leg left out, 17 of 230 meet: 44, 172, 585, 870, 1163, 1192, 1329, 1564,
   1565, 1749, 1843, 1869, 1952, 2450, 2755 at z = 3; 358 at z = 30; 2740 at z = 18.
+- Record point of session 143 (split checked by primes-ce): 15 of the 17 are walks of length 1 on both legs to the
+  same twin column, instances of C6 (`row_align_same`, `row_align_cross`, K76; `same_target`, K77). Two need a walk
+  of length 2 on one leg: n = 1163 and n = 2755, both at z = 3. These two are the open cases.
 
 ### 3.6 KW4: the twelve level-2 trees
 
@@ -252,9 +255,12 @@ The five trees with floorSink and not keepSink:
 | 8 | prime leg 1347328721904049 -> 53, 2377, 10694697787 | 53: 55; 2377: -2375 = -5^3 * 19 (0, 1); 10694697787: -10694697785 = -5 * 67 * 179 * 178349 (0, 0, 1, 0) |
 | 9 | prime leg 3892267978155703 -> 1440883, 2701307447 | 1440883: -1440881 = -13 * 23 * 61 * 79 (all 0); 2701307447: 2701307449 = 4451 * 606899 (0, 0) |
 
-At all five, every prime other than a prime leg has D = 1. The one kept step that is not from a prime leg is at
-n = 2: 29717551, slot -29717549 = -37 * 757 * 1061 with depths 1, 2, 1, so D = 757 and E = -39257 = -37 * 1061,
-two primes of depth 1 whose product is at depth 2 (`least_twice`, `two_depth`).
+At all five, every prime at which the walks stop has D = 1 (MEASURED; KW1 does not decide it: KW1 says only that a
+kept step exists iff D != 1). The one kept step that is not from a prime leg is at n = 2: the row 29717551, slot
+-29717549 = -37 * 757 * 1061 with depths 1, 2, 1, so D = 757 and E = -39257 = -37 * 1061, two primes of depth 1 whose
+product is at depth 2 (`least_twice`, `two_depth`); the walk stops at 757, whose slot -755 = -(5 * 151) has D = 1.
+(Record point of session 143: the earlier sentence "every prime other than a prime leg has D = 1" was false at n = 2,
+row 29717551.)
 
 ### 3.7 Kept steps on the 26 trees, by definition (the session 141 record point)
 
@@ -313,7 +319,8 @@ through K103, 0 errors, sorryAx 0. Five of the six new theorems use propext, Cla
    `pm_cancel`). The shallow part E has its least depth at least twice (`least_twice`), and a single prime power
    in it has its exponent divisible by 3 (`pow_keep`, `shallow_single`, `slot_single`). The cheapest shallow
    parts are the cubes 5^3 = 125 = -1 mod 18 and 7^3 = 343 = 1 mod 18, and products of two shallow primes such
-   as 35 = -1 mod 18. At the five level-2 trees every slot of a prime other than a prime leg has D = 1.
+   as 35 = -1 mod 18. At the five level-2 trees every prime at which a walk stops has D = 1 (MEASURED); the row
+   29717551 at n = 2 has D = 757 and steps to 757 (record point of session 143).
 4. The cross-leg step (K82). For a row r of one leg with cofactor column t (r* (1 - 6t) = that leg's member), the
    slot is the other leg moved by 6 t r*: slot(r) = L'* - 6 t r* (`slot_shift`). A row d of the other leg divides
    slot(r) exactly when d | t (`opposite_slot`); a prime leg has t = 0 and its slot is the other leg
@@ -331,7 +338,9 @@ through K103, 0 errors, sorryAx 0. Five of the six new theorems use propext, Cla
 7. The owner's mirror point, on the keep tree. The kept walks of the + leg and the - leg meet by construction when
    one leg is prime (t = 0: its walk enters every row of the other leg), and otherwise exactly when the cross-leg
    condition d | t of point 4 holds somewhere along the walks. Among the 230: 124 meet, 107 of them with a prime leg;
-   without the prime leg's walks 17 meet, all at the small columns z = 3, 18, 30. The alignment that is forced is the
+   without the prime leg's walks 17 meet, all at the small columns z = 3, 18, 30. Of the 17, 15 are length-1 walks on
+   both legs to one twin column (C6: K76 `row_align_same`, `row_align_cross`; K77 `same_target`); n = 1163 and
+   n = 2755 (z = 3) need a length-2 walk on one leg and are the open cases (record point of session 143). The alignment that is forced is the
    one at t = 0; nothing in the construction forces t = 0 or d | t at unboundedly many k.
 
 ## 6. Decisions, counterpoints and adjudications
@@ -371,9 +380,9 @@ through K103, 0 errors, sorryAx 0. Five of the six new theorems use propext, Cla
   for 2 * 3 = 6 classes of n mod q +- 2 (`window_order`), about 32% of bases for 19 and 35% for 17. Adjudication:
   FALSE AS STATED. Read by other rows, the rates are 23.3%, 20.8%, 4.2%, 4.6%, inside the predicted ranges.
 - P4. Counterpoint: four of the five trees take their kept steps from a prime leg, whose slot is the other leg
-  (K82), so those steps land on rows and add no prime. Adjudication: FALSE AS STATED. In substance every prime other
-  than a prime leg has D = 1 at all five, so KW1 decides all five; the one step that is not from a prime leg
-  (n = 2: 29717551 -> 757) stops at 757, whose slot -755 = -5 * 151 has D = 1. KW3 decides none of the five.
+  (K82), so those steps land on rows and add no prime. Adjudication: FALSE AS STATED. At all five every prime at which a walk
+  stops has D = 1 (MEASURED, not decided by KW1); the one step that is not from a prime leg (n = 2:
+  29717551 -> 757, the row 29717551 has D = 757) stops at 757, whose slot -755 = -5 * 151 has D = 1. KW3 decides none of the five.
 - M2. Counterpoint: 107 of the 230 have a prime leg, whose walk enters the other leg's rows by construction (K82,
   t = 0). Adjudication: FALSE AS STATED. Without the prime leg's walks, 17 of 230 meet (7.4%), inside the
   prediction. The forced meeting is the prime leg.
@@ -394,9 +403,11 @@ What remains for keepFree n: at unboundedly many k, a row of level k on a tooth 
 directly or through kept steps. This asks for the split of T^k(6n) +- 1, the same object as levelFree n, with two
 further residue conditions. For the keep tree as a route the verdict is ROOT: its remaining gap is the root
 question restated. For the box: levelFree n stands as the box; keepFree n sits between levelFree n and highSink n
-(session 141) and adds no lever.
+(session 141) and adds no lever. (Session 143 gives this verdict its counterpoint and adjudication: `session143.md`
+section 6.3, `unstick_S.md` section 13.)
 
-Next test on that object. The cross-leg step is the one place where the construction ties a row of one leg to the
+Next test on that object (DROPPED in session 143: r* = 2 mod d for a row d of the other leg is `opposite_slot`, C12,
+K82, sessions 121 and 122, a re-derivation; the next test is the one of `session143.md`). The cross-leg step is the one place where the construction ties a row of one leg to the
 other leg. The two leg members satisfy L* + L'* = 2 (they are the two members of the leg column), so modulo a row d
 of L' the leg L is 2: L* = r* c = 2 mod d for every row r of L with cofactor c. The kept step r -> d happens exactly
 when r* = 2 mod d, that is when c = 1 mod d (`opposite_slot`: d | t with c = 1 - 6t). The residue 2 of one leg
@@ -407,12 +418,15 @@ this session as the gate (17 of the 230 meet without a prime leg; the cross step
 ## 8. Open items
 
 - CLOSED here: KW1 (a) and the corrected (b), in the kernel; KW2, decided (209 of 230 by length 1, 21 by length 2
-  or 3); KW3, the reach is the row's column on two teeth, not a class of the base; KW4, the five stops are D = 1
-  (KW1); the excess reach where q divides a leg (section 3.8, K82).
-- Measurement with no structural content: the rates of section 3.4; the 17 meetings without a prime leg.
+  or 3); KW3, the reach is the row's column on two teeth, not a class of the base; KW4, the five stops (D = 1 at
+  every prime where a walk stops: MEASURED, not decided by KW1; record point of session 143); the excess reach where
+  q divides a leg (section 3.8, K82).
+- Measurement with no structural content: the rates of section 3.4. The 17 meetings without a prime leg: 15 are C6
+  instances (K76, K77); n = 1163 and n = 2755 (z = 3, a length-2 walk on one leg) are OPEN cases.
 - ROOT (root question in disguise): keepFree n, read through the split of the leg (section 7).
 - OPEN on the part alone: "no class of n mod q forces the reach of q" (MEASURED at every class mod 17, 19, 71, 73
-  for n <= 3000; no proof). The next test: the residue 2 of a leg modulo the rows of the other leg (section 7).
+  for n <= 3000; no proof). The next test of section 7 (the residue 2 of a leg modulo the rows of the other leg) is
+  dropped as a re-derivation of C12 (K82); see `session143.md`.
 - WRITTEN, kernel-ready: the CRT statement of section 5, point 2 (for every class c mod q and every prime p != q of
   depth >= k there is n = c mod q with p a row of level k), from K91 `window_order` and Mathlib's CRT.
 - WRITTEN: the full lifting law, q of exact depth d gives q^e of exact depth d + v_3(e); the kernel has the case

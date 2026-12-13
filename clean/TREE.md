@@ -2227,8 +2227,16 @@
                                                                                           exponent divisible by 3 (pow_keep); the two teeth of a twin column at a slot (slot_tooth). Level 1, n <= 3000: 230
                                                                                           keep-only bases, 209 by one step, 21 by two or three. The reach is the row's column on two teeth, not a class of
                                                                                           the base. The legs' walks are tied by K82's cross-leg step, by construction only at a prime leg (107 of 124
-                                                                                          meetings). Five level-2 stops: D = 1. ROOT: the gap is the split of the leg. Next: the residue 2 of a leg modulo
-                                                                                          the rows of the other leg, carried by one row or spread.
+                                                                                          meetings; of the 17 meets without a prime leg, 15 are C6 instances, n = 1163 and 2755 open). Five level-2 stops:
+                                                                                          D = 1 where the walks stop (MEASURED; the row 29717551 at n = 2 has D = 757). ROOT for keepFree n: the gap is the
+                                                                                          split of the leg. Its next test (the residue 2 modulo the rows of the other leg) dropped in S143: C12, K82.
+                                                                                          - S143, the full reach tree of the leg column (child of S142; `work/S/session143.md`, `unstick_S.md` Part 4,
+                                                                                            `proofs/LineSK104Reach`). OPEN. PROVED: highSink n iff its reach form at one base (`high_reach`); highSink n is
+                                                                                            the weakest one-base statement on record. Filter: the one input the blocked model does not share is the window
+                                                                                            certificate; C27 to C33 reject. FT (the keep tree is complete for deep ends) FALSE AS STATED: 157 of 169 level-1
+                                                                                            bases without keepSink reach a twin column of level >= 1 by composite subproducts or detours, 0 of 777 paths
+                                                                                            prime-kept, ends to level 7 (n = 1660), 561 of 777 in their own window. Law ZS WRITTEN. Next: DP, does a failing
+                                                                                            deepSink at level k carry to level k + 1 (gate: the 12 level-1 bases with no deep end).
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3381,6 +3389,15 @@
   the class 41 mod 71, reached at n = 3023); the reach rates, P4 and M2 FALSE AS STATED (partner rows and prime
   legs, K82). Verdict ROOT for the keep tree as a route. Next: the residue 2 of a leg modulo the rows of the other
   leg.
+- 2026-12-13, session 143 (`work/S/session143.md`; `work/S/unstick_S.md` Part 4). The unstick round, part 4, on C33
+  and the stop object of session 142. PROVED (`proofs/LineSK104Reach`, 1 theorem; audit 1403 lines, 0 errors):
+  high_reach. The chain by strength written with every arrow and reverse; highSink n is the weakest one-base
+  statement; highSinkV n WRITTEN. The blocked-model filter: shared inputs Sh1 to Sh6, pass only through the window
+  certificate; C27 to C33 reject, C16/C17 pass; F-a 0 exceptions (j = 1..5), F-b 386 and 20 non-twin all-deep
+  centers. FT FALSE AS STATED, as predicted: 7 of 8 trees in hand, 157 of 169 level-1 bases (n <= 3000); paths
+  composite 89, composite with detour 604, detour 84, prime-kept 0; deep ends to level 7. The registered
+  mechanism (an all-deep subproduct) is one of two kinds (FALSE AS STATED as the only one). Record points of
+  session 142 applied. Verdict: S143 OPEN; the session 142 verdict stands for keepFree n only. Next: DP.
 
 ## Law register
 

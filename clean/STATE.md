@@ -4,13 +4,13 @@ Updated: 2026-12-13. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 142).
+**S** (worked on the owner's go; records in `work/S/`, latest session 143).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK103`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C33.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK104`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C34.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1529,7 +1529,27 @@ now stands, the next test.)
   - The reach of a twin column is carried by the row's column, not by n mod q (class 41 mod 71 has no reaching base
     <= 3000 and is reached at n = 3023 and 18643; FALSE AS STATED for the range). The excess reach where q divides a
     leg is K82's cross-leg step (0 exceptions). Mirror: 124 of the 230 meet across legs, 107 by a prime leg.
-  - The five level-2 stops (n = 1, 2, 7, 8, 9) are D = 1 at every prime other than a prime leg.
+  - The five level-2 stops (n = 1, 2, 7, 8, 9): D = 1 at every prime where a walk stops (MEASURED; corrected in
+    session 143: the row 29717551 at n = 2 has D = 757 and steps to 757).
   - Converging question: no law forces it; the keep tree is ROOT as a route (its gap is the split of the leg).
   - Next: the residue 2 of a leg modulo each row of the other leg (L* + L'* = 2): is it carried by one row (a kept
     cross step, r* = 2 mod d) at every level where neither leg is prime? A statement one base refutes.
+- 2026-12-13, session 143 (`work/S/session143.md`; `work/S/unstick_S.md` Part 4, sections 11 to 15). The unstick
+  round, part 4, on C33 and the stop object of session 142.
+  - Record points applied to `session142.md`: D = 1 at the five level-2 stops is MEASURED, not decided by KW1 (n = 2,
+    row 29717551, D = 757); 15 of the 17 mirror meets without a prime leg are C6 instances (K76, K77), n = 1163 and
+    2755 (z = 3) are the open cases; the session 142 next test is dropped (re-derivation of C12, K82).
+  - Chain by strength: highSink n is the weakest one-base statement on record. PROVED (K104 `high_reach`): highSink n
+    iff its reach form at one base. Six reverse arrows FALSE AS STATED at one level, each with its instance; the rest
+    OPEN. WRITTEN: highSinkV n on the odd Lucas transfers, between highSink n and twinUnb.
+  - Blocked-model filter: the one unshared input on record is the window certificate; C27 to C33 reject, C16/C17 pass
+    (F-a: 0 exceptions at j = 1..5; F-b: non-twin all-deep centers above F_k^2 exist, 386 and 20 below 10^5).
+  - FT (the keep tree is complete for deep ends) FALSE AS STATED: 7 of 8 trees in hand; level 1, n <= 3000: 157 of
+    the 169 bases without keepSink have a twin column of level >= 1 in the full reach tree R_1(n); 0 of 777
+    shortest paths are prime-kept; ends up to level 7 (n = 1660, (183707, 183709), in its own window); 561 of 777
+    in their own window; 12 bases with no deep end. Mechanism: a subproduct d of a member's gears lands on a column
+    whose other member 2 - d* carries the deep twin member (7^6 at (2600, 1); 5 * 13 * 47 at (34, 1)). Law ZS
+    WRITTEN: 3^k + 1 prime factors give a proper divisor +-1 mod N_k.
+  - The session 142 verdict stands for keepFree n; it does not transfer to highSink n read by depth.
+  - Next: DP, "no twin column of level >= k in R_k(n) implies none of level >= k + 1 in R_(k+1)(n)", gate the 12
+    level-1 bases with no deep end; pre-register first.

@@ -949,3 +949,224 @@ Instances:
   alone.
 - As pre-registered, the next object is the prime slot of a row (levelFree), read by depth. Section 11 of
   `session141.md` gives the next test.
+
+# Part 4 (session 143): the chain by strength, the blocked-model filter, C33 and the stop object of session 142
+
+Parts 1 to 3 read the constraints one at a time. Part 4 does three things first: it orders every open statement of
+the line by strength (section 11), it writes a filter that says in advance whether a converging use can work
+(section 12), and it reads C33 with the stop object of session 142 (section 13). Then it selects one idea and runs
+its first test (sections 14 and 15). The record is `session143.md`; scripts `session143a.py` and `session143b.py`.
+
+## 11. The chain by strength
+
+### 11.1 The statements
+
+Notation: base n >= 1, X = 6n, T(x) = x^3 - 3x, legs T^k(X) -+ 1, leg column m_k = T^k(X) / 6, N_k = 2 * 3^(k+1),
+F_k = N_k - 1. A column y has members 1 - 6y and 1 + 6y; `sinkCol y`: y != 0 and both members prime (K96).
+
+| statement | definition | kernel name |
+|---|---|---|
+| certFree n | for every K some k >= K with certRow n k: y != 0, both members of y below (6 * 3^k - 1)^2, 1 - 6y divides a level-k leg of n, 1 + 6y divides a level-k leg of some base | `certFree`, `certRow` (K85) |
+| windowFree | for every J some j >= J and y != 0 with 3^j \| y, both members below F_j^2, the column open (`colOpen`) | `windowFree` (K87) |
+| baseFree | for every N some n >= 1, k >= 1 and y with \|y\| > N, both members prime, 1 - 6y dividing a level-k leg of n | `baseFree` (K83) |
+| locFree n | for every J some j >= J with a prime p < F_j^2 dividing a level-j leg of n | `locFree`, `winRow` (K91) |
+| levelFree n | for every K some k >= K, k >= 1, with slotRow n k: a twin column whose member 1 - 6y divides T^k(6n) -+ 1 | `levelFree`, `slotRow` (K83) |
+| floorFree n | for every K some k >= K with floorSink n k: the leg column reaches a twin column above the floor 3^k by prime steps and mirrors (`freach`) | `floorFree`, `floorSink` (K97) |
+| keepFree n | keepSink n k for unboundedly many k: the keep tree (rows, kept steps to primes of depth >= k) holds a twin column | written, `session141.md` section 1 |
+| highSink n | for every N some k, the leg column m_k and a twin column y with creach m_k y and \|y\| > N | `highSink` (K97) |
+| reach form of highSink n | for every N some k and x != 0 with creach m_k x such that every twin column reached from x has size > N | `high_reach` (K104, this session) |
+| twinUnb | for every N a twin column y with \|y\| > N | `twinUnb` (K97) |
+| reach form of twinUnb | for every N some x != 0 all of whose reached twin columns have size >= N | `twin_iff_reach` (K97) |
+
+### 11.2 The arrows and their reverses
+
+| arrow | status | reverse | status of the reverse |
+|---|---|---|---|
+| certFree n -> levelFree n | `cert_level` (K85) | levelFree n -> certFree n | FALSE AS STATED at one level: (5, 2) has slotRow (row 28,372,247 with a prime slot) and no certRow (no row-twin below 53^2 = 2809; the twin columns reached are z = 18 by a length-2 walk and z = 4728708) |
+| certFree n -> windowFree | `cert_window` (K87) | windowFree -> certFree n | OPEN (C21: the window twins belong to some base, `window_finite` and `cert_finite` fix the order of quantifiers) |
+| windowFree -> baseFree | `window_base` (K87) | baseFree -> windowFree | OPEN |
+| certFree n -> locFree n | `cert_loc` (K91) | locFree n -> certFree n | FALSE AS STATED at one level: (1, 2), legs 7761797 = 53 * 146449 and 7761799 prime; 53 < 2809 is a window row; no certRow |
+| levelFree n -> baseFree | `level_base` (K83) | baseFree -> levelFree n | OPEN for a given n |
+| baseFree <-> unbounded twin bases n' with 3 \| n' | `base_three`, `three_base` (K83) | - | both directions PROVED |
+| levelFree n -> floorFree n | `level_floor` (K97) | floorFree n -> levelFree n | FALSE AS STATED at one level: (1, 2), floorSink true, no slotRow |
+| floorFree n -> highSink n | `floor_high` (K97) | highSink n -> floorFree n | FALSE AS STATED at one level: (34, 1), floorSink false; `leg_sink` gives a twin column in the tree, below the floor |
+| levelFree n -> highSink n | `level_high` (K97) | - | through the two above |
+| levelFree n -> keepFree n | written (session 141: a row with a prime slot is a kept walk of length 1) | keepFree n -> levelFree n | FALSE AS STATED at one level: (35, 1), keep-only base (session 142) |
+| keepFree n -> highSink n | written (session 141: a kept end has members >= F_k, `keep_gear`) | highSink n -> keepFree n | FALSE AS STATED at one level: (1, 2), floorSink true, keepSink false |
+| highSink n <-> its reach form | `high_reach` (K104) | - | PROVED both ways |
+| highSink n -> twinUnb | `high_twin` (K97) | twinUnb -> highSink n | OPEN |
+| twinUnb <-> reach form | `twin_iff_reach` (K97) | - | PROVED both ways |
+| baseFree -> twinUnb | from `base_three` (a twin base n' gives the twin column n') | twinUnb -> baseFree | OPEN (needs twin columns with 3 \| y, C11) |
+| (all n) mirrorPrime n <-> levelFree n | `mirror_iff_level` (K83) | - | PROVED both ways |
+
+"FALSE AS STATED at one level" refutes the per-level reverse at that (n, k) only; the reverse arrow between the
+"unboundedly many k" statements is OPEN in each of these rows.
+
+### 11.3 The weakest statement that still reads the tower of one base
+
+It is **highSink n** (equivalently its reach form, `high_reach`, K104).
+- It asks for: one base n; twin columns of unbounded size; each reached by creach (any divisor, any number of steps,
+  mirrors) from a leg column m_k at some level k.
+- It does not ask for: depth of the end, the level k of the end, an end inside any window, one-step reach, prime
+  steps, the end above the floor 3^k, alignment of the two legs, or any size of the twin column relative to k.
+- Every one-base statement of the chain implies it (`level_high`, `floor_high`, session 141's keepFree), and it
+  implies `twinUnb` (`high_twin`).
+
+A weaker one-base statement is written: **highSinkV n**, the same with the leg columns replaced by the columns
+V_m(6n) / 6 for every odd m (V_m the Lucas value, `lucV`, K58; V_m(6n) is a multiple of 6 for odd m). highSink n gives
+highSinkV n (m = 3^k, `level_lucas`); highSinkV n gives `twinUnb` (`high_twin` with the column V_m / 6). It reads the
+base's Lucas sequence, not only its tower; it is written, not in the kernel.
+
+## 12. The blocked-model filter (from C23 and C24)
+
+### 12.1 The blocked model
+
+BM_N: the line with every twin center above N removed (`dSet`, K93). The record gives it these properties:
+- every center above N is struck (`d_blocked`, K93);
+- it keeps every class modulo any fixed Q, with one member prime where the class allows (`d_classes`, `d_prime`,
+  K93);
+- its strikers come from no finite list (`blocker_outside`, K92).
+
+### 12.2 Inputs the blocked model shares with the line
+
+- Sh1. Residues modulo a fixed modulus Q.
+- Sh2. Depth classes modulo a fixed N_j; and depth at a growing j with no size ceiling (`tower_deep`, K89: deep
+  composite centers at every size; check F-b below).
+- Sh3. Characters of fixed numbers (C29, C30).
+- Sh4. Polynomial identities, products and pins (C5, C6).
+- Sh5. Existence of a single prime (E1, E3, E4; `twin_sink` ends of size <= N).
+- Sh6. Size labels on objects whose existence comes from Sh1 to Sh5 (`keep_gear` on an end, `aboveFloor`).
+
+### 12.3 The pass condition
+
+A law passes when it names an input outside Sh1 to Sh6 and uses it in the step that produces the twin pair, that is,
+the step that keeps every gear up to the square root out of both members.
+
+- P1. Depth at j read with both members below F_j^2: the window certificate (`prime_floor`, `regime_prime`,
+  `regime_twin_iff`, K85). C23 names depth in the window as the one growing-range law.
+- P2. An input that is not a residue at all.
+
+On the record the only input of kind P1 or P2 is the window certificate. It acts as a Pocklington certificate whose
+unit comes from the tower; to certify the partner member, the partner must also be all-deep, so it must divide a
+tower leg of some base. Hence every route to highSink n that passes the filter has window strength: its ends are
+window twins.
+
+### 12.4 Pre-registered verdicts and the check
+
+| constraint | converging use | verdict | why |
+|---|---|---|---|
+| C27 | the walk end: every column reaches a twin column | reject | Sh5: the end exists in BM_N, of size <= N |
+| C28 | floorFree n gives highSink n | reject | Sh6: the floor is a size label |
+| C29 | closed cells at the gears of X^2 - 4 | reject | Sh3 |
+| C30 | order 2 and 3^j characters at the rows | reject | Sh3 |
+| C31 | the floor split s = sigma A B | reject | Sh2 and Sh4 |
+| C32 | walk ends of every level give twinUnb | reject | Sh2 (no ceiling) |
+| C33 | keepFree n gives highSink n with ends >= F_k | reject | Sh2 and Sh6 |
+| control C16/C17 | deep at j and below F_j^2 is prime | pass | P1 |
+| control C23 | a law modulo a finite gear list | reject | Sh1 |
+
+The check fails if the filter passes one of C27 to C33 or rejects the C16/C17 control. Result: as pre-registered.
+Computations (`session143a.py`, `session143a_out.txt`):
+- F-a. j = 1..5, every column y >= 1 with 3^j | y and 6y + 1 < F_j^2: both members all-deep at j iff both prime,
+  0 exceptions (twin columns 6, 8, 14, 26, 61 at j = 1..5, listed in full). Decided by `prime_floor` and
+  `regime_prime` (K85).
+- F-b. Non-twin all-deep centers above F_k^2 exist: 386 rows for k = 1 and 20 for k = 2 with M < 10^5 (for example
+  M = 360: 359 prime, 361 = 19^2; k = 2: M = 17442, 17441 = 107 * 163, 17443 prime). Depth without its ceiling is
+  shared.
+
+## 13. C33 and the stop object of session 142
+
+### C33 (K102, K103, sessions 141 and 142) and its stop object: which primes divide a leg
+
+- **Object**: the keep tree of one base: rows of a level-k leg, kept steps to primes of depth >= k in the slot, ends
+  at twin columns of level >= k with members >= F_k. Stop object: which primes divide a leg. The base fixes the leg
+  modulo every prime q; it does not fix which q divide it.
+- **Approaches**:
+  - S141: KS1 (keepSink differs from floorSink at five level-2 trees), KS2 FALSE AS STATED (keepSink iff a row has a
+    prime slot at all 26 trees), KS3 (`keep_step`, 0 exceptions).
+  - S142 (K103): KW1 (a kept step exists iff D != 1; `pow_keep`, `shallow_single`, `slot_single`), KW2 (209 of 230
+    level-1 bases by a walk of length 1), `slot_tooth` (two teeth per deep twin column), the cross-leg step (K82).
+- **What it shows**: the keep tree is the split of the leg read at two residues (the row's column on the teeth of a
+  deep twin column; the depth class of the slot's gears). Untouched: divisors of members that are not prime, and
+  walks through primes of depth < k.
+- **Shadow**: the full reach tree R_k(n) of the leg column, the tree of highSink n itself.
+- **Ideas** (none from [L], [A] or [T]):
+  - 33a. *Complement: the blocked basin* [set algebra].
+    - (i) B_N: the primes whose closure under steps holds no twin column above N. highSink n fails iff every leg
+      prime of every level lies in one B_N. B_N is computable by recursion on size (`creach_col_le`, K66). Instances:
+      F_6 = 4373 (slot 4375 = 5^4 * 7) lies in B_1 under prime steps only, but not under all divisors
+      (625 -> 623 = 7 * 89 -> 89 -> 91 -> 13 -> (11, 13)); 853 and 23 lie in B_1.
+    - (ii) Read B_N as a set: closed under prime factors of slots; its complement holds every window twin's
+      predecessors.
+  - 33b. *Different object: the full reach tree with every divisor* [subset products, bitwise masks].
+    - (i) From a member M the tree steps to the column of every divisor d > 1 of M: 2^omega subproducts of its rows,
+      each a bit mask on the prime factors. The keep tree takes one factor of depth >= k at a time.
+    - (ii) Read the deep ends of R_k(n) by the window certificate at the end's own level (P1). This is the selection
+      (section 14).
+  - 33c. *Quantifier: all odd transfers of the base* [characters, Lucas sequence].
+    - (i) highSinkV n (section 11.3): the columns V_m(6n) / 6 for odd m in place of the tower. WRITTEN.
+    - (ii) Not taken: it widens the base's objects and passes the filter only through P1, as 33b does.
+  - 33d. *Order theory: the leg trees across levels* [order].
+    - (i) Is R_k(n) contained in R_(k+1)(n)? The legs of (n, k + 1) are the legs of (n', k) with 6n' = T(6n), so
+      the question is the tree of n against the tree of n'. Not taken.
+    - (ii) Not taken.
+
+### 13.1 The session 142 verdict on the keep tree as a route: counterpoint and adjudication
+
+- The verdict (`session142.md` section 7): keepFree n asks for the split of T^k(6n) -+ 1 with two further residue
+  conditions, so its remaining gap is the root question restated.
+- Counterpoint: the verdict reads the keep tree only. highSink n reads every divisor of every member reached, and the
+  divisors of a member are not the split of the leg: a composite subproduct of a slot's shallow gears lands on a new
+  column whose other member has its own split. If R_k(n) reaches deep twin columns that the keep tree does not, the
+  gap of highSink n read by depth is not the split of the leg.
+- Adjudication: the verdict stands for keepFree n as stated; its gap is the same object as levelFree n. It does not
+  transfer to highSink n read by depth: FT (section 15) is FALSE AS STATED, with 157 of 169 level-1 bases without
+  keepSink holding a twin column of level >= 1 in R_1(n), and 5 of the 6 level-2 trees in hand. The route moves to
+  R_k(n). Its gap is OPEN with the next test of `session143.md` section 8.
+
+## 14. The selection: the full reach tree read by the window certificate
+
+**Object, in its own coordinate.** Fix n and k. R_k(n) is every column x with creach m_k x (K66). In member terms it
+is the least set of pairs {a, 2 - a} (a = 1 mod 6) holding the leg pair and, with each pair, the pair {d*, 2 - d*} of
+every divisor d > 1 of a member (d* = +-d, d* = 1 mod 6). deepSink n k: R_k(n) holds a twin column of level >= k.
+A twin column of level v is in its own window when both members are below F_v^2; then depth alone certifies both
+members (P1).
+
+**Input the blocked model does not share**: P1, the window certificate, read at the end's own level v, not at the
+leg's level k.
+
+**What it gives.**
+- For the weakest statement: own-window deep ends of R_k(n) at unboundedly many levels give highSink n (sizes
+  >= 3^v) and windowFree (`regime_twin_iff`).
+- For levelFree n: nothing directly; levelFree n is the case of an end one step from a row.
+- For twinUnb: through `high_twin`.
+
+**Constraints and how it respects each.**
+- C21: one base, levels unbounded: the infinite form.
+- C23 and the filter: the twin-producing step is P1.
+- C27, C28: an end exists always (`twin_sink`); the selection asks for its level and window, not its existence.
+- C32: in the window a step descends (`step_down`); the deep ends are reached from above the window.
+- C33: R_k(n) contains the keep tree; FT measures what it adds.
+
+## 15. The first test (pre-registered in `session143.md` section 2.3; script `session143b.py`)
+
+FT, "deepSink n k implies keepSink n k", is FALSE AS STATED.
+- Trees in hand: 7 of 8 break: (34, 1), (2600, 1), (2, 2), (7, 2), (8, 2), (9, 2), (11, 2); (1, 2) has no twin
+  column of level >= 2 in R_2(1) (16 columns).
+- Wide check, level 1, n = 1..3000: 169 bases without keepSink; 157 have deepSink. 12 have no deep end at all: 23,
+  69, 184, 377, 422, 550, 630, 737, 856, 1078, 2353, 2675.
+- Wide check, shortest paths to the 777 deep ends (base, column): 0 prime-kept, 89 composite without a detour, 604 composite
+  with a detour, 84 detour through prime steps.
+- Wide check, levels of the deep ends: 541 at level 1, 192 at 2, 42 at 3, 1 at 4 (n = 1422, column 422172), 1 at 7 (n = 1660,
+  column 30618, (183707, 183709), in its own window). 561 of the 777 are in their own window.
+
+The two kinds, at the smallest instances:
+- Composite: (2600, 1), column 12 (71, 73). The leg row 10470763 sits at column 1745127; its other member is
+  -10470761 = -(7^6 * 89). The divisor 7^6 = 117649 is 1 mod 18 (7 has depth 0; 7^3 = 1 mod 18, `shallow_single`),
+  so its column 19608 has level 1; that column's other member is -117647 = -(71 * 1657), and 71 ends the walk.
+- Detour: (34, 1), column 12 (71, 73). The leg row 21383 (column 3564, level 4) has slot 21385 = 5 * 7 * 13 * 47,
+  every gear of depth 0 (D = 1; the keep tree stops). The divisor 3055 = 5 * 13 * 47 has depth 0; its column 509 has
+  level 0, and its other member is -3053 = -(43 * 71).
+
+In both, a subproduct d of a member's gears lands on a column whose other member 2 - d* carries a deep twin member.
+The keep tree takes no subproduct and no column of level < k.
