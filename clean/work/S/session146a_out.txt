@@ -1,0 +1,105 @@
+# Session 146, the detour (session146a.py gate)
+
+Classes in G_k = (Z/N_k)^*/{+-1} = Z/3^k, log base 5; a prime factor is printed p[class]. Every factorization complete (sympy factorint, no cap). Walks are lists of |x| classes from the leg column.
+
+### (n, k) = (34, 1)
+leg column 1414842 (level 1): 8489051 = 397[0] * 21383[0], 8489053 = 8489053[0]
+R_1(34): 24 classes, twin columns of level >= 1: 2; D_1(34): 7 classes (6, 15, 39, 66, 102, 3564, 1414842), twin columns of level >= 1: 0
+deep stops: 5; ST exceptions 0
+- stop column 66 (level 1): 395 = 5[1] * 79[2], 397 = 397[0]; class sequences [1, 2], [0]; distance in D 1; reach 4 classes, twin column of level >= 1 in it: no
+- stop column 102 (level 1): 611 = 13[1] * 47[2], 613 = 613[0]; class sequences [1, 2], [0]; distance in D 2; reach 4 classes, twin column of level >= 1 in it: no
+- stop column 15 (level 1): 89 = 89[0], 91 = 7[2] * 13[1]; class sequences [0], [1, 2]; distance in D 2; reach 3 classes, twin column of level >= 1 in it: no
+- stop column 39 (level 1): 233 = 233[0], 235 = 5[1] * 47[2]; class sequences [0], [1, 2]; distance in D 2; reach 3 classes, twin column of level >= 1 in it: no
+- stop column 6 (level 1): 35 = 5[1] * 7[2], 37 = 37[0]; class sequences [1, 2], [0]; distance in D 2; reach 2 classes, twin column of level >= 1 in it: no
+RZ: columns of level < 1 with a member of >= 3^1 prime factors: 4 members; exceptions 0
+nearest twin columns of level >= 1: [12] at distance 3; shortest walks: 1 (read: 1); RT: holds
+- walk 1414842 -> 3564 -> 509 -> 12; levels 1, 4, 0, 1; final run 1; RT holds
+    departure: column 3564 (level 4), member 21385 = 5[1] * 7[2] * 13[1] * 47[2] (class 0), divisor 3055 = 5[1] * 13[1] * 47[2] (class 1) -> column 509 (level 0)
+    return: column 509 (level 0), member 3053 = 43[2] * 71[0] (class 2, 2 prime factors), divisor 71 = 71[0] (class 0), kind prime -> column 12 (level 1): 71 = 71[0], 73 = 73[0]
+
+### (n, k) = (2, 2)
+leg column 807326802 (level 2): 4843960811 = 53[0] * 1889[0] * 48383[0], 4843960813 = 163[0] * 29717551[0]
+R_2(2): 116 classes, twin columns of level >= 2: 3; D_2(2): 13 classes (9, 27, 54, 126, 315, 1323, 6543, 8064, 16686, 427383, 4952925, 15232581, 807326802), twin columns of level >= 2: 0
+deep stops: 8; ST exceptions 0
+- stop column 8064 (level 2): 48383 = 48383[0], 48385 = 5[1] * 9677[8]; class sequences [0], [1, 8]; distance in D 1; reach 3 classes, twin column of level >= 2 in it: no
+- stop column 315 (level 2): 1889 = 1889[0], 1891 = 31[4] * 61[5]; class sequences [0], [4, 5]; distance in D 1; reach 3 classes, twin column of level >= 2 in it: no
+- stop column 9 (level 2): 53 = 53[0], 55 = 5[1] * 11[8]; class sequences [0], [1, 8]; distance in D 1; reach 3 classes, twin column of level >= 2 in it: no
+- stop column 27 (level 3): 161 = 7[5] * 23[4], 163 = 163[0]; class sequences [4, 5], [0]; distance in D 1; reach 3 classes, twin column of level >= 2 in it: no
+- stop column 1323 (level 3): 7937 = 7937[0], 7939 = 17[3] * 467[6]; class sequences [0], [3, 6]; distance in D 2; reach 6 classes, twin column of level >= 2 in it: no
+- stop column 54 (level 3): 323 = 17[3] * 19[6], 325 = 5^2[1] * 13[7]; class sequences [3, 6], [1, 1, 7]; distance in D 2; reach 6 classes, twin column of level >= 2 in it: no
+- stop column 126 (level 2): 755 = 5[1] * 151[8], 757 = 757[0]; class sequences [1, 8], [0]; distance in D 2; reach 3 classes, twin column of level >= 2 in it: no
+- stop column 6543 (level 2): 39257 = 37[3] * 1061[6], 39259 = 11[8] * 43[8] * 83[2]; class sequences [3, 6], [2, 8, 8]; distance in D 2; reach 13 classes, twin column of level >= 2 in it: no
+RZ: columns of level < 2 with a member of >= 3^2 prime factors: 0 members; exceptions 0
+nearest twin columns of level >= 2: [18, 72] at distance 3; shortest walks: 2 (read: 2); RT: holds
+- walk 807326802 -> 15232581 -> 179207 -> 18; levels 2, 2, 0, 2; final run 1; RT holds
+    departure: column 15232581 (level 2), member 91395485 = 5[1] * 17[3] * 1075241[5] (class 0), divisor 1075241 = 1075241[5] (class 5) -> column 179207 (level 0)
+    return: column 179207 (level 0), member 1075243 = 13[7] * 107[0] * 773[3] (class 1, 3 prime factors), divisor 107 = 107[0] (class 0), kind prime -> column 18 (level 2): 107 = 107[0], 109 = 109[0]
+- walk 807326802 -> 15232581 -> 3046516 -> 72; levels 2, 2, 0, 2; final run 1; RT holds
+    departure: column 15232581 (level 2), member 91395485 = 5[1] * 17[3] * 1075241[5] (class 0), divisor 18279097 = 17[3] * 1075241[5] (class 8) -> column 3046516 (level 0)
+    return: column 3046516 (level 0), member 18279095 = 5[1] * 433[0] * 8443[6] (class 7, 3 prime factors), divisor 433 = 433[0] (class 0), kind prime -> column 72 (level 2): 431 = 431[0], 433 = 433[0]
+
+### (n, k) = (7, 2)
+leg column 67433342715207 (level 2): 404600056291241 = 487[0] * 830800936943[0], 404600056291243 = 404600056291243[0]
+R_2(7): 149 classes, twin columns of level >= 2: 1; D_2(7): 3 classes (81, 138466822824, 67433342715207), twin columns of level >= 2: 0
+deep stops: 2; ST exceptions 0
+- stop column 138466822824 (level 2): 830800936943 = 830800936943[0], 830800936945 = 5[1] * 7[5] * 23737169627[3]; class sequences [0], [1, 3, 5]; distance in D 1; reach 148 classes, twin column of level >= 2 in it: yes
+- stop column 81 (level 4): 485 = 5[1] * 97[8], 487 = 487[0]; class sequences [1, 8], [0]; distance in D 1; reach 4 classes, twin column of level >= 2 in it: no
+RZ: columns of level < 2 with a member of >= 3^2 prime factors: 0 members; exceptions 0
+nearest twin columns of level >= 2: [18] at distance 8; shortest walks: 1 (read: 1); RT: holds
+- walk 67433342715207 -> 138466822824 -> 3956194938 -> 22868179 -> 4573636 -> 351818 -> 20695 -> 91 -> 18; levels 2, 2, 1, 0, 0, 0, 0, 0, 2; final run 1; RT holds
+    departure: column 138466822824 (level 2), member 830800936945 = 5[1] * 7[5] * 23737169627[3] (class 0), divisor 23737169627 = 23737169627[3] (class 3) -> column 3956194938 (level 1)
+    return: column 91 (level 0), member 545 = 5[1] * 109[0] (class 1, 2 prime factors), divisor 109 = 109[0] (class 0), kind prime -> column 18 (level 2): 107 = 107[0], 109 = 109[0]
+
+### (n, k) = (8, 2)
+leg column 224554786984008 (level 2): 1347328721904047 = 53[0] * 2377[0] * 10694697787[0], 1347328721904049 = 1347328721904049[0]
+R_2(8): 281 classes, twin columns of level >= 2: 3; D_2(8): 11 classes (9, 36, 396, 20997, 43605, 74628, 1782449631, 19524805407, 94469830452, 4236882773283, 224554786984008), twin columns of level >= 2: 0
+deep stops: 6; ST exceptions 0
+- stop column 1782449631 (level 4): 10694697785 = 5[1] * 67[7] * 179[3] * 178349[7], 10694697787 = 10694697787[0]; class sequences [1, 3, 7, 7], [0]; distance in D 1; reach 114 classes, twin column of level >= 2 in it: yes
+- stop column 396 (level 2): 2375 = 5^3[1] * 19[6], 2377 = 2377[0]; class sequences [1, 1, 1, 6], [0]; distance in D 1; reach 9 classes, twin column of level >= 2 in it: no
+- stop column 9 (level 2): 53 = 53[0], 55 = 5[1] * 11[8]; class sequences [0], [1, 8]; distance in D 1; reach 3 classes, twin column of level >= 2 in it: no
+- stop column 36 (level 2): 215 = 5[1] * 43[8], 217 = 7[5] * 31[4]; class sequences [1, 8], [4, 5]; distance in D 2; reach 4 classes, twin column of level >= 2 in it: no
+- stop column 74628 (level 3): 447767 = 349[2] * 1283[7], 447769 = 7[5] * 47[5] * 1361[8]; class sequences [2, 7], [5, 5, 8]; distance in D 3; reach 21 classes, twin column of level >= 2 in it: no
+- stop column 43605 (level 3): 261629 = 61[5] * 4289[4], 261631 = 261631[0]; class sequences [4, 5], [0]; distance in D 3; reach 7 classes, twin column of level >= 2 in it: no
+RZ: columns of level < 2 with a member of >= 3^2 prime factors: 0 members; exceptions 0
+nearest twin columns of level >= 2: [72] at distance 4; shortest walks: 1 (read: 1); RT: holds
+- walk 224554786984008 -> 4236882773283 -> 19524805407 -> 249477 -> 72; levels 2, 2, 3, 1, 2; final run 1; RT holds
+    departure: column 19524805407 (level 3), member 117148832443 = 61[5] * 349[2] * 1283[7] * 4289[4] (class 0), divisor 1496861 = 349[2] * 4289[4] (class 6) -> column 249477 (level 1)
+    return: column 249477 (level 1), member 1496863 = 23[4] * 151[8] * 431[0] (class 3, 3 prime factors), divisor 431 = 431[0] (class 0), kind prime -> column 72 (level 2): 431 = 431[0], 433 = 433[0]
+
+### (n, k) = (9, 2)
+leg column 648711329692617 (level 4): 3892267978155701 = 1440883[0] * 2701307447[0], 3892267978155703 = 3892267978155703[0]
+R_2(9): 52 classes, twin columns of level >= 2: 2; D_2(9): 5 classes (171, 234, 240147, 450217908, 648711329692617), twin columns of level >= 2: 0
+deep stops: 3; ST exceptions 0
+- stop column 450217908 (level 2): 2701307447 = 2701307447[0], 2701307449 = 4451[4] * 606899[5]; class sequences [0], [4, 5]; distance in D 1; reach 13 classes, twin column of level >= 2 in it: no
+- stop column 234 (level 2): 1403 = 23[4] * 61[5], 1405 = 5[1] * 281[8]; class sequences [4, 5], [1, 8]; distance in D 2; reach 5 classes, twin column of level >= 2 in it: no
+- stop column 171 (level 2): 1025 = 5^2[1] * 41[7], 1027 = 13[7] * 79[2]; class sequences [1, 1, 7], [2, 7]; distance in D 2; reach 8 classes, twin column of level >= 2 in it: no
+RZ: columns of level < 2 with a member of >= 3^2 prime factors: 0 members; exceptions 0
+nearest twin columns of level >= 2: [18, 45] at distance 3; shortest walks: 2 (read: 2); RT: holds
+- walk 648711329692617 -> 240147 -> 303 -> 18; levels 4, 2, 1, 2; final run 1; RT holds
+    departure: column 240147 (level 2), member 1440881 = 13[7] * 23[4] * 61[5] * 79[2] (class 0), divisor 1817 = 23[4] * 79[2] (class 6) -> column 303 (level 1)
+    return: column 303 (level 1), member 1819 = 17[3] * 107[0] (class 3, 2 prime factors), divisor 107 = 107[0] (class 0), kind prime -> column 18 (level 2): 107 = 107[0], 109 = 109[0]
+- walk 648711329692617 -> 240147 -> 18473 -> 45; levels 4, 2, 0, 2; final run 1; RT holds
+    departure: column 240147 (level 2), member 1440881 = 13[7] * 23[4] * 61[5] * 79[2] (class 0), divisor 110837 = 23[4] * 61[5] * 79[2] (class 2) -> column 18473 (level 0)
+    return: column 18473 (level 0), member 110839 = 271[0] * 409[4] (class 4, 2 prime factors), divisor 271 = 271[0] (class 0), kind prime -> column 45 (level 2): 269 = 269[0], 271 = 271[0]
+
+### (n, k) = (11, 2)
+leg column 3952269561974283 (level 2): 23713617371845697 = 3814561[0] * 6216604577[0], 23713617371845699 = 23713617371845699[0]
+R_2(11): 90 classes, twin columns of level >= 2: 1; D_2(11): 3 classes (635760, 1036100763, 3952269561974283), twin columns of level >= 2: 0
+deep stops: 2; ST exceptions 0
+- stop column 1036100763 (level 2): 6216604577 = 6216604577[0], 6216604579 = 97[8] * 64088707[1]; class sequences [0], [1, 8]; distance in D 1; reach 66 classes, twin column of level >= 2 in it: no
+- stop column 635760 (level 2): 3814559 = 7[5] * 544937[4], 3814561 = 3814561[0]; class sequences [4, 5], [0]; distance in D 1; reach 34 classes, twin column of level >= 2 in it: yes
+RZ: columns of level < 2 with a member of >= 3^2 prime factors: 0 members; exceptions 0
+nearest twin columns of level >= 2: [72] at distance 5; shortest walks: 1 (read: 1); RT: holds
+- walk 3952269561974283 -> 635760 -> 90823 -> 3949 -> 790 -> 72; levels 2, 2, 0, 0, 0, 2; final run 1; RT holds
+    departure: column 635760 (level 2), member 3814559 = 7[5] * 544937[4] (class 0), divisor 544937 = 544937[4] (class 4) -> column 90823 (level 0)
+    return: column 790 (level 0), member 4741 = 11[8] * 431[0] (class 8, 2 prime factors), divisor 431 = 431[0] (class 0), kind prime -> column 72 (level 2): 431 = 431[0], 433 = 433[0]
+
+## Summary
+| n | k | R classes | D classes | deep twins in R | in D | stops | ST exc | RZ forced members | RZ exc | distance | shortest walks | RT | return kinds |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 34 | 1 | 24 | 7 | 2 | 0 | 5 | 0 | 4 | 0 | 3 | 1 | holds | prime |
+| 2 | 2 | 116 | 13 | 3 | 0 | 8 | 0 | 0 | 0 | 3 | 2 | holds | prime |
+| 7 | 2 | 149 | 3 | 1 | 0 | 2 | 0 | 0 | 0 | 8 | 1 | holds | prime |
+| 8 | 2 | 281 | 11 | 3 | 0 | 6 | 0 | 0 | 0 | 4 | 1 | holds | prime |
+| 9 | 2 | 52 | 5 | 2 | 0 | 3 | 0 | 0 | 0 | 3 | 2 | holds | prime |
+| 11 | 2 | 90 | 3 | 1 | 0 | 2 | 0 | 0 | 0 | 5 | 1 | holds | prime |

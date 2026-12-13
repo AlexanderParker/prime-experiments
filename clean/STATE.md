@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 145).
+**S** (worked on the owner's go; records in `work/S/`, latest session 146).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1581,3 +1581,18 @@ now stands, the next test.)
     every k" implies twinUnb.
   - Next: the side bound B(L) of one leg member, read from L's split (gate: the seven trees where LA applies);
     pre-register first, with whether K50-K106 decide it.
+- 2026-12-14, session 146 (`work/S/session146.md`). The detour: leaving level k and coming back, read in the class
+  group G_k = (Z/N_k)^*/{+-1} = Z/3^k (log base 5). No kernel file.
+  - Record point: on S145, (a) "t_k exists for every k" is the open statement restated; (b) stays OPEN; the side-bound
+    test is not run.
+  - Stops (26 at the six trees (34,1), (2,2), (7,2), (8,2), (9,2), (11,2); every stop of 3,000 level-1 trees): each
+    member's class sequence is a minimal zero-sum sequence, at most 3^k factors (Law ZS, Davenport). 0 exceptions.
+  - Return law RZ: a column of level < k re-enters level >= k exactly through a class-0 divisor of a member, and must
+    when a member has >= 3^k prime factors. 0 exceptions (155,573 forced members at level 1). Partner law: on a
+    shortest walk each step leaves through the partner of the member it entered by (the cwalk step).
+  - RT (every shortest detour lands straight on the twin column) FALSE AS STATED at n = 368 and 7 more of the 97
+    level-1 bases with a deep end only by detour; every failure is a partner tail. Holds at the six trees.
+  - Filter: reject. Left: at unboundedly many k, a column of level < k in R_k(n) whose class-0 divisor or partner
+    chain lands on a twin column of level >= k (deepSink restated through the detour).
+  - Next: the partner chain of a return (gate: the eight failing level-1 bases and the six trees); pre-register
+    first, with whether K50-K106 decide it.

@@ -2246,7 +2246,13 @@
                                                                                                 PROVED: cover_tooth, miss_factor, cover_link, cover_deep, cover_free. The run below B is filled from above through
                                                                                                 teeth, opened by a partner, completed by composite divisors; B_2 = 389, 1536, 15652, 37330, 23061 (n = 23, 69,
                                                                                                 184, 377, 422). LA (each leg alone covers the run) FALSE AS STATED. Filter: reject. Left: t_k < B_k(n) at
-                                                                                                unboundedly many k; "t_k exists for every k" implies twinUnb. Next: the side bound B(L) of one leg member.
+                                                                                                unboundedly many k; "t_k exists for every k" implies twinUnb. Record point (primes-ce, S146 brief): (a), t_k exists
+                                                                                                for every k, is the open statement restated (it gives twinUnb by itself); the filter rejects covering; (b), B_k(n)
+                                                                                                outgrows t_k, stays OPEN. The side-bound test is not run.
+                                                                                              - S146, the detour (child of S144, sibling of S145; `work/S/session146.md`). OPEN.
+                                                                                                Stops: minimal zero-sum class sequences in G_k = Z/3^k (Law ZS). RZ: return through a class-0 divisor, forced at
+                                                                                                >= 3^k factors. Partner law of shortest walks (cwalk step). RT (direct return) FALSE AS STATED: n = 368 and 7 more
+                                                                                                of 97 level-1 bases, all partner tails. Filter: reject. Next: the partner chain of a return.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3420,6 +3426,10 @@
   15652, 37330, 23061; the run is filled from above by partners and composite divisors. LA FALSE AS STATED (my
   level-2 prediction refuted at all five trees). TI FALSE AS STATED (record point). Filter: reject. Verdict: S145
   OPEN. Next: the side bound B(L).
+- 2026-12-14, session 146 (`work/S/session146.md`). The detour read in G_k = Z/3^k. Stops are minimal zero-sum
+  class sequences (26 at six trees, all level-1 stops; 0 exceptions). RZ (return through a class-0 divisor, forced
+  at >= 3^k factors): 0 exceptions. Partner law of shortest walks. RT FALSE AS STATED, as predicted: 8 of 97 wide
+  bases (first 368), all partner tails. No kernel file. Filter: reject. Verdict: S146 OPEN. Next: the partner chain.
 
 ## Law register
 

@@ -217,6 +217,10 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   filled through the teeth of each column [KERNEL `cover_tooth`] and B is missed with all its proper factors in the
   tree [KERNEL `miss_factor`]. The covering route leaves t_k < B_k(n) at unboundedly many k (t_k the least twin
   column of level >= k); "t_k exists for every k" alone implies twinUnb.
+- The detour (S146): deepSink n k holds iff the deep tree D_k(n) holds a twin column of level >= k, or a column of
+  R_k(n) of level < k has a member with a divisor of class 0 in G_k = Z/3^k whose partner chain at level >= k reaches
+  a twin column [WRITTEN, S146]. The return is forced at >= 3^k prime factors (Davenport) [WRITTEN]; the twin landing
+  is not produced by it.
 
 ## 14. The constraints any law on the split must respect
 
@@ -478,4 +482,14 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
     377, 422. LA (each leg's own tree covers the run) FALSE AS STATED: (2600, 1), all five level-2 trees, 2,008 of
     2,065 level-1 bases.
   - Filter: reject (covering reaches, it makes no twin pair). Left: t_k < B_k(n) at unboundedly many k, whose part
-    "t_k exists for every k" implies twinUnb. Next test: the side bound B(L) of one leg member.
+    "t_k exists for every k" implies twinUnb. Next test: the side bound B(L) of one leg member. Record point
+    (S146 brief): (a) is the open statement restated; the side-bound test is not run; (b) stays OPEN.
+- Session 146: the detour (leaving level k and coming back), read in the class group G_k = (Z/N_k)^*/{+-1} = Z/3^k.
+  - A deep stop is a column of level >= k whose members' class sequences are minimal zero-sum sequences (at most 3^k
+    factors: Law ZS, the Davenport bound). A column of level < k re-enters level >= k exactly through a divisor of
+    class 0, and must when a member has >= 3^k prime factors (RZ, WRITTEN). On a shortest walk every step leaves a
+    column through the partner of the member it entered by (the cwalk step), so the final run of a detour is a
+    partner chain.
+  - RT (every shortest detour returns straight onto the twin column) FALSE AS STATED: n = 368 and seven more of the
+    97 level-1 bases with a deep end only by detour; all failures are partner tails (289 = 17^2, 361 = 19^2, ...).
+  - Filter: reject (classes mod N_k, products, twin existence). Next test: the partner chain of a return.
