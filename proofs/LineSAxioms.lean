@@ -105,6 +105,7 @@ import LineSK101Depth
 import LineSK102Keep
 import LineSK103Shallow
 import LineSK104Reach
+import LineSK105Deep
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1615,3 +1616,7 @@ import LineSK104Reach
 #print axioms LineS.slot_single
 #print axioms LineS.slot_tooth
 #print axioms LineS.high_reach
+
+#print axioms LineS.deep_size
+#print axioms LineS.deep_high
+#print axioms LineS.level_deep

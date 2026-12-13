@@ -203,6 +203,16 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
 [KERNEL `level_unbounded`, LineSK83Free]. The previous box with a seed twin base implies that twin bases are unbounded
 [KERNEL `succ_unbounded`, LineSK68Succ].
 
+The chain of one-base statements (S143, S144): levelFree n => keepFree n => deepFree n => highSink n => twinUnb.
+- deepFree n: for every K some k >= K with deepSink n k, the full reach tree of the leg column m_k (every column
+  y with creach m_k y, T^k(6n) = 6 m_k) holds a twin column y with 3^k | y [KERNEL `deepFree`, `deepSink`,
+  LineSK105Deep]. It asks for no window, no prime walk and no kept step.
+- deepFree n => highSink n [KERNEL `deep_high`, LineSK105Deep]: y != 0 and 3^k | y give |y| >= 3^k
+  [KERNEL `deep_size`, LineSK105Deep]. levelFree n => deepFree n [KERNEL `level_deep`, LineSK105Deep].
+- keepFree n => deepFree n [WRITTEN, S144]: a kept walk is a creach walk and a kept end has level >= k.
+- The reverses at one level are FALSE AS STATED: deepSink without keepSink at (34, 1); a twin column of size
+  >= 3^k in R_k(n) without one of level >= k at (1, 2) (S143 trees). Between the unbounded statements, OPEN.
+
 ## 14. The constraints any law on the split must respect
 
 | # | Kernel fact | Theorem, file | What a candidate law must do with it |
@@ -445,3 +455,11 @@ Strength: the box at one base implies that twin bases with 3 | n' are unbounded,
   - FT (the keep tree is complete for deep ends) FALSE AS STATED: 7 of 8 trees in hand, 157 of 169 level-1 bases.
     Next test: does a failing deepSink at level k carry to level k + 1 (gate: the 12 level-1 bases with no deep
     end)?
+- Session 144 (K105): deepFree n in the chain, and the test DP.
+  - PROVED: `deep_high` (deepFree n => highSink n), `deep_size`, `level_deep` (levelFree n => deepFree n). WRITTEN:
+    keepFree n => deepFree n. The chain levelFree n => keepFree n => deepFree n => highSink n => twinUnb.
+  - DP (no deep end at level k gives none at level k + 1) FALSE AS STATED at all 12 level-1 bases with no deep end:
+    R_2(n) holds twin columns of level >= 2 (five trees complete; n = 23: twin row 1621 | T^2(138) + 1, column 270,
+    level 3). Nine first deep ends are twin rows of the level-2 legs (C3); three are cofactor slots
+    a* (2 - b*) = (2a* - 1) +- 6x (K82 `slot_shift`, factors swapped). P2 (composite or detour only) FALSE AS STATED.
+  - Next test: TI, the tower inclusion creach m_(k+1) m_k (gate: the five complete level-2 trees).

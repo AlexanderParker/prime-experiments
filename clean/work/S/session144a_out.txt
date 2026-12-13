@@ -1,0 +1,211 @@
+# Session 144, the test DP (session144a.py)
+
+This file is the output of session144a.py with two cuts made by session144b.py: each full list of twin columns is replaced by its count per level, and every twin column of level >= 2 is listed in session144a_deep.txt.
+
+Bound per base: 300 s of wall time, checked after each class. Classes = |x| classes (x != 0); signed columns = 2 * classes + 1. Every factorization complete (sympy factorint, no cap).
+
+## Gate: the level-1 trees (session 143: 8 classes at n = 23, 12 at n = 69, no deep end at any of the 12)
+### (n, k) = (23, 1)
+leg column m_1 = 437943 (level 1); legs 2627657 = 2627657, 2627659 = 1459 * 1801
+tree complete: True; classes reached: 8; signed columns: 17; classes still queued at the stop: 0; time 0.0 s
+twin columns found: 2; of level >= 1: 0
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 2
+
+### (n, k) = (69, 1)
+leg column m_1 = 11826117 (level 2); legs 70956701 = 503 * 141067, 70956703 = 70956703
+tree complete: True; classes reached: 12; signed columns: 25; classes still queued at the stop: 0; time 0.0 s
+twin columns found: 4; of level >= 1: 0
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 4
+
+### (n, k) = (184, 1)
+leg column m_1 = 224261592 (level 1); legs 1345569551 = 89 * 15118759, 1345569553 = 1345569553
+tree complete: True; classes reached: 9; signed columns: 19; classes still queued at the stop: 0; time 0.0 s
+twin columns found: 4; of level >= 1: 0
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 4
+
+### (n, k) = (377, 1)
+leg column m_1 = 1928973657 (level 1); legs 11573841941 = 11573841941, 11573841943 = 37 * 312806539
+tree complete: True; classes reached: 9; signed columns: 19; classes still queued at the stop: 0; time 0.0 s
+twin columns found: 4; of level >= 1: 0
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 4
+
+### (n, k) = (422, 1)
+leg column m_1 = 2705450862 (level 1); legs 16232705171 = 3833 * 4234987, 16232705173 = 16232705173
+tree complete: True; classes reached: 14; signed columns: 29; classes still queued at the stop: 0; time 0.0 s
+twin columns found: 3; of level >= 1: 0
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 3
+
+### (n, k) = (550, 1)
+leg column m_1 = 5989498350 (level 1); legs 35936990099 = 35936990099, 35936990101 = 53 * 678056417
+tree complete: True; classes reached: 7; signed columns: 15; classes still queued at the stop: 0; time 0.0 s
+twin columns found: 4; of level >= 1: 0
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 4
+
+### (n, k) = (630, 1)
+leg column m_1 = 9001690110 (level 3); legs 54010140659 = 226799 * 238141, 54010140661 = 54010140661
+tree complete: True; classes reached: 10; signed columns: 21; classes still queued at the stop: 0; time 0.0 s
+twin columns found: 4; of level >= 1: 0
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 4
+
+### (n, k) = (737, 1)
+leg column m_1 = 14411357697 (level 1); legs 86468146181 = 86468146181, 86468146183 = 149381 * 578843
+tree complete: True; classes reached: 7; signed columns: 15; classes still queued at the stop: 0; time 0.0 s
+twin columns found: 4; of level >= 1: 0
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 4
+
+### (n, k) = (856, 1)
+leg column m_1 = 22579990008 (level 1); legs 135479940047 = 240139 * 564173, 135479940049 = 135479940049
+tree complete: True; classes reached: 16; signed columns: 33; classes still queued at the stop: 0; time 0.0 s
+twin columns found: 5; of level >= 1: 0
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 5
+
+### (n, k) = (1078, 1)
+leg column m_1 = 45098152638 (level 1); legs 270588915827 = 233 * 1161325819, 270588915829 = 270588915829
+tree complete: True; classes reached: 7; signed columns: 15; classes still queued at the stop: 0; time 0.0 s
+twin columns found: 3; of level >= 1: 0
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 3
+
+### (n, k) = (2353, 1)
+leg column m_1 = 468995068113 (level 1); legs 2813970408677 = 7219 * 389800583, 2813970408679 = 2813970408679
+tree complete: True; classes reached: 6; signed columns: 13; classes still queued at the stop: 0; time 0.0 s
+twin columns found: 3; of level >= 1: 0
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 3
+
+### (n, k) = (2675, 1)
+leg column m_1 = 689086679475 (level 1); legs 4134520076849 = 307 * 13467492107, 4134520076851 = 4134520076851
+tree complete: True; classes reached: 12; signed columns: 25; classes still queued at the stop: 0; time 0.0 s
+twin columns found: 3; of level >= 1: 0
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 3
+
+## DP at k + 1 = 2, the 12 bases in increasing order
+### (n, k) = (23, 2)
+leg column m_2 = 3023815354018715223 (level 2); legs 18142892124112291337 = 541 * 33535844961390557, 18142892124112291339 = 109 * 1621 * 102682635161851
+tree complete: True; classes reached: 6175; signed columns: 12351; classes still queued at the stop: 0; time 0.2 s
+twin columns found: 411; of level >= 2: 36
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 279, level 1: 96, level 2: 24, level 3: 10, level 4: 2
+first deep end found (breadth-first): column 270; kind: prime path, levels >= k; witness path from the leg column:
+  from column 3023815354018715223: members 18142892124112291337 = 541 * 33535844961390557, 18142892124112291339 = 109 * 1621 * 102682635161851
+    divisor 1621 -> column 270 (level 3), members 1619 = 1619, 1621 = 1621
+
+### (n, k) = (69, 2)
+leg column m_2 = 59542767263251258491717 (level 3); legs 357256603579507550950301 = 1783 * 200368257756313825547, 357256603579507550950303 = 1997 * 2753 * 64982436164145883
+tree complete: True; classes reached: 21792; signed columns: 43585; classes still queued at the stop: 0; time 0.8 s
+twin columns found: 1138; of level >= 2: 122
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 760, level 1: 256, level 2: 75, level 3: 36, level 4: 9, level 5: 2
+first deep end found (breadth-first): column 10830406027357647; kind: prime path, levels >= k; witness path from the leg column:
+  from column 59542767263251258491717: members 357256603579507550950301 = 1783 * 200368257756313825547, 357256603579507550950303 = 1997 * 2753 * 64982436164145883
+    divisor 64982436164145883 -> column 10830406027357647 (level 2), members 64982436164145881 = 64982436164145881, 64982436164145883 = 64982436164145883
+
+### (n, k) = (184, 2)
+leg column m_2 = 406038489252785219019535992 (level 2); legs 2436230935516711314117215951 = 107 * 109 * 208885444183890192413377, 2436230935516711314117215953 = 37529 * 2603231 * 150424181 * 165775787
+tree complete: True; classes reached: 327889; signed columns: 655779; classes still queued at the stop: 0; time 57.0 s
+twin columns found: 11489; of level >= 2: 1283
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 7630, level 1: 2576, level 2: 842, level 3: 296, level 4: 99, level 5: 32, level 6: 8, level 7: 4, level 8: 2
+first deep end found (breadth-first): column 18; kind: prime path, levels >= k; witness path from the leg column:
+  from column 406038489252785219019535992: members 2436230935516711314117215951 = 107 * 109 * 208885444183890192413377, 2436230935516711314117215953 = 37529 * 2603231 * 150424181 * 165775787
+    divisor 109 -> column 18 (level 2), members 107 = 107, 109 = 109
+
+### (n, k) = (377, 2)
+leg column m_2 = 258393384823201289488125957177 (level 2); legs 1550360308939207736928755743061 = 109 * 863 * 2878903 * 3851387 * 1486452909203, 1550360308939207736928755743063 = 53 * 215461 * 135765086492403584042111
+tree complete: True; classes reached: 1167718; signed columns: 2335437; classes still queued at the stop: 0; time 249.2 s
+twin columns found: 34698; of level >= 2: 3906
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 23143, level 1: 7649, level 2: 2603, level 3: 869, level 4: 284, level 5: 112, level 6: 23, level 7: 13, level 8: 1, level 9: 1
+first deep end found (breadth-first): column 641898; kind: prime path, levels >= k; witness path from the leg column:
+  from column 258393384823201289488125957177: members 1550360308939207736928755743061 = 109 * 863 * 2878903 * 3851387 * 1486452909203, 1550360308939207736928755743063 = 53 * 215461 * 135765086492403584042111
+    divisor 3851387 -> column 641898 (level 3), members 3851387 = 3851387, 3851389 = 3851389
+
+### (n, k) = (422, 2)
+leg column m_2 = 712888242489268072941040188822 (level 2); legs 4277329454935608437646241132931 = 2256173 * 42216774209 * 44907125732783, 4277329454935608437646241132933 = 53 * 467310979 * 172699407814272016859
+tree complete: True; classes reached: 619047; signed columns: 1238095; classes still queued at the stop: 0; time 115.3 s
+twin columns found: 19924; of level >= 2: 2179
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 13340, level 1: 4405, level 2: 1446, level 3: 484, level 4: 168, level 5: 53, level 6: 17, level 7: 8, level 8: 2, level 9: 1
+first deep end found (breadth-first): column 7036129035; kind: prime path, levels >= k; witness path from the leg column:
+  from column 712888242489268072941040188822: members 4277329454935608437646241132931 = 2256173 * 42216774209 * 44907125732783, 4277329454935608437646241132933 = 53 * 467310979 * 172699407814272016859
+    divisor 42216774209 -> column 7036129035 (level 2), members 42216774209 = 42216774209, 42216774211 = 42216774211
+
+### (n, k) = (550, 2)
+leg column m_2 = 7735241007560814542505315004950 (level 2); legs 46411446045364887255031890029699 = 107 * 433751832199671843504970934857, 46411446045364887255031890029701 = 701 * 6128783 * 10802712979000726861447
+tree complete: False; classes reached: 1272898; signed columns: 2545797; classes still queued at the stop: 162602; time 300.0 s
+twin columns found: 36594; of level >= 2: 4026
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 24467, level 1: 8101, level 2: 2668, level 3: 900, level 4: 302, level 5: 102, level 6: 34, level 7: 11, level 8: 6, level 9: 1, level 10: 1, level 14: 1
+first deep end found (breadth-first): column 18; kind: prime path, levels >= k; witness path from the leg column:
+  from column 7735241007560814542505315004950: members 46411446045364887255031890029699 = 107 * 433751832199671843504970934857, 46411446045364887255031890029701 = 701 * 6128783 * 10802712979000726861447
+    divisor 107 -> column 18 (level 2), members 107 = 107, 109 = 109
+
+### (n, k) = (630, 2)
+leg column m_2 = 26258787858944400417849534845670 (level 4); legs 157552727153666402507097209074019 = 53 * 593 * 29087552953 * 172340827979018687, 157552727153666402507097209074021 = 9829 * 16029375028351450046504955649
+tree complete: False; classes reached: 1217684; signed columns: 2435369; classes still queued at the stop: 150250; time 300.0 s
+twin columns found: 35247; of level >= 2: 3957
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 23422, level 1: 7868, level 2: 2616, level 3: 922, level 4: 282, level 5: 99, level 6: 27, level 7: 7, level 8: 2, level 9: 2
+first deep end found (breadth-first): column 28723471329836448; kind: prime path, levels >= k; witness path from the leg column:
+  from column 26258787858944400417849534845670: members 157552727153666402507097209074019 = 53 * 593 * 29087552953 * 172340827979018687, 157552727153666402507097209074021 = 9829 * 16029375028351450046504955649
+    divisor 172340827979018687 -> column 28723471329836448 (level 3), members 172340827979018687 = 172340827979018687, 172340827979018689 = 172340827979018689
+
+### (n, k) = (737, 2)
+leg column m_2 = 107749978930707028041700623650337 (level 2); legs 646499873584242168250203741902021 = 109 * 163 * 36387677918851925944177618163, 646499873584242168250203741902023 = 53 * 64776404348081 * 188311020735215611
+tree complete: False; classes reached: 1012512; signed columns: 2025025; classes still queued at the stop: 347503; time 300.0 s
+twin columns found: 28266; of level >= 2: 3088
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 18936, level 1: 6242, level 2: 2051, level 3: 710, level 4: 219, level 5: 67, level 6: 22, level 7: 14, level 8: 4, level 9: 1
+first deep end found (breadth-first): column 18; kind: prime path, levels >= k; witness path from the leg column:
+  from column 107749978930707028041700623650337: members 646499873584242168250203741902021 = 109 * 163 * 36387677918851925944177618163, 646499873584242168250203741902023 = 53 * 64776404348081 * 188311020735215611
+    divisor 109 -> column 18 (level 2), members 107 = 107, 109 = 109
+
+### (n, k) = (856, 2)
+leg column m_2 = 414451520227847403537691550928408 (level 2); legs 2486709121367084421226149305570447 = 53 * 35058853 * 618946984151 * 2162210456033, 2486709121367084421226149305570449 = 21277 * 116873108115198779020827621637
+tree complete: False; classes reached: 1060737; signed columns: 2121475; classes still queued at the stop: 426273; time 300.0 s
+twin columns found: 28965; of level >= 2: 3231
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 19386, level 1: 6348, level 2: 2124, level 3: 758, level 4: 230, level 5: 78, level 6: 25, level 7: 11, level 8: 3, level 9: 2
+first deep end found (breadth-first): column 18; kind: composite; witness path from the leg column:
+  from column 414451520227847403537691550928408: members 2486709121367084421226149305570447 = 53 * 35058853 * 618946984151 * 2162210456033, 2486709121367084421226149305570449 = 21277 * 116873108115198779020827621637
+    divisor 46919040025794045683512251048499 = 35058853 * 618946984151 * 2162210456033 -> column 7819840004299007613918708508083 (level 3), members 46919040025794045683512251048497 = 107 * 438495701175645286761796738771, 46919040025794045683512251048499 = 35058853 * 618946984151 * 2162210456033
+  from column 7819840004299007613918708508083: members 46919040025794045683512251048497 = 107 * 438495701175645286761796738771, 46919040025794045683512251048499 = 35058853 * 618946984151 * 2162210456033
+    divisor 107 -> column 18 (level 2), members 107 = 107, 109 = 109
+
+### (n, k) = (1078, 2)
+leg column m_2 = 3302012836922163040825563800832678 (level 2); legs 19812077021532978244953382804996067 = 1187 * 30300911436619 * 550837624427755939, 19812077021532978244953382804996069 = 20681 * 486323 * 7533673813 * 261473000792851
+tree complete: False; classes reached: 1259576; signed columns: 2519153; classes still queued at the stop: 288786; time 300.0 s
+twin columns found: 35426; of level >= 2: 3981
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 23691, level 1: 7754, level 2: 2635, level 3: 918, level 4: 286, level 5: 104, level 6: 24, level 7: 8, level 8: 5, level 9: 1
+first deep end found (breadth-first): column 32148; kind: composite; witness path from the leg column:
+  from column 3302012836922163040825563800832678: members 19812077021532978244953382804996067 = 1187 * 30300911436619 * 550837624427755939, 19812077021532978244953382804996069 = 20681 * 486323 * 7533673813 * 261473000792851
+    divisor 155803908126653 = 20681 * 7533673813 -> column 25967318021109 (level 2), members 155803908126653 = 20681 * 7533673813, 155803908126655 = 5 * 8599 * 18787 * 192887
+  from column 25967318021109: members 155803908126653 = 20681 * 7533673813, 155803908126655 = 5 * 8599 * 18787 * 192887
+    divisor 192887 -> column 32148 (level 2), members 192887 = 192887, 192889 = 192889
+
+### (n, k) = (2353, 2)
+leg column m_2 = 3713704364370018122565920442878275953 (level 2); legs 22282226186220108735395522657269655717 = 54163 * 79011451 * 5206739258858322496024709, 22282226186220108735395522657269655719 = 55730483 * 399821156874238982199302357693
+tree complete: False; classes reached: 1033784; signed columns: 2067569; classes still queued at the stop: 326424; time 300.0 s
+twin columns found: 28957; of level >= 2: 3199
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 19327, level 1: 6431, level 2: 2145, level 3: 726, level 4: 223, level 5: 75, level 6: 19, level 7: 6, level 8: 4, level 9: 1
+first deep end found (breadth-first): column 693; kind: composite; witness path from the leg column:
+  from column 3713704364370018122565920442878275953: members 22282226186220108735395522657269655717 = 54163 * 79011451 * 5206739258858322496024709, 22282226186220108735395522657269655719 = 55730483 * 399821156874238982199302357693
+    divisor 411392023821060663836853989942759 = 79011451 * 5206739258858322496024709 -> column 68565337303510110639475664990460 (level 2), members 411392023821060663836853989942759 = 79011451 * 5206739258858322496024709, 411392023821060663836853989942761 = 163 * 1563891673 * 1613844162181285172539
+  from column 68565337303510110639475664990460: members 411392023821060663836853989942759 = 79011451 * 5206739258858322496024709, 411392023821060663836853989942761 = 163 * 1563891673 * 1613844162181285172539
+    divisor 2523877446754973397772110367747 = 1563891673 * 1613844162181285172539 -> column 420646241125828899628685061291 (level 2), members 2523877446754973397772110367745 = 5 * 7^2 * 4157 * 117109567 * 21160687749730079, 2523877446754973397772110367747 = 1563891673 * 1613844162181285172539
+  from column 420646241125828899628685061291: members 2523877446754973397772110367745 = 5 * 7^2 * 4157 * 117109567 * 21160687749730079, 2523877446754973397772110367747 = 1563891673 * 1613844162181285172539
+    divisor 4157 -> column 693 (level 2), members 4157 = 4157, 4159 = 4159
+
+### (n, k) = (2675, 2)
+leg column m_2 = 11779424288347019473864087594430649075 (level 2); legs 70676545730082116843184525566583894449 = 70676545730082116843184525566583894449, 70676545730082116843184525566583894451 = 109 * 541 * 757 * 26909238581 * 58837507100996840387
+tree complete: False; classes reached: 924478; signed columns: 1848957; classes still queued at the stop: 490565; time 300.0 s
+twin columns found: 24104; of level >= 2: 2612
+twin columns found, count per level (the full list is cut to keep the file under 1 MB): level 0: 16131, level 1: 5361, level 2: 1701, level 3: 619, level 4: 204, level 5: 60, level 6: 19, level 7: 7, level 8: 1, level 9: 1
+first deep end found (breadth-first): column 4484873097; kind: prime path, levels >= k; witness path from the leg column:
+  from column 11779424288347019473864087594430649075: members 70676545730082116843184525566583894449 = 70676545730082116843184525566583894449, 70676545730082116843184525566583894451 = 109 * 541 * 757 * 26909238581 * 58837507100996840387
+    divisor 26909238581 -> column 4484873097 (level 3), members 26909238581 = 26909238581, 26909238583 = 26909238583
+
+## Summary
+| n | R_1(n): classes, deep ends | R_2(n) complete | classes | signed columns | twin columns | of level >= 2 | first deep end | kind | DP at n |
+|---|---|---|---|---|---|---|---|---|---|
+| 23 | 8, 0 | True | 6175 | 12351 | 411 | 36 | 270 | prime path, levels >= k | refuted |
+| 69 | 12, 0 | True | 21792 | 43585 | 1138 | 122 | 10830406027357647 | prime path, levels >= k | refuted |
+| 184 | 9, 0 | True | 327889 | 655779 | 11489 | 1283 | 18 | prime path, levels >= k | refuted |
+| 377 | 9, 0 | True | 1167718 | 2335437 | 34698 | 3906 | 641898 | prime path, levels >= k | refuted |
+| 422 | 14, 0 | True | 619047 | 1238095 | 19924 | 2179 | 7036129035 | prime path, levels >= k | refuted |
+| 550 | 7, 0 | False | 1272898 | 2545797 | 36594 | 4026 | 18 | prime path, levels >= k | refuted |
+| 630 | 10, 0 | False | 1217684 | 2435369 | 35247 | 3957 | 28723471329836448 | prime path, levels >= k | refuted |
+| 737 | 7, 0 | False | 1012512 | 2025025 | 28266 | 3088 | 18 | prime path, levels >= k | refuted |
+| 856 | 16, 0 | False | 1060737 | 2121475 | 28965 | 3231 | 18 | composite | refuted |
+| 1078 | 7, 0 | False | 1259576 | 2519153 | 35426 | 3981 | 32148 | composite | refuted |
+| 2353 | 6, 0 | False | 1033784 | 2067569 | 28957 | 3199 | 693 | composite | refuted |
+| 2675 | 12, 0 | False | 924478 | 1848957 | 24104 | 2612 | 4484873097 | prime path, levels >= k | refuted |

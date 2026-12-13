@@ -2237,6 +2237,11 @@
                                                                                             bases without keepSink reach a twin column of level >= 1 by composite subproducts or detours, 0 of 777 paths
                                                                                             prime-kept, ends to level 7 (n = 1660), 561 of 777 in their own window. Law ZS WRITTEN. Next: DP, does a failing
                                                                                             deepSink at level k carry to level k + 1 (gate: the 12 level-1 bases with no deep end).
+                                                                                            - S144, deepFree n and the test DP (child of S143; `work/S/session144.md`, `proofs/LineSK105Deep`). OPEN.
+                                                                                              PROVED: deep_high (deepFree n => highSink n), level_deep. DP (a missing deep end is carried up one level)
+                                                                                              FALSE AS STATED at all 12 gate bases: R_2(n) holds twin columns of level >= 2 (n = 23: twin row 1621, column
+                                                                                              270). Nine first ends are twin rows of the level-2 legs (C3), three cofactor slots (K82). P2 FALSE AS STATED.
+                                                                                              Next: TI, the tower inclusion creach m_(k+1) m_k.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3398,6 +3403,12 @@
   composite 89, composite with detour 604, detour 84, prime-kept 0; deep ends to level 7. The registered
   mechanism (an all-deep subproduct) is one of two kinds (FALSE AS STATED as the only one). Record points of
   session 142 applied. Verdict: S143 OPEN; the session 142 verdict stands for keepFree n only. Next: DP.
+- 2026-12-13, session 144 (`work/S/session144.md`). deepFree n (deepSink n k at unboundedly many k) placed in the
+  chain levelFree n => keepFree n => deepFree n => highSink n => twinUnb. PROVED (`proofs/LineSK105Deep`, audit
+  1406 lines, 0 errors): deep_size, deep_high, level_deep. DP FALSE AS STATED, as predicted: all 12 level-1 bases
+  without a deep end have one in R_2(n) (5 trees complete, 7 cut at 300 s with ends found); nine first ends are twin
+  rows of the level-2 legs, three are cofactor slots (K82 slot_shift with the factors swapped, a re-derivation).
+  P2 (composite or detour only) FALSE AS STATED. Verdict: S144 OPEN. Next: TI, the tower inclusion.
 
 ## Law register
 

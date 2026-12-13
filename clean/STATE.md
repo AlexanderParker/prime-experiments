@@ -4,12 +4,12 @@ Updated: 2026-12-13. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 143).
+**S** (worked on the owner's go; records in `work/S/`, latest session 144).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK104`, audited in
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK105`, audited in
   `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C34.
 - Next test: the last session note below.
 
@@ -1553,3 +1553,15 @@ now stands, the next test.)
   - The session 142 verdict stands for keepFree n; it does not transfer to highSink n read by depth.
   - Next: DP, "no twin column of level >= k in R_k(n) implies none of level >= k + 1 in R_(k+1)(n)", gate the 12
     level-1 bases with no deep end; pre-register first.
+- 2026-12-13, session 144 (`work/S/session144.md`). deepFree n in the chain, and the test DP.
+  - PROVED (`proofs/LineSK105Deep`, audit 1406 lines, 0 errors, sorryAx 0): `deep_high` (deepFree n => highSink n),
+    `deep_size`, `level_deep` (levelFree n => deepFree n). WRITTEN: keepFree n => deepFree n. The reverses next to
+    deepFree n are FALSE AS STATED at one level ((34, 1) and (1, 2)) and OPEN between the unbounded statements.
+  - DP FALSE AS STATED, as predicted: all 12 level-1 bases with no deep end in R_1(n) have a twin column of level >= 2
+    in R_2(n) (trees complete at n = 23, 69, 184, 377, 422; the other seven cut at 300 s, each with deep ends
+    found). n = 23: R_2(23) complete, 12,351 signed columns, twin row 1621 | T^2(138) + 1 (column 270, level 3).
+  - First deep ends: nine twin rows of the level-2 legs (distance 1; C3), three cofactor slots (n = 856, 1078, 2353;
+    a* (2 - b*) = (2a* - 1) +- 6x, K82 `slot_shift` with the factors swapped). P2 (composite or detour only) FALSE
+    AS STATED. Deepest end found: level 14, column 2 * 3^14, in R_2(550).
+  - Next: TI, the tower inclusion creach m_(k+1) m_k (gate: the five complete level-2 trees, k = 1); pre-register
+    first, with whether K50-K105 decide it.

@@ -973,6 +973,7 @@ F_k = N_k - 1. A column y has members 1 - 6y and 1 + 6y; `sinkCol y`: y != 0 and
 | levelFree n | for every K some k >= K, k >= 1, with slotRow n k: a twin column whose member 1 - 6y divides T^k(6n) -+ 1 | `levelFree`, `slotRow` (K83) |
 | floorFree n | for every K some k >= K with floorSink n k: the leg column reaches a twin column above the floor 3^k by prime steps and mirrors (`freach`) | `floorFree`, `floorSink` (K97) |
 | keepFree n | keepSink n k for unboundedly many k: the keep tree (rows, kept steps to primes of depth >= k) holds a twin column | written, `session141.md` section 1 |
+| deepFree n | deepSink n k for unboundedly many k: the full reach tree R_k(n) of the leg column m_k holds a twin column y with 3^k \| y (no window, no prime walk, no kept step) | `deepFree`, `deepSink` (K105, session 144) |
 | highSink n | for every N some k, the leg column m_k and a twin column y with creach m_k y and \|y\| > N | `highSink` (K97) |
 | reach form of highSink n | for every N some k and x != 0 with creach m_k x such that every twin column reached from x has size > N | `high_reach` (K104, this session) |
 | twinUnb | for every N a twin column y with \|y\| > N | `twinUnb` (K97) |
@@ -993,6 +994,9 @@ F_k = N_k - 1. A column y has members 1 - 6y and 1 + 6y; `sinkCol y`: y != 0 and
 | levelFree n -> highSink n | `level_high` (K97) | - | through the two above |
 | levelFree n -> keepFree n | written (session 141: a row with a prime slot is a kept walk of length 1) | keepFree n -> levelFree n | FALSE AS STATED at one level: (35, 1), keep-only base (session 142) |
 | keepFree n -> highSink n | written (session 141: a kept end has members >= F_k, `keep_gear`) | highSink n -> keepFree n | FALSE AS STATED at one level: (1, 2), floorSink true, keepSink false |
+| keepFree n -> deepFree n | written (session 144: a kept walk is a creach walk, and a kept end is a prime of depth >= k, so its column has level >= k, `member_level`) | deepFree n -> keepFree n | FALSE AS STATED at one level: (34, 1), deepSink true (twin columns 3 and 12 of level 1), keepSink false (session 143) |
+| levelFree n -> deepFree n | `level_deep` (K105) | - | through `int_row_column` (K83) and `leg_rows_reach` (K66) |
+| deepFree n -> highSink n | `deep_high` (K105): a twin column y of level >= k has \|y\| >= 3^k (`deep_size`) | highSink n -> deepFree n | FALSE AS STATED at one level: (1, 2), R_2(1) holds the twin column 17 (101, 103), size 17 >= 3^2, and no twin column of level >= 2 (session 143) |
 | highSink n <-> its reach form | `high_reach` (K104) | - | PROVED both ways |
 | highSink n -> twinUnb | `high_twin` (K97) | twinUnb -> highSink n | OPEN |
 | twinUnb <-> reach form | `twin_iff_reach` (K97) | - | PROVED both ways |
@@ -1011,6 +1015,11 @@ It is **highSink n** (equivalently its reach form, `high_reach`, K104).
   steps, the end above the floor 3^k, alignment of the two legs, or any size of the twin column relative to k.
 - Every one-base statement of the chain implies it (`level_high`, `floor_high`, session 141's keepFree), and it
   implies `twinUnb` (`high_twin`).
+- One rung sits between keepFree n and highSink n (record point of session 144): **deepFree n**, deep twin columns
+  (level >= k) in the full reach tree R_k(n) at unboundedly many k. It asks for no window, no prime walk and no kept
+  step. The chain: levelFree n => keepFree n => deepFree n => highSink n => twinUnb, with levelFree n => deepFree n
+  also in the kernel (`level_deep`, K105) and deepFree n => highSink n by `deep_high` (K105). Session 143 section 7's
+  "own-window deep ends at unboundedly many levels from one base" is deepFree n with the window added.
 
 A weaker one-base statement is written: **highSinkV n**, the same with the leg columns replaced by the columns
 V_m(6n) / 6 for every odd m (V_m the Lucas value, `lucV`, K58; V_m(6n) is a multiple of 6 for odd m). highSink n gives
