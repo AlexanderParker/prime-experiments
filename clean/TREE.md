@@ -2241,7 +2241,12 @@
                                                                                               PROVED: deep_high (deepFree n => highSink n), level_deep. DP (a missing deep end is carried up one level)
                                                                                               FALSE AS STATED at all 12 gate bases: R_2(n) holds twin columns of level >= 2 (n = 23: twin row 1621, column
                                                                                               270). Nine first ends are twin rows of the level-2 legs (C3), three cofactor slots (K82). P2 FALSE AS STATED.
-                                                                                              Next: TI, the tower inclusion creach m_(k+1) m_k.
+                                                                                              Next: TI, the tower inclusion creach m_(k+1) m_k. TI FALSE AS STATED (primes-ce: R_2(23), R_2(69) lack m_1).
+                                                                                              - S145, the covering bound B_k(n) of R_k(n) (child of S144; `work/S/session145.md`, `proofs/LineSK106Cover`). OPEN.
+                                                                                                PROVED: cover_tooth, miss_factor, cover_link, cover_deep, cover_free. The run below B is filled from above through
+                                                                                                teeth, opened by a partner, completed by composite divisors; B_2 = 389, 1536, 15652, 37330, 23061 (n = 23, 69,
+                                                                                                184, 377, 422). LA (each leg alone covers the run) FALSE AS STATED. Filter: reject. Left: t_k < B_k(n) at
+                                                                                                unboundedly many k; "t_k exists for every k" implies twinUnb. Next: the side bound B(L) of one leg member.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3409,6 +3414,12 @@
   without a deep end have one in R_2(n) (5 trees complete, 7 cut at 300 s with ends found); nine first ends are twin
   rows of the level-2 legs, three are cofactor slots (K82 slot_shift with the factors swapped, a re-derivation).
   P2 (composite or detour only) FALSE AS STATED. Verdict: S144 OPEN. Next: TI, the tower inclusion.
+- 2026-12-14, session 145 (`work/S/session145.md`). The covering bound B_k(n), the least size of a column R_k(n)
+  misses. PROVED (`proofs/LineSK106Cover`, audit 1411 lines, 0 errors): cover_tooth, miss_factor, cover_link,
+  cover_deep, cover_free. 25 complete trees and 3,000 level-1 trees: M1, M3, M4 0 exceptions; B_2 = 389, 1536,
+  15652, 37330, 23061; the run is filled from above by partners and composite divisors. LA FALSE AS STATED (my
+  level-2 prediction refuted at all five trees). TI FALSE AS STATED (record point). Filter: reject. Verdict: S145
+  OPEN. Next: the side bound B(L).
 
 ## Law register
 

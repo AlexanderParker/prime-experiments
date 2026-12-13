@@ -182,6 +182,10 @@ of twin columns per level are in `session144a_out.txt`. The deepest found: colum
      the center 6x by the tooth 2a* - 1 of the removed factor. This is K82's `slot_shift` with the two factors
      swapped (C12); a re-derivation, stopped here. At n = 856 the tooth and the center share the prime: a* = -53,
      2a* - 1 = -107, and 107 divides the center T^2(6n); at n = 1078 and 2353 the deep prime divides the sum only.
+   - **The deep-only tree is not complete for deep ends** (primes-ce's check, recorded in session 145). Walking each
+     tree keeping only columns of level >= k finds no twin column of level >= k at (34, 1), (2, 2), (7, 2), (8, 2),
+     (9, 2), (11, 2), where the full tree finds 2, 3, 1, 3, 2, 1; at (2600, 1), (23, 2) and (69, 2) it finds some.
+     Deep ends are reached through columns of level < k: the detours of session 143 are needed, not incidental.
 2. What the failure at level 1 does not carry. R_1(n) and R_2(n) are trees of different numbers: the legs
    T(Y) -+ 1 are fixed by Y modulo each prime (C3), not their split (C33's stop object), and every divisor d of a
    level-2 leg is +-1 mod N_2, so the first layer of R_2(n) is all deep (section 3.2). The deep ends of R_2(n) at
@@ -246,6 +250,12 @@ of twin columns per level are in `session144a_out.txt`. The deepest found: colum
   in the trees of one base (R_2(550) already holds a level-14 end). Refuted by one complete tree R_(k+1)(n) without
   m_k; gate: the five complete level-2 trees (n = 23, 69, 184, 377, 422) with k = 1. Whether K50-K105 decide TI is
   the first item of its pre-registration.
+- TI: FALSE AS STATED, decided by primes-ce's independent check after this session (record point applied in session
+  145). R_2(23) and R_2(69) are complete and do not hold the level-1 leg columns m_1 = 437943 (n = 23) and
+  m_1 = 11826117 (n = 69), so R_1(n) is not contained in R_2(n) at these two bases. TI is not run. Counterpoint: TI
+  asked for the whole level-1 tree; a weaker link (the columns of R_k(n) below a size that R_(k+1)(n) covers) is not
+  touched by these instances. Adjudication: TI as stated is refuted by two complete trees; the weaker link is the
+  object of session 145 (the covering bound).
 
 ## 9. Files
 

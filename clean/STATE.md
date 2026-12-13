@@ -1,15 +1,15 @@
 # State
 
-Updated: 2026-12-13. Updated by each working session before it ends.
+Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 144).
+**S** (worked on the owner's go; records in `work/S/`, latest session 145).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK105`, audited in
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK106`, audited in
   `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C34.
 - Next test: the last session note below.
 
@@ -442,7 +442,7 @@ now stands, the next test.)
   to `LineSK7EasyRow`, nine files, 147 theorems, each compiled alone with one thread, axioms propext,
   Classical.choice, Quot.sound or fewer): the machine as a finite object and its period, theorem A_R and A2_R,
   D, lemma K and K2 with their tails, theorems F, Z, Z_B, Z2 (with the instance forms), the conditional step B6,
-  the band identity in both teeth, (I1), (I2), (I3), C0 for q >= 101 conditional on the two Rosser–Schoenfeld
+  the band identity in both teeth, (I1), (I2), (I3), C0 for q >= 101 conditional on the two Rosserâ€“Schoenfeld
   bounds, C2 on both sides of z = 1, C3, the recursions of T and D through an easy row. Resting on computed
   counts or published bounds: the instances at large machines, C0 at q <= 97, theorem B, GF at L <= 46 and
   L <= 10, OS at L <= 58, NC at L <= 57 (ledger, section 4 of session 58). The twin line stands at
@@ -628,7 +628,7 @@ now stands, the next test.)
   lemma holds. The turn adds nothing on n*. The mirror line stands at: the real machine z_min(q) (about 1.5 sqrt q)
   has an aligned column in (t0, t0 + L2(z_min)] (OPEN; FW at z_min at one tuple). Part 2: T3 at q = 31 (FW(31)): 13
   phasings by (ii'), 22 by exact near-maximal search, 0 covers. FALSE AS STATED: the distance ordering (q = 11,
-  t = ±1); the pairwise form (q = 31, a = 0, row 7 phase 3). Next test: (K), the least row sets that force the
+  t = Â±1); the pairwise form (q = 31, a = 0, row 7 phase 3). Next test: (K), the least row sets that force the
   overlap at the 4 phasings of q = 31 with S = |U| + 1.
 - 2026-12-05, session 75 (`work/S/session75.md`). Owner's line: one alignment followed as rows are added, with no
   window condition. PROVED in the kernel (`proofs/LineSK36Life`, 8 theorems; LineSAxioms 503 in 39 files, 0
@@ -685,7 +685,7 @@ now stands, the next test.)
     v and c mod 4, with v >= 7 by argument;
   - certificates per local class (`work/S/session81.py`), 0 differences from table A;
   - B and C for every row;
-  - the 8th-power layer is cyclic octic over F_8 = Q(sqrt 2, sqrt(-D)), group C8 ⋊ (Z/8)^*;
+  - the 8th-power layer is cyclic octic over F_8 = Q(sqrt 2, sqrt(-D)), group C8 â‹Š (Z/8)^*;
   - no abelian extension of any quadratic subfield reads it; the ring class group of F_8 over Z[sqrt 2] does;
   - the 2-power tower decides a row iff u_2 != +-1; shares 215/1152 and 55/288; limit 5/27.
   Stands at step 6: construction making every u_2 = +-1 row fail an odd layer (OPEN). Next: released step 3, (K) at
@@ -1565,3 +1565,19 @@ now stands, the next test.)
     AS STATED. Deepest end found: level 14, column 2 * 3^14, in R_2(550).
   - Next: TI, the tower inclusion creach m_(k+1) m_k (gate: the five complete level-2 trees, k = 1); pre-register
     first, with whether K50-K105 decide it.
+- 2026-12-14, session 145 (`work/S/session145.md`). The covering bound B_k(n): the least size of a column the full
+  reach tree R_k(n) misses.
+  - Record points: TI FALSE AS STATED (primes-ce: R_2(23), R_2(69) complete without m_1); the deep-only tree is not
+    complete for deep ends.
+  - PROVED (`proofs/LineSK106Cover`, audit 1411 lines, 0 errors, sorryAx 0): `cover_tooth`, `miss_factor`,
+    `cover_link`, `cover_deep`, `cover_free` (deepFree n when, at unboundedly many k, a twin column of level >= k
+    lies below B_k(n)).
+  - Measured on 25 complete trees and the 3,000 level-1 trees: B_2 = 389, 1536, 15652, 37330, 23061 at n = 23, 69,
+    184, 377, 422. The run is filled from above through teeth, opened by a partner at layer 2 or 3 (the first layer
+    is deep), completed by composite divisors at layers 10 to 16; B is of prime kind or product kind. M1, M3, M4:
+    0 exceptions. LA (each leg's own tree covers the run) FALSE AS STATED at (2600, 1), all five level-2 trees and
+    2,008 of 2,065 level-1 bases.
+  - Filter: reject. Left for deepFree n by covering: t_k < B_k(n) at unboundedly many k; its part "t_k exists for
+    every k" implies twinUnb.
+  - Next: the side bound B(L) of one leg member, read from L's split (gate: the seven trees where LA applies);
+    pre-register first, with whether K50-K106 decide it.

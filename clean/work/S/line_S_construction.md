@@ -212,6 +212,11 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
 - keepFree n => deepFree n [WRITTEN, S144]: a kept walk is a creach walk and a kept end has level >= k.
 - The reverses at one level are FALSE AS STATED: deepSink without keepSink at (34, 1); a twin column of size
   >= 3^k in R_k(n) without one of level >= k at (1, 2) (S143 trees). Between the unbounded statements, OPEN.
+- The covering bound (S145): B_k(n) is the least size of a column R_k(n) misses. deepSink n k holds when a twin
+  column of level >= k lies below B_k(n) [KERNEL `cover_deep`, `cover_free`, LineSK106Cover]. The run below B is
+  filled through the teeth of each column [KERNEL `cover_tooth`] and B is missed with all its proper factors in the
+  tree [KERNEL `miss_factor`]. The covering route leaves t_k < B_k(n) at unboundedly many k (t_k the least twin
+  column of level >= k); "t_k exists for every k" alone implies twinUnb.
 
 ## 14. The constraints any law on the split must respect
 
@@ -462,4 +467,15 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
     R_2(n) holds twin columns of level >= 2 (five trees complete; n = 23: twin row 1621 | T^2(138) + 1, column 270,
     level 3). Nine first deep ends are twin rows of the level-2 legs (C3); three are cofactor slots
     a* (2 - b*) = (2a* - 1) +- 6x (K82 `slot_shift`, factors swapped). P2 (composite or detour only) FALSE AS STATED.
-  - Next test: TI, the tower inclusion creach m_(k+1) m_k (gate: the five complete level-2 trees).
+  - Next test: TI, the tower inclusion creach m_(k+1) m_k (gate: the five complete level-2 trees). TI FALSE AS
+    STATED (primes-ce: R_2(23), R_2(69) complete without m_1).
+- Session 145 (K106): the covering bound B_k(n), the least column size missed by R_k(n).
+  - PROVED: `cover_tooth` (a column is in the tree iff a tree column lies on one of its teeth), `miss_factor` (B is
+    missed with every proper factor of its members inside the tree), `cover_link`, `cover_deep`, `cover_free`
+    (deepFree n when, at unboundedly many k, a twin column of level >= k lies below B_k(n)).
+  - The run below B is filled from above by partners (the first layer is deep) and completed by composite divisors
+    deep in the walk; B is of prime kind or product kind. B_2 = 389, 1536, 15652, 37330, 23061 at n = 23, 69, 184,
+    377, 422. LA (each leg's own tree covers the run) FALSE AS STATED: (2600, 1), all five level-2 trees, 2,008 of
+    2,065 level-1 bases.
+  - Filter: reject (covering reaches, it makes no twin pair). Left: t_k < B_k(n) at unboundedly many k, whose part
+    "t_k exists for every k" implies twinUnb. Next test: the side bound B(L) of one leg member.
