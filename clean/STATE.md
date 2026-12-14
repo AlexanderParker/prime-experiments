@@ -4,12 +4,12 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 147).
+**S** (worked on the owner's go; records in `work/S/`, latest session 148).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK106`, audited in
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK107`, audited in
   `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C34.
 - Next test: the last session note below.
 
@@ -1611,3 +1611,12 @@ now stands, the next test.)
   - Next: idea 16a(i), the cube-root window on the shared centre (the BLS test with the tower factor
     F = 2 * 3^(v+1)). Run it at the out-of-window landings 192, 612, 798, 1668, 1860, 688902 and 1871130, and
     pre-register the side condition as a law on y's offset from the window edge.
+- Session 148 (`work/S/session148.md`; `unstick_S.md` section 21). Kernel: K107 `regime_two` (LineSK107Band).
+  - A divisor of a level-k leg below F_k^3 is prime or a product of two leg primes. The certificate's band.
+  - TT (WRITTEN): in the band, an all-deep member is composite iff w = y / 3^v lies on a tooth (p+ at abN + e(a + b),
+    p- at abN + (b - a)). 0 exceptions on 173 level-1 and 1097 level-2 members.
+  - FW and CW FALSE AS STATED at all seven out-of-window landings; wide, CW FALSE at 93 of 140 pairs.
+  - A walk step is a level-0 certificate: it supplies 6, at the landed member only. Walk-named level-v bases are
+    residue coincidences (landings <= 612).
+  - Next: the base on y's double tooth (S(p-) x S(p+) mod p- p+), read as a real number against the walk's objects
+    (idea 16b(ii)). Pre-register first.

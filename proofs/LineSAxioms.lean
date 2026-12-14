@@ -107,6 +107,7 @@ import LineSK103Shallow
 import LineSK104Reach
 import LineSK105Deep
 import LineSK106Cover
+import LineSK107Band
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1627,3 +1628,4 @@ import LineSK106Cover
 #print axioms LineS.cover_link
 #print axioms LineS.cover_deep
 #print axioms LineS.cover_free
+#print axioms LineS.regime_two

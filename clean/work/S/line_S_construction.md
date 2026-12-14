@@ -228,6 +228,12 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   - The second member is under a leg iff it is prime; the two base sets are joined only through the shared centre 6y.
   - A nearest deep twin need not lie in its own window: OWL FALSE AS STATED at k = 1, n = 232, 354, 2209, 2628.
     R_1(232) holds no own-window deep twin at all.
+- The cube band (S148).
+  - A divisor of a level-k leg below F_k^3 is prime or a product of two leg primes [KERNEL `regime_two`, LineSK107Band].
+  - In the band, an all-deep member is composite iff w = y / 3^v lies on a tooth: p+ at abN + e(a + b), p- at
+    abN + (b - a) [WRITTEN, S148, TT].
+  - A walk step is a level-0 certificate (d divides 6x -+ 1). The landing needs a level-v base for each member, and the
+    walk supplies one only by residue coincidence [MEASURED, S148].
 
 ## 14. The constraints any law on the split must respect
 
@@ -512,3 +518,9 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   - OWL (a nearest deep twin lies in its own window) FALSE AS STATED: n = 232, 354, 2209, 2628 of the 97 level-1
     bases. At 232 no own-window deep twin is in R_1(n) at all.
   - Next test: the cube-root window on the shared centre (idea 16a(i)) at the landings outside their own window.
+- Session 148: idea 16a tested, the shared centre read from the walk.
+  - K107 `regime_two` extends the certificate to the band F_k^3. TT is the side law on w (WRITTEN; 0 exceptions on
+    1270 all-deep members).
+  - The walk's factored part (FW) and its witnesses (CW) are FALSE AS STATED at all seven out-of-window landings.
+    The walk's step supplies 6 at the landed member only; the second member's base is supplied nowhere.
+  - Next: the base carrying both members (the double tooth), read against the walk's objects.

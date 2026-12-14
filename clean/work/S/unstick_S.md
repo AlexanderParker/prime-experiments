@@ -1300,3 +1300,29 @@ Neither idea is in the families [L], [A] or [T] of section 8.
 - The selection keeps P1 but cannot rest on the window as stated.
 - The certificate has to reach past F_v^2. Next test: idea 16a(i), the cube-root window on the shared centre, at the
   out-of-window landings 192, 612, 798, 1668, 1860, 688902 and 1871130. Its law is not decided by K50 to K106.
+## 21. Session 148: the shadow, sharpened (`session148.md`)
+
+Idea 16a was tested with the factored part of the centre read from the walk. Result:
+- The cube-root certificate in the tower's coordinate is PROVED in its core: K107 `regime_two` (a divisor of a
+  level-k leg below F_k^3 is prime or a product of two leg primes).
+- Its side law TT reads compositeness as teeth of w = y / 3^v: p+ at abN + e(a + b), p- at abN + (b - a), with
+  origin abN and the members' teeth 2a apart.
+- The walk does not supply the witness the certificate needs. CW is FALSE AS STATED at all seven out-of-window
+  landings and at 93 of 140 wide pairs; where it holds, the named base is a residue coincidence.
+
+The blocker's outline, now sharper:
+- Every step of a walk is a level-0 certificate, d dividing T^0(6x) -+ 1. It supplies the factor 6 for the member it
+  enters through, and nothing for the other member.
+- The landing needs a level-v certificate for each member: a base in S(p). The tower turns a level-0 relation into a
+  level-v one only at a level-v tower point on the member's tooth, and the walk passes none.
+- So the object outlined is **the level-v tower point on the second member's tooth**, or, for both members at once,
+  the tower point on y's double tooth (K64), whose bases are S(p-) x S(p+) modulo p- p+.
+
+Ideas:
+- 16b(ii), as pre-registered: the least base carrying both members, read as a real number against the walk's objects.
+- 21a. The lift of a level-0 certificate. Find the base x' with T^v(6x') = 6x mod d for a walk column x. This is the
+  inverse image of the walk's column under the tower, modulo the member. Read whether the lift for d also lifts for
+  the partner 2 - d* through the centre.
+  - Realisations: (i) for each landing, the set of x' mod d against the set mod p', as sets in u-coordinates;
+    (ii) the same at the double tooth.
+  - Counts if the two lifts are related by a fixed map of the u-coordinate.

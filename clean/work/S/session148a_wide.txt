@@ -1,0 +1,146 @@
+# Session 148, wide at level 1: the nearest landings of the 97 bases (session148a.py wide)
+
+140 (base, landing) pairs. CW holds at 47, FALSE at 93. FW holds at 120, FALSE at 20. Pairs with a member that has no named W1 base: 93.
+
+| n | y | v | members in band (p-, p+) | named W1 base (p-, p+) | landed d | FW | CW |
+|---|---|---|---|---|---|---|---|
+| 18 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 33 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 34 | 12 | 1 | True, True | False, False | [71] | holds | FALSE |
+| 79 | 3 | 1 | True, True | False, True | [19] | holds | FALSE |
+| 91 | 3 | 1 | True, True | False, True | [19] | holds | FALSE |
+| 91 | 12 | 1 | True, True | False, False | [73] | holds | FALSE |
+| 101 | 3 | 1 | True, True | True, True | [19] | holds | holds |
+| 101 | 12 | 1 | True, True | True, False | [73] | holds | FALSE |
+| 146 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 155 | 3 | 1 | True, True | False, False | [17] | holds | FALSE |
+| 155 | 18 | 2 | True, True | True, False | [109] | holds | FALSE |
+| 171 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 190 | 3 | 1 | True, True | True, False | [19] | holds | FALSE |
+| 232 | 192 | 1 | True, True | False, False | [1151] | holds | FALSE |
+| 329 | 45 | 2 | True, True | True, False | [271] | holds | FALSE |
+| 347 | 33 | 1 | True, True | True, True | [199] | FALSE | holds |
+| 354 | 612 | 2 | True, True | True, False | [3671] | FALSE | FALSE |
+| 354 | 1668 | 1 | False, False | False, False | [10007] | FALSE | FALSE |
+| 355 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 356 | 3 | 1 | True, True | True, False | [19] | holds | FALSE |
+| 367 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 368 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 368 | 12 | 1 | True, True | True, True | [71] | holds | holds |
+| 398 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 456 | 3 | 1 | True, True | False, True | [17] | holds | FALSE |
+| 493 | 3 | 1 | True, True | True, False | [17, 19] | holds | FALSE |
+| 510 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 520 | 3 | 1 | True, True | False, True | [17] | holds | FALSE |
+| 520 | 12 | 1 | True, True | False, True | [71] | holds | FALSE |
+| 626 | 3 | 1 | True, True | True, True | [19] | holds | holds |
+| 626 | 3762 | 2 | True, True | False, False | [22571] | FALSE | FALSE |
+| 628 | 3 | 1 | True, True | False, True | [17, 19] | holds | FALSE |
+| 716 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 725 | 3 | 1 | True, True | True, True | [19] | holds | holds |
+| 746 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 779 | 18 | 2 | True, True | True, False | [109] | holds | FALSE |
+| 784 | 18 | 2 | True, True | False, False | [107] | holds | FALSE |
+| 840 | 45 | 2 | True, True | False, False | [271] | holds | FALSE |
+| 851 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 935 | 12 | 1 | True, True | False, False | [73] | holds | FALSE |
+| 935 | 30 | 1 | True, True | False, False | [179] | holds | FALSE |
+| 946 | 3 | 1 | True, True | True, False | [19] | holds | FALSE |
+| 970 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 1064 | 12 | 1 | True, True | False, False | [71] | holds | FALSE |
+| 1064 | 147 | 1 | True, True | False, False | [883] | holds | FALSE |
+| 1140 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 1140 | 192 | 1 | True, True | False, False | [1151] | holds | FALSE |
+| 1155 | 3 | 1 | True, True | True, True | [19] | holds | holds |
+| 1184 | 3 | 1 | True, True | False, True | [17, 19] | holds | FALSE |
+| 1204 | 12 | 1 | True, True | False, False | [71] | holds | FALSE |
+| 1258 | 3 | 1 | True, True | True, False | [17] | holds | FALSE |
+| 1316 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 1316 | 18 | 2 | True, True | False, False | [107] | holds | FALSE |
+| 1345 | 33 | 1 | True, True | False, False | [197] | holds | FALSE |
+| 1388 | 3 | 1 | True, True | False, False | [17, 19] | holds | FALSE |
+| 1422 | 3 | 1 | True, True | True, False | [19] | holds | FALSE |
+| 1422 | 7140 | 1 | False, False | False, False | [42841] | FALSE | FALSE |
+| 1451 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 1451 | 12 | 1 | True, True | False, False | [71] | holds | FALSE |
+| 1485 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 1485 | 18 | 2 | True, True | False, False | [107] | holds | FALSE |
+| 1498 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 1498 | 30 | 1 | True, True | False, False | [179] | holds | FALSE |
+| 1498 | 10017 | 3 | True, True | False, False | [60101] | FALSE | FALSE |
+| 1514 | 18 | 2 | True, True | False, True | [107] | holds | FALSE |
+| 1514 | 45 | 2 | True, True | True, True | [271] | holds | holds |
+| 1553 | 45 | 2 | True, True | False, False | [271] | FALSE | FALSE |
+| 1558 | 3 | 1 | True, True | True, False | [19] | holds | FALSE |
+| 1597 | 3 | 1 | True, True | False, True | [17] | holds | FALSE |
+| 1600 | 3 | 1 | True, True | True, True | [19] | holds | holds |
+| 1600 | 688902 | 1 | False, False | False, False | [4133411] | FALSE | FALSE |
+| 1609 | 3 | 1 | True, True | True, True | [19] | holds | holds |
+| 1660 | 18 | 2 | True, True | True, False | [109] | holds | FALSE |
+| 1669 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 1703 | 3 | 1 | True, True | True, True | [19] | holds | holds |
+| 1703 | 12 | 1 | True, True | True, False | [73] | holds | FALSE |
+| 1711 | 3 | 1 | True, True | False, True | [19] | holds | FALSE |
+| 1768 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 1771 | 3 | 1 | True, True | False, True | [17] | holds | FALSE |
+| 1804 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 1888 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 1888 | 12 | 1 | True, True | False, False | [71] | holds | FALSE |
+| 1888 | 45 | 2 | True, True | False, False | [269] | FALSE | FALSE |
+| 1893 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 1893 | 12 | 1 | True, True | True, False | [71] | holds | FALSE |
+| 1893 | 612 | 2 | True, True | False, False | [3673] | FALSE | FALSE |
+| 1970 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 2013 | 33 | 1 | True, True | False, True | [199] | holds | FALSE |
+| 2047 | 3 | 1 | True, True | True, False | [17] | holds | FALSE |
+| 2047 | 18 | 2 | True, True | True, False | [109] | holds | FALSE |
+| 2047 | 270 | 3 | True, True | True, False | [1619] | FALSE | FALSE |
+| 2076 | 18 | 2 | True, True | True, True | [107] | holds | holds |
+| 2076 | 33 | 1 | True, True | False, False | [199] | holds | FALSE |
+| 2077 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 2077 | 12 | 1 | True, True | False, False | [71] | holds | FALSE |
+| 2077 | 27717 | 1 | False, False | False, False | [166303] | FALSE | FALSE |
+| 2131 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 2179 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 2179 | 12 | 1 | True, True | False, False | [71] | holds | FALSE |
+| 2179 | 18 | 2 | True, True | True, False | [107] | holds | FALSE |
+| 2204 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 2207 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 2209 | 1871130 | 1 | False, False | False, False | [11226779] | FALSE | FALSE |
+| 2224 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 2224 | 1860 | 1 | False, False | False, False | [11161] | FALSE | FALSE |
+| 2319 | 3 | 1 | True, True | True, False | [19] | holds | FALSE |
+| 2349 | 3 | 1 | True, True | False, True | [17] | holds | FALSE |
+| 2361 | 12 | 1 | True, True | True, True | [73] | holds | holds |
+| 2391 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 2412 | 3 | 1 | True, True | True, False | [17] | holds | FALSE |
+| 2412 | 30 | 1 | True, True | False, False | [179] | FALSE | FALSE |
+| 2412 | 33 | 1 | True, True | False, False | [199] | FALSE | FALSE |
+| 2412 | 45 | 2 | True, True | False, True | [269] | holds | FALSE |
+| 2448 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 2496 | 3 | 1 | True, True | False, True | [19] | holds | FALSE |
+| 2502 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 2502 | 12 | 1 | True, True | False, False | [71] | holds | FALSE |
+| 2552 | 3 | 1 | True, True | True, False | [17] | holds | FALSE |
+| 2552 | 18 | 2 | True, True | True, False | [109] | holds | FALSE |
+| 2608 | 45 | 2 | True, True | False, False | [269] | holds | FALSE |
+| 2616 | 3 | 1 | True, True | True, False | [19] | holds | FALSE |
+| 2628 | 798 | 1 | True, True | False, False | [4789] | FALSE | FALSE |
+| 2654 | 3 | 1 | True, True | False, False | [17] | holds | FALSE |
+| 2686 | 12 | 1 | True, True | False, False | [71] | holds | FALSE |
+| 2686 | 18 | 2 | True, True | False, False | [109] | holds | FALSE |
+| 2735 | 3 | 1 | True, True | True, False | [17, 19] | holds | FALSE |
+| 2778 | 3 | 1 | True, True | True, True | [17] | holds | holds |
+| 2778 | 12 | 1 | True, True | True, False | [71] | holds | FALSE |
+| 2794 | 3 | 1 | True, True | False, True | [17] | holds | FALSE |
+| 2850 | 3 | 1 | True, True | True, False | [19] | holds | FALSE |
+| 2850 | 12 | 1 | True, True | False, False | [71] | holds | FALSE |
+| 2850 | 12873 | 1 | False, False | False, False | [77239] | FALSE | FALSE |
+| 2850 | 38577 | 1 | False, False | False, False | [231463] | FALSE | FALSE |
+| 2850 | 122682 | 1 | False, False | False, False | [736091] | FALSE | FALSE |
+| 2862 | 12 | 1 | True, True | False, False | [73] | holds | FALSE |
+| 2863 | 18 | 2 | True, True | False, False | [109] | holds | FALSE |
+| 2863 | 135 | 3 | True, True | True, False | [811] | holds | FALSE |
+| 2893 | 3 | 1 | True, True | True, True | [17, 19] | holds | holds |
+| 2901 | 18 | 2 | True, True | False, False | [107, 109] | holds | FALSE |
+| 2923 | 12 | 1 | True, True | False, True | [71] | holds | FALSE |

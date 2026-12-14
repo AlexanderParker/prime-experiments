@@ -2262,6 +2262,11 @@
                                                                                                 member is under a leg iff it is prime (joined to the first only by the centre 6y). OWL (nearest deep twin in its own
                                                                                                 window) FALSE AS STATED at k = 1: n = 232, 354, 2209, 2628; at 232 R_1(n) has no own-window deep twin. Next: the
                                                                                                 cube-root window on the shared centre (16a(i)) at the out-of-window landings.
+                                                                                              - S148, the shared centre read from the walk (child of S147; `work/S/session148.md`). OPEN.
+                                                                                                K107 regime_two: a leg divisor below F_k^3 is prime or two leg primes. TT (WRITTEN): band compositeness = w on a
+                                                                                                tooth (p+ at abN + e(a+b), p- at abN + (b-a)); 0 exceptions on 1270 members. FW, CW FALSE AS STATED at all seven
+                                                                                                out-of-window landings (93 of 140 wide pairs): a walk step is a level-0 certificate (6 at d only); the second
+                                                                                                member's level-v base is supplied nowhere. Next: the base on the double tooth against the walk's objects.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3444,6 +3449,10 @@
   per member on each side. LNC: no landing member carried by the own base or a walk column (14 members). WS (K101): 0
   exceptions on 31,368 wide columns. OWL FALSE AS STATED as predicted: 232, 354, 2209, 2628 of 97 level-1 bases; OWL-
   FALSE AS STATED at 232. No kernel file. Verdict: S147 OPEN. Next: the cube-root window on the shared centre.
+- 2026-12-14, session 148 (`work/S/session148.md`). K107 regime_two (cube band of the certificate) built and audited.
+  TT, the band side law on w, 0 exceptions. FW and CW FALSE AS STATED as predicted: the walk supplies a level-0
+  certificate at the landed member only; named level-v bases are residue coincidences (landings <= 612). Verdict: S148
+  OPEN. Next: the double-tooth base against the walk.
 
 ## Law register
 
