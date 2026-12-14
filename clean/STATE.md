@@ -4,12 +4,12 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 149).
+**S** (worked on the owner's go; records in `work/S/`, latest session 150).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK107` (K108 written, build pending), audited in
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK108`, audited in
   `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C34.
 - Next test: the last session note below.
 
@@ -1620,7 +1620,7 @@ now stands, the next test.)
     residue coincidences (landings <= 612).
   - Next: the base on y's double tooth (S(p-) x S(p+) mod p- p+), read as a real number against the walk's objects
     (idea 16b(ii)). Pre-register first.
-- Session 149 (`work/S/session149.md`; `unstick_S.md` section 22). Kernel file K108 `tooth_glue_iff` (LineSK108Glue) written; its build was stopped by the host for low memory and is the first step of the next session.
+- Session 149 (`work/S/session149.md`; `unstick_S.md` section 22). Kernel: K108 `tooth_glue_iff` (LineSK108Glue), built and audited by the manager after the session's build was stopped for low memory (`session149_axioms.txt`).
   - Record point: `session148_axioms.txt` holds the manager's audit of K107 (propext, Classical.choice, Quot.sound).
   - K108: a level-v tower point on y's double tooth exists iff 1 + 6y divides a level-v right leg and 1 - 6y a
     level-v left leg, at any two bases (CRT). With T odd: iff both members are all-deep at v.
@@ -1630,3 +1630,14 @@ now stands, the next test.)
     included (60, 105, 282 = T(12)/6). The certificate (window, or band off the teeth) is what the alignment leaves.
   - Next: the aligned columns of a tower point in its band, read against the deep teeth; first the tower points
     b = 3^e and 2 * 3^e at level 1, which lie in the band of their own level 1 + e (unstick_S.md idea 22a(i)).
+- Session 150 (`work/S/session150.md`; `unstick_S.md` Part 6, section 23). No kernel file.
+  - Record point: `session149_axioms.txt` holds the manager's build and audit of K108.
+  - 22a(i) FALSE AS STATED at b = 6 (46547 = 89 * 523 not deep at level 2): depth at the tower point's own level is
+    not forced by b's 3-adic size.
+  - The partner's depth read in the tower's field K_1 = Q(theta), theta^3 = 3 theta - 1: legs are norms
+    T(X) +- 1 = N(X -+ theta); a member is all-deep iff it is a norm (up to inert cubes).
+  - The aligned cone A_1 (Q = -6ab + 3ac - 3b^2 + 3c^2 = 0) is a conic's worth of twisted towers 6y = A m^3 + B m,
+    both members deep on every line (the integer tower is one line; 6y = 3m^3 - 3m is another).
+  - EM (every level-1 twin on A_1) FALSE AS STATED at 192, 798, 1668, 1860, 688902, 1871130 and 7140, 12873, 38577,
+    122682; holds at 3, 12, 30, 33, 147, 27717.
+  - Next: EMU at 192 first: N(xi) = 6y + 1, N(eta) = 6y - 1 with xi - eta = 2 epsilon for a unit epsilon.

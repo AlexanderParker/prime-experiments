@@ -1,0 +1,23 @@
+# Session 150: EM with the widened box (session150a.py emx)
+
+Box: every real embedding of xi = X - theta between 1e-12 and p * 1e24; unit exponents i, j in -300..300.
+
+| y | solutions in the box of session150a_em.txt | solutions in the widened box | new |
+|---|---|---|---|
+| 3 | 29 | 30 | [((9, -30, 15), -17, -19)] |
+| 12 | 6 | 6 | none |
+| 30 | 6 | 6 | none |
+| 33 | 6 | 6 | none |
+| 147 | 6 | 6 | none |
+| 192 | 0 | 0 | none |
+| 282 | 6 | 6 | none |
+| 798 | 0 | 0 | none |
+| 1668 | 0 | 0 | none |
+| 1860 | 0 | 0 | none |
+| 7140 | 0 | 0 | none |
+| 12873 | 0 | 0 | none |
+| 27717 | 6 | 6 | none |
+| 38577 | 0 | 0 | none |
+| 122682 | 0 | 0 | none |
+| 688902 | 0 | 0 | none |
+| 1871130 | 0 | 0 | none |

@@ -1365,3 +1365,58 @@ Ideas:
     a b N + (b - a); the two members' teeth from one (a, b) sit 2a apart. Read the rule of their gaps from the origin.
   - (ii) The aligned columns of level v in the band (from 22a and K108) read against those teeth: a law placing an
     aligned column off every tooth would be a twin column by construction.
+
+# Part 6
+
+## 23. Session 150: the partner's depth at the landing's own level (`session150.md`)
+
+**The object.** At a landing y of level v entered through the member d, the partner p' is all-deep at v (S(p')
+non-empty). For a prime partner it holds (p' = +-1 mod N_v); the walk supplies it for neither member, and the
+sessions 147 to 149 each ended on it. K108: the double tooth is the two depths glued.
+
+**The vectors used.**
+- S146: residues and the partner chain; ST as zero-sum class sequences. Sh2, Sh4.
+- S147: the window landing; base sets; LNC. P1 in statement, unused.
+- S148: the shared centre, F(y), witnesses; the band (K107) and teeth (TT). P1 extended; W1c hits Sh1.
+- S149: the double tooth, CRT, the real angle. Sh1 + Sh6.
+- S149 idea 22a(i), the tower's own aligned columns: FALSE AS STATED at b = 6 (46547 = 89 * 523 not deep at level
+  2). Mechanism: b's 3-adic size fixes 6b modulo 3-powers, not u's place in its torus. Sh2.
+
+**The reason for failure.** Every vector reads the partner's depth as classes of its primes modulo N_v, and the walk
+fixes classes modulo other numbers.
+
+**The shadow.** The partner's depth is the existence of an element of norm p' in the tower's field
+K_v = Q(zeta_(3^(v+1)))^+ (all-deep iff norm, up to inert cubes; class number 1 at v = 1, 2). The legs are norms of
+linear elements: T^v(X) +- 1 = N(X -+ theta). So depth is a global object of the ring, and the blocker outlines **the
+pair of elements carrying the two members**, xi and eta with N(xi) = p+, N(eta) = p-.
+
+**Ideas (session numbers, since 22a, 23a name ideas of section 7).**
+- 150a. The norm form of the tower's field (selected). (i) The aligned cone A_v = {X : N(X - theta) - N(X + theta) =
+  2}; at v = 1 it is Q(X) = -6ab + 3ac - 3b^2 + 3c^2 = 0, a cone over a conic, each line an odd cubic
+  6y = A m^3 + B m with both members norms. (ii) The partner's element from the landed member's: eta = xi + 2 theta
+  up to units. Input: an element of the ring and its embedding sizes; with the window, P1 with both depths supplied.
+- 150b. The centre matrix C_y in SL2(Z) and its 3^v-th roots in the tori of the partner's primes. (i) The 3-Sylow
+  module; (ii) the global root (the tower point). Sh2. Rejected.
+- 150c. The word of the walk: the mirror start x' = c_w - s S y (K64 `mirror_center`). (i) x' a tower point;
+  (ii) x' in the tree. Sh1, Sh6, family [A]. Rejected.
+- 150d. The tooth field as a Lambert series. (i) Vanishing coefficients; (ii) non-deep teeth beside deep ones. Sh4,
+  Sh5; a re-indexing of factorization. Rejected.
+
+**The test (pre-registered in `session150.md` section 6).**
+- EM: every level-1 twin landing lies on A_1. FALSE AS STATED at 192 and at 798, 1668, 1860, 688902, 1871130, 7140,
+  12873, 38577, 122682 (no X with the embeddings of X - theta in [10^-12, p * 10^24]). Holds at 3, 12, 30, 33, 147,
+  27717.
+- What survives: the cone itself. Each line of A_1 is a twisted tower 6y = A(s, t) m^3 + B(s, t) m, B = 3(s^2 - st +
+  t^2), A = N(D(s, t)) a binary sextic, and along each line both members are deep at level 1 for every m. The
+  integer tower is one line (A = 1, B = -3); the line 1 - theta^2 gives 6y = 3m^3 - 3m, all-deep at m = 2..12, twin
+  at m = 2, 3, 4, 10.
+
+**What remains of the shadow.** The twins off the cone have member elements xi, eta that differ by no 2 theta. The
+object now outlined is **the unit relating the two member elements**: eta - xi = 2 epsilon for some unit epsilon
+(EMU), the union of the cones A_1^epsilon over the units.
+- Idea 23-i. EMU at level 1. (i) At 192 and the other nine refuting landings, search for epsilon with the two member
+  elements 2 epsilon apart (a unit equation in two unknown units). (ii) The cones A_1^epsilon as quadratic forms
+  Q_epsilon, read as a family over the unit lattice: which cone holds which twin.
+- Idea 23-ii. The cone at level 2. (i) A_2 in K_2 (degree 9): its quadratic-type condition and its twisted towers
+  of degree 9. (ii) The levels of the cone's values: a line of A_1 whose values y have level >= 2 (y = 495 on the
+  line 1 - theta^2 has level 2), read for depth at the higher level.

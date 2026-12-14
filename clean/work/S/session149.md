@@ -110,7 +110,7 @@ Sign: T is odd, so T^v(-6a) = -T^v(6a). A member under a leg of the other sign a
 needed sign at base -a. So "each member divides some level-v leg" suffices (written in one line; K108 states the
 signed form).
 
-Build status: section 11.
+Build: the session's own build was stopped by the host for low memory. The manager built `LineSK108Glue.lean` alone on one thread (exit 0, no warnings, olean written) and audited it: `iter_modEq`, `tooth_glue` and `tooth_glue_iff` each depend on axioms [propext, Classical.choice, Quot.sound] (`session149_axioms.txt`, the manager's audit). `LineSAxioms.lean` (import and three axiom lines added by the manager): exit 0, 1410 axiom lines, 0 sorryAx, 0 errors.
 
 ## 4. Scorecard
 
@@ -294,7 +294,7 @@ Constraints:
 
 | law | statement | status |
 |---|---|---|
-| TG | a level-v tower point on y's double tooth exists iff 1 + 6y divides a level-v right leg and 1 - 6y a level-v left leg (any bases) | PROVED (written proof, section 3); kernel file `LineSK108Glue.lean` written, build stopped for low memory (section 11) |
+| TG | a level-v tower point on y's double tooth exists iff 1 + 6y divides a level-v right leg and 1 - 6y a level-v left leg (any bases) | PROVED, K108 `tooth_glue_iff` (built and audited by the manager, section 3) |
 | TG-s | with T odd: iff both members of y are all-deep at v | PROVED in one line from TG (base -a), `gate_depth` and `leg_class`; written |
 | DTO | one offset delta_v, at every landing of level v, from a walk object to the least double-tooth base | FALSE AS STATED: (232, 192) and (354, 1668) at level 1; (354, 612) and (2, 18) at level 2; wide at levels 1, 2, 3 |
 | A0 | a walk object on y's double tooth | MEASURED: none at the seven; 4 of 19 control pairs, 16 of 140 wide pairs, all at y = 3, 18, 33 |
@@ -320,7 +320,7 @@ Constraints:
 
 ## 11. Files
 
-- `proofs/LineSK108Glue.lean` (K108: `iter_modEq`, `tooth_glue`, `tooth_glue_iff`). The build (`lake env lean --threads=1`) was stopped by the host for low memory before any output; it was not restarted. No olean, no `session149_axioms.txt`, and `LineSAxioms.lean` is unchanged (its import would need the olean). The build and the audit are the first step of the next session.
+- `proofs/LineSK108Glue.lean` (K108: `iter_modEq`, `tooth_glue`, `tooth_glue_iff`). The session's own build was stopped by the host for low memory; the manager built it (exit 0, no warnings, olean written) and audited it (`session149_axioms.txt`, the manager's audit: [propext, Classical.choice, Quot.sound] for all three). `LineSAxioms.lean` now imports it: exit 0, 1410 axiom lines, 0 sorryAx.
 - `session149a.py` with outputs `session149a_out.txt` and `session149a_wide.txt`; `session149b.py` with
   `session149b_out.txt`.
 - `session148_axioms.txt` (the manager's audit of K107).

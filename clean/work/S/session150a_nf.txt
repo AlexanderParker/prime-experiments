@@ -1,0 +1,9 @@
+# Session 150: setup checks of the norm form of K_1 (session150a.py nf)
+
+- N(theta) = -1, N(theta - 1) = 1, N(theta + 2) = 1; regulator of <theta, theta - 1> = 0.8492874506
+- N(X - theta) = T(X) + 1 and N(X + theta) = T(X) - 1 for X in -200..200: failures 0
+- N(X - theta) with X = a + b theta + c theta^2: a**3 + 6*a**2*c - 3*a*b**2 + 3*a*b*c + 6*a*b + 9*a*c**2 - 3*a*c - 3*a - b**3 + 3*b**2 + 3*b*c**2 - 3*b + c**3 - 3*c**2 + 1
+- D(X) = N(X - theta) - N(X + theta) = 12*a*b - 6*a*c + 6*b**2 - 6*c**2 + 2
+- Q(X) = (2 - D)/2 = Tr(theta X^#) = -6*a*b + 3*a*c - 3*b**2 + 3*c**2
+- Gram matrix of Q: [[0, -3, 3/2], [-3, -3, 0], [3/2, 0, 3]], determinant -81/4
+- numeric check Q(X) = sum theta_k * N(X)/X_k at 50 random X: 50 agree

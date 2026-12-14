@@ -2268,11 +2268,15 @@
                                                                                                 out-of-window landings (93 of 140 wide pairs): a walk step is a level-0 certificate (6 at d only); the second
                                                                                                 member's level-v base is supplied nowhere. Next: the base on the double tooth against the walk's objects.
                                                                                                 - S149, the base on y's double tooth read against the walk (child of S148; `work/S/session149.md`). OPEN.
-                                                                                                  tooth_glue_iff (PROVED; K108 file written, build pending): a level-v tower point on y's double tooth exists iff each member lies under a level-v leg of
+                                                                                                  K108 tooth_glue_iff (built and audited by the manager): a level-v tower point on y's double tooth exists iff each member lies under a level-v leg of
                                                                                                   its sign (CRT); the alignment of a left leg with a right leg at y is the two depths, forced at every deep column,
                                                                                                   composite members included (60, 105, 282 = T(12)/6). DTO (fixed offset from a walk object to the least
                                                                                                   double-tooth base) FALSE AS STATED at levels 1, 2, 3; the least base is a function of y alone. Next: the aligned
                                                                                                   columns of a tower point in its band against the deep teeth (unstick_S.md section 22).
+                                                                                                  - S150, the partner's depth read as a norm from the tower's field (child of S149; `work/S/session150.md`). OPEN.
+                                                                                                    22a(i) FALSE AS STATED at b = 6. Legs are norms N(X -+ theta) in Q(theta); all-deep = norm. The aligned cone A_1
+                                                                                                    (Q = 0, a conic's worth of twisted towers 6y = A m^3 + B m, both members deep on every line). EM (every level-1
+                                                                                                    twin on A_1) FALSE AS STATED at 192 and nine more; holds at 3, 12, 30, 33, 147, 27717. Next: EMU (unit shift).
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3459,11 +3463,15 @@
   TT, the band side law on w, 0 exceptions. FW and CW FALSE AS STATED as predicted: the walk supplies a level-0
   certificate at the landed member only; named level-v bases are residue coincidences (landings <= 612). Verdict: S148
   OPEN. Next: the double-tooth base against the walk.
-- 2026-12-14, session 149 (`work/S/session149.md`). tooth_glue_iff PROVED, K108 file written, build stopped for low memory (the double tooth glued from the two members'
+- 2026-12-14, session 149 (`work/S/session149.md`). K108 tooth_glue_iff, built and audited by the manager after the session's build was stopped for low memory (the double tooth glued from the two members'
   legs). DTO FALSE AS STATED as predicted at levels 1, 2, 3: the least double-tooth base is fixed by the members'
   residues; walk objects on the double tooth only at y = 3, 18, 33. Alignments of the two legs are forced at every deep
   column, composite members included; the certificate is what remains. Verdict: S149 OPEN. Next: aligned columns in
   the band against the deep teeth.
+- 2026-12-14, session 150 (`work/S/session150.md`; unstick_S.md Part 6). Selection round on the partner's depth. 22a(i)
+  FALSE AS STATED at b = 6. Selected: the norm form of Q(theta) (legs = norms of X -+ theta). The aligned cone A_1 is a
+  conic's worth of twisted towers with both members deep. EM FALSE AS STATED as predicted (192 first). No kernel file.
+  Verdict: S150 OPEN. Next: EMU.
 
 ## Law register
 

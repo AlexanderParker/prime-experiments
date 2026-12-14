@@ -236,13 +236,21 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
     walk supplies one only by residue coincidence [MEASURED, S148].
 - The double tooth (S149).
   - A level-v tower point on y's double tooth exists iff 1 + 6y divides a level-v right leg and 1 - 6y a level-v
-    left leg, at any two bases [PROVED, S149; kernel file LineSK108Glue written, build pending]; with T odd, iff both members are
+    left leg, at any two bases [KERNEL `tooth_glue_iff`, LineSK108Glue]; with T odd, iff both members are
     all-deep at v [WRITTEN, S149]. The alignment of a left leg with a right leg at y is the two depths, glued.
   - Alignments are forced at every deep column of every level, including columns with a composite member (60, 105,
     282 = T(12)/6) [MEASURED, S149]. The aligned pair is twin iff certified: in the window, or in the band off the
     teeth.
   - The least double-tooth base is a function of y alone; no offset from a walk object is common to two landings
     (DTO FALSE AS STATED, S149).
+- The norm form of the tower's field (S150).
+  - At level 1, T(X) + 1 = N(X - theta) and T(X) - 1 = N(X + theta) in K_1 = Q(theta), theta^3 = 3 theta - 1; a member
+    is all-deep at 1 iff it is a norm, up to inert cubes [PROVED, S150, NF; splitting and class number 1 are prior art].
+  - The aligned cone A_1: N(X - theta) - N(X + theta) = 2 - 2 Q(X), Q = -6ab + 3ac - 3b^2 + 3c^2. Each line X = m D(s, t)
+    is a twisted tower 6y = A m^3 + B m whose two members are norms for every m [PROVED, S150, AC]. The integer tower
+    is the line D = 1.
+  - Not every level-1 twin is on A_1: EM FALSE AS STATED at 192, 798, 1668, 1860, 688902, 1871130 and four wide
+    landings [S150].
 
 ## 14. The constraints any law on the split must respect
 
@@ -534,8 +542,13 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
     The walk's step supplies 6 at the landed member only; the second member's base is supplied nowhere.
   - Next: the base carrying both members (the double tooth), read against the walk's objects.
 - Session 149: idea 16b(ii) tested, the base on y's double tooth read against the walk.
-  - `tooth_glue_iff` (PROVED; kernel file LineSK108Glue written, build pending): the double tooth is glued from the two members' legs (Chinese remainder theorem).
+  - K108 `tooth_glue_iff`: the double tooth is glued from the two members' legs (Chinese remainder theorem).
   - DTO FALSE AS STATED at levels 1, 2 and 3: the least double-tooth base is fixed by the residues of the members.
   - Alignments of the two legs are forced at every deep column; the certificate (window or band off the teeth) is
     what remains.
   - Next: the aligned columns of a tower point in its band, read against the deep teeth (unstick_S.md section 22).
+- Session 150: selection round on the partner's depth (unstick_S.md Part 6, section 23).
+  - 22a(i) FALSE AS STATED at b = 6. The partner's depth read as a norm from the tower's field; the aligned cone A_1
+    is a conic's worth of twisted towers with both members deep.
+  - EM (every level-1 twin on A_1) FALSE AS STATED at 192 and nine more landings; holds at 3, 12, 30, 33, 147, 27717.
+  - Next: EMU, the two member elements 2 epsilon apart for a unit epsilon.
