@@ -2280,6 +2280,9 @@
                                                                                                     - S151, the aligned set at level 2 and the window cone law (child of S150; `work/S/session151.md`). OPEN.
                                                                                                       K109 deep_window_twin (EW <=). EW (=>) MEASURED at v = 1, 2 (every window twin of level >= v on A_v).
                                                                                                       Twisted tower S^v (S = 3x^3 - 3x) gives both depths at every level. Next: EW (=>) at v = 3.
+                                                                                                      - S152, lines inside A_v through the window points (child of S151; `work/S/session152.md`). OPEN.
+                                                                                                        LCR; LA1 (level 1: lines only through 0, window = rulings T, S, 7-line). LR FALSE AS STATED at v = 2
+                                                                                                        (no line through any searched window point). LMAP for X in O_1. Next: conics inside A_2.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3478,6 +3481,10 @@
 - 2026-12-14, session 151 (`work/S/session151.md`). A_2 built in K_2: D = N(1 - Z) + N(1 + Z). K109 deep_window_twin
   (built and audited). EW (=>) held at v = 1 and 2 for every window twin of level >= v; 18, 45 are on A_1 outside the
   manager's box. LIN found the twisted tower S^2; S3T written for every v. Verdict: S151 OPEN. Next: EW at v = 3.
+- 2026-12-14, session 152 (`work/S/session152.md`). Lines inside A_v. LCR (line criterion), LA1 (level 1: every line
+  through 0; window covered by T, S and the 7-line 3m(m^2 - 7), which also carries 18, 45, 333 of level 2). LR FALSE AS
+  STATED at v = 2 as predicted: no line through any of 104 searched window points; L20 0 of 2698. LMAP proved. No
+  kernel file. Verdict: S152 OPEN. Next: conics inside A_2.
 
 ## Law register
 

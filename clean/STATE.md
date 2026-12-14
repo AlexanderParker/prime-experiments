@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 151).
+**S** (worked on the owner's go; records in `work/S/`, latest session 152).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1648,3 +1648,12 @@ now stands, the next test.)
     33, 45) and v = 2 (18, 45, 72, 135, 270, 333, 378, 432); every non-twin window point has a member divisible by 3.
   - The twisted tower S(x) = 3x^3 - 3x: S^v(m) -+ 1 are norms from K_v for every v, m (written). Level 2: twin 186588 at m = 3.
   - Next: EW (=>) at v = 3 (window 25921, K_3 of degree 27).
+- Session 152 (`work/S/session152.md`; `unstick_S.md` section 25). No kernel file. Record: the manager added K109 to
+  LineSAxioms.lean (1413 lines, 0 sorryAx).
+  - Lines in A_v: r, s = r - 2/V with equal characteristic polynomials except the constant (LCR).
+  - Level 1: lines only through 0 (LA1); window = rulings T (3, 33), S (3, 12, 30), 7-line 3m(m^2 - 7) (3, 18, 45;
+    also 87, 147, 333, 465).
+  - Level 2: 0 of 2698 window points on a line through 0; no line through any of 104 searched window points (LR FALSE
+    AS STATED at v = 2, all eight columns). 18, 45, 135, 333 lie on A_1; 72, 270, 378, 432 not in the twist box.
+  - LMAP: N_2(X -+ theta_2) = N_1(T(X) -+ theta_1) for X in O_1; no window point lies in O_1.
+  - Next: conics inside A_2 through a window point.

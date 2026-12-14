@@ -1441,3 +1441,30 @@ below F_v^2**: both elements close to the unit lattice in every one of the 3^v e
   mixed tower of level a + b and its values, with both depths supplied by the norm form at level a + b.
 - Constraints: C23 (the size step at growing v), K85, K107 (the certificate at its level), K109, S150's EM refutation
   (the alignment fails outside the window at level 1).
+
+## 25. Session 152: lines inside A_v through the window points (`session152.md`)
+
+**The object.** A line inside A_v through a window point X_0: a direction D with X_0 + mD in A_v for every m, whose
+members c(m) -+ 1 are then both deep for every m, offset from X_0. In its own coordinate: two elements r and
+s = r - 2/V of K_v whose characteristic polynomials agree except in the constant term (LCR).
+
+**The vectors used.** S152: exact search of directions through level-2 window points (96 points, V in [-2, 2]^9; 8
+points, V in [-3, 3]^9; gate on the towers passed). The relative norm K_2 -> K_1 (manager). The level map T on O_1
+(LMAP). The level-1 rulings (LA1).
+
+**The reason for failure.** At level 1 the aligned set is a quadric cone and every point has its ruling; at level 2 a
+line through a point needs eight equations on eight free directions, and the window points have none in the boxes. The
+level map T and the relative norm move the towers and miss the window.
+
+**The shadow.** The window points of A_2 sit on A_2 with no linear family through them. The object outlined is **the
+lowest-degree curve inside A_2 through a window point**, or else a family not inside A_2 but carried by a map between
+levels: the 7-line of level 1 (3m(m^2 - 7)) reaches 18, 45, 333 of the level-2 window.
+- Idea 25-i. Conics inside A_2. (i) Z_0 + mV + m^2 U with D constant in m: 16 conditions on 18 coordinates, a family of
+  conics through each point over C; search U, V in a box through one point per column. (ii) Twisted cubic curves of
+  the form Z(m) = P(m) theta-linear in the towers' W, i.e. curves through the window points that pass through a tower
+  point, read as a deformation of T^2 or S^2.
+- Idea 25-ii. Rulings of A_1 read at level 2. (i) The rulings of A_1 whose cubic has level >= 2 columns (9 | c(m)/6 at
+  m in fixed classes mod 9, as for the 7-line at m = 0, +-4): the members are then +-1 mod 27, split in K_2; read the
+  level-2 points of those columns and whether they form a family on A_2 (a map from A_1 to A_2 on those classes).
+  (ii) The ruling through each level-1 point of 135 and 333 and the classes m mod 9 where it climbs to level 2.
+- Constraints: LA1 (lines free only at level 1), LMAP (the level map keeps T-images only), L20, C23, K109.

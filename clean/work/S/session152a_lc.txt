@@ -1,0 +1,10 @@
+# Session 152: LC on the towers (session152a.py lc)
+
+- v = 1, line T through Z_0 = 0 W: D(m) = 2; char. polys of r, s equal except the constant: True (constants 1, -1)
+- v = 1, line T through Z_0 = 2 W: D(m) = 2; char. polys of r, s equal except the constant: True (constants 3, 1)
+- v = 1, line S through Z_0 = 0 W: D(m) = 2; char. polys of r, s equal except the constant: True (constants 1, -1)
+- v = 1, line S through Z_0 = 2 W: D(m) = 2; char. polys of r, s equal except the constant: True (constants 3, 1)
+- v = 2, line T through Z_0 = 0 W: D(m) = 2; char. polys of r, s equal except the constant: True (constants 1, -1)
+- v = 2, line T through Z_0 = 2 W: D(m) = 2; char. polys of r, s equal except the constant: True (constants 3, 1)
+- v = 2, line S through Z_0 = 0 W: D(m) = 2; char. polys of r, s equal except the constant: True (constants -1/81, 1/81)
+- v = 2, line S through Z_0 = 2 W: D(m) = 2; char. polys of r, s equal except the constant: True (constants 17441/81, 17443/81)

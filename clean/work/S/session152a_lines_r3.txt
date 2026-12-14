@@ -1,0 +1,17 @@
+# Session 152: lines inside A_2 through level-2 window points (session152a.py lines r3)
+
+Columns: [18, 45, 72, 135, 270, 333, 378, 432]. Points per column: up to 1 (smallest max |z_i|). Directions: V in [-3, 3]^9 (40353607).
+Filter: D(Z_0 + kV) = 2 for k = +-1 (relative tolerance 1e-7), then k = +-2, +-3, +-4; exact check of D(Z_0 + mV) = 2 as a polynomial in m.
+
+| y | level | Z_0 (c-basis) | float candidates | exact lines (V, up to sign) |
+|---|---|---|---|---|
+| 18 | 2 | [0, 0, 0, 1, 1, 0, 0, -1, -1] | 0 | none |
+| 45 | 2 | [0, -1, 1, 0, 1, -1, 1, -1, 0] | 0 | none |
+| 72 | 2 | [-2, -1, 0, 1, 1, 0, -1, 0, -2] | 0 | none |
+| 135 | 3 | [-1, -1, 1, 0, 1, -1, 0, 0, -1] | 0 | none |
+| 270 | 3 | [-1, 0, -1, -1, 0, 0, 0, 0, -2] | 0 | none |
+| 333 | 2 | [-1, 0, 1, 0, -2, 1, 1, -2, 0] | 0 | none |
+| 378 | 3 | [2, 1, 1, 1, 0, -2, -1, 0, -1] | 0 | none |
+| 432 | 3 | [1, -2, 1, 1, 3, 0, 1, -3, 0] | 0 | none |
+
+No line inside A_2 through any searched point with V in the box.

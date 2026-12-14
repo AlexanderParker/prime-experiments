@@ -324,3 +324,5 @@ point with |z_0| <= 3 was not separated in this run.
 - `session151a.py` (modes form, lin, v1, box2, twist2, lines) with `session151a_form.txt`, `_lin.txt`, `_v1.txt`,
   `_box2.txt`, `_gens2.txt` (generators of norm p in the box, for the twist mode), `_lines.txt`.
 - `proofs/LineSK109Window.lean` (K109), `session151_axioms.txt`.
+- Record (S152): the manager rebuilt `LineSK109Window.lean` (exit 0, no messages), added `import LineSK109Window` and
+  the three `#print axioms` lines to `LineSAxioms.lean`, and rebuilt it: exit 0, 1413 axiom lines, 0 sorryAx.

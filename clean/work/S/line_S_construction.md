@@ -257,6 +257,14 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   - EW (=>): every twin column of level >= v below F_v^2 is a point of A_v [MEASURED, v = 1 and 2, 0 exceptions, S151].
   - The twisted tower: S(x) = 3x^3 - 3x; S^v(m) -+ 1 = N(m theta W_v -+ theta) for every v, m; both members all-deep at
     level v [PROVED, S151, S3T, written]. A_v holds the two lines T^v and S^v through 0.
+- Lines inside A_v (S152).
+  - A line Z_0 + mV lies in A_v iff r = (1 - Z_0)/V and s = r - 2/V have equal characteristic polynomials except the
+    constant term [PROVED, S152, LCR, written].
+  - Level 1: every line of A_1 passes through 0 and every point has one; the window is covered by T, S and the 7-line
+    3m(m^2 - 7) [PROVED, S152, LA1]. Level 2: no line through any level-2 window point in the searched boxes
+    [LR FALSE AS STATED at v = 2, S152]; none of the 2698 window points is on a line through 0 [L20, MEASURED].
+  - The level map: for X in O_1, N_2(X -+ theta_2) = N_1(T(X) -+ theta_1) [PROVED, S152, LMAP]; it carries the towers,
+    not the window.
 
 ## 14. The constraints any law on the split must respect
 
@@ -560,3 +568,5 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   - Next: EMU, the two member elements 2 epsilon apart for a unit epsilon.
 - Session 151: the aligned set A_2; K109 `deep_window_twin`; EW (=>) measured at v = 1, 2; the twisted tower S^v.
   Next: EW (=>) at v = 3.
+- Session 152: lines inside A_v; LA1 at level 1, LR FALSE AS STATED at level 2; LMAP. Next: conics inside A_2
+  through a window point (unstick_S.md section 25).

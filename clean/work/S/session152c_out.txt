@@ -1,0 +1,17 @@
+# Session 152: the level map LM (session152c.py)
+
+- theta_1 = T(theta_2) in the c-basis of K_2: [0, 0, 0, 1, 0, 0, 0, 0, 0]
+- N_2(X -+ theta_2) = N_1(T(X) -+ theta_1) at 10 random X in O_1 (coordinates in [-9, 9]): failures 0
+- level-2 window points (S151 box, 2698) with X in O_1 (c-coordinates of X only at 0, 3, 6): 0 []
+
+| Y on A_1 (X-coordinates, power basis) | members | X in O_1 with T(X) = Y |
+|---|---|---|
+| (3, 0, 0) | (19, 17) | none |
+| (3, 0, -3) | (73, 71) | none |
+| (4, 0, -4) | (181, 179) | none |
+| (6, 0, 0) | (199, 197) | none |
+| (12, -40, 20) | (-107, -109) | none |
+| (2, 0, -2) | (19, 17) | none |
+| (15, -50, 25) | (-269, -271) | none |
+| (16, -35, -21) | (-809, -811) | none |
+| (-72, 9, 27) | (-1997, -1999) | none |

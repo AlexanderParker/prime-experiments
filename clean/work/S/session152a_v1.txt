@@ -1,0 +1,150 @@
+# Session 152: level 1, the lines through the window points (session152a.py v1)
+
+Box: Z in [-30, 30]^3 (c-basis), plus the point Z = (-35, 25, -15) of 45 (S151 unit twist). All window points of A_1 (both members below 289).
+
+| members | y | Z_0 | line through 0: Z_0 = g W | c(m) = -(e_1 m + e_3 m^3) of W | twins on the line, |m| <= 12 |
+|---|---|---|---|---|---|
+| 19, 17 | 3 | [21, -9, -24] | g = 3, W = [7, -3, -8], e_2 = 0 | 3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 17, 19 | 3 | [14, -6, -16] | g = 2, W = [7, -3, -8], e_2 = 0 | 3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 17, 19 | 3 | [-21, -24, -15] | g = 3, W = [-7, -8, -5], e_2 = 0 | -3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 107, 109 | 18 | [-28, 20, -12] | g = 4, W = [-7, 5, -3], e_2 = 0 | -3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 19, 17 | 3 | [-14, -16, -10] | g = 2, W = [-7, -8, -5], e_2 = 0 | -3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 17, 19 | 3 | [-21, 15, -9] | g = 3, W = [-7, 5, -3], e_2 = 0 | -3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 269, 267 | None | [7, -5, -8] | g = 1, W = [7, -5, -8], e_2 = 0 | m*(289*m**2 - 21) | m = 6: y = 10383 (level 1, beyond); m = 12: y = 83190 (level 1, beyond) |
+| 17, 19 | 3 | [7, -3, -8] | g = 1, W = [7, -3, -8], e_2 = 0 | 3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 197, 199 | 33 | [-6, -6, -6] | g = 6, W = [-1, -1, -1], e_2 = 0 | -m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 199, 197 | 33 | [6, 0, -6] | g = 6, W = [1, 0, -1], e_2 = 0 | m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 19, 17 | 3 | [-14, 10, -6] | g = 2, W = [-7, 5, -3], e_2 = 0 | -3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 19, 17 | 3 | [-7, -8, -5] | g = 1, W = [-7, -8, -5], e_2 = 0 | -3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 109, 111 | None | [-5, -5, -5] | g = 5, W = [-1, -1, -1], e_2 = 0 | -m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 111, 109 | None | [5, 0, -5] | g = 5, W = [1, 0, -1], e_2 = 0 | m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 267, 269 | None | [-7, 3, -5] | g = 1, W = [-7, 3, -5], e_2 = 0 | -m*(289*m**2 - 21) | m = 6: y = 10383 (level 1, beyond); m = 12: y = 83190 (level 1, beyond) |
+| 51, 53 | None | [-4, -4, -4] | g = 4, W = [-1, -1, -1], e_2 = 0 | -m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 181, 179 | 30 | [4, -4, -4] | g = 4, W = [1, -1, -1], e_2 = 0 | 3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 179, 181 | 30 | [-4, 0, -4] | g = 4, W = [-1, 0, -1], e_2 = 0 | -3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 53, 51 | None | [4, 0, -4] | g = 4, W = [1, 0, -1], e_2 = 0 | m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 267, 269 | None | [-7, -8, -3] | g = 1, W = [-7, -8, -3], e_2 = 0 | -m*(289*m**2 - 21) | m = 6: y = 10383 (level 1, beyond); m = 12: y = 83190 (level 1, beyond) |
+| 17, 19 | 3 | [-3, -3, -3] | g = 3, W = [-1, -1, -1], e_2 = 0 | -m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 73, 71 | 12 | [3, -3, -3] | g = 3, W = [1, -1, -1], e_2 = 0 | 3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 71, 73 | 12 | [-3, 0, -3] | g = 3, W = [-1, 0, -1], e_2 = 0 | -3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 19, 17 | 3 | [3, 0, -3] | g = 3, W = [1, 0, -1], e_2 = 0 | m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 19, 17 | 3 | [-7, 5, -3] | g = 1, W = [-7, 5, -3], e_2 = 0 | -3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 19, 17 | 3 | [2, -2, -2] | g = 2, W = [1, -1, -1], e_2 = 0 | 3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 17, 19 | 3 | [-2, 0, -2] | g = 2, W = [-1, 0, -1], e_2 = 0 | -3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 199, 197 | 33 | [6, -6, 0] | g = 6, W = [1, -1, 0], e_2 = 0 | m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 111, 109 | None | [5, -5, 0] | g = 5, W = [1, -1, 0], e_2 = 0 | m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 179, 181 | 30 | [-4, -4, 0] | g = 4, W = [-1, -1, 0], e_2 = 0 | -3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 53, 51 | None | [4, -4, 0] | g = 4, W = [1, -1, 0], e_2 = 0 | m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 71, 73 | 12 | [-3, -3, 0] | g = 3, W = [-1, -1, 0], e_2 = 0 | -3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 19, 17 | 3 | [3, -3, 0] | g = 3, W = [1, -1, 0], e_2 = 0 | m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 17, 19 | 3 | [-2, -2, 0] | g = 2, W = [-1, -1, 0], e_2 = 0 | -3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 19, 17 | 3 | [2, 2, 0] | g = 2, W = [1, 1, 0], e_2 = 0 | 3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 17, 19 | 3 | [-3, 3, 0] | g = 3, W = [-1, 1, 0], e_2 = 0 | -m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 73, 71 | 12 | [3, 3, 0] | g = 3, W = [1, 1, 0], e_2 = 0 | 3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 51, 53 | None | [-4, 4, 0] | g = 4, W = [-1, 1, 0], e_2 = 0 | -m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 181, 179 | 30 | [4, 4, 0] | g = 4, W = [1, 1, 0], e_2 = 0 | 3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 109, 111 | None | [-5, 5, 0] | g = 5, W = [-1, 1, 0], e_2 = 0 | -m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 197, 199 | 33 | [-6, 6, 0] | g = 6, W = [-1, 1, 0], e_2 = 0 | -m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 19, 17 | 3 | [2, 0, 2] | g = 2, W = [1, 0, 1], e_2 = 0 | 3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 17, 19 | 3 | [-2, 2, 2] | g = 2, W = [-1, 1, 1], e_2 = 0 | -3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 17, 19 | 3 | [7, -5, 3] | g = 1, W = [7, -5, 3], e_2 = 0 | 3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 17, 19 | 3 | [-3, 0, 3] | g = 3, W = [-1, 0, 1], e_2 = 0 | -m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 73, 71 | 12 | [3, 0, 3] | g = 3, W = [1, 0, 1], e_2 = 0 | 3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 71, 73 | 12 | [-3, 3, 3] | g = 3, W = [-1, 1, 1], e_2 = 0 | -3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 19, 17 | 3 | [3, 3, 3] | g = 3, W = [1, 1, 1], e_2 = 0 | m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 269, 267 | None | [7, 8, 3] | g = 1, W = [7, 8, 3], e_2 = 0 | m*(289*m**2 - 21) | m = 6: y = 10383 (level 1, beyond); m = 12: y = 83190 (level 1, beyond) |
+| 51, 53 | None | [-4, 0, 4] | g = 4, W = [-1, 0, 1], e_2 = 0 | -m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 181, 179 | 30 | [4, 0, 4] | g = 4, W = [1, 0, 1], e_2 = 0 | 3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 179, 181 | 30 | [-4, 4, 4] | g = 4, W = [-1, 1, 1], e_2 = 0 | -3*m*(m - 1)*(m + 1) | m = 2: y = 3 (level 1, window); m = 3: y = 12 (level 1, window); m = 4: y = 30 (level 1, window); m = 10: y = 495 (level 2, band) |
+| 53, 51 | None | [4, 4, 4] | g = 4, W = [1, 1, 1], e_2 = 0 | m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 269, 267 | None | [7, -3, 5] | g = 1, W = [7, -3, 5], e_2 = 0 | m*(289*m**2 - 21) | m = 6: y = 10383 (level 1, beyond); m = 12: y = 83190 (level 1, beyond) |
+| 109, 111 | None | [-5, 0, 5] | g = 5, W = [-1, 0, 1], e_2 = 0 | -m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 111, 109 | None | [5, 5, 5] | g = 5, W = [1, 1, 1], e_2 = 0 | m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 17, 19 | 3 | [7, 8, 5] | g = 1, W = [7, 8, 5], e_2 = 0 | 3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 17, 19 | 3 | [14, -10, 6] | g = 2, W = [7, -5, 3], e_2 = 0 | 3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 197, 199 | 33 | [-6, 0, 6] | g = 6, W = [-1, 0, 1], e_2 = 0 | -m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 199, 197 | 33 | [6, 6, 6] | g = 6, W = [1, 1, 1], e_2 = 0 | m*(m**2 - 3) | m = 3: y = 3 (level 1, window); m = 6: y = 33 (level 1, window) |
+| 19, 17 | 3 | [-7, 3, 8] | g = 1, W = [-7, 3, 8], e_2 = 0 | -3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 267, 269 | None | [-7, 5, 8] | g = 1, W = [-7, 5, 8], e_2 = 0 | -m*(289*m**2 - 21) | m = 6: y = 10383 (level 1, beyond); m = 12: y = 83190 (level 1, beyond) |
+| 19, 17 | 3 | [21, -15, 9] | g = 3, W = [7, -5, 3], e_2 = 0 | 3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 17, 19 | 3 | [14, 16, 10] | g = 2, W = [7, 8, 5], e_2 = 0 | 3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 109, 107 | 18 | [28, -20, 12] | g = 4, W = [7, -5, 3], e_2 = 0 | 3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 19, 17 | 3 | [21, 24, 15] | g = 3, W = [7, 8, 5], e_2 = 0 | 3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 19, 17 | 3 | [-14, 6, 16] | g = 2, W = [-7, 3, 8], e_2 = 0 | -3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 17, 19 | 3 | [-21, 9, 24] | g = 3, W = [-7, 3, 8], e_2 = 0 | -3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+| 269, 271 | 45 | [-35, 25, -15] | g = 5, W = [-7, 5, -3], e_2 = 0 | -3*m*(m**2 - 7) | m = 1: y = 3 (level 1, window); m = 2: y = 3 (level 1, window); m = 3: y = 3 (level 1, window); m = 4: y = 18 (level 2, window); m = 5: y = 45 (level 2, window); m = 6: y = 87 (level 1, band); m = 7: y = 147 (level 1, band); m = 9: y = 333 (level 2, band); m = 10: y = 465 (level 1, band); m = 12: y = 822 (level 1, beyond) |
+
+Distinct lines (W up to sign): 12; columns per line: [['12', '3', '30'], ['12', '3', '30'], ['12', '3', '30'], ['18', '3', '45'], ['3'], ['3'], ['3', '33', 'None'], ['3', '33', 'None'], ['3', '33', 'None'], ['None'], ['None'], ['None']]
+
+## L1: lines through each window point with V in [-8, 8]^3 (exact check of D(Z_0 + mV) = 2 for m = -4..4)
+| Z_0 | directions V found (primitive, up to sign) | all parallel to Z_0 |
+|---|---|---|
+| [21, -9, -24] | [(7, -3, -8)] | True |
+| [14, -6, -16] | [(7, -3, -8)] | True |
+| [-21, -24, -15] | [(7, 8, 5)] | True |
+| [-28, 20, -12] | [(7, -5, 3)] | True |
+| [-14, -16, -10] | [(7, 8, 5)] | True |
+| [-21, 15, -9] | [(7, -5, 3)] | True |
+| [7, -5, -8] | [(7, -5, -8)] | True |
+| [7, -3, -8] | [(7, -3, -8)] | True |
+| [-6, -6, -6] | [(1, 1, 1)] | True |
+| [6, 0, -6] | [(1, 0, -1)] | True |
+| [-14, 10, -6] | [(7, -5, 3)] | True |
+| [-7, -8, -5] | [(7, 8, 5)] | True |
+| [-5, -5, -5] | [(1, 1, 1)] | True |
+| [5, 0, -5] | [(1, 0, -1)] | True |
+| [-7, 3, -5] | [(7, -3, 5)] | True |
+| [-4, -4, -4] | [(1, 1, 1)] | True |
+| [4, -4, -4] | [(1, -1, -1)] | True |
+| [-4, 0, -4] | [(1, 0, 1)] | True |
+| [4, 0, -4] | [(1, 0, -1)] | True |
+| [-7, -8, -3] | [(7, 8, 3)] | True |
+| [-3, -3, -3] | [(1, 1, 1)] | True |
+| [3, -3, -3] | [(1, -1, -1)] | True |
+| [-3, 0, -3] | [(1, 0, 1)] | True |
+| [3, 0, -3] | [(1, 0, -1)] | True |
+| [-7, 5, -3] | [(7, -5, 3)] | True |
+| [2, -2, -2] | [(1, -1, -1)] | True |
+| [-2, 0, -2] | [(1, 0, 1)] | True |
+| [6, -6, 0] | [(1, -1, 0)] | True |
+| [5, -5, 0] | [(1, -1, 0)] | True |
+| [-4, -4, 0] | [(1, 1, 0)] | True |
+| [4, -4, 0] | [(1, -1, 0)] | True |
+| [-3, -3, 0] | [(1, 1, 0)] | True |
+| [3, -3, 0] | [(1, -1, 0)] | True |
+| [-2, -2, 0] | [(1, 1, 0)] | True |
+| [2, 2, 0] | [(1, 1, 0)] | True |
+| [-3, 3, 0] | [(1, -1, 0)] | True |
+| [3, 3, 0] | [(1, 1, 0)] | True |
+| [-4, 4, 0] | [(1, -1, 0)] | True |
+| [4, 4, 0] | [(1, 1, 0)] | True |
+| [-5, 5, 0] | [(1, -1, 0)] | True |
+| [-6, 6, 0] | [(1, -1, 0)] | True |
+| [2, 0, 2] | [(1, 0, 1)] | True |
+| [-2, 2, 2] | [(1, -1, -1)] | True |
+| [7, -5, 3] | [(7, -5, 3)] | True |
+| [-3, 0, 3] | [(1, 0, -1)] | True |
+| [3, 0, 3] | [(1, 0, 1)] | True |
+| [-3, 3, 3] | [(1, -1, -1)] | True |
+| [3, 3, 3] | [(1, 1, 1)] | True |
+| [7, 8, 3] | [(7, 8, 3)] | True |
+| [-4, 0, 4] | [(1, 0, -1)] | True |
+| [4, 0, 4] | [(1, 0, 1)] | True |
+| [-4, 4, 4] | [(1, -1, -1)] | True |
+| [4, 4, 4] | [(1, 1, 1)] | True |
+| [7, -3, 5] | [(7, -3, 5)] | True |
+| [-5, 0, 5] | [(1, 0, -1)] | True |
+| [5, 5, 5] | [(1, 1, 1)] | True |
+| [7, 8, 5] | [(7, 8, 5)] | True |
+| [14, -10, 6] | [(7, -5, 3)] | True |
+| [-6, 0, 6] | [(1, 0, -1)] | True |
+| [6, 6, 6] | [(1, 1, 1)] | True |
+| [-7, 3, 8] | [(7, -3, -8)] | True |
+| [-7, 5, 8] | [(7, -5, -8)] | True |
+| [21, -15, 9] | [(7, -5, 3)] | True |
+| [14, 16, 10] | [(7, 8, 5)] | True |
+| [28, -20, 12] | [(7, -5, 3)] | True |
+| [21, 24, 15] | [(7, 8, 5)] | True |
+| [-14, 6, 16] | [(7, -3, -8)] | True |
+| [-21, 9, 24] | [(7, -3, -8)] | True |
+| [-35, 25, -15] | [(7, -5, 3)] | True |
