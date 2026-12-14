@@ -1,0 +1,10 @@
+Session 151: build and audit of proofs/LineSK109Window.lean (imports LineSK108Glue), by this session.
+
+Build: lean --threads=1 -o .lake/build/lib/lean/LineSK109Window.olean LineSK109Window.lean (LEAN_PATH from lake env): exit 0, no messages.
+
+Audit (a scratch file importing LineSK109Window, removed after the run):
+'LineS.cone_window_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineS.cone_window_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineS.deep_window_twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LineSAxioms.lean is not changed by this session; the three theorems are to be added to it.

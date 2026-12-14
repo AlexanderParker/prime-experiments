@@ -2277,6 +2277,9 @@
                                                                                                     22a(i) FALSE AS STATED at b = 6. Legs are norms N(X -+ theta) in Q(theta); all-deep = norm. The aligned cone A_1
                                                                                                     (Q = 0, a conic's worth of twisted towers 6y = A m^3 + B m, both members deep on every line). EM (every level-1
                                                                                                     twin on A_1) FALSE AS STATED at 192 and nine more; holds at 3, 12, 30, 33, 147, 27717. Next: EMU (unit shift).
+                                                                                                    - S151, the aligned set at level 2 and the window cone law (child of S150; `work/S/session151.md`). OPEN.
+                                                                                                      K109 deep_window_twin (EW <=). EW (=>) MEASURED at v = 1, 2 (every window twin of level >= v on A_v).
+                                                                                                      Twisted tower S^v (S = 3x^3 - 3x) gives both depths at every level. Next: EW (=>) at v = 3.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3472,6 +3475,9 @@
   FALSE AS STATED at b = 6. Selected: the norm form of Q(theta) (legs = norms of X -+ theta). The aligned cone A_1 is a
   conic's worth of twisted towers with both members deep. EM FALSE AS STATED as predicted (192 first). No kernel file.
   Verdict: S150 OPEN. Next: EMU.
+- 2026-12-14, session 151 (`work/S/session151.md`). A_2 built in K_2: D = N(1 - Z) + N(1 + Z). K109 deep_window_twin
+  (built and audited). EW (=>) held at v = 1 and 2 for every window twin of level >= v; 18, 45 are on A_1 outside the
+  manager's box. LIN found the twisted tower S^2; S3T written for every v. Verdict: S151 OPEN. Next: EW at v = 3.
 
 ## Law register
 

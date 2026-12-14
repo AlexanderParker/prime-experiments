@@ -1420,3 +1420,24 @@ object now outlined is **the unit relating the two member elements**: eta - xi =
 - Idea 23-ii. The cone at level 2. (i) A_2 in K_2 (degree 9): its quadratic-type condition and its twisted towers
   of degree 9. (ii) The levels of the cone's values: a line of A_1 whose values y have level >= 2 (y = 495 on the
   line 1 - theta^2 has level 2), read for depth at the higher level.
+
+## 24. Session 151: the aligned set at level 2 and the window cone law (`session151.md`)
+
+**What changed.** The cone of S150 has its law at the window: EW (<=) is PROVED (K109 `deep_window_twin` with the
+splitting of primes in K_v), and EW (=>) is MEASURED at v = 1 and 2: every twin column of level >= v below F_v^2 is a
+point of A_v (6 columns at v = 1, 8 at v = 2, 0 exceptions). A second tower through every level: S(x) = 3x^3 - 3x,
+S^v(m) -+ 1 = N(m theta W_v -+ theta) (S3T, written).
+
+**The shadow, restated.** With EW in both directions at a level, "a window twin of level >= v" and "a window point of
+A_v prime to 3" are the same object. The blocker is now outlined as **a pair (alpha, 2 - alpha) of O_v with both norms
+below F_v^2**: both elements close to the unit lattice in every one of the 3^v embeddings at once.
+- Idea 24-i. The unit lattice as the coordinate. (i) Log-embedding picture: the two small-norm ideals of the members,
+  their generators as points of R^(3^v) modulo the unit lattice; the condition "2 apart" as a covering of one fundamental
+  domain by the translates of the other, measured at v = 1, 2. (ii) The window points at v = 2 read by their unit
+  exponents: which units carry the 18-point to the 45-point, and whether the eight window points are one orbit of a
+  transformation of A_2.
+- Idea 24-ii. Towers as the source. (i) Every window point of A_v as a specialisation of a curve on A_v (not a line
+  through 0): affine lines Z_0 + m V with D constant, at v = 2. (ii) The compositions T^a S^b (both map Z to Z): a
+  mixed tower of level a + b and its values, with both depths supplied by the norm form at level a + b.
+- Constraints: C23 (the size step at growing v), K85, K107 (the certificate at its level), K109, S150's EM refutation
+  (the alignment fails outside the window at level 1).

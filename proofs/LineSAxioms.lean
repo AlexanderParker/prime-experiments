@@ -109,6 +109,7 @@ import LineSK105Deep
 import LineSK106Cover
 import LineSK107Band
 import LineSK108Glue
+import LineSK109Window
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1633,3 +1634,6 @@ import LineSK108Glue
 #print axioms LineS.iter_modEq
 #print axioms LineS.tooth_glue
 #print axioms LineS.tooth_glue_iff
+#print axioms LineS.cone_window_prime
+#print axioms LineS.cone_window_pair
+#print axioms LineS.deep_window_twin

@@ -251,6 +251,12 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
     is the line D = 1.
   - Not every level-1 twin is on A_1: EM FALSE AS STATED at 192, 798, 1668, 1860, 688902, 1871130 and four wide
     landings [S150].
+- The window cone law (S151).
+  - EW (<=): a point of A_v with both norms in (1, F_v^2), prime to 3 (and 5 at v = 1), is a twin column of level >= v
+    [KERNEL `deep_window_twin`, LineSK109Window; splitting of primes in K_v is prior art].
+  - EW (=>): every twin column of level >= v below F_v^2 is a point of A_v [MEASURED, v = 1 and 2, 0 exceptions, S151].
+  - The twisted tower: S(x) = 3x^3 - 3x; S^v(m) -+ 1 = N(m theta W_v -+ theta) for every v, m; both members all-deep at
+    level v [PROVED, S151, S3T, written]. A_v holds the two lines T^v and S^v through 0.
 
 ## 14. The constraints any law on the split must respect
 
@@ -552,3 +558,5 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
     is a conic's worth of twisted towers with both members deep.
   - EM (every level-1 twin on A_1) FALSE AS STATED at 192 and nine more landings; holds at 3, 12, 30, 33, 147, 27717.
   - Next: EMU, the two member elements 2 epsilon apart for a unit epsilon.
+- Session 151: the aligned set A_2; K109 `deep_window_twin`; EW (=>) measured at v = 1, 2; the twisted tower S^v.
+  Next: EW (=>) at v = 3.

@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 150).
+**S** (worked on the owner's go; records in `work/S/`, latest session 151).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1641,3 +1641,10 @@ now stands, the next test.)
   - EM (every level-1 twin on A_1) FALSE AS STATED at 192, 798, 1668, 1860, 688902, 1871130 and 7140, 12873, 38577,
     122682; holds at 3, 12, 30, 33, 147, 27717.
   - Next: EMU at 192 first: N(xi) = 6y + 1, N(eta) = 6y - 1 with xi - eta = 2 epsilon for a unit epsilon.
+- Session 151 (`work/S/session151.md`; `unstick_S.md` section 24). Kernel: K109 `proofs/LineSK109Window.lean`
+  (`deep_window_twin`, `cone_window_pair`, `cone_window_prime`), built and audited here (`session151_axioms.txt`).
+  - D(X) = N(1 - Z) + N(1 + Z) = 2 + 2 sum e_(2j)(Z), Z = X/theta. A_1 is a quadric cone; A_2 has degree 8.
+  - EW (<=) PROVED (K109 + splitting). EW (=>) MEASURED: every window twin of level >= v is on A_v, v = 1 (3, 12, 18, 30,
+    33, 45) and v = 2 (18, 45, 72, 135, 270, 333, 378, 432); every non-twin window point has a member divisible by 3.
+  - The twisted tower S(x) = 3x^3 - 3x: S^v(m) -+ 1 are norms from K_v for every v, m (written). Level 2: twin 186588 at m = 3.
+  - Next: EW (=>) at v = 3 (window 25921, K_3 of degree 27).
