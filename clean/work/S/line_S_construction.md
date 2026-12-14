@@ -265,6 +265,14 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
     [LR FALSE AS STATED at v = 2, S152]; none of the 2698 window points is on a line through 0 [L20, MEASURED].
   - The level map: for X in O_1, N_2(X -+ theta_2) = N_1(T(X) -+ theta_1) [PROVED, S152, LMAP]; it carries the towers,
     not the window.
+- Conics inside A_v (S153).
+  - Z_0 + mV + m^2 U lies in A_v iff the roots of m^2 + (V/U) m + q_+- (q_+ = (1 + Z_0)/U, q_- = q_+ - 2/U) have equal
+    characteristic polynomials except the constant [PROVED, S153, CQR]; the axis has Tr(1/U) = 0 [PROVED, S153, CAX].
+  - Level 1 in closed form: A_1 is the cone z_0^2 = N(z_1 + z_2 omega), its points d (N(beta), eps beta^2) [PROVED,
+    S153, CE1]; on a ruling c(d) = A d^3 - 3 N(beta) d with A = (a + b)^2 or 3(a - b)^2, beta^3 = a + b omega [PROVED,
+    S153, CR1]; the conics are d phi(beta_0 + m beta_1) [PROVED, S153, CP1]; the parabolas through 30 carry 18.
+  - Level 2: no conic through any searched window point in the boxes [CW2 FALSE AS STATED, S153]; the parabola along a
+    tower axis is certified absent at a window point of every column [CPR FALSE AS STATED at v = 2, S153].
 
 ## 14. The constraints any law on the split must respect
 
@@ -570,3 +578,5 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   Next: EW (=>) at v = 3.
 - Session 152: lines inside A_v; LA1 at level 1, LR FALSE AS STATED at level 2; LMAP. Next: conics inside A_2
   through a window point (unstick_S.md section 25).
+- Session 153: conics inside A_v; level 1 in closed form (CE1, CR1, CP1); CW2 and CPR FALSE AS STATED at level 2.
+  Next: the level-2 analog of CE1 in the isotypic coordinates of K_2 (unstick_S.md section 26).

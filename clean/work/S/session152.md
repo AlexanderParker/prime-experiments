@@ -203,3 +203,13 @@ Prior art: Witt index of a non-degenerate ternary form (LA1); relative norms in 
   (every level-2 window point: members and Z), `_gate.txt`, `_lines.txt`, `_lines_r3.txt`.
 - `session152b.py` with `session152b_out.txt`; `session152c.py` with `session152c_out.txt`.
 - No kernel file: LCR, LA1 and LMAP are statements in K_v whose content rests on norms, which the kernel does not hold.
+
+## 11. Record (S153)
+
+The manager checked parts of this session independently, with a script recomputing from the definitions:
+- the 7-line 6y = 3m(m^2 - 7): every prime of both members is +-1 mod 9 for m = 1..300, 0 exceptions; the level rule
+  (level >= 2 exactly when m = 0, 4, 5 mod 9) holds for m = 1..300, 0 exceptions; its twins for m <= 12 match 3.2;
+- LMAP: N_2(X -+ theta_2) = N_1(T(X) -+ theta_1) by exact resultants at 10 random X in O_1, 0 failures.
+The manager read the LCR and LA1 arguments of section 1 and the counterpoints of section 6. Not checked by the
+manager: the 2698-point census (3.3), the line searches of 3.4, the unit twists of 3.5, and the text changes in
+STATE.md, TREE.md, unstick_S.md section 25 and line_S_construction.md.

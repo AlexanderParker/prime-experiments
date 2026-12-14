@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 152).
+**S** (worked on the owner's go; records in `work/S/`, latest session 153).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1657,3 +1657,13 @@ now stands, the next test.)
     AS STATED at v = 2, all eight columns). 18, 45, 135, 333 lie on A_1; 72, 270, 378, 432 not in the twist box.
   - LMAP: N_2(X -+ theta_2) = N_1(T(X) -+ theta_1) for X in O_1; no window point lies in O_1.
   - Next: conics inside A_2 through a window point.
+- Session 153 (`work/S/session153.md`; `unstick_S.md` section 26). No kernel file. Record: the manager's independent
+  check of the 7-line, its level rule and LMAP is written in `session152.md` section 11.
+  - Conics: CQR (two roots in quadratic extensions with equal characteristic polynomials but the constant); CAX (the axis
+    has Tr(1/U) = 0, every v).
+  - Level 1 in closed form: A_1 = {z_0^2 = N(z_1 + z_2 omega)}, points d (N(beta), eps beta^2) (CE1); on a ruling
+    c = A d^3 - 3 N(beta) d, A = (a + b)^2 or 3(a - b)^2 from beta^3 = a + b omega (CR1); conics d phi(beta_0 + m beta_1)
+    (CP1); the parabolas through 30 carry 18 (level 2).
+  - Level 2: no conic through 104 searched window points (CW2 FALSE AS STATED in the boxes); the parabola along a tower
+    axis certified absent mod 2 at a window point of every column (CPR FALSE AS STATED at v = 2).
+  - Next: the level-2 analog of CE1, E in the isotypic coordinates of K_2 = Q + Q(omega) + Q(zeta_9).

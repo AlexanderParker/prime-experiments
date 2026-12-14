@@ -1468,3 +1468,35 @@ levels: the 7-line of level 1 (3m(m^2 - 7)) reaches 18, 45, 333 of the level-2 w
   level-2 points of those columns and whether they form a family on A_2 (a map from A_1 to A_2 on those classes).
   (ii) The ruling through each level-1 point of 135 and 333 and the classes m mod 9 where it climbs to level 2.
 - Constraints: LA1 (lines free only at level 1), LMAP (the level map keeps T-images only), L20, C23, K109.
+## 26. Session 153: conics inside A_v through the window points (`session153.md`)
+
+**The object.** A curve of degree 2 inside A_v through a window point, Z_0 + mV + m^2 U, whose members c(m) -+ 1 are
+then norms for every m. In its own coordinate: two roots rho_+, rho_- of m^2 + (V/U) m + q_+- in quadratic extensions
+of K_v, q_+ - q_- = 2/U, with equal characteristic polynomials except the constant (CQR).
+
+**The vectors used.** S153: the Eisenstein form of A_1 (CE1, CR1, CP1) and its conics; exact pair search through
+level-2 window points (96 points with the values at m = +-1 in Z_0 + [-2, 2]^9, 8 points in Z_0 + [-3, 3]^9; tower gate
+and a positive gate at level 1 passed); the parabola rule along the tower axes certified false mod 2 (reduced system)
+at one window point of every column.
+
+**The reason for failure.** A_1 is a rational cone, the square map of Z[omega] scaled by d: lines and conics are its
+coordinate lines, and the parabola rule counts 3 conditions on 3 unknowns. A_2 is a degree-8 hypersurface: the
+parabola rule counts 15 on 9 (certified false at eight points), and the free conics (16 on 18) have no rational member
+in the boxes. The level-1 mirror (trace-free sign, T <-> S) leaves A_2.
+
+**The shadow.** The level-1 window is the value set of one polynomial, c = A d^3 - 3 N(beta) d with A read from beta^3
+(CR1): a parametrization of A_1 by a norm form, of which lines and conics are only the coordinate lines. The object
+outlined at level 2 is **a parametrization of A_2 (or of its window points) by the isotypic parts of K_2 =
+Q + Q(omega) + Q(zeta_9)**, of which low-degree curves through a point would again be only coordinate lines, possibly
+of higher degree in m.
+- Idea 26-i. The level-2 analog of CE1. (i) Compute E exactly in isotypic coordinates (z_0; alpha in the K_1 trace-free
+  part, a Q(omega)-line; gamma in the relative-trace-zero part, a Q(zeta_9)-line) and read which invariants it is a
+  polynomial in (N(alpha), Re-forms of alpha^3, N_(Q(zeta_9)/Q(omega))(gamma), mixed traces). (ii) Read the 2698 window
+  points in these coordinates: their z_0, N(alpha), and the relative norm of gamma, column by column, and whether the
+  members factor through them as c = A d^3 - 3 N d does at level 1.
+- Idea 26-ii. Curves carried by the level map instead of lying on a level. (i) The relative norm X -> N_(K2/K1)(X -+
+  theta_2) sends a level-2 point to a pair of level-1 elements; for 18, 45, 135, 333 (on A_1) find the level-2 points
+  whose relative norms lie on the CP1 parabolas through the column's A_1 point (a fibre over a level-1 conic).
+  (ii) Cubic curves Z_0 + mV + m^2 U + m^3 W inside A_2 (24 conditions on 27 coordinates) by a triple search through
+  window points, with the same gates.
+- Constraints: CPR (false at v = 2, certified), CW2 (boxes), LA1, LMAP, L20, CR1, C23, K109.

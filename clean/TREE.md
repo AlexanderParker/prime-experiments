@@ -2283,6 +2283,10 @@
                                                                                                       - S152, lines inside A_v through the window points (child of S151; `work/S/session152.md`). OPEN.
                                                                                                         LCR; LA1 (level 1: lines only through 0, window = rulings T, S, 7-line). LR FALSE AS STATED at v = 2
                                                                                                         (no line through any searched window point). LMAP for X in O_1. Next: conics inside A_2.
+                                                                                                        - S153, conics inside A_v through the window points (child of S152; `work/S/session153.md`). OPEN.
+                                                                                                          CQR, CAX. Level 1 closed form: CE1 (Eisenstein cone), CR1 (c = A d^3 - 3 N(beta) d), CP1 (conics).
+                                                                                                          CW2 FALSE AS STATED in the boxes; CPR FALSE AS STATED at v = 2 (mod-2 certificates, every column).
+                                                                                                          Next: the level-2 analog of CE1 in the isotypic coordinates of K_2.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3485,6 +3489,12 @@
   through 0; window covered by T, S and the 7-line 3m(m^2 - 7), which also carries 18, 45, 333 of level 2). LR FALSE AS
   STATED at v = 2 as predicted: no line through any of 104 searched window points; L20 0 of 2698. LMAP proved. No
   kernel file. Verdict: S152 OPEN. Next: conics inside A_2.
+- 2026-12-14, session 153 (`work/S/session153.md`). Conics inside A_v. CQR (conic criterion), CAX (axis Tr(1/U) = 0).
+  Level 1 in closed form: CE1 (A_1 is the Eisenstein cone z_0^2 = N(z_1 + z_2 omega)), CR1 (on every ruling
+  c = A d^3 - 3 N(beta) d, A a square or three times a square from beta^3), CP1 (conics d phi(beta_0 + m beta_1); the
+  parabolas through 30 carry 18). CW2 FALSE AS STATED in the boxes (no conic through 104 window points), CPR FALSE AS
+  STATED at v = 2 as predicted (mod-2 certificates with the reduced system at one point per column). CAR OPEN at v = 2.
+  No kernel file. Verdict: S153 OPEN. Next: the level-2 analog of CE1 in isotypic coordinates.
 
 ## Law register
 

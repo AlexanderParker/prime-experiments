@@ -1,0 +1,8 @@
+# Session 153: positive gate of the level-2 pair-search code, run at level 1 (session153a.py gate1p)
+
+Same functions a2_box and pair_search as conics2 (exact check at m = -8..8), box Z_0 + [-6, 6]^3; to compare with the CP1 gate of _v1.txt.
+| Z_0 | points in the box | conics (exact) | degenerate | non-degenerate |
+|---|---|---|---|---|
+| [3, -3, -3] | 61 | 178 | 168 | 10 |
+| [4, -4, -4] | 53 | 172 | 168 | 4 |
+| [-6, -6, -6] | 41 | 170 | 168 | 2 |
