@@ -108,6 +108,7 @@ import LineSK104Reach
 import LineSK105Deep
 import LineSK106Cover
 import LineSK107Band
+import LineSK108Glue
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1629,3 +1630,6 @@ import LineSK107Band
 #print axioms LineS.cover_deep
 #print axioms LineS.cover_free
 #print axioms LineS.regime_two
+#print axioms LineS.iter_modEq
+#print axioms LineS.tooth_glue
+#print axioms LineS.tooth_glue_iff

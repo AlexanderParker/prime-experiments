@@ -1326,3 +1326,42 @@ Ideas:
   - Realisations: (i) for each landing, the set of x' mod d against the set mod p', as sets in u-coordinates;
     (ii) the same at the double tooth.
   - Counts if the two lifts are related by a fixed map of the u-coordinate.
+
+## 22. Session 149: the double tooth is the two depths, glued (`session149.md`)
+
+Idea 16b(ii) was tested: the least base on y's double tooth, read as an integer against the walk's objects. Result:
+- K108 `tooth_glue_iff` (PROVED): a level-v tower point on y's double tooth exists iff 1 + 6y divides a level-v right
+  leg and 1 - 6y a level-v left leg, at any two bases. With T odd: iff both members are all-deep at v.
+- The least double-tooth base is a function of y alone, fixed by the Chinese remainder theorem on S(p-) x S(p+). DTO
+  (one offset from a walk object, common to the landings of a level) is FALSE AS STATED at levels 1, 2 and 3. Walk
+  objects lie on the double tooth only at y = 3, 18, 33, as residues; at 33 through the tower point of base 1 (t = 0).
+- The alignment of one tower point's left leg with its right leg at y is forced at every deep column of every level.
+  It holds at columns with a composite member as well: 60 (361 = 19^2), 105, 282 = T(12)/6 (1691 = 19 * 89), and
+  seven more in the level-1 band.
+
+The blocker's outline, now:
+- The second member's base of session 148 and the double-tooth base are one object, and it exists at every twin
+  landing. The alignment carries the depth of the two members and the certificate's witness.
+- What it leaves to be supplied is the certificate's conclusion: both aligned members prime. In the band that reads:
+  w off the teeth of both members (TT). Inside the window it is automatic.
+- In the band the gears that can strike an aligned member are deep gears only (a non-deep gear would make the member
+  not all-deep). Their strikes are the teeth: offsets +-(a + b) and b - a from the origins a b N. So the object
+  outlined is **the aligned columns of level v in the band, against the deep teeth**: the columns no non-deep gear
+  strikes, read against the located strikes of the deep gears.
+
+Ideas:
+- 22a. The tower's own aligned columns (t = 0). Every tower point y_b = T^v(6b)/6 is aligned by construction: its
+  members are the legs of b. Its own level L = v_3(y_b) can exceed v: for v = 1 and b = 3^e b', L = 1 + e, and the
+  legs 216 b^3 -+ 1 lie below F_L^3 iff b' <= 2. So b = 3^e and b = 2 * 3^e give aligned columns in the band of their
+  own level at every e.
+  - (i) For b = 3^e and 2 * 3^e, read whether the legs are all-deep at level 1 + e (each prime +-1 mod 2 * 3^(2+e)),
+    and where w sits against the teeth. Counts if depth at level 1 + e is forced by b's 3-adic size (at e = 1, b = 3:
+    5777 = 53 * 109 and 5779, all +-1 mod 54).
+  - (ii) The same at v = 2 with the band F_L^3, L = v_3(T^2(6b)/6): the b for which the level-2 legs lie in their own
+    band.
+- 22b. The two kinds of gears in the band. Non-deep gears strike a member as residues of w (Sh1); deep gears strike
+  as teeth with an origin (a position). An aligned column is exactly a column no non-deep gear strikes (K108).
+  - (i) The deep teeth as a field: rows a = 1, 2, ..., columns w; the tooth of p+ at a b N +- (a + b), of p- at
+    a b N + (b - a); the two members' teeth from one (a, b) sit 2a apart. Read the rule of their gaps from the origin.
+  - (ii) The aligned columns of level v in the band (from 22a and K108) read against those teeth: a law placing an
+    aligned column off every tooth would be a twin column by construction.

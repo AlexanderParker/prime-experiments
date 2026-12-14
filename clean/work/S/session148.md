@@ -134,7 +134,9 @@ theorem regime_two {m n : ℤ} {k : ℕ} (hm : m ∣ Tc^[k] (6 * n) - 1 ∨ m �
 
 The proof is the one in section 2.3: `Nat.minFac`, `prime_floor`, a size step, then `regime_prime` on the cofactor.
 - Build: `lake env lean --threads=1 LineSK107Band.lean`, exit 0, one deprecation warning (`push_neg`).
-- Axiom line added to `LineSAxioms.lean`. The audit run over `LineSAxioms.lean` was stopped by the host for low memory, so the axiom list of `regime_two` is not yet recorded. The audit is the first step of the next session.
+- Axiom line added to `LineSAxioms.lean`. The session's own audit was stopped by the host for low memory.
+- The manager's audit (recorded in `session148_axioms.txt`): `LineS.regime_two` depends on axioms [propext,
+  Classical.choice, Quot.sound]. `LineSAxioms.lean` rebuilt: exit 0, 1407 axiom lines, 0 sorryAx, 0 errors.
 
 ## 5. Scorecard
 
@@ -296,6 +298,6 @@ Constraints:
 ## 12. Files
 
 - `proofs/LineSK107Band.lean` (K107 `regime_two`), with its olean. `LineSAxioms.lean`: import and axiom line added.
-  Audit not run (stopped for low memory); no `session148_axioms.txt`.
+  Audit: the manager's, in `session148_axioms.txt` (the session's own run was stopped for low memory).
 - `session148a.py` with outputs `session148a_out.txt` (25 kB), `session148a_tt.txt` (8 kB) and
   `session148a_wide.txt` (10 kB).

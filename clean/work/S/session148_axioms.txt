@@ -1,0 +1,8 @@
+Axiom audit of the session 148 kernel file (proofs/LineSK107Band.lean).
+This is the manager's audit (primes-ce review session), run after a single-thread rebuild of
+LineSK107Band.lean (exit 0, one push_neg deprecation warning). The session's own audit was
+stopped by the host for low memory and was not rerun.
+
+'LineS.regime_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LineSAxioms.lean rebuilt by the manager: exit 0, 1407 axiom lines, 0 sorryAx, 0 errors.

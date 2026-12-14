@@ -234,6 +234,15 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
     abN + (b - a) [WRITTEN, S148, TT].
   - A walk step is a level-0 certificate (d divides 6x -+ 1). The landing needs a level-v base for each member, and the
     walk supplies one only by residue coincidence [MEASURED, S148].
+- The double tooth (S149).
+  - A level-v tower point on y's double tooth exists iff 1 + 6y divides a level-v right leg and 1 - 6y a level-v
+    left leg, at any two bases [PROVED, S149; kernel file LineSK108Glue written, build pending]; with T odd, iff both members are
+    all-deep at v [WRITTEN, S149]. The alignment of a left leg with a right leg at y is the two depths, glued.
+  - Alignments are forced at every deep column of every level, including columns with a composite member (60, 105,
+    282 = T(12)/6) [MEASURED, S149]. The aligned pair is twin iff certified: in the window, or in the band off the
+    teeth.
+  - The least double-tooth base is a function of y alone; no offset from a walk object is common to two landings
+    (DTO FALSE AS STATED, S149).
 
 ## 14. The constraints any law on the split must respect
 
@@ -524,3 +533,9 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   - The walk's factored part (FW) and its witnesses (CW) are FALSE AS STATED at all seven out-of-window landings.
     The walk's step supplies 6 at the landed member only; the second member's base is supplied nowhere.
   - Next: the base carrying both members (the double tooth), read against the walk's objects.
+- Session 149: idea 16b(ii) tested, the base on y's double tooth read against the walk.
+  - `tooth_glue_iff` (PROVED; kernel file LineSK108Glue written, build pending): the double tooth is glued from the two members' legs (Chinese remainder theorem).
+  - DTO FALSE AS STATED at levels 1, 2 and 3: the least double-tooth base is fixed by the residues of the members.
+  - Alignments of the two legs are forced at every deep column; the certificate (window or band off the teeth) is
+    what remains.
+  - Next: the aligned columns of a tower point in its band, read against the deep teeth (unstick_S.md section 22).

@@ -4,12 +4,12 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 148).
+**S** (worked on the owner's go; records in `work/S/`, latest session 149).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK107`, audited in
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK107` (K108 written, build pending), audited in
   `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C34.
 - Next test: the last session note below.
 
@@ -1620,3 +1620,13 @@ now stands, the next test.)
     residue coincidences (landings <= 612).
   - Next: the base on y's double tooth (S(p-) x S(p+) mod p- p+), read as a real number against the walk's objects
     (idea 16b(ii)). Pre-register first.
+- Session 149 (`work/S/session149.md`; `unstick_S.md` section 22). Kernel file K108 `tooth_glue_iff` (LineSK108Glue) written; its build was stopped by the host for low memory and is the first step of the next session.
+  - Record point: `session148_axioms.txt` holds the manager's audit of K107 (propext, Classical.choice, Quot.sound).
+  - K108: a level-v tower point on y's double tooth exists iff 1 + 6y divides a level-v right leg and 1 - 6y a
+    level-v left leg, at any two bases (CRT). With T odd: iff both members are all-deep at v.
+  - DTO (a fixed offset from a walk object to the least double-tooth base) FALSE AS STATED at levels 1, 2, 3, as
+    predicted: (232, 192) and (354, 1668); (354, 612) and (2, 18). The least base is a function of y alone.
+  - Alignments of a left leg with a right leg are forced at every deep column of every level, composite members
+    included (60, 105, 282 = T(12)/6). The certificate (window, or band off the teeth) is what the alignment leaves.
+  - Next: the aligned columns of a tower point in its band, read against the deep teeth; first the tower points
+    b = 3^e and 2 * 3^e at level 1, which lie in the band of their own level 1 + e (unstick_S.md idea 22a(i)).

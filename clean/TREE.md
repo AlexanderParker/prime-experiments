@@ -2267,6 +2267,12 @@
                                                                                                 tooth (p+ at abN + e(a+b), p- at abN + (b-a)); 0 exceptions on 1270 members. FW, CW FALSE AS STATED at all seven
                                                                                                 out-of-window landings (93 of 140 wide pairs): a walk step is a level-0 certificate (6 at d only); the second
                                                                                                 member's level-v base is supplied nowhere. Next: the base on the double tooth against the walk's objects.
+                                                                                                - S149, the base on y's double tooth read against the walk (child of S148; `work/S/session149.md`). OPEN.
+                                                                                                  tooth_glue_iff (PROVED; K108 file written, build pending): a level-v tower point on y's double tooth exists iff each member lies under a level-v leg of
+                                                                                                  its sign (CRT); the alignment of a left leg with a right leg at y is the two depths, forced at every deep column,
+                                                                                                  composite members included (60, 105, 282 = T(12)/6). DTO (fixed offset from a walk object to the least
+                                                                                                  double-tooth base) FALSE AS STATED at levels 1, 2, 3; the least base is a function of y alone. Next: the aligned
+                                                                                                  columns of a tower point in its band against the deep teeth (unstick_S.md section 22).
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3453,6 +3459,11 @@
   TT, the band side law on w, 0 exceptions. FW and CW FALSE AS STATED as predicted: the walk supplies a level-0
   certificate at the landed member only; named level-v bases are residue coincidences (landings <= 612). Verdict: S148
   OPEN. Next: the double-tooth base against the walk.
+- 2026-12-14, session 149 (`work/S/session149.md`). tooth_glue_iff PROVED, K108 file written, build stopped for low memory (the double tooth glued from the two members'
+  legs). DTO FALSE AS STATED as predicted at levels 1, 2, 3: the least double-tooth base is fixed by the members'
+  residues; walk objects on the double tooth only at y = 3, 18, 33. Alignments of the two legs are forced at every deep
+  column, composite members included; the certificate is what remains. Verdict: S149 OPEN. Next: aligned columns in
+  the band against the deep teeth.
 
 ## Law register
 
