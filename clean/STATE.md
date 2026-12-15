@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 156).
+**S** (worked on the owner's go; records in `work/S/`, latest session 157).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1705,3 +1705,12 @@ now stands, the next test.)
     (487, 489), (3889, 3891).
   - LXP FALSE AS STATED at v = 3 (D = 8829650), also over the 162 sine-ratio units.
   - Next: the RCR1 families forwards, beta of small relative norm, w = 3N(beta) d - A_beta d^3 in A_2 (idea 29-i).
+- Session 157 (`work/S/session157.md`; `unstick_S.md` section 30). No kernel file. Record: the manager's LTW check at
+  w = 1, 2, 3 is written in `session156.md` section 11.
+  - EW => at v = 3 has instances: Z_135 = (0,0,0,1,0,0,0,-1,0,0,0,-1,0,1,0,0,0,0,0,0,-1,0,0,0,1,0,0) has
+    N(1 - Z) = -809, N(1 + Z) = 811; Z_270 = (0,1,1,0,0,0,0,0,-1,0,0,0,0,0,0,0,-1,0,0,-1,0,0,0,0,0,0,1) has -1619, 1621
+    (exact degree-27 norms; T2(1 - Z) = 243). None for 378, 432 with T2 <= 300 (all 27 cosets).
+  - Method: 1 - Z in the coset {pi in P : pi = 2 mod Q} of PQ, enumerated completely by T2; gated at level 2 (63, 144).
+  - Neither point is a UCN lift: sigma has norm -53 * 4159 and 109 * 757. The relative norm maps A_v onto
+    H_(v-1) = {N(sigma - delta) + N(sigma + delta) = 2}, sigma = 1 mod 3 (LHN).
+  - Next: the H_2 fibre of 135 and LEQ without the unit condition (idea 30-i).

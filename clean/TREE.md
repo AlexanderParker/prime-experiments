@@ -2299,6 +2299,9 @@
                                                                                                                 LTW PROVED at every v (s^(v+1) = s^(v)(1 + theta_v); Q s^(v+1) in A_v, members S^(v)(k) -+ 1, level >= v).
                                                                                                                 LEQ (square and cube conditions). LUP_3 OPEN (no lift in the boxes). LXP FALSE AS STATED at v = 3.
                                                                                                                 Next: the RCR1 families forwards (beta of small relative norm).
+                                                                                                                - S157, EW => at v = 3 by the pair of primes (child of S156; `work/S/session157.md`). OPEN.
+                                                                                                                  809, 811 and 1619, 1621 are window points of A_3 (PROVED by instance); 378, 432 none with T2 <= 300.
+                                                                                                                  Neither is a UCN lift (sigma non-unit); A_v maps onto H_(v-1) (LHN). Next: the H_2 fibre of 135.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3529,6 +3532,12 @@
   square of the relative discriminant among about 6 * 10^8 (sigma, z)); the forward route at beta a root of unity gives
   only trivial pairs and (487, 489), (3889, 3891). LXP FALSE AS STATED at v = 3 (D = 8829650; 0 of 162 sine-ratio units).
   No kernel file. Verdict: S156 OPEN. Next: the RCR1 families forwards.
+- 2026-12-15, session 157 (`work/S/session157.md`). EW => at v = 3 by complete enumeration of the coset
+  {pi in P : pi = 2 mod Q} of PQ up to T2 = 300, gated at level 2 (smallest T2 63 and 144 reproduced, every S152 row in P
+  found). 809, 811 and 1619, 1621 are window points of A_3: six-term +-1 vectors at T2 = 243, exact degree-27 norms;
+  none for 2267, 2269 and 2591, 2593 in the box. Neither point is a UCN lift (N_2(sigma) = -53 * 4159, 109 * 757), so
+  UCN-3 is FALSE AS STATED; the relative norm maps A_v onto H_(v-1) (LHN), and S156's blindness was the unit fibre.
+  No kernel file. Verdict: S157 OPEN. Next: the H_2 fibre of 135 and LEQ without the unit condition.
 
 ## Law register
 

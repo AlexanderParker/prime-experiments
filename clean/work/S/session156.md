@@ -241,3 +241,13 @@ mechanism is the identity mu_v/mu_(v+1) = 1 + theta_v of the Dickson coordinates
 `session156a.py` (modes gate, lift s1big, lift units), `session156b.py` (the forward route, argument R);
 `session156a_gate.txt`, `session156a_lift_s1big.txt`, `session156a_lift_units.txt`, `session156b_fwd1.txt`,
 `session156b_fwd2.txt`. No kernel file.
+## 11. Record (S157)
+
+The manager checked LTW independently at three levels with an own exact script (power basis of K_w with minimal
+polynomial T^w(x) + 1, norms by integer determinant): s^(w+1) = (1 + theta_1) ... (1 + theta_w) in K_w has norm -3, 81,
+-3^13 at w = 1, 2, 3, and lambda s^2 = 3 at each; D(k s^(w+1)) = 2 for k = 1, 2, 3 with members 1 +- S^w(k): at w = 1,
+17/19 and 71/73; at w = 2, 17441/17443 and 1119527/1119529; at w = 3, 15918791692337/15918791692339 and
+4209457554143899271/4209457554143899273. The line law holds through K_3.
+Not checked by the manager: the 6.4 * 10^8 lift search, the forward route on [-2, 2]^9, the LEQ argument in full, the
+Masley-Montgomery citation, and the text changes in STATE.md, TREE.md, unstick_S.md section 29 and
+line_S_construction.md.

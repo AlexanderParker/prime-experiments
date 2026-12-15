@@ -1,0 +1,31 @@
+# Session 157: v = 2, pair (269, 271), mode pair, T2 bound 250 (session157a.py 2 269 271 250)
+roots of the minimal polynomial: 9 mod 269, 9 mod 271; AM-GM floor n|N|^(2/n): 31.20 for 269, 31.25 for 271
+
+P: theta = 134 mod 269 (one Galois orbit).
+| coset | lattice points with T2 <= B | nodes | min T2 | min T2 with |N(pi)| = 269 | min T2 with |N(2 - pi)| = 271 | window points |
+|---|---|---|---|---|---|---|
+| Q: theta = 80 mod 271 | 12 | 102 | 90.00 | 90.00 | 135.00 | 0 |
+| Q: theta = 123 mod 271 | 17 | 104 | 144.00 | 144.00 | 144.00 | 2 |
+| Q: theta = 146 mod 271 | 17 | 105 | 126.00 | 126.00 | 135.00 | 0 |
+| Q: theta = 165 mod 271 | 18 | 124 | 126.00 | 171.00 | 126.00 | 1 |
+| Q: theta = 176 mod 271 | 18 | 115 | 171.00 | 180.00 | 180.00 | 1 |
+| Q: theta = 222 mod 271 | 17 | 109 | 135.00 | 153.00 | 144.00 | 1 |
+| Q: theta = 231 mod 271 | 15 | 93 | 117.00 | 153.00 | 117.00 | 1 |
+| Q: theta = 240 mod 271 | 17 | 95 | 99.00 | 99.00 | 162.00 | 0 |
+| Q: theta = 243 mod 271 | 12 | 98 | 135.00 | 135.00 | 153.00 | 1 |
+
+Time 0 s.
+
+## Points found (pi = 1 - Z; exact norms N(pi) = N(1 - Z), N(2 - pi) = N(1 + Z))
+| coset | T2(pi) | Z = 1 - pi (c-basis) | N(1 - Z) | N(1 + Z) |
+|---|---|---|---|---|
+| Q: theta = 123 mod 271 | 144.00 | [3, 1, -1, -1, 0, 1, 1, -1, 0] | -269 | 271 |
+| Q: theta = 222 mod 271 | 153.00 | [0, -2, 1, -1, -1, 1, -1, 1, -1] | -269 | 271 |
+| Q: theta = 243 mod 271 | 153.00 | [2, 1, -1, -1, 1, -1, -2, -1, 0] | -269 | 271 |
+| Q: theta = 176 mod 271 | 180.00 | [-1, -1, 0, 1, -1, -1, 2, 1, -2] | -269 | 271 |
+| Q: theta = 231 mod 271 | 189.00 | [-2, 2, 0, -1, 1, 0, -1, 0, 0] | -269 | 271 |
+| Q: theta = 165 mod 271 | 225.00 | [2, 0, -1, 1, -1, -2, 1, 2, -1] | -269 | 271 |
+| Q: theta = 123 mod 271 | 243.00 | [-2, 1, 0, -1, 1, 0, 1, 2, 0] | -269 | 271 |
+
+Rows of session152a_pts2.txt for this pair: 356; min T2(pi) over the rows 144.00; points found here that are rows: 7 of 7.
+Completeness gate: rows with pi in P (theta = 134 mod 269) and T2(pi) <= B: 14; of these found by the enumeration: 14.

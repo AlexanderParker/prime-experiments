@@ -293,6 +293,11 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   - The lift equation: (sigma, z) lifts w iff the relative discriminant is a square in O_(v-1) and a Kummer cube
     condition holds in Q(zeta_(3^v)) [PROVED, S156, LEQ]; no lift of the 254 A_2 rows of 135, 270, 378, 432 in the boxes
     [LUP_3 OPEN, S156]; LXP [FALSE AS STATED at v = 3, S156].
+- Window points of A_3 (S157).
+  - 809, 811 and 1619, 1621 are window points of A_3 (EW => at v = 3 for 135 and 270) [PROVED by instance, S157, EW3];
+    none for 2267, 2269 and 2591, 2593 with T2 <= 300 [OPEN, S157].
+  - The relative norm maps A_v onto H_(v-1): N(sigma - delta) + N(sigma + delta) = 2, sigma = 1 mod 3 [PROVED, S157, LHN];
+    the found points have sigma a non-unit, so they are not UCN lifts [UCN-3 FALSE AS STATED, S157].
 
 ## 14. The constraints any law on the split must respect
 
@@ -606,3 +611,5 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   the window point theta_1 - 1 is a cross-point with the conjugate set. Next: the cross-point law LXP.
 - Session 156: the tower at every level (LTW, proved: Q s^(v+1) in A_v, members S^(v)(k) -+ 1); the lift equation (LEQ);
   no lift of the level-3 columns in the boxes; LXP false at v = 3. Next: the RCR1 families forwards (idea 29-i).
+- Session 157: window points of A_3 for 809, 811 and 1619, 1621 by enumeration over the pair of primes; neither is a UCN
+  lift (sigma a non-unit); A_v maps onto H_(v-1). Next: the H_2 fibre of 135 and LEQ without the unit condition (idea 30-i).

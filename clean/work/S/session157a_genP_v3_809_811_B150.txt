@@ -1,0 +1,16 @@
+# Session 157: v = 3, pair (809, 811), mode genP, T2 bound 150 (session157a.py 3 809 811 150 genP)
+roots of the minimal polynomial: 27 mod 809, 27 mod 811; AM-GM floor n|N|^(2/n): 44.34 for 809, 44.35 for 811
+
+P: theta = 43 mod 809 (one Galois orbit).
+| coset | lattice points with T2 <= B | nodes | min T2 | min T2 with |N(pi)| = 809 | min T2 with |N(2 - pi)| = 811 | window points |
+|---|---|---|---|---|---|---|
+| P alone | 9 | 13087 | 0.00 | 135.00 | - | 2 |
+
+Time 2 s.
+
+## Points found (pi = 1 - Z; exact norms N(pi) = N(1 - Z), N(2 - pi) = N(1 + Z))
+| coset | T2(pi) | Z = 1 - pi (c-basis) | N(1 - Z) | N(1 + Z) |
+|---|---|---|---|---|
+| P alone | 135.00 | [2, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0] | 809 | -11064397017 |
+| P alone | 135.00 | [0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0] | -809 | 45361 |
+

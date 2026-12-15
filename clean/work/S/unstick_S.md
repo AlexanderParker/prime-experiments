@@ -1575,3 +1575,26 @@ S^(v)(k) -+ 1, level >= v), and LXP is dead at v = 3.
   sub-towers: the beta = root-of-unity rulings through the tower points (d = k s^(v) times a unit), their members as
   polynomials in k.
 - Constraints: LXP (FALSE AS STATED at v = 3), LTW (PROVED, every v), LEQ, LCU_S, CPR, K109.
+## 30. Session 157: window points of A_3 by the pair of primes (`session157.md`)
+
+**The object.** Z in O_3 with N(1 - Z) = -+p, N(1 + Z) = +-(p + 2) for the window twins of level >= 3: 1 - Z in the coset
+{pi in P : pi = 2 mod Q} of PQ, P above p, Q above p + 2.
+
+**The vectors used.** Complete enumeration of the 27 cosets per pair up to T2(1 - Z) <= 300 (LLL and Fincke-Pohst),
+gated at level 2 on the S152 rows (smallest T2 63 and 144 reproduced, every row in P found).
+
+**What it found.** Window points of A_3 for 809, 811 and 1619, 1621 (T2 = 243, six entries +-1); none for 2267, 2269
+and 2591, 2593 with T2 <= 300. Neither found point is a UCN lift: sigma has norm -53 * 4159 and 109 * 757.
+
+**The shadow.** S156's blocker (no lift in the unit-sigma boxes) was the restriction to the unit fibre: A_3 maps by the
+relative norm onto the homogeneous form H_2 (N_2(sigma - delta) + N_2(sigma + delta) = 2, sigma = 1 mod 3), and the
+window points sit over non-unit sigma.
+- Idea 30-i. The H_2 fibre of a window pair. (i) Enumerate H_2 points of 135 (sigma = 1 mod 3, sigma +- delta of norms
+  -809, 811: the pairs of generators of a prime above 809 and of a prime above 811 in K_2 with sum 2 sigma) and run LEQ
+  without the unit condition on each. (ii) Read sigma's prime factors (53 and 109 split in K_2) against the pair: whether
+  sigma's primes are forced by p, p + 2 and the level.
+- Idea 30-ii. The short form. (i) Both points are six-term +-1 vectors, Z = s_12 s_1 + s_32 s_2 and s_9(s_37 - s_7) in
+  s_k = zeta_81^k - zeta_81^-k; test the level-2 window points for the same form (sums of two products s_a s_b of
+  K_2's sines). (ii) If the form holds at levels 2 and 3, build the level-3 points from level-2 ones by the map
+  s_k -> s_k (1 + theta)-type relative rulings (as LTW does), and read which pairs it reaches.
+- Constraints: LHN (identity), UCN-3 FALSE AS STATED, LTW, LEQ, K109.
