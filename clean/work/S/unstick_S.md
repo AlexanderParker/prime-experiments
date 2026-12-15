@@ -1549,3 +1549,29 @@ outlined object is **the cross-point at every level**, d = 1 - lambda_v = theta_
   (the S154 beta of 45 and 135), in its own Dickson coordinate (A = |beta^3 -+ eta-bar beta-bar^3|^2), with the same
   tower and cross-point reading. (ii) The unit-sigma lifts of S154 with sigma != 1 as twisted lift sets (sigma = u fixed).
 - Constraints: LCU for L_T and LCU-b for L_T (FALSE AS STATED), LCU_S and LCUR (MEASURED), SNF, RCW, MAP, CE1, CR1, K109.
+## 29. Session 156: the lift to the level-3 columns (`session156.md`)
+
+**The object.** The A_2 points of the level-3 window twins 135, 270, 378, 432 (254 rows of the S151 box) and their
+lifts along UCN to A_3: (sigma, z, g) with sigma = 1 + 3(z^2 - N(g)) a unit of norm 1 and delta = sigma w.
+
+**The vectors used.** S156: the lift equation (reality, square of the relative discriminant T in O_2, a cube in
+Q(zeta_27)), gated at v = 2 on the S154 lifts; sigma = 1 with z in [-2, 2]^9 on one row per column; 129 units sigma with
+z in [-1, 1]^9 on every row; the forward route at beta a root of unity, d in [-2, 2]^9.
+
+**The reason for failure.** No (sigma, z) in the boxes makes T a square in O_2 (0 exact squares among about 6 * 10^8
+pairs); the forward families at beta a root of unity carry only trivial pairs and the 3-divisible pairs (487, 489),
+(3889, 3891). The square condition costs 9 conditions on 9 coordinates at v = 3; solutions lie on the RCR1 families,
+not in boxes of z.
+
+**The shadow.** The image of the RCR1 families w = 3N(beta) d - A_beta d^3 (and their twists by sigma) inside A_2, at
+the points of the level-3 columns. Beside it, the tower now stands at every v (LTW: Q s^(v+1) in A_v, members
+S^(v)(k) -+ 1, level >= v), and LXP is dead at v = 3.
+- Idea 29-i. The families forwards. (i) beta generating the primes of Q(zeta_27) of small norm (above 19, 37, 73,
+  109) and their unit multiples, d in a box of O_2: w = 3N(beta) d - A_beta d^3, test w in A_2 with a level-3 pair.
+  (ii) The same with sigma a unit: z = d N(beta) shifted so that sigma = 1 + 3(z^2 - N(g)) is the unit (the S154
+  twisted lifts read in these coordinates first, at v = 2).
+- Idea 29-ii. The tower as a source. (i) The A_v points near the tower line: Z = k s^(v+1) + (small) with the members
+  read as S^(v)(k) + (correction), looking for a deformation that brings the members down to the window. (ii) The
+  sub-towers: the beta = root-of-unity rulings through the tower points (d = k s^(v) times a unit), their members as
+  polynomials in k.
+- Constraints: LXP (FALSE AS STATED at v = 3), LTW (PROVED, every v), LEQ, LCU_S, CPR, K109.

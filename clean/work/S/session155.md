@@ -216,3 +216,23 @@ Why the S-type L has only units off the tower (MEASURED in the box) has no writt
 
 `session155a.py` (modes box [B], curves); `session155a_box3.txt`, `session155a_box8.txt`, `session155a_curves.txt`.
 No kernel file.
+## 11. Record (S156)
+
+The manager checked parts of this session independently with an exact script (Z[theta_1], reduced polynomials):
+- s_1 = (0, 1, 1) and s_2 = (1, 1, 1) lie in L with the trivial pair; u = (-1, 1, 0) gives (28, -20, 12), members 109,
+  -107.
+- lambda (1 + theta)^2 = 3; 2 + theta = (2cos(8 pi/9))^2; (theta - 1)^2 (2 + theta) = 1.
+- The T-type instance d = (-4, -2, -3): N(d) = 37, image (619, 704, 459), members -487, 489.
+- d = 1 - lambda_v: d = -2 at v = 1 (members 17, 19) and d = theta_1 - 1 at v = 2.
+- The box [-3, 3]^3 holds 14 nonzero points of L. The brief's list of ten was the manager's error: its script took
+  resultants of unreduced polynomials, whose sign flips with the degree, and lost the four trivial-pair points +-s_1,
+  +-s_2. The count 14 stands.
+Not checked by the manager: the 4913-point boxes, the line and conic searches of LCUR, the v >= 3 tower statement, and
+the text changes in STATE.md, TREE.md, unstick_S.md section 28 and line_S_construction.md.
+
+LXP at v = 3, computed by the manager (exact integer determinants in O_2): u = theta_2 - 1, lambda_3 = 2 - theta_2,
+delta = 3u - lambda_3 u^3 gives N_2(1 - delta) = 2015443 (prime), N_2(1 + delta) = 6814207 = 809 * 8423,
+D = 8829650, so delta is not in A_2. At v = 4 (u = theta_3 - 1 in K_3) D = -2646548504595444094. The sine-ratio units
+s_a/s_b of Q(zeta_27) (a, b in 1..13, prime to 3) give no non-trivial point of A_2 under F_3; at v = 2 the same scan
+gives only s_4/s_1 = u (107, 109). LXP as stated is FALSE at v = 3 by this computation; its counterpoint and
+adjudication are in `session156.md`.

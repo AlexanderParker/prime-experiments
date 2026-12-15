@@ -286,7 +286,15 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
     F_2(m(1 + theta)) = F_1(m)(1 + theta), so A_2 carries the curve with members S(S(m)) -+ 1 [PROVED, S155, LTW].
   - Off that tower the S-type lift set is the sine ratios (trivial pair) and +-(theta_1 - 1) (column 18) [MEASURED,
     [-8, 8]^3, S155, LCU_S]; no line or conic through theta_1 - 1 [MEASURED, S155, LCUR]; the T-type set has a
-    non-unit point [LCU FALSE AS STATED for L_T, S155].## 14. The constraints any law on the split must respect
+    non-unit point [LCU FALSE AS STATED for L_T, S155].
+- The tower at every level and the lift to level 3 (S156).
+  - s^(v+1) = s^(v)(1 + theta_v), s^(v) = (1 + theta_1) ... (1 + theta_(v-1)), from mu_v/mu_(v+1) = 1 + theta_v; the line
+    Q s^(v+1) lies in A_v for every v, members S^(v)(k) -+ 1, every twin on it of level >= v [PROVED, S156, LTW].
+  - The lift equation: (sigma, z) lifts w iff the relative discriminant is a square in O_(v-1) and a Kummer cube
+    condition holds in Q(zeta_(3^v)) [PROVED, S156, LEQ]; no lift of the 254 A_2 rows of 135, 270, 378, 432 in the boxes
+    [LUP_3 OPEN, S156]; LXP [FALSE AS STATED at v = 3, S156].
+
+## 14. The constraints any law on the split must respect
 
 | # | Kernel fact | Theorem, file | What a candidate law must do with it |
 |---|---|---|---|
@@ -596,3 +604,5 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   SNF FALSE AS STATED on the slice; 68 window points lift the A_1 points of 18, 45, 135, 1297. Next: the lift set.
 - Session 155: the lift set at beta = 1: the Dickson coordinate (LDK), the S^2 tower (LTW), only units off the tower (LCU_S);
   the window point theta_1 - 1 is a cross-point with the conjugate set. Next: the cross-point law LXP.
+- Session 156: the tower at every level (LTW, proved: Q s^(v+1) in A_v, members S^(v)(k) -+ 1); the lift equation (LEQ);
+  no lift of the level-3 columns in the boxes; LXP false at v = 3. Next: the RCR1 families forwards (idea 29-i).

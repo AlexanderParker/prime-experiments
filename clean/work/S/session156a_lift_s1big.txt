@@ -1,0 +1,11 @@
+# Session 156: lifts of the A_2 rows of 135, 270, 378, 432 to A_3 (session156a.py lift s1big)
+
+Rows: 135: 82, 270: 84, 378: 64, 432: 24.
+Filter counts per line: (z tested, real, square mod [109, 163, 271], exact square, cube mod [109, 163, 271, 379, 433]); then the lifts.
+
+## sigma = 1, z in [-2, 2]^9 (1953125 z), first row of each column
+- 135, row (811, -809, [0, -2, -2, -3, -1, 1, 0, -2, -3]): [1953125, 264217, 676, 0, 0, 0, 0]; lifts 0 (members kept 0)
+- 270, row (1621, -1619, [0, -2, -3, -3, -2, -1, -1, -3, -3]): [1953125, 223047, 555, 2, 0, 0, 0]; lifts 0 (members kept 0)
+- 378, row (2269, -2267, [-3, -1, 1, 2, -2, 0, 1, -1, -3]): [1953125, 276843, 607, 1, 0, 0, 0]; lifts 0 (members kept 0)
+- 432, row (-2591, 2593, [-5, -1, -1, 1, -3, -1, 1, -1, -3]): [1953125, 205494, 421, 1, 0, 0, 0]; lifts 0 (members kept 0)
+

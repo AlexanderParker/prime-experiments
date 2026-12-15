@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 155).
+**S** (worked on the owner's go; records in `work/S/`, latest session 156).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1692,3 +1692,16 @@ now stands, the next test.)
   - The window point theta_1 - 1 = 1 - lambda is a sine ratio of the conjugate set L' (a cross-point); 1 - lambda_v gives
     a twin of level v at v = 1 (17, 19) and v = 2 (107, 109).
   - Next: the cross-point law LXP, F_v(theta_(v-1) - 1) in A_(v-1) for every v, from the Dickson coordinate (idea 28-i).
+- Session 156 (`work/S/session156.md`; `unstick_S.md` section 29). No kernel file. Record: the manager's check of S155,
+  the manager's error in the list of ten (14 stands) and the manager's LXP computation at v = 3 are written in
+  `session155.md` section 11.
+  - LTW at every v (PROVED, written): s^(v+1) = s^(v)(1 + theta_v), so s^(v) = (1 + theta_1) ... (1 + theta_(v-1)); the line
+    Q s^(v+1) lies in A_v, members S^(v)(k) -+ 1, every twin on it of level >= v. At v = 3, s^(3) = (1,1,1,1,1,0,0,0,0)
+    with the characteristic polynomial of the S153 tower W' and N_2(1 + k s^(3)) = 1 + S(S(k)).
+  - LEQ: the lift is a square condition on the relative discriminant in O_(v-1) and a cube condition in Q(zeta_(3^v));
+    gated at v = 2 on the S154 lifts (18 at sigma = 1, 45 at sigma = (-53, -60, -39)).
+  - LUP_3 OPEN: no lift of the 254 A_2 rows of 135, 270, 378, 432 (sigma = 1, z in [-2, 2]^9; 129 units, z in
+    [-1, 1]^9; no exact square); the forward route (beta a root of unity, d in [-2, 2]^9) gives only trivial pairs and
+    (487, 489), (3889, 3891).
+  - LXP FALSE AS STATED at v = 3 (D = 8829650), also over the 162 sine-ratio units.
+  - Next: the RCR1 families forwards, beta of small relative norm, w = 3N(beta) d - A_beta d^3 in A_2 (idea 29-i).

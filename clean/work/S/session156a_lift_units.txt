@@ -1,0 +1,14 @@
+# Session 156: lifts of the A_2 rows of 135, 270, 378, 432 to A_3 (session156a.py lift units)
+
+Rows: 135: 82, 270: 84, 378: 64, 432: 24.
+Filter counts per line: (z tested, real, square mod [109, 163, 271], exact square, cube mod [109, 163, 271, 379, 433]); then the lifts.
+
+## sigma in the unit box (129 units of norm 1, sigma = 1 first), z in [-1, 1]^9 (19683 z), every row
+| column | rows | (sigma, row) pairs | z tested | real | square mod 109 | mod 163 | mod 271 | exact square | cube | lifts | members kept |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 135 | 82 | 10578 | 208206774 | 8932438 | 19016 | 24 | 0 | 0 | 0 | 0 | 0 |
+| 270 | 84 | 10836 | 213284988 | 7012108 | 14536 | 46 | 0 | 0 | 0 | 0 | 0 |
+| 378 | 64 | 8256 | 162502848 | 5292420 | 11330 | 22 | 0 | 0 | 0 | 0 | 0 |
+| 432 | 24 | 3096 | 60938568 | 1296174 | 2844 | 14 | 0 | 0 | 0 | 0 | 0 |
+
+

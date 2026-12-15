@@ -2295,6 +2295,10 @@
                                                                                                               LDK (cube map in the Dickson coordinate), LTW (S^2 tower), LTT. LCU_S, LCUR MEASURED; LCU FALSE
                                                                                                               AS STATED for the T-type. The window point theta_1 - 1 is a cross-point with L'.
                                                                                                               Next: the cross-point law LXP at every v.
+                                                                                                              - S156, the lift to the level-3 columns 135, 270, 378, 432 (child of S155; `work/S/session156.md`). OPEN.
+                                                                                                                LTW PROVED at every v (s^(v+1) = s^(v)(1 + theta_v); Q s^(v+1) in A_v, members S^(v)(k) -+ 1, level >= v).
+                                                                                                                LEQ (square and cube conditions). LUP_3 OPEN (no lift in the boxes). LXP FALSE AS STATED at v = 3.
+                                                                                                                Next: the RCR1 families forwards (beta of small relative norm).
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3517,6 +3521,14 @@
   STATED for the T-type (N = 37 point, members -487, 489); LCUR: no line or conic through theta_1 - 1. 45 and 135 not
   reached at beta = 1. theta_1 - 1 is a cross-point with the conjugate set; 1 - lambda_v gives a twin of level v at
   v = 1, 2. No kernel file. Verdict: S155 OPEN. Next: the cross-point law LXP.
+- 2026-12-15, session 156 (`work/S/session156.md`). The lift along UCN to A_3 of the A_2 rows of the level-3 window
+  columns. LTW PROVED at every v: mu_v/mu_(v+1) = 1 + theta_v gives s^(v+1) = s^(v)(1 + theta_v), and the relative norm
+  of d(1 + theta_v) is 1 + 3d - lambda_v d^3, so the line Q s^(v+1) lies in A_v with members S^(v)(k) -+ 1 (at v = 3,
+  s^(3) has the characteristic polynomial of the S153 tower W'); every twin on it has level >= v. My prediction that
+  LTW_3 fails is refuted. LEQ written and gated at v = 2. LUP_3 OPEN: no lift of the 254 rows in the boxes (no exact
+  square of the relative discriminant among about 6 * 10^8 (sigma, z)); the forward route at beta a root of unity gives
+  only trivial pairs and (487, 489), (3889, 3891). LXP FALSE AS STATED at v = 3 (D = 8829650; 0 of 162 sine-ratio units).
+  No kernel file. Verdict: S156 OPEN. Next: the RCR1 families forwards.
 
 ## Law register
 

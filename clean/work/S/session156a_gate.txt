@@ -1,0 +1,30 @@
+# Session 156: gates (session156a.py gate)
+
+## The pre-check (sigma = 1, beta = 1, A = lambda_3 = 2 - theta_2): resultant of lambda_3 X^3 - 3X + w with the minimal polynomial of theta_2
+| column | row (A, B, w) | factor degrees of the resultant (over Q) |
+|---|---|---|
+| 135 | 811, -809, [0, -2, -2, -3, -1, 1, 0, -2, -3] | [27] |
+| 270 | 1621, -1619, [0, -2, -3, -3, -2, -1, -1, -3, -3] | [27] |
+| 378 | 2269, -2267, [-3, -1, 1, 2, -2, 0, 1, -1, -3] | [27] |
+| 432 | -2591, 2593, [-5, -1, -1, 1, -3, -1, 1, -1, -3] | [27] |
+
+## LXP at v = 3: u = theta_2 - 1, lambda_3 = 2 - theta_2, delta = 3u - lambda_3 u^3 (exact in O_2)
+- delta = [23, -19, 13, -5, 1, 0, 0, 0, 0]; N_2(1 - delta) = 2015443 = 2015443; N_2(1 + delta) = 6814207 = 809 * 8423; D = 8829650
+- v = 3: the 162 units +-s_a/s_b (a, b in 1..13 prime to 3) under F_3 = 3d - lambda_3 d^3: non-trivial points of A_2: 0
+- v = 2: the 18 units +-s_a/s_b (a, b in 1..4 prime to 3) under F_2 = 3d - lambda_2 d^3: non-trivial points of A_1: 2
+  - +-s_4/s_1 (sign 1): d = [-1, 1, 0], F(d) = [28, -20, 12], members 109, -107
+  - +-s_4/s_1 (sign -1): d = [1, -1, 0], F(d) = [-28, 20, -12], members -107, 109
+- v = 3: s_13/s_1 = (zeta^13 - zeta^-13)/(zeta - zeta^-1) = [1, -1, 1, -1, 1, 0, 0, 0, 0] (c-basis); F_3 of it in A_2: False
+
+## The lift equation at v = 2 (base K_1): the S154 lifts reproduced
+- 18, sigma = 1, w = [-28, 20, -12], z in [-2, 2]^3: filter counts (box, real, mod [109, 163, 271], square, cube) = [125, 20, 3, 1, 1, 1, 2]; lifts with the members kept: 3
+  - z = [1, -1, 0], sign -1: Z = [1, 0, 1, -1, 0, -1, 0, 1, 1], 3g = [-3, 3, 0, -3, 3, -3], members -107, 109, kept True
+  - z = [1, -1, 0], sign -1: Z = [1, 1, -1, -1, -1, 0, 0, 0, 0], 3g = [3, -3, 3, 0, 0, 3], members -107, 109, kept True
+  - z = [1, -1, 0], sign -1: Z = [1, -1, 0, -1, 1, 1, 0, -1, -1], 3g = [0, 0, -3, 3, -3, 0], members -107, 109, kept True
+- 45, sigma = (-53, -60, -39), w = [-35, 25, -15], z in [-2, 2]^3: filter counts (box, real, mod [109, 163, 271], square, cube) = [125, 102, 15, 2, 2, 2, 4]; lifts with the members kept: 6
+  - z = [-1, 1, 0], sign 1: Z = [-1, 3, 2, 1, 2, 2, 0, 2, -1], 3g = [12, 0, 0, 3, -6, -6], members -269, 271, kept True
+  - z = [-1, 1, 0], sign 1: Z = [-1, -4, -2, 1, 0, -2, 0, 0, -3], 3g = [-3, 6, 6, 9, 6, 6], members -269, 271, kept True
+  - z = [-1, 1, 0], sign 1: Z = [-1, 1, 0, 1, -2, 0, 0, -2, 4], 3g = [-9, -6, -6, -12, 0, 0], members -269, 271, kept True
+  - z = [0, 0, -1], sign 1: Z = [0, 3, 3, 0, 2, 0, -1, 2, 0], 3g = [9, 6, -3, 0, 0, -9], members -269, 271, kept True
+  - z = [0, 0, -1], sign 1: Z = [0, -3, -2, 0, -2, -2, -1, 1, -3], 3g = [0, 0, 9, 9, 6, 6], members -269, 271, kept True
+  - z = [0, 0, -1], sign 1: Z = [0, 0, -1, 0, 0, 2, -1, -3, 3], 3g = [-9, -6, -6, -9, -6, 3], members -269, 271, kept True
