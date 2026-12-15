@@ -281,7 +281,12 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   - The slice alpha = 0 has sigma a prime norm, never a unit, in the box [SNF FALSE AS STATED, S154]; 68 window points
     off the slice are unit points and lift the A_1 points of 18, 45, 135 and 1297 [MEASURED, S154]; the column-18 point
     is 3u - lambda u^3, u = theta_1 - 1, lambda = 2 - theta_1 [LIFT18, S154].
-## 14. The constraints any law on the split must respect
+- The lift set at beta = 1 (S155).
+  - F(d) = 3d - lambda d^3 is the cube map x -> x^3 read through mu d = x - x^-1, mu^2 = -lambda [PROVED, S155, LDK];
+    F_2(m(1 + theta)) = F_1(m)(1 + theta), so A_2 carries the curve with members S(S(m)) -+ 1 [PROVED, S155, LTW].
+  - Off that tower the S-type lift set is the sine ratios (trivial pair) and +-(theta_1 - 1) (column 18) [MEASURED,
+    [-8, 8]^3, S155, LCU_S]; no line or conic through theta_1 - 1 [MEASURED, S155, LCUR]; the T-type set has a
+    non-unit point [LCU FALSE AS STATED for L_T, S155].## 14. The constraints any law on the split must respect
 
 | # | Kernel fact | Theorem, file | What a candidate law must do with it |
 |---|---|---|---|
@@ -589,3 +594,5 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   Next: the level-2 analog of CE1 in the isotypic coordinates of K_2 (unstick_S.md section 26).
 - Session 154: the relative norm K_2 -> K_1 (RN); the unit cone reduces A_v to A_(v-1) with the same members (RCN, UCN, RCR1);
   SNF FALSE AS STATED on the slice; 68 window points lift the A_1 points of 18, 45, 135, 1297. Next: the lift set.
+- Session 155: the lift set at beta = 1: the Dickson coordinate (LDK), the S^2 tower (LTW), only units off the tower (LCU_S);
+  the window point theta_1 - 1 is a cross-point with the conjugate set. Next: the cross-point law LXP.

@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 154).
+**S** (worked on the owner's go; records in `work/S/`, latest session 155).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1679,3 +1679,16 @@ now stands, the next test.)
   - Off the slice, 68 window points have sigma a unit of norm 1 and lift the A_1 points of 18, 45, 135 and 1297; the 18
     with sigma = 1 are one orbit, beta = 1, d = theta_1 - 1, delta = 3u - lambda u^3 with lambda = 2 - theta_1 (LIFT18).
   - Next: the lift set; which units d of O_1 and which A = 2 -+ c_k put 3d - A d^3 on A_1 (idea 27-i), pre-registered.
+- Session 155 (`work/S/session155.md`; `unstick_S.md` section 28). No kernel file. Record: the manager's independent
+  check of the member identity on 2698 rows, the slice N_1(sigma), the 68 unit lifts and LIFT18 is written in
+  `session154.md` section 11.
+  - LDK: F(d) = 3d - lambda d^3 is the cube map x -> x^3 read through mu d = x - x^-1 (mu^2 = -lambda), every v.
+  - LTW: F_2(m(1 + theta)) = F_1(m)(1 + theta); A_2 carries the S^2 tower, members S(S(m)) -+ 1 (twin at m = 3,
+    1119527, 1119529, level 2, beyond the window).
+  - LCU_S (MEASURED, [-8, 8]^3, 0 exceptions): off the tower L is +-1, +-s_1, +-s_2 (sine ratios, trivial pair) and
+    +-(theta_1 - 1) (column 18). The brief's list of ten in [-3, 3]^3 lacks +-s_1 = +-(0, 1, 1), +-s_2 = +-(1, 1, 1).
+  - LCU FALSE AS STATED for the T-type: d = (-4, -2, -3), N = 37, members -487, 489. LCUR: no line or conic through
+    theta_1 - 1 in L. 45 and 135 are not reached at beta = 1.
+  - The window point theta_1 - 1 = 1 - lambda is a sine ratio of the conjugate set L' (a cross-point); 1 - lambda_v gives
+    a twin of level v at v = 1 (17, 19) and v = 2 (107, 109).
+  - Next: the cross-point law LXP, F_v(theta_(v-1) - 1) in A_(v-1) for every v, from the Dickson coordinate (idea 28-i).

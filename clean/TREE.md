@@ -2291,6 +2291,10 @@
                                                                                                             RN (relative norm), RCN / UCN (unit cone: A_v -> A_(v-1), same members; CE1 at v = 1), RCR1.
                                                                                                             SNF, SNF', RCW, MAP FALSE AS STATED; LIFT18 (the 18 cone points: beta = 1, d a unit, A = lambda).
                                                                                                             Next: the lift set (unit d with 3d - A d^3 on A_1).
+                                                                                                            - S155, the lift set L at beta = 1 (child of S154; `work/S/session155.md`). OPEN.
+                                                                                                              LDK (cube map in the Dickson coordinate), LTW (S^2 tower), LTT. LCU_S, LCUR MEASURED; LCU FALSE
+                                                                                                              AS STATED for the T-type. The window point theta_1 - 1 is a cross-point with L'.
+                                                                                                              Next: the cross-point law LXP at every v.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3506,6 +3510,13 @@
   points of column 18 lie on the relative cone, one orbit (beta = 1, d = theta_1 - 1, A = lambda = 2 - theta_1,
   LIFT18); 68 window points are unit points and lift the A_1 points of 18, 45, 135, 1297. MAP FALSE AS STATED. No kernel
   file. Verdict: S154 OPEN. Next: the lift set.
+- 2026-12-15, session 155 (`work/S/session155.md`). The lift set L = {d : 3d - lambda d^3 in A_1} at beta = 1. LDK: the
+  lift map is the cube map x -> x^3 through mu d = x - x^-1, mu^2 = -lambda (every v, written). LTW: the tower
+  Z(1 + theta) intertwines F_1 and F_2, members S(S(m)) -+ 1. LCU_S MEASURED in [-8, 8]^3: off the tower only the sine
+  ratios (trivial pair) and +-(theta_1 - 1) (column 18); the brief's list of ten lacked +-s_1, +-s_2. LCU FALSE AS
+  STATED for the T-type (N = 37 point, members -487, 489); LCUR: no line or conic through theta_1 - 1. 45 and 135 not
+  reached at beta = 1. theta_1 - 1 is a cross-point with the conjugate set; 1 - lambda_v gives a twin of level v at
+  v = 1, 2. No kernel file. Verdict: S155 OPEN. Next: the cross-point law LXP.
 
 ## Law register
 

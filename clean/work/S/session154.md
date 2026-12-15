@@ -259,3 +259,17 @@ and A_2 asks delta in A_1. The window points of RCN_2 are all at beta a root of 
 `session154a.py` (modes gate, unit, map, rcw, rand); `session154a_gate.txt`, `session154a_unit.txt`,
 `session154a_map.txt`, `session154a_rcw.txt`, `session154a_rand.txt`. No kernel file (no general step needs the kernel:
 the proved steps are written identities).
+## 11. Record (S155)
+
+The manager checked parts of this session independently with an own script (40 digits; relative norms over K_1 by the
+three classes of embeddings {1, 8, 10}, {2, 7, 11}, {4, 5, 13}) on all 2698 rows of `session152a_pts2.txt`:
+- N_1(sigma -+ delta) gives the members on every row, 0 failures; sigma and delta are integral on every row.
+- The slice values of N_1(sigma): -53 and 127 (18), 9433 (45), 289 (135), 13789 (811, 813), -2969 (1297, 1299), 18 rows
+  each.
+- 68 rows have N_1(sigma) = 1 with w = delta/sigma integral (36 at 18, 24 at 45, 6 at 135, 2 at 1297, 1299), all
+  keeping the members, the w the Galois conjugates and signs of (-28, 20, -12), (-35, 25, -15), (-19, -21, -16),
+  (11, 11, 11); sigma = 1 only at 18 (18 rows).
+- LIFT18: 3u - lambda u^3 = (28, -20, 12) at u = theta_1 - 1, by script and by hand.
+Not checked by the manager: RN in its (g, eta) form, the 40 random RCR1 points, the 72 MAP rows, the
+unique-factorization converse, and the text changes in STATE.md, TREE.md, unstick_S.md section 27 and
+line_S_construction.md.

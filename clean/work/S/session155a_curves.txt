@@ -1,0 +1,5 @@
+# Session 155: lines and conics through u = theta - 1 inside L (session155a.py curves)
+
+Lines u + m e, e in [-4, 4]^3 \ 0 (728 directions), in L for m = +-1, +-2, +-3 (with m = 0, 7 values of a degree-6 polynomial): 0.
+Conics u + m e + m^2 f, e in [-2, 2]^3, f in [-2, 2]^3 \ 0 (15500 pairs): 42 pass m = +-1; 0 pass m = -3..19 (20 values of a degree-18 polynomial).
+

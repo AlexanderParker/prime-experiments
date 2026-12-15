@@ -1527,3 +1527,25 @@ UCN_v, and its growth with v.
   solve for (u, z, g) with sigma = u, delta = u w directly (three equations in K_1 for z, N(g), Tr(eta g^3), then the
   Kummer condition for g), and record which w lift.
 - Constraints: SNF, SNF', RCW, MAP (FALSE AS STATED, S154), CE1, CR1, CPR, CW2, K109.
+## 28. Session 155: the lift set at beta = 1 (`session155.md`)
+
+**The object.** L = {d in O_1 : 3d - lambda d^3 in A_1}, lambda = 2 - theta_1: the d for which the relative S-ruling
+point (z = d, g = d eps) lies in A_2, with members N_1(1 -+ F(d)).
+
+**The vectors used.** S155: the Dickson coordinate (F is the cube map in x, mu d = x - x^-1, mu^2 = -lambda); exact
+search of L, its conjugates and the T-type sets in [-8, 8]^3; lines and conics through u = theta_1 - 1.
+
+**The reason for failure.** At beta = 1 the S-type lift set is thin: the tower Z(1 + theta) (members S(S(m)) -+ 1,
+beyond the window), the sine ratios (trivial pair) and +-u (column 18); no line or conic through u in the boxes; 45
+and 135 are not reached. The T-type set is larger (a non-unit point at N = 37) but carries no twin in the box.
+
+**The shadow.** The one window point is a cross-point: u lies in L and is a sine ratio of the conjugate set L'. The
+outlined object is **the cross-point at every level**, d = 1 - lambda_v = theta_(v-1) - 1 (twin of level v at v = 1, 2:
+17, 19 and 107, 109), and, beyond beta = 1, the lift sets of beta of relative norm 7 and 19, which carry 45 and 135.
+- Idea 28-i. The cross-point law LXP. (i) Prove F_v(theta_(v-1) - 1) in A_(v-1) for every v from the Dickson coordinate
+  (u_v = mu_v/(zeta - zeta^-1), F_v(u_v) = (x^3 - x^-3)/mu_v), reading A_(v-1) through UCN one level further down.
+  (ii) Compute the v = 3 instance (an element of O_2, its image in A_2 and its members) when the level rule allows it.
+- Idea 28-ii. Lift sets with beta != 1. (i) L_beta = {d : -(A d^3 - 3N(beta) d) in A_1} for beta of relative norm 7, 19
+  (the S154 beta of 45 and 135), in its own Dickson coordinate (A = |beta^3 -+ eta-bar beta-bar^3|^2), with the same
+  tower and cross-point reading. (ii) The unit-sigma lifts of S154 with sigma != 1 as twisted lift sets (sigma = u fixed).
+- Constraints: LCU for L_T and LCU-b for L_T (FALSE AS STATED), LCU_S and LCUR (MEASURED), SNF, RCW, MAP, CE1, CR1, K109.
