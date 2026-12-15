@@ -2287,6 +2287,10 @@
                                                                                                           CQR, CAX. Level 1 closed form: CE1 (Eisenstein cone), CR1 (c = A d^3 - 3 N(beta) d), CP1 (conics).
                                                                                                           CW2 FALSE AS STATED in the boxes; CPR FALSE AS STATED at v = 2 (mod-2 certificates, every column).
                                                                                                           Next: the level-2 analog of CE1 in the isotypic coordinates of K_2.
+                                                                                                          - S154, the slice of A_2 with no K_1 part as a norm form (child of S153; `work/S/session154.md`). OPEN.
+                                                                                                            RN (relative norm), RCN / UCN (unit cone: A_v -> A_(v-1), same members; CE1 at v = 1), RCR1.
+                                                                                                            SNF, SNF', RCW, MAP FALSE AS STATED; LIFT18 (the 18 cone points: beta = 1, d a unit, A = lambda).
+                                                                                                            Next: the lift set (unit d with 3d - A d^3 on A_1).
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3495,6 +3499,13 @@
   parabolas through 30 carry 18). CW2 FALSE AS STATED in the boxes (no conic through 104 window points), CPR FALSE AS
   STATED at v = 2 as predicted (mod-2 certificates with the reduced system at one point per column). CAR OPEN at v = 2.
   No kernel file. Verdict: S153 OPEN. Next: the level-2 analog of CE1 in isotypic coordinates.
+- 2026-12-15, session 154 (`work/S/session154.md`). The slice of A_2 with no K_1 part, through the relative norm.
+  RN (N_(K2/K1)(1 +- Z) = sigma +- delta in the Kummer coordinate g of gamma), RCN / UCN (on sigma a unit of norm 1,
+  A_v reduces to A_(v-1) with the same members; CE1 at v = 1), RCR1 (delta = 3d - A d^3, A = X^2 or 3Y^2 in K_(v-1)),
+  all written. SNF and SNF' FALSE AS STATED: sigma is a prime norm on all 108 slice rows. RCW FALSE AS STATED: 18 window
+  points of column 18 lie on the relative cone, one orbit (beta = 1, d = theta_1 - 1, A = lambda = 2 - theta_1,
+  LIFT18); 68 window points are unit points and lift the A_1 points of 18, 45, 135, 1297. MAP FALSE AS STATED. No kernel
+  file. Verdict: S154 OPEN. Next: the lift set.
 
 ## Law register
 

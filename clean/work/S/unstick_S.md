@@ -1500,3 +1500,30 @@ of higher degree in m.
   (ii) Cubic curves Z_0 + mV + m^2 U + m^3 W inside A_2 (24 conditions on 27 coordinates) by a triple search through
   window points, with the same gates.
 - Constraints: CPR (false at v = 2, certified), CW2 (boxes), LA1, LMAP, L20, CR1, C23, K109.
+## 27. Session 154: the slice of A_2 with no K_1 part, as a norm form (`session154.md`)
+
+**The object.** The points of A_2 with alpha = 0 (z in K_1 rational), read through the relative norm K_2 -> K_1:
+N_(K2/K1)(1 +- Z) = sigma +- delta (RN), the members N_1(sigma +- delta).
+
+**The vectors used.** S154: the relative norm identity in the Kummer coordinate g = g_0 + g_1 omega of gamma (p = -3N(g),
+q = Tr(eta g^3)); the relative cone and the unit cone (sigma = 1, sigma a unit of norm 1), on which A_v reduces to
+A_(v-1) with the same members; the gate on the 108 slice rows and on all 2698 window points of the S151 box.
+
+**The reason for failure.** On the slice, sigma = 1 + 3(z_0^2 - N(g)) is never a unit: N_1(sigma) = 127, -53, 9433,
+289, 13789, -2969 on the six orbits. The slice fixes the wrong coordinate (z rational) for the norm form; the norm form
+lives where sigma is a unit, which the slice rows miss.
+
+**The shadow.** The reduction map Z -> delta/sigma from A_v ∩ UCN_v to A_(v-1), which keeps the twin pair. Its image
+in the box: the A_1 points of 18, 45, 135 and the T-ruling point of 1297, 1299 (68 unit points). The 18 points with
+sigma = 1 are one orbit at beta = 1, d = theta_1 - 1: the column-18 point of A_1 is 3u - lambda u^3, lambda = 2 - theta_1
+the prime above 3. The blocker outlined: **the lift set**, the points of A_(v-1) that are delta/sigma of a point of
+UCN_v, and its growth with v.
+- Idea 27-i. The relative rulings at level 2. (i) For beta = 1 and the ten values A = 2 -+ c_k (k = 0, 1, 2, 4, 3), find
+  the units d of O_1 (powers of the two fundamental units, exponents in a box) with 3d - A d^3 in A_1; pre-register
+  that A = lambda carries d = theta_1 - 1 and its conjugates only. (ii) The same with beta of relative norm 7, 19
+  (the N(beta) of the 45 and 135 points), d in O_1 small.
+- Idea 27-ii. The unit cone twisted. (i) For the 50 unit points with sigma != 1, test whether sigma = u^2 v^-1 type
+  shifts of z (z -> z + t, gamma fixed) bring sigma to 1 on the same orbit. (ii) Starting from each A_1 window point w,
+  solve for (u, z, g) with sigma = u, delta = u w directly (three equations in K_1 for z, N(g), Tr(eta g^3), then the
+  Kummer condition for g), and record which w lift.
+- Constraints: SNF, SNF', RCW, MAP (FALSE AS STATED, S154), CE1, CR1, CPR, CW2, K109.

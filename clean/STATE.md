@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 153).
+**S** (worked on the owner's go; records in `work/S/`, latest session 154).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1667,3 +1667,15 @@ now stands, the next test.)
   - Level 2: no conic through 104 searched window points (CW2 FALSE AS STATED in the boxes); the parabola along a tower
     axis certified absent mod 2 at a window point of every column (CPR FALSE AS STATED at v = 2).
   - Next: the level-2 analog of CE1, E in the isotypic coordinates of K_2 = Q + Q(omega) + Q(zeta_9).
+- Session 154 (`work/S/session154.md`; `unstick_S.md` section 27). No kernel file. Record: the manager's independent
+  check of CE1, CR1, the four rulings, the 30-to-18 parabolas and the column-45 certificate is written in
+  `session153.md` section 11.
+  - RN: N_(K2/K1)(1 +- Z) = sigma +- delta, sigma = 1 + 3(z^2 - N(g)), delta = z^3 + 3z - 3N(g)z + Tr(eta g^3), with
+    gamma = g xi + conj (every v, written).
+  - RCN / UCN: where sigma is a unit of norm 1, Z is in A_v iff delta/sigma is in A_(v-1), same members; CE1 at v = 1.
+    RCR1: on sigma = 1, delta = 3d - A d^3 with A = X^2 or 3Y^2 in K_(v-1), X^2 + 3Y^2 = 4N(beta)^3.
+  - The slice alpha = 0: sigma never a unit on its 108 rows (N_1(sigma) = 127, -53, 9433, 289, 13789, -2969): SNF and
+    SNF' FALSE AS STATED. MAP (one Galois image for both members) FALSE AS STATED.
+  - Off the slice, 68 window points have sigma a unit of norm 1 and lift the A_1 points of 18, 45, 135 and 1297; the 18
+    with sigma = 1 are one orbit, beta = 1, d = theta_1 - 1, delta = 3u - lambda u^3 with lambda = 2 - theta_1 (LIFT18).
+  - Next: the lift set; which units d of O_1 and which A = 2 -+ c_k put 3d - A d^3 on A_1 (idea 27-i), pre-registered.

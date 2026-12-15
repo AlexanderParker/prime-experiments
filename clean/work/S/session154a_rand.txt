@@ -1,0 +1,14 @@
+# Session 154: RN at random Z; RC and RCR1 at random relative-cone points (session154a.py rand)
+
+RN with z in K_1 general (sigma = 1 + 3z^2 + p, delta = z^3 + 3z + pz + q), 10 random Z in [-3, 3]^9, exact norms: failures 0.
+RC: N_2(1 +- Z) = N_1(1 +- delta), delta = 3z - 2z^3 + q, at 40 random (beta in Z[zeta_9] with coefficients in [-2, 2], d, eps), floats: failures 0.
+RCR1: -delta = A d^3 - 3N d, A = 3Y^2 for eps in {1, w, w^2}, X^2 for eps in -{1, w, w^2} (mu^2 = eta), X^2 + 3Y^2 = 4N^3, in every K_1 class: failures 0.
+
+| beta (powers of zeta_9) | d | eps | N_2(1 - Z), N_2(1 + Z) | N_1(1 - delta), N_1(1 + delta) | RC | RCR1 |
+|---|---|---|---|---|---|---|
+| [0, -2, 2, 1, -2, 0] | -1 | +w^2 | 2.92887e+07, 7.48062e+06 | 2.92887e+07, 7.48062e+06 | True | True |
+| [2, -2, -2, 1, 0, 2] | 3 | -w^1 | 1.73861e+16, -1.73852e+16 | 1.73861e+16, -1.73852e+16 | True | True |
+| [-1, 1, 0, -1, -2, -1] | 1 | +w^2 | 1.02699e+08, -9.8867e+07 | 1.02699e+08, -9.8867e+07 | True | True |
+| [2, 2, 1, 2, 1, -1] | -2 | +w^0 | -135431, 58321 | -135431, 58321 | True | True |
+| [-2, -1, 1, -2, 2, -1] | 3 | +w^1 | 3.75331e+12, -3.74362e+12 | 3.75331e+12, -3.74362e+12 | True | True |
+| [-1, 2, 1, -1, 1, 2] | 2 | -w^0 | 2.18376e+06, -1.70856e+06 | 2.18376e+06, -1.70856e+06 | True | True |

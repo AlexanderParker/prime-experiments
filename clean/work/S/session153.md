@@ -308,3 +308,20 @@ None is decided by K50-K109: they are statements about norms in K_v, which the k
 - `session153a.py` (modes v1, cr1, gate1p, gate2, conics2 [r3], pr2, pr2b [column, points]) with `session153a_v1.txt`,
   `_cr1.txt`, `_gate1p.txt`, `_gate2.txt`, `_conics2.txt`, `_conics2_r3.txt`, `_pr2.txt`, `_pr2b.txt`, `_pr2b_18.txt`.
 - No kernel file: no general step of the twin argument was proved; CR1 and CP1 are level-1 statements about K_1.
+## 11. Record (S154)
+
+The manager checked parts of this session independently, with a script recomputing from the definitions (own field
+set-up, exact norms by integer determinant):
+- CE1: e_2(Z) = 3(z_0^2 - z_1^2 + z_1 z_2 - z_2^2) at 200 random Z, 0 failures.
+- The four rulings T (1, 0, -1), S (1, -1, -1), the 7-line (7, -5, 3) and the 289-line (7, -5, -8) lie in A_1 for
+  d = -6..6, and |c(d)| = |A d^3 - 3 N(beta) d| with (A, N) = (1, 1), (3, 1), (3, 7), (289, 7) for d = 1..12;
+  phi_omega(3 + omega) and phi_-1(-3 - 2 omega) give the 7-line and the 289-line directions.
+- CE1 points d phi_eps(beta) lie in A_1 and CR1 holds at 300 random (beta, eps, d), 0 failures; the identity
+  (a + b)^2 + 3(a - b)^2 = 4 N(beta)^3, 0 failures.
+- The CP1 parabolas through the point (4, -4, -4) of 30 reach column 18 (d = 4 with a unit beta_0, and d = 1 with
+  beta_0 = 2).
+- The CPR certificate at column 45, Z_0 = (0, -1, 1, 0, 1, -1, 1, -1, 0), U = W': W' pure (characteristic polynomial
+  t^9 - 9t^8 + 90t^6 - 243t^4 + 243t^2 - 81), h.U = -135, 511 candidates, 0 survivors of the reduced system; the case
+  argument of 1.6 and the reduction of 3.5 read.
+Not checked by the manager: the level-2 conic searches of 3.4, the seven other certificates, the 1440 CR1 cases, the
+gate counts, and the text changes in STATE.md, TREE.md, unstick_S.md section 26 and line_S_construction.md.

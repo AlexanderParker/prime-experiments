@@ -273,7 +273,14 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
     S153, CR1]; the conics are d phi(beta_0 + m beta_1) [PROVED, S153, CP1]; the parabolas through 30 carry 18.
   - Level 2: no conic through any searched window point in the boxes [CW2 FALSE AS STATED, S153]; the parabola along a
     tower axis is certified absent at a window point of every column [CPR FALSE AS STATED at v = 2, S153].
-
+- The relative norm (S154).
+  - Z = z + gamma, z in K_(v-1), gamma of relative trace 0 written gamma = g xi + conj (g in Q(zeta_(3^v))): N_(v/v-1)(1 +-
+    Z) = sigma +- delta, sigma = 1 + 3(z^2 - N(g)), delta = z^3 + 3z - 3N(g)z + Tr(eta g^3) [PROVED, S154, RN].
+  - Where sigma is a unit of norm 1, Z is in A_v iff delta/sigma is in A_(v-1), same members; at v = 1 this is CE1
+    [PROVED, S154, RCN / UCN]; on sigma = 1, delta = 3d - A d^3 from z = d N(beta), g = d eps beta^2 [PROVED, S154, RCR1].
+  - The slice alpha = 0 has sigma a prime norm, never a unit, in the box [SNF FALSE AS STATED, S154]; 68 window points
+    off the slice are unit points and lift the A_1 points of 18, 45, 135 and 1297 [MEASURED, S154]; the column-18 point
+    is 3u - lambda u^3, u = theta_1 - 1, lambda = 2 - theta_1 [LIFT18, S154].
 ## 14. The constraints any law on the split must respect
 
 | # | Kernel fact | Theorem, file | What a candidate law must do with it |
@@ -580,3 +587,5 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   through a window point (unstick_S.md section 25).
 - Session 153: conics inside A_v; level 1 in closed form (CE1, CR1, CP1); CW2 and CPR FALSE AS STATED at level 2.
   Next: the level-2 analog of CE1 in the isotypic coordinates of K_2 (unstick_S.md section 26).
+- Session 154: the relative norm K_2 -> K_1 (RN); the unit cone reduces A_v to A_(v-1) with the same members (RCN, UCN, RCR1);
+  SNF FALSE AS STATED on the slice; 68 window points lift the A_1 points of 18, 45, 135, 1297. Next: the lift set.
