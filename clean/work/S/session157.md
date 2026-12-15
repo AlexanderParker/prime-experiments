@@ -192,3 +192,16 @@ enumeration on an LLL-reduced basis).
 ## 10. Files
 
 `session157a.py`, `session157b.py` and the outputs listed in section 3. No kernel file.
+## 11. Record (S158)
+
+The manager checked both level-3 points independently with an own exact script (27 x 27 integer determinants over
+O_3 = Z[theta_3], minimal polynomial T^3(x) + 1, c-basis c_0 .. c_26): Z_135 gives N(1 - Z) = -809, N(1 + Z) = 811;
+Z_270 gives -1619, 1621; D = 2, all four members prime, T2(1 - Z) = 243 for both. The sine forms s_12 s_1 + s_32 s_2
+and s_9(s_37 - s_7) agree with Z at all 27 embeddings to 10^-58.
+The manager's short-form scan (every four-term form c_i + c_j - c_k - c_l in the full cosine index set, c_0 = 2,
+numpy then 80 digits) gives window points of this form: v = 1, c_0 + c_1 - c_2 - c_4 (19, -17; y = 3); v = 2,
+c_0 + c_1 - c_5 - c_6 (-107, 109; y = 18); v = 3, c_1 + c_2 - c_17 - c_39 (809, 811; y = 135), c_1 + c_7 - c_17 - c_25
+(1619, 1621; y = 270) and c_1 + c_9 - c_12 - c_38 (5023, -5021; y = 837, a level-3 window column this session did
+not search); v = 4, none (every index set up to 121).
+Not checked by the manager: the completeness of the coset enumeration, the minima for 378 and 432, the level-2 gate
+files, and the text changes in STATE.md, TREE.md, unstick_S.md section 30 and line_S_construction.md.

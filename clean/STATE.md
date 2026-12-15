@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 157).
+**S** (worked on the owner's go; records in `work/S/`, latest session 158).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1714,3 +1714,14 @@ now stands, the next test.)
   - Neither point is a UCN lift: sigma has norm -53 * 4159 and 109 * 757. The relative norm maps A_v onto
     H_(v-1) = {N(sigma - delta) + N(sigma + delta) = 2}, sigma = 1 mod 3 (LHN).
   - Next: the H_2 fibre of 135 and LEQ without the unit condition (idea 30-i).
+- Session 158 (`work/S/session158.md`; `unstick_S.md` section 31). No kernel file. Record: the manager's check of Z_135,
+  Z_270 and their sine forms, and the manager's short-form scan, are written in `session157.md` section 11.
+  - Signed sums of at most six cosines (complete for each pair by meet in the middle on the coset condition): window
+    points at v = 1, 2, 3, at v = 3 for 135, 270, 378, 432, 837, 1188, 1755 (7 of 14). At v = 4 none on any of the 26
+    window twins of level >= 4: LSF6 FALSE AS STATED at v = 4. The four-term form (56295009 forms) and the product form
+    (c_i - c_j)(c_k + c_l) (55379643 forms) are empty at v = 4.
+  - The five four-term points: v = 1 the tower 2 s^(2); v = 2 and 270 triple products s_3 s_11 c_13 and -s_9 s_12 c_4;
+    135 and 837 sums of two sine products.
+  - Mechanism: a member below F_v^2 bounds the mean of log|1 -+ Z_J| by 2 log F_v / 3^v; sparse forms cannot hold it.
+  - Next: unit steering at v = 4 for 1620 (a short generator of P times a cyclotomic unit chosen by the log-embedding
+    lattice), idea 31-i.

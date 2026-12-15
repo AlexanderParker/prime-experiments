@@ -298,6 +298,11 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
     none for 2267, 2269 and 2591, 2593 with T2 <= 300 [OPEN, S157].
   - The relative norm maps A_v onto H_(v-1): N(sigma - delta) + N(sigma + delta) = 2, sigma = 1 mod 3 [PROVED, S157, LHN];
     the found points have sigma a non-unit, so they are not UCN lifts [UCN-3 FALSE AS STATED, S157].
+- Short forms across levels (S158).
+  - Window points that are sums of at most six signed cosines exist at v = 1, 2, 3 (at v = 3 for 7 of the 14 window twins
+    of level >= 3, among them 378 and 432) and at v = 4 on none of the 26 [LSF6 FALSE AS STATED at v = 4, S158]; the
+    four-term and product forms are empty at v = 4. EW => at v = 3 for 135, 270, 378, 432, 837, 1188, 1755 [PROVED by
+    instance, S157-S158].
 
 ## 14. The constraints any law on the split must respect
 
@@ -613,3 +618,5 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   no lift of the level-3 columns in the boxes; LXP false at v = 3. Next: the RCR1 families forwards (idea 29-i).
 - Session 157: window points of A_3 for 809, 811 and 1619, 1621 by enumeration over the pair of primes; neither is a UCN
   lift (sigma a non-unit); A_v maps onto H_(v-1). Next: the H_2 fibre of 135 and LEQ without the unit condition (idea 30-i).
+- Session 158: sparse window forms reach v = 1, 2, 3 (7 of 14 columns at v = 3) and stop at v = 4 (LSF6 false); the window
+  form must be multiplicative. Next: unit steering at v = 4 for 1620 (idea 31-i).

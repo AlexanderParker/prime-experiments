@@ -2302,6 +2302,9 @@
                                                                                                                 - S157, EW => at v = 3 by the pair of primes (child of S156; `work/S/session157.md`). OPEN.
                                                                                                                   809, 811 and 1619, 1621 are window points of A_3 (PROVED by instance); 378, 432 none with T2 <= 300.
                                                                                                                   Neither is a UCN lift (sigma non-unit); A_v maps onto H_(v-1) (LHN). Next: the H_2 fibre of 135.
+                                                                                                                  - S158, the short form across levels (child of S157; `work/S/session158.md`). OPEN.
+                                                                                                                    Six-term window points at v = 1, 2, 3 (7 of 14 columns at v = 3, 378 and 432 among them); none at v = 4:
+                                                                                                                    LSF6 FALSE AS STATED. Four-term and product forms empty at v = 4. Next: unit steering at v = 4 (idea 31-i).
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3538,6 +3541,17 @@
   none for 2267, 2269 and 2591, 2593 in the box. Neither point is a UCN lift (N_2(sigma) = -53 * 4159, 109 * 757), so
   UCN-3 is FALSE AS STATED; the relative norm maps A_v onto H_(v-1) (LHN), and S156's blindness was the unit fibre.
   No kernel file. Verdict: S157 OPEN. Next: the H_2 fibre of 135 and LEQ without the unit condition.
+- 2026-12-16, session 158 (`work/S/session158.md`). The short form of the window points read across levels.
+  - The five four-term points are the tower 2 s^(2) (v = 1), the triple products s_3 s_11 c_13 (v = 2) and
+    -s_9 s_12 c_4 (270), and sums of two sine products (135, 837).
+  - Signed sums of at most six cosines, complete for each pair by meet in the middle on the coset condition, give
+    window points at v = 3 for 135, 270, 378, 432, 837, 1188, 1755. So 378 and 432, open after S157, are window points
+    of A_3.
+  - At v = 4 there are none on any of the 26 window twins of level >= 4: LSF6 FALSE AS STATED. The four-term and
+    product forms are also empty at v = 4. My prediction of a six-term point for 1620 is refuted.
+  - Mechanism: a member below F_v^2 bounds the mean of log|1 -+ Z_J| by 2 log F_v / 3^v, so the window form must be
+    multiplicative.
+  - No kernel file. Verdict: S158 OPEN. Next: unit steering at v = 4 for 1620.
 
 ## Law register
 

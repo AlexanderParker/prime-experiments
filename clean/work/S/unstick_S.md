@@ -1598,3 +1598,38 @@ window points sit over non-unit sigma.
   K_2's sines). (ii) If the form holds at levels 2 and 3, build the level-3 points from level-2 ones by the map
   s_k -> s_k (1 + theta)-type relative rulings (as LTW does), and read which pairs it reaches.
 - Constraints: LHN (identity), UCN-3 FALSE AS STATED, LTW, LEQ, K109.
+## 31. Session 158: the short form across levels (`session158.md`)
+
+**The object.** Window points of A_v that are signed sums of a few cosines on the full index set of Q(zeta_(3^(v+1))).
+
+**The vectors used.**
+- Every four-term form (v = 1 .. 4).
+- Every signed sum of at most six cosines, for every window twin of level >= v (v = 1 .. 4). This is complete for each
+  pair by meet in the middle on the coset condition of S157.
+- Every product (c_i - c_j)(c_k + c_l) (v = 1 .. 4).
+
+**What it found.**
+- Window points at v = 1, 2, 3; at v = 3 they reach 7 of the 14 window twins of level >= 3 (378 and 432 among them).
+- None at v = 4 in any of the three families, on any of the 26 level-4 window twins.
+- The five four-term points are the tower (v = 1), two triple products s_a s_b c_c with a sine of 3-power index (v = 2;
+  270), and two sums of two sine products (135, 837).
+
+**The reason for failure.** A member below F_v^2 bounds the mean of log|1 -+ Z_J| by 2 log F_v / 3^v (0.15 at v = 4).
+A sparse sum has its embeddings spread over a fixed width, and a family of polynomial size in 3^v cannot hold the mean
+there. The best six-term form for 1620 misses by e^28.5.
+
+**The shadow.** A multiplicative window form: 1 - Z and 1 + Z both near units at almost every embedding, that is, unit
+times a short prime generator, for P and for Q together.
+- Idea 31-i. Unit steering.
+  - (i) At v = 4 for 1620, take a short generator pi of a prime above 9719 (LLL on the P-lattice). Choose a cyclotomic
+    unit eps by the closest vector in the log-embedding lattice so that log|2 - eps pi_J| is small at every J, and test
+    N(2 - eps pi) = +-9721.
+  - (ii) The same at v = 3 on the seven columns with no point yet (675, 1620, 2322, 2727, 2943, 3483, 3510), as the
+    gate of the method.
+- Idea 31-ii. Products with a 3-power sine.
+  - (i) The triple products of v = 2 and 270 carry s_(3^(v-1)). Read the family Z = s_(3^(v-1)) * W with W a short
+    product of level-v sines and cosines, and test it at v = 4 in a bounded family; s_27 W keeps the lambda-valuation
+    in step with the level.
+  - (ii) Relate the 3-power sine to the tower s^(v) (LTW) and to the H_(v-1) image (LHN). Test whether the triple
+    products are relative rulings over an A_(v-1) or H_(v-1) point.
+- Constraints: LSF6 (FALSE AS STATED at v = 4), the four-term and product forms empty at v = 4, LHN, LTW, LEQ, K109.

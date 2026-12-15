@@ -1,0 +1,7 @@
+# Session 158: four-term scan (session158a.py scan4 4)
+
+## Four-term scan at v = 4: every c_i + c_j - c_k - c_l, i <= j, k <= l, {i, j} and {k, l} disjoint, indices 0..121
+index pairs 7503, forms tested 56295009; window points (D = 2, both members prime, members below F_v^2 = 235225): 0
+| plus | minus | N(1 - Z) | N(1 + Z) | y | v_3(y) |
+|---|---|---|---|---|---|
+

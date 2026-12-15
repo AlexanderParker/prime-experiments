@@ -1,0 +1,9 @@
+# Session 158: product scan (session158a.py scanprod 4)
+
+## Product scan at v = 4: every Z = (c_i - c_j)(c_k + c_l) = s_a s_b c_c c_d, 0 <= i < j <= 121, 0 <= k <= l <= 121
+forms tested 55379643; distinct window elements: 0
+| (i, j) | (k, l) | N(1 - Z) | N(1 + Z) | y | v_3(y) |
+|---|---|---|---|---|---|
+
+window columns reached: []
+
