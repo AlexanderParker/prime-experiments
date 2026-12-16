@@ -2305,6 +2305,9 @@
                                                                                                                   - S158, the short form across levels (child of S157; `work/S/session158.md`). OPEN.
                                                                                                                     Six-term window points at v = 1, 2, 3 (7 of 14 columns at v = 3, 378 and 432 among them); none at v = 4:
                                                                                                                     LSF6 FALSE AS STATED. Four-term and product forms empty at v = 4. Next: unit steering at v = 4 (idea 31-i).
+                                                                                                                    - S159, unit steering (child of S158; `work/S/session159.md`). OPEN.
+                                                                                                                      P above 9719 principal; steering refinds 5 level-3 columns, none at v = 4 for 1620 (LST FALSE AS STATED
+                                                                                                                      for the family). Log-unit covering 3.11 per embedding > cap 0.153. Next: descent on f (idea 32-i).
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3552,6 +3555,16 @@
   - Mechanism: a member below F_v^2 bounds the mean of log|1 -+ Z_J| by 2 log F_v / 3^v, so the window form must be
     multiplicative.
   - No kernel file. Verdict: S158 OPEN. Next: unit steering at v = 4 for 1620.
+- 2026-12-16, session 159 (`work/S/session159.md`). Unit steering for EW => at v = 4 (1620).
+  - P above 9719 in K_4 is principal: three six-term generators of exact norm +-9719.
+  - Steering x = eps pi by Babai in the LLL-reduced log lattice of the cyclotomic units, with moves of at most two
+    steps and the congruence x = 2 mod Q by discrete logarithms. At v = 3 it refinds window points for 135, 270, 378,
+    432, 837 (GATE3), finds none for the seven open columns, and leaves near-misses with cofactor 3.
+  - At v = 4 there is no window point (smallest cofactor 4.68 * 10^21): LST FALSE AS STATED for the family, and my
+    prediction is refuted.
+  - Mechanism: the per-embedding Babai error, 3.11, against the mean-log cap 0.153. Window points cancel their logs
+    across embeddings.
+  - No kernel file. Verdict: S159 OPEN. Next: descent on f = Sum log|2 - x_J|.
 
 ## Law register
 

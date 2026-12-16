@@ -303,6 +303,9 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
     of level >= 3, among them 378 and 432) and at v = 4 on none of the 26 [LSF6 FALSE AS STATED at v = 4, S158]; the
     four-term and product forms are empty at v = 4. EW => at v = 3 for 135, 270, 378, 432, 837, 1188, 1755 [PROVED by
     instance, S157-S158].
+- Unit steering (S159). P above 9719 in K_4 is principal (three six-term generators of norm +-9719) [PROVED by instance,
+  S159]; steering eps pi by distance in the log-unit lattice refinds level-3 window points but finds none at v = 4 for 1620
+  [LST FALSE AS STATED for the family, S159].
 
 ## 14. The constraints any law on the split must respect
 
@@ -620,3 +623,5 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   lift (sigma a non-unit); A_v maps onto H_(v-1). Next: the H_2 fibre of 135 and LEQ without the unit condition (idea 30-i).
 - Session 158: sparse window forms reach v = 1, 2, 3 (7 of 14 columns at v = 3) and stop at v = 4 (LSF6 false); the window
   form must be multiplicative. Next: unit steering at v = 4 for 1620 (idea 31-i).
+- Session 159: unit steering by distance refinds 5 level-3 window columns and misses v = 4 (log-unit covering 3.11 per
+  embedding against the cap 0.153). Next: descent on f = Sum log|2 - x_J| (idea 32-i).

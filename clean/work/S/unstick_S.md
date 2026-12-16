@@ -1633,3 +1633,36 @@ times a short prime generator, for P and for Q together.
   - (ii) Relate the 3-power sine to the tower s^(v) (LTW) and to the H_(v-1) image (LHN). Test whether the triple
     products are relative rulings over an A_(v-1) or H_(v-1) point.
 - Constraints: LSF6 (FALSE AS STATED at v = 4), the four-term and product forms empty at v = 4, LHN, LTW, LEQ, K109.
+## 32. Session 159: unit steering (`session159.md`)
+
+**The object.** Window points x = eps pi: pi a generator of a prime above p, eps a cyclotomic unit, x = 2 mod Q.
+
+**The vectors used.**
+- Sparse generators from the S158 coset search.
+- Babai on the LLL-reduced log lattice of the n - 1 units s_a/s_1 toward the constant target log(p)/n, plus 50
+  perturbed targets.
+- Every move of at most two reduced steps, both signs.
+- The congruence by discrete logarithms at every root.
+
+**What it found.**
+- At v = 3, window points for 135, 270, 378, 432 and 837.
+- At v = 4 for 1620, three generators of norm +-9719 (P principal) and no window point; the smallest cofactor is
+  k = 4.68 * 10^21.
+
+**The reason for failure.** The per-embedding Babai error of the log-unit lattice is 1.82 at v = 3 and 3.11 at v = 4,
+against window mean-log caps of 0.376 and 0.153. The window points are not near-unit at every embedding: their logs
+cancel. A unit chosen by distance to a target does not steer that cancellation.
+
+**The shadow.** The cancellation pattern of a window point's embeddings, as a function to minimise over the unit
+lattice: f(eps) = Sum log|2 - eps pi_J| with Sum log|eps pi_J| = log p fixed.
+- Idea 32-i. Descent on f.
+  - (i) Greedy and then beam descent on f over the reduced unit steps from each generator. Test the congruent
+    neighbours of each local minimum. Gate it at v = 3 on 1188 and 1755, which the distance steering missed.
+  - (ii) Descend on f in the relative units of K_4/K_3 (rank 54, norm 1 to K_3). These keep N_(4/3)(x) fixed, so they
+    move x within a fibre over a level-3 element. Seed them with the H_3 image of an A_3 point.
+- Idea 32-ii. The near-misses with cofactor 3.
+  - (i) At 675, 1188 and 2727 the steering reached N(2 - x) = +-3(p + 2). Read 2 - x = lambda * (generator of Q) and
+    test the moves that cancel lambda: multiply x by the units that carry lambda^2-type factors (s_(3^v)-type sines).
+  - (ii) Read the cofactors 3, 27, 163, 489, 1941 as primes of K_v that are small and split. A window point is a
+    near-miss whose extra prime is removed by one sine factor: test it on the near-miss elements at v = 3.
+- Constraints: LST and LST3 (FALSE AS STATED for the distance-steered family), LSF6, LHN, K109.

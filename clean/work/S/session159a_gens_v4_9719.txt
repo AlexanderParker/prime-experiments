@@ -1,0 +1,7 @@
+# Session 159: generators of P (theta = 25 mod 9719) at v = 4 from the coset search of at most six signed cosines (session159a.py gens 4 9719)
+generators found: 3; time 74 s
+| Z (pi = 1 - Z) | N(pi) | T2(pi) |
+|---|---|---|
+| -1 c_6 -1 c_65 +1 c_83 +1 c_92 +1 c_116 -1 c_119 | -9719 | 1053.00 |
+| +1 c_6 +1 c_27 -1 c_30 -1 c_59 +1 c_62 -1 c_89 | -9719 | 1053.00 |
+| -1 c_1 -1 c_42 +1 c_55 +1 c_104 -1 c_117 -1 c_121 | 9719 | 1053.00 |

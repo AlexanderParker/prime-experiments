@@ -199,3 +199,19 @@ bound for elements of given norm.
 ## 10. Files
 
 The scripts and outputs listed in section 3. No kernel file.
+## 11. Record (S159)
+
+The manager checked the level-3 window forms independently with an own script (80 digits over the 27 embeddings of
+K_3, c_0 = 2):
+- 378 gives -2267, 2269;
+- 432 gives -2591, 2593;
+- 1188 gives -7127, 7129;
+- 1755 gives -10529, 10531;
+- the shortest forms of 135 and 837 give -809, 811 and -5021, 5023.
+
+Each has D = 2, members exactly 6y -+ 1, both prime. The manager also recomputed the mean-log caps 2 log F_v / 3^v:
+1.889, 0.882, 0.376, 0.153 at v = 1 .. 4.
+
+Not checked by the manager: the six-term meet-in-the-middle searches, the level-4 searches (81 cosets, 2391688
+halves), the product scans, and the text changes in STATE.md, TREE.md, unstick_S.md section 31 and
+line_S_construction.md.

@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 158).
+**S** (worked on the owner's go; records in `work/S/`, latest session 159).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1725,3 +1725,13 @@ now stands, the next test.)
   - Mechanism: a member below F_v^2 bounds the mean of log|1 -+ Z_J| by 2 log F_v / 3^v; sparse forms cannot hold it.
   - Next: unit steering at v = 4 for 1620 (a short generator of P times a cyclotomic unit chosen by the log-embedding
     lattice), idea 31-i.
+- Session 159 (`work/S/session159.md`; `unstick_S.md` section 32). No kernel file. Record: the manager's check of the six
+  level-3 forms and of the mean-log caps is written in `session158.md` section 11.
+  - P above 9719 in K_4 is principal: three six-term generators of exact norm +-9719 (T2 = 1053).
+  - Unit steering (sparse generator times a cyclotomic unit by Babai toward the constant target, moves of at most two
+    reduced steps, congruence by discrete logarithms): at v = 3 it refinds window points for 135, 270, 378, 432, 837;
+    none new; near-misses with cofactor 3 at 675, 1188, 2727. At v = 4 for 1620 no window point (smallest cofactor
+    4.68 * 10^21): LST FALSE AS STATED for the family.
+  - Mechanism: the per-embedding Babai error of the log-unit lattice (1.82 at v = 3, 3.11 at v = 4) exceeds the mean-log
+    cap (0.376, 0.153); window points cancel their logs across embeddings.
+  - Next: descent on f = Sum log|2 - eps pi_J| over the unit steps, gated on 1188 and 1755 at v = 3 (idea 32-i).
