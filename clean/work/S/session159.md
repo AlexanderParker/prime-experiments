@@ -178,3 +178,16 @@ lattice).
 ## 10. Files
 
 `session159a.py` and the outputs in section 3. No kernel file.
+## 11. Record (S160)
+
+The manager checked the three level-4 generators independently with an own script (100 digits over the 81 embeddings
+of K_4, c_k = 2cos(2 pi k j / 243), 3 not dividing j, j <= 121):
+- 1 + c_6 + c_65 - c_83 - c_92 - c_116 + c_119 has norm -9719;
+- 1 - c_6 - c_27 + c_30 + c_59 - c_62 + c_89 has norm -9719;
+- 1 + c_1 + c_42 - c_55 - c_104 + c_117 + c_121 has norm 9719;
+- each has T2 = 1053.
+
+The manager also checked that 163 and 647 are prime, with 163 = 1 and 647 = -1 mod 81.
+
+Not checked by the manager: the steering runs (gate3 and the steer files), the discrete-log congruence test, the Babai
+errors 1.82 and 3.11, and the text changes in STATE.md, TREE.md, unstick_S.md section 32 and line_S_construction.md.

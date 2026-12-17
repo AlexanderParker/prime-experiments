@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 159).
+**S** (worked on the owner's go; records in `work/S/`, latest session 160).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1735,3 +1735,12 @@ now stands, the next test.)
   - Mechanism: the per-embedding Babai error of the log-unit lattice (1.82 at v = 3, 3.11 at v = 4) exceeds the mean-log
     cap (0.376, 0.153); window points cancel their logs across embeddings.
   - Next: descent on f = Sum log|2 - eps pi_J| over the unit steps, gated on 1188 and 1755 at v = 3 (idea 32-i).
+- Session 160 (`work/S/session160.md`; `unstick_S.md` section 33). No kernel file. Record: the manager's check of the
+  three level-4 generators and of 163, 647 is written in `session159.md` section 11.
+  - Beam descent on f = log|N(2 - eps pi)| over the reduced cyclotomic unit steps, with the congruence tested at every
+    state. The gate holds (1188: 3 window points; 1755: 5).
+  - 675 has 8 window points of A_3 (LDS3 PROVED by instance). The descent also reaches 1620, 2322, 2727 (W 256),
+    2943, 3483 and 3510. **EW => at v = 3 holds for all 14 window twins of level >= 3** (exact instances, S157-S160).
+  - At v = 4 for 1620 there is no window point at W 64, T 60 nor at W 256, T 150: a floor f = 23.65 > log 9721. The
+    smallest congruent cofactor is -20899 * 14127254549; cofactor primes are 3 or = +-1 mod 243.
+  - Next: the two-sided descent at v = 4 (x = eps pi and y = eps' rho, mirrors about 1), idea 33-i.

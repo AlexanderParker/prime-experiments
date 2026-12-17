@@ -2308,6 +2308,9 @@
                                                                                                                     - S159, unit steering (child of S158; `work/S/session159.md`). OPEN.
                                                                                                                       P above 9719 principal; steering refinds 5 level-3 columns, none at v = 4 for 1620 (LST FALSE AS STATED
                                                                                                                       for the family). Log-unit covering 3.11 per embedding > cap 0.153. Next: descent on f (idea 32-i).
+                                                                                                                      - S160, descent on the cancellation sum (child of S159; `work/S/session160.md`). OPEN.
+                                                                                                                        EW => at v = 3 for all 14 window twins of level >= 3 (exact instances). At v = 4 for 1620 a floor
+                                                                                                                        f = 23.65 > log 9721 (LDS4 FALSE AS STATED for the bounds). Next: two-sided descent (idea 33-i).
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3565,6 +3568,14 @@
   - Mechanism: the per-embedding Babai error, 3.11, against the mean-log cap 0.153. Window points cancel their logs
     across embeddings.
   - No kernel file. Verdict: S159 OPEN. Next: descent on f = Sum log|2 - x_J|.
+- 2026-12-17, session 160 (`work/S/session160.md`). Beam descent on f = log|N(2 - eps pi)| over the reduced cyclotomic
+  unit steps, with the congruence x = 2 mod Q tested at every state.
+  - The gate holds (1188, 1755). 675 has 8 window points (LDS3 PROVED by instance). The descent also reaches 1620,
+    2322, 2727 (wider beam), 2943, 3483 and 3510, so EW => at v = 3 holds for all 14 window twins of level >= 3.
+  - At v = 4 for 1620 there is a floor f = 23.65 above log 9721 at W 64, T 60 and at W 256, T 150. LDS4 is FALSE AS
+    STATED for both bounds, as predicted.
+  - The cofactor primes are 3 or = +-1 mod 243 (decomposition law).
+  - No kernel file. Verdict: S160 OPEN. Next: the two-sided descent at v = 4.
 
 ## Law register
 

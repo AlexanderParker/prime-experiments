@@ -1,0 +1,21 @@
+# Session 160: beam descent on f = Sum log|2 - eps pi_J| at v = 4 for (9719, 9721), beam W = 256, steps T = 150 (session160a.py 4 9719 256 150)
+generators of P: 3 (coset search of S159); starts per generator: eps = 1 and the Babai point toward log(p)/n
+states tested (with both signs): 35462538; congruent: 295035; time 257 s
+
+| generator | min f reached (log|N(2 - x)|) | min cofactor estimate among congruent states | at step |
+|---|---|---|---|
+| 0 | 23.653 | 2.952e+14 | 0 |
+| 1 | 23.653 | 2.952e+14 | 34 |
+| 2 | 38.684 | 2.657e+18 | 48 |
+
+## Window points (exact norms; D = N(x) + N(2 - x))
+| generator | step | sign | N(x) | N(2 - x) | D | x (basis 1, c_1 ..) |
+|---|---|---|---|---|---|---|
+distinct window elements with D = 2: 0
+
+## The three smallest congruent cofactors, exact (N(2 - x) = (p + 2) k)
+| generator | step | estimate | N(x) | N(2 - x) | k and its factorization |
+|---|---|---|---|---|---|
+| 1 | 34 | 2.952e+14 | -9719 | -2870081435698855271 | (-295245492819551, {20899: 1, 14127254549: 1, -1: 1}) |
+| 0 | 0 | 2.952e+14 | -9719 | -2870081435698855271 | (-295245492819551, {20899: 1, 14127254549: 1, -1: 1}) |
+| 2 | 48 | 2.657e+18 | 9719 | -25829368760085040628097 | (-2657069104010394057, {3: 1, 1459: 1, 27701: 1, 21914464141: 1, -1: 1}) |

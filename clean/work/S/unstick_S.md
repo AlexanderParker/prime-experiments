@@ -1666,3 +1666,34 @@ lattice: f(eps) = Sum log|2 - eps pi_J| with Sum log|eps pi_J| = log p fixed.
   - (ii) Read the cofactors 3, 27, 163, 489, 1941 as primes of K_v that are small and split. A window point is a
     near-miss whose extra prime is removed by one sine factor: test it on the near-miss elements at v = 3.
 - Constraints: LST and LST3 (FALSE AS STATED for the distance-steered family), LSF6, LHN, K109.
+## 33. Session 160: descent on the cancellation sum (`session160.md`)
+
+**The object.** Paths in the unit lattice from a generator pi of P along decreasing f = log|N(2 - eps pi)|. A window
+point is a crossing of the level log(p + 2) at which x = 2 mod Q.
+
+**The vectors used.** A beam descent (W 64, T 60, and W 256, T 150) over the LLL-reduced cyclotomic unit steps, with
+both signs and the congruence tested by discrete logarithms at every state.
+
+**What it found.**
+- At v = 3 the descent reaches window points for every column it was run on: 675, 1188, 1755, 1620, 2322, 2727
+  (wider beam), 2943, 3483 and 3510. With S157-S158, **EW => at v = 3 holds for all 14 window twins of level >= 3.**
+- At v = 4 for 1620 there is a floor f = 23.65 > log 9721 = 9.18. The smallest congruent cofactor is
+  -20899 * 14127254549, and every cofactor prime is 3 or = +-1 mod 243.
+
+**The reason for failure at v = 4.** The unit steps are twice as long, and the three generators sit in a basin whose
+floor lies above the window level, so the level is never crossed.
+
+**The shadow.** The window level must be crossed. At v = 3 the paths run from P's generators to elements whose
+complement 2 - x is a unit, and they cross every level on the way.
+- Idea 33-i. The two-sided descent (the left leg and its mirror).
+  - (i) Descend alternately on x = eps pi (toward small N(2 - x)) and on y = eps' rho (rho a generator of Q, toward
+    small N(2 - y)). x and 2 - x are mirrors about 1. Test whether the two descents meet.
+  - (ii) Start from the end of the path: elements u0 with 2 - u0 a unit, built from cyclotomic units, and walk back up
+    toward norm p in P. At v = 3, read the units 2 - x at the path ends first, and test whether they have a level-free
+    form.
+- Idea 33-ii. Leave the basin.
+  - (i) More starts at v = 4: generators from the coset search with other halves, and Babai seeds toward perturbed
+    targets.
+  - (ii) Shorter moves: quotients eta_b / eta_c with short log vectors (enumerated in the log lattice), and the
+    relative units of K_4/K_3. Test whether the floor drops below 9.18.
+- Constraints: LDS4 (FALSE AS STATED for both bounds), LST, LSF6, K109, and EW => at v = 3 (all 14, exact).

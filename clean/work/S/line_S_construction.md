@@ -306,6 +306,9 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
 - Unit steering (S159). P above 9719 in K_4 is principal (three six-term generators of norm +-9719) [PROVED by instance,
   S159]; steering eps pi by distance in the log-unit lattice refinds level-3 window points but finds none at v = 4 for 1620
   [LST FALSE AS STATED for the family, S159].
+- Descent on the cancellation sum (S160). EW => at v = 3 holds for all 14 window twins of level >= 3 (each a window point
+  of A_3 by an exact instance; with EW <= the window points of A_3 are exactly these pairs) [PROVED by instances,
+  S157-S160]. At v = 4 the descent for 1620 has a floor f = 23.65 above log 9721 [LDS4 FALSE AS STATED for the bounds, S160].
 
 ## 14. The constraints any law on the split must respect
 
@@ -625,3 +628,5 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   form must be multiplicative. Next: unit steering at v = 4 for 1620 (idea 31-i).
 - Session 159: unit steering by distance refinds 5 level-3 window columns and misses v = 4 (log-unit covering 3.11 per
   embedding against the cap 0.153). Next: descent on f = Sum log|2 - x_J| (idea 32-i).
+- Session 160: descent on f completes EW => at v = 3 (all 14 columns); at v = 4 a floor f = 23.65 above the window level.
+  Next: the two-sided descent (idea 33-i).
