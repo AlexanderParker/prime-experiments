@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 161).
+**S** (worked on the owner's go; records in `work/S/`, latest session 162).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1754,3 +1754,13 @@ now stands, the next test.)
     images fill all three; the A_1 points on file are in one. At step 3 -> 2 the class matches at 135, 270, 432 and
     fails at 378.
   - Next: decide C_1(107) and C_1(269) exactly from CE1/CR1 (idea 34-i).
+- Session 162 (`work/S/session162.md`; `unstick_S.md` sections 35-37). No kernel file. Record: the manager's check of
+  S161 is written in `session161.md` section 11.
+  - The read of sections 21-34: the weak point is [P], the prime pair and its two generators two apart (11 of 14
+    sections). Every construction since S157 takes the pair as input.
+  - LINK (the manager's candidate, PROVED for every v): the class of a window point is an orbit of 3^v double-tooth
+    base residues mod p(p + 2). The double tooth and the prime pair are one object.
+  - Selection: the window base orbit, with LDF (PROVED; 2008 of 2008): the two tower legs of a double-tooth base factor
+    through Z with one shared mu, the right cofactor the mirror of the left. TSB: the tower step carries the orbit to
+    the image class.
+  - Next: UQS, the index of the cyclotomic-unit image in F_(p+2)* at the window members of levels 1-3.

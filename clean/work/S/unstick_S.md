@@ -1731,3 +1731,88 @@ sets sit over each other across v.
   - (ii) Write the lift equation LEQ with sigma = (eps tau(a') + eps' tau(b'))/2 and the unit pair as the unknown. Test
     the relative-discriminant and Kummer conditions at the three matched columns.
 - Constraints: LCD, UCN-3 (FALSE AS STATED), LHN, EW => at v = 3 (all 14), LDS4 (FALSE AS STATED for both bounds).
+# Part 7 (session 162): the shadows of sessions 148 to 161 read together
+
+## 35. Read together (sections 21 to 34)
+
+**The families** (counted by sections carrying at least one idea; details in `session162.md` section 2):
+- [P] The prime pair and its two generators two apart: 11 of 14 (21, 22, 23, 24, 27, 29, 30, 31, 32, 33, 34).
+- [F] Families inside A_v (curves, towers, parametrizations): 7.
+- [U] Across levels (relative norm, lift, class): 7.
+- [E] Units and the log lattice: 5.
+- [T] Teeth and size in the band: 2.
+
+**Pair in or pair out.** Every construction since S157 takes the twin pair, or its two primes, as input. The producers
+either land beyond the window (towers, lines, conics: [F]) or need a lower point of the same pair (lifts: [U]).
+
+**The link** (the manager's candidate, PROVED for every v, `session162.md` section 1). For a window point Z with
+1 - Z in P = ker(theta -> r1) and 1 + Z in Q = ker(theta -> r2), the base X = r1 mod m1, X = -r2 mod m2 lies on y's
+double tooth, and its Galois orbit is the class of S161 (3^v of the 9^v double-tooth residues). So the double tooth of
+sections 17, 21 and 22 and the prime pair of sections 23 to 34 are one object.
+
+**The weak point: [P].** The two halves of the record (bases and teeth, elements of O_v) meet in it.
+
+**Never run:**
+- 21a;
+- 22b;
+- 23-ii(ii);
+- 24-i(ii), 24-ii(ii);
+- 25-ii;
+- 26-i, 26-ii(ii);
+- 27-i(ii), 27-ii;
+- 28-ii;
+- 29-i, 29-ii;
+- 30-i(i);
+- 31-ii;
+- 32-i(ii), 32-ii;
+- 33-i, 33-ii;
+- 34-i, 34-ii.
+
+The filter (`session162.md` section 3) passes in statement only the items that use P1 at the step and produce a pair:
+22b (band), 26-i, the lifts (LEQ, the lift over a class), the short forms. Every item that takes the pair as input is
+rejected as a converging use (Sh5).
+
+## 36. Selection: the window base orbit, with the double-tooth factorization
+
+**Object.** For a window point Z of A_v, its orbit of double-tooth base residues mod m1 m2.
+
+**The law it rests on:**
+- K64 and K108;
+- the link;
+- TSB (LCD in base form: the tower step n -> 36n^3 - 3n carries the orbit to the image class's orbit);
+- LDF: X/theta = Z + (1 - Z^2) mu, T^v(X) + 1 = N(1 - Z) N(1 - (1 + Z) mu), T^v(X) - 1 = -N(1 + Z) N(1 + (1 - Z) mu).
+  One element mu carries both legs' cofactors; the right cofactor is the mirror (Z, mu) -> (-Z, -mu) of the left.
+
+**What it gives.** The tower supplies the prime pair ((m1, 6n - theta), (m2, 6n + theta)) at every level and every deep
+column. A window point is a generator pair of it with sum 2, a two-unit equation u pi + u' rho = 2. The converging
+statement, read in this coordinate: at unboundedly many v the tower's prime pair on some window column carries such a
+generator pair. Through K109 this is windowFree.
+
+**Filter.** P1 at the step; the existence of the generator pair is P2 (the unit group). Pass in statement.
+
+**Constraints:**
+- LPP, LDS4, LSF6, LST, UCN-3, LXP, EM, DTO, CW;
+- K107-K109.
+
+## 37. Test (pre-registered in `session162.md` section 6; script `session162a.py`)
+
+| id | result |
+|---|---|
+| LINK | 2008 of 2008 window points on file (51 at v = 1, 1918 at v = 2, 39 at v = 3); PROVED |
+| LDF | 2008 of 2008, exact; PROVED |
+| TSB | 1957 of 1957; PROVED |
+
+**The shadow after the test.** The obstruction left is the two-unit equation in the tower's prime pair.
+- Its congruence part: 2/pi mod Q must lie in the unit image in F_(p+2)*.
+- Its size part: the cofactor norm, equivalently N(2 - u pi) = +-(p + 2).
+
+- Idea 37-i. The congruence part (UQS).
+  - (i) For every window member at v = 1, 2, 3, the index of the cyclotomic-unit image in F_q*. If it is 1 everywhere,
+    the congruence never obstructs. Otherwise the classes split by a residue character.
+  - (ii) The same for the pair jointly: the image of the units in F_p* x F_q*. Test whether it is all of it, or a
+    subgroup cut out by a character of the double tooth.
+- Idea 37-ii. The size part through the shared mu.
+  - (i) For the bases X of a class (X + k m1 m2, k >= 0), the cofactor elements 1 - (1 + Z) mu_k with
+    mu_k = mu_0 + k m1 m2 / (theta (1 - Z^2)). Test whether the cofactor's norm sequence in k has a tower form (a
+    polynomial of degree 3^v in k with fixed shape across levels).
+  - (ii) 22b in this coordinate: an aligned column in the band whose two cofactors carry no deep gear.

@@ -248,3 +248,22 @@ S-units (finiteness, Siegel-Mahler) for the set of points of A_1 of a pair.
 ## 10. Files
 
 `session161a.py`, `session161a_out.txt`. No kernel file.
+## 11. Record (S162)
+
+The manager checked the following independently, with their own base roots (the least root of T^v(x) + 1 mod each
+member, and its T-images below):
+- **LCD.** It holds on all 978 rows of (107, 109), all 356 rows of (269, 271) and 41 level-3 points.
+- **The class counts.** They agree as multisets; the labels differ because the base roots differ.
+  - (107, 109): level-2 rows 152, 74, 128, 108, 122, 62, 138, 74, 120; images 352, 270, 356. The 36 unit-sigma rows all
+    lie in the class of 356.
+  - (269, 271): images 62, 148, 146. The 24 unit-sigma rows lie in the class of 148.
+- **Step 3 to 2.** The image's class holds 6 level-2 rows at 135, 4 at 270, 6 at 432 and none at 378, whose 64 rows lie
+  in five other classes.
+- **The 3 in N_1(delta).** It divides N_1(delta) on all 1918 twin rows and on none of the 780 other rows.
+- **The windowFree record.** The correction stands: the converging statement gives windowFree at every v; the reverse
+  needs EW => at every level.
+
+Not checked by the manager:
+- the unit pairs (eps, eps');
+- the written proofs of LCD and of the 3 in N(delta), beyond these numbers;
+- the text changes in STATE.md, TREE.md, unstick_S.md section 34 and line_S_construction.md.

@@ -2314,6 +2314,9 @@
                                                                                                                         - S161, the relative-norm image across levels (child of S160; `work/S/session161.md`). OPEN.
                                                                                                                           LCD PROVED (the image keeps the point's prime pair, class mod 3^v). LPP FALSE AS STATED for
                                                                                                                           the points on file (107, 269: images in three classes, A_1 on file in one; 378). Next: C_1(p).
+                                                                                                                          - S162, read of S148-S161 together; selection: the window base orbit (child of S161;
+                                                                                                                            `work/S/session162.md`). OPEN. LINK, LDF, TSB PROVED (2008 of 2008). Weak point [P].
+                                                                                                                            Next: UQS (unit image in F_(p+2)*).
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3587,6 +3590,13 @@
     classes and their images all three; the A_1 points on file are in one. At step 3 -> 2 the class matches at 135,
     270, 432 (tau = tau', eps != eps') and fails at 378.
   - No kernel file. Verdict: S161 OPEN. Next: decide C_1(107), C_1(269) exactly from CE1/CR1.
+- 2026-12-19, session 162 (`work/S/session162.md`). Read the shadows of sections 21-34 together; selected and tested.
+  - Families: [P] 11 of 14 sections, [F] 7, [U] 7, [E] 5, [T] 2. Every construction since S157 takes the pair as input.
+  - LINK PROVED (the manager's candidate): a window point's class is an orbit of 3^v double-tooth bases. So the
+    double tooth (S147-S149) and the prime pair (S150-S161) are one object.
+  - Selection: the window base orbit. LDF PROVED: one shared mu factors both tower legs through Z, mirror cofactors.
+    TSB PROVED. Check 2008 of 2008 (51, 1918, 39 points at v = 1, 2, 3).
+  - No kernel file. Verdict: S162 OPEN. Next: UQS.
 
 ## Law register
 

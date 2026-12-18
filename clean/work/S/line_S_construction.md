@@ -326,6 +326,12 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   image is a lower point times a unit pair exactly when its class carries a point of A_(v-1) [LPP FALSE AS STATED for the
   points on file, S161: images in all three classes at 107 and 269, A_1 points on file in one; 378 at step 3 -> 2].
   3 | N(delta) iff both members are prime to 3 [PROVED, S161].
+- The window base orbit (S162). For a window point Z, the base X = r1 mod m1, X = -r2 mod m2 (r1, r2 the roots at which
+  1 - Z, 1 + Z vanish) lies on y's double tooth; the class of S161 is one Galois orbit of 3^v of the 9^v double-tooth
+  residues [PROVED, S162, LINK]. The two legs factor through Z with one shared mu: X/theta = Z + (1 - Z^2) mu,
+  T^v(X) + 1 = N(1 - Z) N(1 - (1 + Z) mu), T^v(X) - 1 = -N(1 + Z) N(1 + (1 - Z) mu); the right cofactor is the mirror of
+  the left [PROVED, S162, LDF; 2008 of 2008]. The tower step n -> 36n^3 - 3n carries the orbit to the image class
+  [PROVED, S162, TSB]. The double tooth (S147-S149) and the prime pair (S150-S161) are one object.
 ## 14. The constraints any law on the split must respect
 
 | # | Kernel fact | Theorem, file | What a candidate law must do with it |
@@ -648,3 +654,5 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   Next: the two-sided descent (idea 33-i).
 - Session 161: the image of a window point keeps its prime pair (LCD); LPP FALSE AS STATED for the points on file.
   Next: the class set C_1(p) of 107 and 269 from CE1/CR1 (idea 34-i).
+- Session 162: the shadows of S148-S161 read together; weak point the prime pair and its generators two apart; the double
+  tooth and the prime pair are one object (LINK); LDF (one mu for both legs). Next: the unit image in F_(p+2)* (UQS).
