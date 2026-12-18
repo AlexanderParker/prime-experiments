@@ -190,3 +190,20 @@ descent.
 ## 10. Files
 
 `session160a.py` and the outputs in section 3. No kernel file.
+## 11. Record (S161)
+
+The manager checked the following independently:
+- **The level-3 window rows.** An own script (80 digits over the 27 embeddings of K_3, basis 1, c_1 .. c_26)
+  recomputes every window row of this session's level-3 output files. That is 34 distinct elements (675: 8,
+  1188: 3, 1755: 5, 1620: 1, 2322: 1, 2727: 11 at W 256, 2943: 1, 3483: 1, 3510: 3), each with N(x) = -p and
+  N(2 - x) = p + 2. There are 0 failures.
+- **The list of columns.** The window twins of level >= 3 below 161^2 are exactly 135, 270, 378, 432, 675, 837,
+  1188, 1620, 1755, 2322, 2727, 2943, 3483, 3510 (14).
+- **The level-4 cofactor arithmetic.**
+  - 295245492819551 = 20899 * 14127254549 and 2657069104010394057 = 3 * 1459 * 27701 * 21914464141.
+  - Every factor is prime and +-1 mod 243, except the 3.
+  - 9721 times each cofactor gives the recorded N(2 - x).
+
+Not checked by the manager: the level-4 descent runs (the level-4 elements are not in the output files), the floor
+23.65, the step lengths, and the text changes in STATE.md, TREE.md, unstick_S.md section 33 and
+line_S_construction.md.

@@ -2311,6 +2311,9 @@
                                                                                                                       - S160, descent on the cancellation sum (child of S159; `work/S/session160.md`). OPEN.
                                                                                                                         EW => at v = 3 for all 14 window twins of level >= 3 (exact instances). At v = 4 for 1620 a floor
                                                                                                                         f = 23.65 > log 9721 (LDS4 FALSE AS STATED for the bounds). Next: two-sided descent (idea 33-i).
+                                                                                                                        - S161, the relative-norm image across levels (child of S160; `work/S/session161.md`). OPEN.
+                                                                                                                          LCD PROVED (the image keeps the point's prime pair, class mod 3^v). LPP FALSE AS STATED for
+                                                                                                                          the points on file (107, 269: images in three classes, A_1 on file in one; 378). Next: C_1(p).
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3576,6 +3579,14 @@
     STATED for both bounds, as predicted.
   - The cofactor primes are 3 or = +-1 mod 243 (decomposition law).
   - No kernel file. Verdict: S160 OPEN. Next: the two-sided descent at v = 4.
+- 2026-12-18, session 161 (`work/S/session161.md`). The images one level down of the window points on file (2698 level-2
+  rows, 43 level-3 points), read against the lower points in the class coordinate d = t_Q / t_P.
+  - Gate reproduced: 39 distinct images; 68 unit-sigma rows. 3 | N(delta) holds exactly on the twin rows (PROVED).
+  - LCD PROVED: the image's class is the point's class mod 3^v (1377 of 1377).
+  - LPP FALSE AS STATED for the points on file, against my prediction. The level-2 points of 107 and 269 fill all nine
+    classes and their images all three; the A_1 points on file are in one. At step 3 -> 2 the class matches at 135,
+    270, 432 (tau = tau', eps != eps') and fails at 378.
+  - No kernel file. Verdict: S161 OPEN. Next: decide C_1(107), C_1(269) exactly from CE1/CR1.
 
 ## Law register
 

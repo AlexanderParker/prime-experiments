@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 160).
+**S** (worked on the owner's go; records in `work/S/`, latest session 161).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1744,3 +1744,13 @@ now stands, the next test.)
   - At v = 4 for 1620 there is no window point at W 64, T 60 nor at W 256, T 150: a floor f = 23.65 > log 9721. The
     smallest congruent cofactor is -20899 * 14127254549; cofactor primes are 3 or = +-1 mod 243.
   - Next: the two-sided descent at v = 4 (x = eps pi and y = eps' rho, mirrors about 1), idea 33-i.
+- Session 161 (`work/S/session161.md`; `unstick_S.md` section 34). No kernel file.
+  - Record: the manager's check of S160 is written in `session160.md` section 11. The windowFree reading is written in
+    `line_S_construction.md`: the converging statement implies windowFree; the converse needs EW => at every level.
+  - Gate: 39 distinct level-3 images; the members are kept on all 2698 rows; 68 unit-sigma rows. 3 | N(delta) holds on
+    exactly the twin rows (lambda-adic, PROVED).
+  - LCD (PROVED): the image's prime pair is the point's pair restricted; its class is the point's class mod 3^v.
+  - LPP is FALSE AS STATED for the points on file. The level-2 points of 107 and 269 fill all nine classes, so their
+    images fill all three; the A_1 points on file are in one. At step 3 -> 2 the class matches at 135, 270, 432 and
+    fails at 378.
+  - Next: decide C_1(107) and C_1(269) exactly from CE1/CR1 (idea 34-i).

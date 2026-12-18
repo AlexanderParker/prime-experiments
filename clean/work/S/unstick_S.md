@@ -1697,3 +1697,37 @@ complement 2 - x is a unit, and they cross every level on the way.
   - (ii) Shorter moves: quotients eta_b / eta_c with short log vectors (enumerated in the log lattice), and the
     relative units of K_4/K_3. Test whether the floor drops below 9.18.
 - Constraints: LDS4 (FALSE AS STATED for both bounds), LST, LSF6, K109, and EW => at v = 3 (all 14, exact).
+## 34. Session 161: the relative-norm image across levels (`session161.md`)
+
+**The object.** The image (a, b) = (N_rel(1 - Z), N_rel(1 + Z)) of a window point of A_v, read against the points of
+A_(v-1) of the same pair.
+
+**The vectors used.** Exact images of the 2698 level-2 rows and the 43 level-3 points on file. Each image is given a
+class d = t_Q / t_P in (Z/3^v)*/+-1, together with the Galois pair (tau, tau') and the unit pair (eps, eps') in the
+cyclotomic basis.
+
+**What it found.**
+- LCD: the image's prime pair is the point's prime pair, restricted; its class is the point's class mod 3^v (PROVED;
+  1377 of 1377).
+- LPP is FALSE AS STATED for the points on file.
+  - The level-2 points of (107, 109) and (269, 271) take all nine classes, so their images take all three, while the A_1
+    points on file take one.
+  - At step 3 -> 2 the class matches at 135, 270, 432 and fails at 378.
+- Where the classes match, a = eps tau(a'), b = eps' tau(b'), with eps = eps' exactly when sigma is a unit.
+
+**The reason for failure.** The relative norm keeps the class. A map to A_(v-1) needs the lower level to carry points in
+the reduced class. On file it does not, and whether off-file points do is a covering question.
+
+**The shadow.** The class set C_v(p) of a pair: which pairs of primes above (p, p + 2) carry points of A_v, and how these
+sets sit over each other across v.
+- Idea 34-i. The class set itself.
+  - (i) Decide C_1(p) exactly for 107 and 269 from CE1/CR1 (a finite equation in (d, beta)), and compare it with the
+    reduction of C_2(p), which is all nine classes.
+  - (ii) Read whether the class of a window point is fixed by a residue in the machine's own coordinate: the residue
+    2 mod Q against the global units mod Q, read in (O/Q)* / (units).
+- Idea 34-ii. The lift over a class.
+  - (i) For a lower point in class d, the three classes d + k 3^v above it. Read at 135, 270, 432 which k carries the
+    level-3 point on file, and whether k is fixed by the lower point (for example by eps'/eps mod Q).
+  - (ii) Write the lift equation LEQ with sigma = (eps tau(a') + eps' tau(b'))/2 and the unit pair as the unknown. Test
+    the relative-discriminant and Kummer conditions at the three matched columns.
+- Constraints: LCD, UCN-3 (FALSE AS STATED), LHN, EW => at v = 3 (all 14), LDS4 (FALSE AS STATED for both bounds).

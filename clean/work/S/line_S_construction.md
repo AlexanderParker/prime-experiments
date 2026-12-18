@@ -309,7 +309,23 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
 - Descent on the cancellation sum (S160). EW => at v = 3 holds for all 14 window twins of level >= 3 (each a window point
   of A_3 by an exact instance; with EW <= the window points of A_3 are exactly these pairs) [PROVED by instances,
   S157-S160]. At v = 4 the descent for 1620 has a floor f = 23.65 above log 9721 [LDS4 FALSE AS STATED for the bounds, S160].
-
+- The converging statement and windowFree (record of S161, checked against the kernel text).
+  - What windowFree (K87) says: for every J there are j >= J, j >= 1 and a column y != 0 with 3^j | y, both members
+    |1 -+ 6y| below (6 * 3^j - 1)^2 = F_j^2, and no prime 5 <= p < F_j dividing a member (`colOpen`). Such a column is a
+    window twin of level >= j: by K89 `window_deep` it is a deep twin of level j below F_j^2, and below F_j^2 a member
+    with no prime factor below F_j is prime.
+  - The converging statement says A_v has a window point at unboundedly many v.
+    - It implies windowFree. EW <= holds at every v: a window point of A_v with members prime to 3 is a window twin of
+      level >= v, by K109 `deep_window_twin` with the splitting of primes in K_v as prior art.
+    - windowFree implies the converging statement exactly when EW => holds at those levels.
+  - At a level where EW holds in both directions (v = 1, 2, MEASURED in the S151 box with 0 exceptions; v = 3, all 14 by
+    exact instance, S160), "A_v has a window point" and "a window twin of level >= v exists below F_v^2" are one
+    statement. So the converging statement is windowFree once EW => holds at every level. EW => for every v is OPEN.
+- The image across levels (S161). The relative norm sends the prime pair of a window point of A_v to the pair below it;
+  the class d = t_Q / t_P of the image is the class of the point mod 3^v [PROVED, S161, LCD, written; 1377 of 1377]. The
+  image is a lower point times a unit pair exactly when its class carries a point of A_(v-1) [LPP FALSE AS STATED for the
+  points on file, S161: images in all three classes at 107 and 269, A_1 points on file in one; 378 at step 3 -> 2].
+  3 | N(delta) iff both members are prime to 3 [PROVED, S161].
 ## 14. The constraints any law on the split must respect
 
 | # | Kernel fact | Theorem, file | What a candidate law must do with it |
@@ -630,3 +646,5 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   embedding against the cap 0.153). Next: descent on f = Sum log|2 - x_J| (idea 32-i).
 - Session 160: descent on f completes EW => at v = 3 (all 14 columns); at v = 4 a floor f = 23.65 above the window level.
   Next: the two-sided descent (idea 33-i).
+- Session 161: the image of a window point keeps its prime pair (LCD); LPP FALSE AS STATED for the points on file.
+  Next: the class set C_1(p) of 107 and 269 from CE1/CR1 (idea 34-i).
