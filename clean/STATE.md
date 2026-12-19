@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 162).
+**S** (worked on the owner's go; records in `work/S/`, latest session 163).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1764,3 +1764,11 @@ now stands, the next test.)
     through Z with one shared mu, the right cofactor the mirror of the left. TSB: the tower step carries the orbit to
     the image class.
   - Next: UQS, the index of the cyclotomic-unit image in F_(p+2)* at the window members of levels 1-3.
+- Session 163 (`work/S/session163.md`; `unstick_S.md` section 38). No kernel file. Record: the manager's check of
+  S162 (LINK, LDF) is written in `session162.md` section 12; UQS stays OPEN, not run.
+  - Gate reproduced exactly on 1918 of 1918 rows (656 images; 556 / 90 / 10 with 1 / 2 / 3 z).
+  - KCI, A2E, FG1 PROVED for every level: in Z = z + gbar zeta + g zeta^-1 the fibre of A_v over an image (sigma, delta)
+    is the set of integral points of a genus-1 curve (an unramified cubic cover of E: 3m^2 = F(z)).
+  - No producer law could be pre-registered: T1-T4 blocked on the reading rows (first blocking row
+    Z = (-4, -2, 0, 0, 3, 2, -1, -3, -3)). The 584 test rows were not touched.
+  - Next: idea 38-i, the level-1 fibration as the model (CE1 as a multisection; chord and tangent relations).

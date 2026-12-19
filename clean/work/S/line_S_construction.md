@@ -332,6 +332,13 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   T^v(X) + 1 = N(1 - Z) N(1 - (1 + Z) mu), T^v(X) - 1 = -N(1 + Z) N(1 + (1 - Z) mu); the right cofactor is the mirror of
   the left [PROVED, S162, LDF; 2008 of 2008]. The tower step n -> 36n^3 - 3n carries the orbit to the image class
   [PROVED, S162, TSB]. The double tooth (S147-S149) and the prime pair (S150-S161) are one object.
+- The fibre over an image (S163). Every Z in O_v is z + gbar zeta + g zeta^-1 with z in O_(v-1), g in Z[zeta_(3^v)]
+  [PROVED, S163, KCI]. A_v reads N_(v-1)(sigma)(1 + e_2(delta/sigma)) = 1 in the image coordinates [PROVED, S163, A2E].
+  Over one image (sigma, delta) the points of A_v are the integral points of a genus-1 curve C_(sigma,delta), the twist
+  of the Galois closure of phi(Y) = (Y^3 + (sigma - 1)Y - delta)/(3(Y^2 - 1)), an unramified cubic cover of
+  E: 3m^2 = F(z) [PROVED, S163, FG1, every level; F squarefree on 412 of 412 reading images]. At level 1 the same fibres
+  are genus 1 and the closed form is the rationality of the cone kappa = 0; at level 2 no producer form from free
+  parameters was found (T1-T4 blocked on the reading rows); OPEN: a rational multisection of A_v -> V_v.
 ## 14. The constraints any law on the split must respect
 
 | # | Kernel fact | Theorem, file | What a candidate law must do with it |
@@ -656,3 +663,5 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   Next: the class set C_1(p) of 107 and 269 from CE1/CR1 (idea 34-i).
 - Session 162: the shadows of S148-S161 read together; weak point the prime pair and its generators two apart; the double
   tooth and the prime pair are one object (LINK); LDF (one mu for both legs). Next: the unit image in F_(p+2)* (UQS).
+- Session 163: idea 26-i; the fibre of A_2 over an image is a genus-1 curve (FG1, every level); no producer law could
+  be pre-registered (T1-T4 blocked on the reading rows). Next: the level-1 fibration as the model (idea 38-i).

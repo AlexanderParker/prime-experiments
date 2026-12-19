@@ -267,3 +267,21 @@ proof is wrong, so the test is weak as a test.
   pass the filter in statement and were never run.
 
 Files: `session162a.py`, `session162a_out.txt`. No kernel file.
+## 12. Record (S163)
+
+- The manager checked LINK and LDF independently, in Z[x]/(T^v(x) + 1) with exact polynomials. For each point the
+  script finds the roots r1 and r2, builds X from the two congruences, and checks m1 | T^v(X) + 1 and m2 | T^v(X) - 1,
+  that mu = (X/theta - Z)/(1 - Z^2) has integer coefficients, and the two ring identities
+  X/theta - 1 = -(1 - Z)(1 - (1 + Z) mu) and X/theta + 1 = (1 + Z)(1 + (1 - Z) mu).
+  - Level 1: the example reproduced. Z = (21, -9, -24), X = 275, mu = (-70, -378, -107),
+    T(275) + 1 = 20796051 = 19 * 1094529, T(275) - 1 = 20796049 = 17 * 1223297.
+  - Level 2: all 1918 twin rows pass; the four norms computed (resultants) on 96 of them, every 20th row.
+  - Level 3: 41 points pass (the 7 forms of session 158 and the 34 vectors of session 160, coincidences not removed);
+    the four norms on 6 of them.
+- Not checked by the manager: the 51 level-1 table points; TSB on its own (it is LCD in base form, which the session
+  161 check covered); the family counts and the rows of the filter table beyond reading them; the text changes in
+  STATE.md, TREE.md, unstick_S.md sections 35 to 37 and line_S_construction.md.
+- Session 162 is committed and pushed (5124afb). No kernel file, so no build and no axiom audit.
+- UQS stays OPEN on the record and was not run in session 163. It reads a given pair; the table of section 2 files
+  that input as Sh5 (the row of coset enumeration, steering and descent). Session 163 took 26-i, one of the two
+  producers that pass the filter in statement and were never run.

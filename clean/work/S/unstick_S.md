@@ -1816,3 +1816,47 @@ generator pair. Through K109 this is windowFree.
     mu_k = mu_0 + k m1 m2 / (theta (1 - Z^2)). Test whether the cofactor's norm sequence in k has a tower form (a
     polynomial of degree 3^v in k with fixed shape across levels).
   - (ii) 22b in this coordinate: an aligned column in the band whose two cofactors carry no deep gear.
+## 38. Session 163: the level-2 analog of the level-1 closed form, idea 26-i (`session163.md`)
+
+**The object.** The points of A_2 written in the relative-norm coordinates Z = z + gbar zeta + g zeta^-1 (z in O_1,
+g in Z[zeta_9], KCI), as a fibration over the image (sigma, delta) on V = {N_1(sigma)(1 + e_2(delta/sigma)) = 1} (A2E).
+
+**The vectors used.** S163 did four things.
+- It reproduced the gate exactly on 1918 of 1918 rows: 656 images, carrying 556 / 90 / 10 images with 1 / 2 / 3 z.
+- It read the 412 images of (107, 109) and (269, 271) in full.
+- It tried four producer forms on the 1334 reading rows, each with its blocking row:
+  - T1, the relative CE1 template: 18 rows;
+  - T2, the unit template: 60;
+  - T3, the image from A_1 with Galois and unit twists, lifted as a function of the image: 804;
+  - T4, the square shape g = lambda beta^2: 176.
+- It computed the chord and tangent relations among the multi-point fibres: 232 chords.
+
+**The reason for failure.** Over one image the points form the integral points of a genus-1 curve C_(sigma,delta)
+(FG1, PROVED for every level).
+- At level 1 the fibres over delta are genus 1 too. The closed form there is the rationality of the whole surface,
+  the cone kappa = 0, under unique factorization.
+- At level 2 the condition couples sigma and delta, the cone is gone, and no free-parameter form reaches the fibre
+  points. What was left untouched is the total space: whether A_2 carries a rational multisection of this fibration.
+
+**The shadow.** A rational multisection W of A_2 -> V: a rational family mapping to both, compatibly, meeting the
+fibres that carry twin rows. At level 1, W is the (d, beta) plane of CE1.
+
+- Idea 38-i. The model at level 1.
+  - (i) On the level-1 table: for the A_1 points that share a pair (the same delta), pre-register that they are
+    related on C_delta by the parabola relation (a chord or a tangent, e = +-2).
+  - (ii) Write CE1 as a map (d, beta) -> (delta, P in C_delta) and identify it with a group-law map on the fibre (a
+    multiplication or an isogeny).
+- Idea 38-ii. The tangent family at level 2.
+  - (i) The six images with N_1(sigma) = -53 carry z = +-3 (rational) and a tangent partner. Find the locus of images
+    over which a rational z = c is a point: the z-rational slice of S154, where the constant z is a section over the
+    slice.
+  - (ii) Push that section along the chord-tangent law and test whether its multiples stay integral.
+- Idea 38-iii. The sigma-slice.
+  - (i) With sigma fixed, (z, g) runs over the rational quadric z^2 - N_rel(g) = kappa, and A_2 is the single quadratic
+    condition Tr_1(sigma delta#) = 1 - N_1(sigma) in delta. Look for rational curves on that intersection.
+  - (ii) Read the reading rows by sigma: the deltas over one sigma and the isotropic directions of the form.
+
+**Constraints:**
+- SNF, SNF', RCW, MAP, LXP, UCN-3, LPP, CPR, CW2;
+- FG1: no producer that factors through the image picks fibre points by a rational map from a rational fibre;
+- K107-K109.

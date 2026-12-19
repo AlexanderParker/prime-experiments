@@ -2317,6 +2317,9 @@
                                                                                                                           - S162, read of S148-S161 together; selection: the window base orbit (child of S161;
                                                                                                                             `work/S/session162.md`). OPEN. LINK, LDF, TSB PROVED (2008 of 2008). Weak point [P].
                                                                                                                             Next: UQS (unit image in F_(p+2)*).
+                                                                                                                            - S163, idea 26-i: the level-2 analog of CE1 (child of S162; `work/S/session163.md`). OPEN. KCI, A2E, FG1 PROVED
+                                                                                                                              (the fibre of A_v over an image is a genus-1 curve, every level). No producer law pre-registered: T1-T4 blocked.
+                                                                                                                              Next: 38-i (the level-1 fibration as the model).
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3597,6 +3600,15 @@
   - Selection: the window base orbit. LDF PROVED: one shared mu factors both tower legs through Z, mirror cofactors.
     TSB PROVED. Check 2008 of 2008 (51, 1918, 39 points at v = 1, 2, 3).
   - No kernel file. Verdict: S162 OPEN. Next: UQS.
+- 2026-12-19, session 163 (`work/S/session163.md`). Idea 26-i on the 1918 level-2 twin rows; read on (107, 109), (269, 271).
+  - Gate reproduced exactly (656 images; 556 / 90 / 10 with 1 / 2 / 3 z; sigma = 1 on 18, unit on 66, z rational on 72).
+  - KCI PROVED: Z = z + gbar zeta + g zeta^-1, z in O_(v-1), g in Z[zeta_(3^v)], no denominators. A2E PROVED:
+    A_v is N(sigma)(1 + e_2(delta/sigma)) = 1. FG1 PROVED (every level): over an image the points are the integral
+    points of a genus-1 curve, the twist of the Galois closure of phi(Y) = (Y^3 + (sigma - 1)Y - delta)/(3(Y^2 - 1)).
+  - Two-z / three-z: points on one such curve; 6 tangent pairs (N(sigma) = -53), no three-point fibre on one parabola.
+  - No producer law could be pre-registered: T1 (18 rows), T2 (60), T3 (lift not a function), T4 (176) of 1334,
+    each blocked by a named row. The test on the 584 rows was not run.
+  - No kernel file. Verdict: S163 OPEN. Next: 38-i.
 
 ## Law register
 
