@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 163).
+**S** (worked on the owner's go; records in `work/S/`, latest session 164).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1772,3 +1772,12 @@ now stands, the next test.)
   - No producer law could be pre-registered: T1-T4 blocked on the reading rows (first blocking row
     Z = (-4, -2, 0, 0, 3, 2, -1, -3, -3)). The 584 test rows were not touched.
   - Next: idea 38-i, the level-1 fibration as the model (CE1 as a multisection; chord and tangent relations).
+- Session 164 (`work/S/session164.md`; `unstick_S.md` section 39). No kernel file. Record: the manager's check of
+  S163 and the four lifts are written in `session163.md` section 9.
+  - Level 1: the cone's lines d Z_beta are the fibres of w = u/z^3 (norm 1, degree 3) on every fibre C_delta (RUL);
+    CE1 = (d, beta) -> (fibre delta(d), member w_beta of the pencil) (CEF). The (17, 19) fibre over delta = 18 is
+    complete within N(beta) <= 100000 (5 points: x, -2x, x + R_0, x + 2R_0, x + 3R_0).
+  - CHL / CHL+ PROVED for every level (Weil reciprocity): chord third points lift; integral ones are points of A_v.
+    Checks 60 + 1268 + 504 (the pre-registered test on the 584 rows), 0 failures; 16 new integral points of A_2.
+  - No level-2 producer: the norm-one function u^2/n^3 has degree 6 (PN6) and is a square only at kappa = 0.
+  - Next: idea 39-i (the pencil of u^2/n^3 inside one fibre).

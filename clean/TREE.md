@@ -2320,6 +2320,8 @@
                                                                                                                             - S163, idea 26-i: the level-2 analog of CE1 (child of S162; `work/S/session163.md`). OPEN. KCI, A2E, FG1 PROVED
                                                                                                                               (the fibre of A_v over an image is a genus-1 curve, every level). No producer law pre-registered: T1-T4 blocked.
                                                                                                                               Next: 38-i (the level-1 fibration as the model).
+                                                                                                                              - S164, idea 38-i: CE1 in the fibres (child of S163; `work/S/session164.md`). OPEN. RUL, CEF, CHL / CHL+, PN6
+                                                                                                                                PROVED; CHL test on the 584 rows 504 of 504. No level-2 producer (u^2/n^3 has degree 6). Next: 39-i.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3609,6 +3611,13 @@
   - No producer law could be pre-registered: T1 (18 rows), T2 (60), T3 (lift not a function), T4 (176) of 1334,
     each blocked by a named row. The test on the 584 rows was not run.
   - No kernel file. Verdict: S163 OPEN. Next: 38-i.
+- 2026-12-19, session 164 (`work/S/session164.md`). Idea 38-i: CE1 read in the genus-1 fibres; the chord law.
+  - RUL, CEF PROVED: at level 1 the cone's lines d Z_beta are the fibres of w = u/z^3 on every C_delta; beta picks the
+    pencil member, d the fibre. The (17, 19) fibre over delta = 18: x, -2x, x + R_0, x + 2R_0, x + 3R_0 (MEASURED).
+  - CHL / CHL+ PROVED (every level, Weil reciprocity). 60 (level 1) + 1268 (reading) + 504 (pre-registered, 584 rows)
+    third points, 0 failures; 28 integral at level 2, 16 new points of A_2 (the manager's four among them).
+  - PN6 PROVED: at level 2 the norm-one function u^2/n^3 has degree 6; no ruling off kappa = 0. No level-2 producer.
+  - No kernel file. Verdict: S164 OPEN. Next: 39-i.
 
 ## Law register
 

@@ -1860,3 +1860,48 @@ fibres that carry twin rows. At level 1, W is the (d, beta) plane of CE1.
 - SNF, SNF', RCW, MAP, LXP, UCN-3, LPP, CPR, CW2;
 - FG1: no producer that factors through the image picks fibre points by a rational map from a rational fibre;
 - K107-K109.
+
+## 39. Session 164: the level-1 producer read in the genus-1 fibres, idea 38-i (`session164.md`)
+
+**The object.** The fibration of A_v over the image (sigma, delta), with fibres C (genus 1, FG1). It is read through
+the one level where a producer crosses the fibres (level 1, CE1), and through the chords of a fibre.
+
+**The vectors used.** S164 did the following.
+- Level 1:
+  - gate on 51 of 51 rows;
+  - the fibre of (17, 19) over delta = +-18 completed through the closed form, N(beta) <= 100000: the 15 points on
+    file, nothing new;
+  - the rulings: the lines d Z_beta, fibres of w = u/z^3 (RUL, CEF);
+  - CH1: 60 of 60 third points lift, 20 integral in the fibre, 0 of 12 ruling chords return the third point.
+- Level 2:
+  - CHL / CHL+ PROVED by Weil reciprocity;
+  - 1268 of 1268 third points lift on the reading pairs: 28 integral, 16 new points of A_2;
+  - the pre-registered test on the 584 rows: 504 of 504 lift, none integral.
+
+**The reason for failure.** The chords stay in one fibre. The level-1 producer crosses fibres along the cone's lines,
+which are the fibres of a degree-3 function w of norm 1 on every C_delta. At level 2 the norm-one function u^2/n^3 has
+degree 6 (PN6). It is a square of a degree-3 function only on kappa = 0, the relative cone. Left untouched: whether
+some family of curves in A_2 meets the fibres along the pencil of u^2/n^3.
+
+**The shadow.** A family of curves in A_2 that meets each fibre C_(sigma,delta) in a fibre of u^2/n^3: a "degree-6
+ruling" crossing the images as d crosses delta at level 1.
+
+- Idea 39-i. The pencil of u^2/n^3 inside one fibre.
+  - (i) Through every point on file, the fibre of u^2/n^3 is the z-roots of q^2 - 2n^3(1 + Re w_0) (degree 6 over
+    K_1). Pre-register that it holds no second integral point of the same image beyond the Galois and mirror images;
+    break it with one.
+  - (ii) Compare with level 1, where the same fibre is a ruling and its mirror (three integral points on the (7, 3)
+    line).
+- Idea 39-ii. Families that cross images.
+  - (i) On the relative cone (kappa = 0), the lines d Z of RCR1 are the rulings. Write them as trisections of A_2 over
+    V on that slice and measure how far off the slice a deformation of them survives (the first-order condition in
+    kappa).
+  - (ii) The level-1 group structure x + <R_0>, -2x of the (17, 19) fibre: test whether R_0 (the point z = delta/3,
+    m = 0 at level 1) has a level-2 analog. These are the roots z of F with m = 0, so the question is whether F has a
+    root in K_1 on twin images.
+
+**Constraints:**
+- SNF, SNF', RCW, MAP, LXP, UCN-3, LPP, CPR, CW2, FG1;
+- CHL: chords keep the image, so no new pair;
+- PN6;
+- K107-K109.

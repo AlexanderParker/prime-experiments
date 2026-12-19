@@ -324,3 +324,35 @@ step of the twin argument.
 - This statement is structural, about the group law on the fibre. It can fail, and it says whether the CE1 multisection
   is the group law on the fibre. If it is, the level-2 multisection is sought in the same form on the reading
   images, through the tangent family of N_1(sigma) = -53.
+
+## 9. Record (S164)
+
+- The manager checked session 163 independently, with 80-digit complex arithmetic on all 1918 twin rows.
+  - Zero failures for: KCI; a = C_n(1 - z) - q and b = C_n(1 + z) + q; 4n^3 - q^2 = 3m^2; F(z) = 3m^2.
+  - Confirmed symbolically: the identity 4n^3 - q^2 = F(z) and the critical-point quartic
+    Y^4 - (sigma + 2)Y^2 + 2 delta Y - (sigma - 1).
+  - m is integral on 574 rows and has denominator 3 on 1344.
+  - F is squarefree on all 656 images (session 163 checked the 412 reading images).
+  - Reading rows:
+    - sigma = 1 on 18, sigma a unit on 60, n a square in O_1 on 176;
+    - 804 rows lie over a one-z image and 530 over a multi-z image;
+    - the first row and the three sample images of section 3 reproduced.
+  - Chords on the reading pairs: 86 two-point and 10 three-point images, 232 chords, 10 integral third points. Of these,
+    6 are tangencies (the six images with N_1(sigma) = -53) and 4 are new.
+- Not checked by the manager:
+  - the written proof of FG1 beyond the genus count and the identity (the twist statement and the finiteness);
+  - the content of T3 beyond its row counts;
+  - the text changes in STATE.md, TREE.md and line_S_construction.md.
+  - The manager read unstick_S.md section 38.
+- What the manager's check adds: the four new third points lift. Each z_3 gives three integral Z (the relative
+  conjugates) carrying the members of its pair. They are points of A_2 outside the box of the file.
+  - Over sigma = (4, 3, 0), delta = (-3, 2, 4), z = (6, -1, -5), with N_2(1 - Z) = -107 and N_2(1 + Z) = 109:
+    - Z = (6, -6, 4, -1, -1, 4, -5, 6, -4);
+    - Z = (6, 2, -6, -1, 5, 1, -5, -2, 6);
+    - Z = (6, 4, 2, -1, -4, -5, -5, -4, -2).
+  - Over sigma = (19, -15, 6), delta = (-8, 4, -3), z = (-1, -3, 13), with N_2(1 - Z) = 271 and N_2(1 + Z) = -269:
+    - Z = (-1, -6, -10, -3, 12, 19, 13, 2, -4);
+    - Z = (-1, 2, -2, -3, 7, -12, 13, -12, 6);
+    - Z = (-1, 4, 12, -3, -19, -7, 13, 10, -2).
+  - The mirrors -Z lie over the mirror images.
+- Session 163 is committed and pushed (b2c9693). No kernel file, so no build and no axiom audit.

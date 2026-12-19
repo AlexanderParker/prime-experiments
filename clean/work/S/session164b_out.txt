@@ -1,0 +1,52 @@
+# Session 164 part 2: level 2, the chord law CHL / CHL+ (session164b.py)
+
+## A. Reading pairs
+
+### Reading pairs: every tangent and every chord
+
+| pair | points (image, z) | tangent third points | chord third points | lift integral | lift rational | no lift | integral lifts with the members of the pair | integral lifts new (not on file) |
+|---|---|---|---|---|---|---|---|---|
+| (107, 109) | 378 | 756 | 204 | 26 | 934 | 0 | 26 | 14 |
+| (269, 271) | 140 | 280 | 28 | 2 | 306 | 0 | 2 | 2 |
+
+- Every third point lifts (CHL+), each certified by gbar_3^3 = u_3 zeta_9^-1 in exact arithmetic.
+
+Integral lifts not on file (new points of A_2, third points of chords through points on file):
+
+- pair (107, 109), image sigma = (1, -9, -9), delta = (-36, -36, -18); tangent through z = (0, 1, 2) and (0, 1, 2), e = +2: z_3 = (-13, -14, -8); Y = (-13, 3, 8, -14, 12, -1, -8, 15, -10); N_2(1 - Y) = 109, N_2(1 + Y) = -107; relative conjugates (-13, 3, 8, -14, 12, -1, -8, 15, -10), (-13, -13, -15, -14, -13, -12, -8, -7, -3), (-13, 10, 7, -14, 1, 13, -8, -8, 13).
+- pair (107, 109), image sigma = (1, -9, -9), delta = (36, 36, 18); tangent through z = (0, -1, -2) and (0, -1, -2), e = -2: z_3 = (13, 14, 8); Y = (13, 13, 15, 14, 13, 12, 8, 7, 3); N_2(1 - Y) = -107, N_2(1 + Y) = 109; relative conjugates (13, 13, 15, 14, 13, 12, 8, 7, 3), (13, -10, -7, 14, -1, -13, 8, 8, -13), (13, -3, -8, 14, -12, 1, 8, -15, 10).
+- pair (107, 109), image sigma = (1, 0, 9), delta = (-36, 18, 36); tangent through z = (0, 1, -1) and (0, 1, -1), e = +2: z_3 = (-13, 6, 14); Y = (-13, -7, 13, 6, -13, -3, 14, 1, -15); N_2(1 - Y) = 109, N_2(1 + Y) = -107; relative conjugates (-13, -7, 13, 6, -13, -3, 14, 1, -15), (-13, -8, -1, 6, 10, 13, 14, 12, 7), (-13, 15, -12, 6, 3, -10, 14, -13, 8).
+- pair (107, 109), image sigma = (1, 0, 9), delta = (36, -18, -36); tangent through z = (0, -1, 1) and (0, -1, 1), e = -2: z_3 = (13, -6, -14); Y = (13, 8, 1, -6, -10, -13, -14, -12, -7); N_2(1 - Y) = -107, N_2(1 + Y) = 109; relative conjugates (13, 8, 1, -6, -10, -13, -14, -12, -7), (13, -15, 12, -6, -3, 10, -14, 13, -8), (13, 7, -13, -6, 13, 3, -14, -1, 15).
+- pair (107, 109), image sigma = (1, 9, 0), delta = (-36, 18, -18); tangent through z = (0, -2, -1) and (0, -2, -1), e = +2: z_3 = (-13, 8, -6); Y = (-13, -13, -3, 8, 15, 8, -6, -13, -12); N_2(1 - Y) = 109, N_2(1 + Y) = -107; relative conjugates (-13, -13, -3, 8, 15, 8, -6, -13, -12), (-13, 1, 13, 8, -7, -15, -6, 10, 13), (-13, 12, -10, 8, -8, 7, -6, 3, -1).
+- pair (107, 109), image sigma = (1, 9, 0), delta = (36, -18, 18); tangent through z = (0, 2, 1) and (0, 2, 1), e = -2: z_3 = (13, -8, 6); Y = (13, -1, -13, -8, 7, 15, 6, -10, -13); N_2(1 - Y) = -107, N_2(1 + Y) = 109; relative conjugates (13, -1, -13, -8, 7, 15, 6, -10, -13), (13, -12, 10, -8, 8, -7, 6, -3, 1), (13, 13, 3, -8, -15, -8, 6, 13, 12).
+- pair (107, 109), image sigma = (4, 3, 0), delta = (-3, 2, 4); chord through z = (-4, -3, -1) and (0, -1, -2), e = +2: z_3 = (6, -1, -5); Y = (6, 4, 2, -1, -4, -5, -5, -4, -2); N_2(1 - Y) = -107, N_2(1 + Y) = 109; relative conjugates (6, 4, 2, -1, -4, -5, -5, -4, -2), (6, -6, 4, -1, -1, 4, -5, 6, -4), (6, 2, -6, -1, 5, 1, -5, -2, 6).
+- pair (107, 109), image sigma = (4, 3, 0), delta = (3, -2, -4); chord through z = (0, 1, 2) and (4, 3, 1), e = -2: z_3 = (-6, 1, 5); Y = (-6, -2, 6, 1, -5, -1, 5, 2, -6); N_2(1 - Y) = 109, N_2(1 + Y) = -107; relative conjugates (-6, -2, 6, 1, -5, -1, 5, 2, -6), (-6, -4, -2, 1, 4, 5, 5, 4, 2), (-6, 6, -4, 1, 1, -4, 5, -6, 4).
+- pair (107, 109), image sigma = (10, -12, 3), delta = (-135, 96, -54); tangent through z = (2, -2, 1) and (2, -2, 1), e = +2: z_3 = (8, -4, -3); Y = (8, -1, 6, -4, -4, 1, -3, 9, 1); N_2(1 - Y) = -107, N_2(1 + Y) = 109; relative conjugates (8, -1, 6, -4, -4, 1, -3, 9, 1), (8, 2, -9, -4, 5, 4, -3, -3, 1), (8, -1, 3, -4, -1, -5, -3, -6, -2).
+- pair (107, 109), image sigma = (10, -12, 3), delta = (135, -96, 54); tangent through z = (-2, 2, -1) and (-2, 2, -1), e = -2: z_3 = (-8, 4, 3); Y = (-8, -2, 9, 4, -5, -4, 3, 3, -1); N_2(1 - Y) = 109, N_2(1 + Y) = -107; relative conjugates (-8, -2, 9, 4, -5, -4, 3, 3, -1), (-8, 1, -3, 4, 1, 5, 3, 6, 2), (-8, 1, -6, 4, 4, -1, 3, -9, -1).
+- pair (107, 109), image sigma = (10, -3, -15), delta = (-135, 54, 150); tangent through z = (2, -1, -3) and (2, -1, -3), e = +2: z_3 = (8, 3, -1); Y = (8, 5, 1, 3, 9, 6, -1, 2, 4); N_2(1 - Y) = -107, N_2(1 + Y) = 109; relative conjugates (8, 5, 1, 3, 9, 6, -1, 2, 4), (8, -1, -2, 3, -3, -9, -1, -1, -5), (8, -4, 1, 3, -6, 3, -1, -1, 1).
+- pair (107, 109), image sigma = (10, -3, -15), delta = (135, -54, -150); tangent through z = (-2, 1, 3) and (-2, 1, 3), e = -2: z_3 = (-8, -3, 1); Y = (-8, 4, -1, -3, 6, -3, 1, 1, -1); N_2(1 - Y) = 109, N_2(1 + Y) = -107; relative conjugates (-8, 4, -1, -3, 6, -3, 1, 1, -1), (-8, -5, -1, -3, -9, -6, 1, -2, -4), (-8, 1, 2, -3, 3, 9, 1, 1, 5).
+- pair (107, 109), image sigma = (10, 15, 12), delta = (-135, -150, -96); tangent through z = (2, 3, 2) and (2, 3, 2), e = +2: z_3 = (8, 1, 4); Y = (8, 9, 4, 1, -1, 1, 4, 5, 6); N_2(1 - Y) = -107, N_2(1 + Y) = 109; relative conjugates (8, 9, 4, 1, -1, 1, 4, 5, 6), (8, -3, -5, 1, 2, 1, 4, -1, -9), (8, -6, 1, 1, -1, -2, 4, -4, 3).
+- pair (107, 109), image sigma = (10, 15, 12), delta = (135, 150, 96); tangent through z = (-2, -3, -2) and (-2, -3, -2), e = -2: z_3 = (-8, -1, -4); Y = (-8, 6, -1, -1, 1, 2, -4, 4, -3); N_2(1 - Y) = 109, N_2(1 + Y) = -107; relative conjugates (-8, 6, -1, -1, 1, 2, -4, 4, -3), (-8, -9, -4, -1, 1, -1, -4, -5, -6), (-8, 3, 5, -1, -2, -1, -4, 1, 9).
+- pair (269, 271), image sigma = (19, -15, 6), delta = (-8, 4, -3); chord through z = (-1, 3, 1) and (1, -2, 2), e = -2: z_3 = (-1, -3, 13); Y = (-1, -6, -10, -3, 12, 19, 13, 2, -4); N_2(1 - Y) = 271, N_2(1 + Y) = -269; relative conjugates (-1, -6, -10, -3, 12, 19, 13, 2, -4), (-1, 2, -2, -3, 7, -12, 13, -12, 6), (-1, 4, 12, -3, -19, -7, 13, 10, -2).
+- pair (269, 271), image sigma = (19, -15, 6), delta = (8, -4, 3); chord through z = (-1, 2, -2) and (1, -3, -1), e = +2: z_3 = (1, 3, -13); Y = (1, -2, 2, 3, -7, 12, -13, 12, -6); N_2(1 - Y) = -269, N_2(1 + Y) = 271; relative conjugates (1, -2, 2, 3, -7, 12, -13, 12, -6), (1, -4, -12, 3, 19, 7, -13, -10, 2), (1, 6, 10, 3, -12, -19, -13, -2, 4).
+
+- Gate, the manager's lifts over sigma = (4, 3, 0), delta = (-3, 2, 4): reproduced
+- Gate, the manager's lifts over sigma = (19, -15, 6), delta = (-8, 4, -3): reproduced
+
+## B. The test on the 584 rows of the six test pairs (pre-registered in session164.md section 5)
+
+Rows read: 584.
+
+### Test pairs: every tangent and every chord
+
+| pair | points (image, z) | tangent third points | chord third points | lift integral | lift rational | no lift | integral lifts with the members of the pair | integral lifts new (not on file) |
+|---|---|---|---|---|---|---|---|---|
+| (431, 433) | 108 | 216 | 0 | 0 | 216 | 0 | 0 | 0 |
+| (809, 811) | 46 | 92 | 0 | 0 | 92 | 0 | 0 | 0 |
+| (1619, 1621) | 36 | 72 | 8 | 0 | 80 | 0 | 0 | 0 |
+| (1997, 1999) | 18 | 36 | 0 | 0 | 36 | 0 | 0 | 0 |
+| (2267, 2269) | 28 | 56 | 0 | 0 | 56 | 0 | 0 | 0 |
+| (2591, 2593) | 12 | 24 | 0 | 0 | 24 | 0 | 0 | 0 |
+
+- Every third point lifts (CHL+), each certified by gbar_3^3 = u_3 zeta_9^-1 in exact arithmetic.
+

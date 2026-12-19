@@ -339,6 +339,12 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   E: 3m^2 = F(z) [PROVED, S163, FG1, every level; F squarefree on 412 of 412 reading images]. At level 1 the same fibres
   are genus 1 and the closed form is the rationality of the cone kappa = 0; at level 2 no producer form from free
   parameters was found (T1-T4 blocked on the reading rows); OPEN: a rational multisection of A_v -> V_v.
+- The chords of a fibre (S164). The third point of any parabola chord (e = +-2) through two points of A_v over one
+  image lifts to K_v with the same relative norms, and to O_v when z_3 is integral [PROVED, S164, CHL / CHL+, Weil
+  reciprocity; 1268 + 504 of 1772 certified; 28 integral, 16 new points of A_2]. Chords keep the pair. At level 1 the
+  cone's lines are the fibres of w = u/z^3 (norm 1, degree 3) on every C_delta [PROVED, S164, RUL, CEF]; at level 2 the
+  norm-one function u^2/n^3 has degree 6 and is a square only at kappa = 0 [PROVED, S164, PN6]. OPEN: a curve family in
+  A_v carrying the pencil of u^2/n^3 across the images.
 ## 14. The constraints any law on the split must respect
 
 | # | Kernel fact | Theorem, file | What a candidate law must do with it |
@@ -665,3 +671,5 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   tooth and the prime pair are one object (LINK); LDF (one mu for both legs). Next: the unit image in F_(p+2)* (UQS).
 - Session 163: idea 26-i; the fibre of A_2 over an image is a genus-1 curve (FG1, every level); no producer law could
   be pre-registered (T1-T4 blocked on the reading rows). Next: the level-1 fibration as the model (idea 38-i).
+- Session 164: CE1 read in the fibres (RUL, CEF: the cone's lines are the fibres of w = u/z^3); CHL / CHL+ PROVED and
+  tested on the 584 rows (504 of 504); no level-2 producer: u^2/n^3 has degree 6 (PN6). Next: idea 39-i.
