@@ -372,3 +372,31 @@ the fibres.
 - Breaking instance: a point on file whose u^2/n^3 fibre holds another integral point of the same image.
 - If it breaks, the degree-6 pencil carries points across z within a fibre, the first trace of a ruling at level 2.
 - K50-K109 do not decide it.
+
+## 10. Record (S165)
+
+**The manager's independent check of S164.**
+- S164 is committed and pushed as 389564f. There is no kernel file, so there was no build and no axiom audit.
+- The manager's own script works in exact arithmetic, with fractions in K_1 and Q(zeta_9), and confirms each lift by an
+  exact cube root gbar_3^3 zeta_9 = u_3.
+- Level 2: it reproduces both tables of session164b_out.txt on all eight pairs.
+  - 1772 third points, all lifting.
+  - 28 integral, all with the members of the pair: 12 on file and 16 new, the same 16 points.
+  - None integral on the six test pairs.
+- Level 1: 60 of 60 third points lift, 20 are integral and on file, and 0 of 12 ruling chords return the ruling's third
+  point. The group labels over delta = 18 give 17 labels with one point each and no clash.
+- The argument for CHL was read step by step (the divisor of f, its value at infinity, reciprocity against h,
+  integrality), and no gap was found.
+
+**Not checked by the manager.**
+- The completion bound N(beta) <= 100000.
+- The proofs of RUL and CEF beyond their numbers.
+- The text changes in STATE.md, TREE.md and line_S_construction.md.
+- unstick_S.md section 39 was read.
+
+**What the manager's check adds.** These were computed at level 2 on the reading pairs only; nothing of this was
+computed on the six test pairs.
+- Idea 39-i(i) on the reading pairs: through each of the 518 points (image, z_0), the polynomial
+  n_0^3 q(z)^2 - q_0^2 n(z)^3 has no root in O_1 other than z_0. Only roots in O_1 were tested.
+- Level 1, (17, 19) over delta = 18: the rational roots of the same polynomial are -21, 7 and 14 through each of
+  z_0 = -21, 7 and 14, and -3 and -2 through each of z_0 = -3 and -2.

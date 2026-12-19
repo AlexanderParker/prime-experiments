@@ -4,7 +4,7 @@ Updated: 2026-12-14. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 164).
+**S** (worked on the owner's go; records in `work/S/`, latest session 165).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -1781,3 +1781,13 @@ now stands, the next test.)
     Checks 60 + 1268 + 504 (the pre-registered test on the 584 rows), 0 failures; 16 new integral points of A_2.
   - No level-2 producer: the norm-one function u^2/n^3 has degree 6 (PN6) and is a square only at kappa = 0.
   - Next: idea 39-i (the pencil of u^2/n^3 inside one fibre).
+- Session 165 (`work/S/session165.md`; `unstick_S.md` section 40). No kernel file. Record: the manager's check of
+  S164 is written in `session164.md` section 10.
+  - The level sets of w = u/ubar are planes P_beta = {z + t Y_beta}; on them a = Phi(1 - z, t), b = Phi(1 + z, -t)
+    with one binary cubic form, and the plane maps to the images with degree 6 (PLN, PROVED every level). A K_1-root
+    of the 39-i polynomial is a point on the plane over the same image (PRL, PROVED).
+  - 39-i(i) (pre-registered) held: 248 test points + 518 reading points, no second root of P in K_1.
+  - Unit plane: A_2 is one equation in (z, t); the cone slice carries the S- and T-towers (the columns' conjugate);
+    off the cone each hyperbola xy = kappa carries one twin point up to the mirror (UHY, pre-registered, held on file
+    and in [-5, 5]^6, 26 twin points). TPB FALSE AS STATED (class N_1(B) = 127 holds both pairs at one g).
+  - Next: idea 40-i (the horizontal line of class 14, g fixed).

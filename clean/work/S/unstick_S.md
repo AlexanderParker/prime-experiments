@@ -1905,3 +1905,57 @@ ruling" crossing the images as d crosses delta at level 1.
 - CHL: chords keep the image, so no new pair;
 - PN6;
 - K107-K109.
+
+## 40. Session 165: the planes of w = u/ubar, idea 39-i, and the unit plane (`session165.md`)
+
+**The object.** The norm-one function w = u/ubar = u^2/n^3, read across the images (its level sets) and inside one
+image (its fibres). A_2 is read on its simplest level set, the unit plane.
+
+**The vectors used.**
+- PLN, PROVED at every level.
+  - The level set of w through g = beta is the plane P_beta = {z + t Y_beta : z, t in K_(v-1)}.
+  - The members are a = Phi(1 - z, t) and b = Phi(1 + z, -t), with Phi(X, T) = X^3 - 3B X T^2 - Q T^3.
+  - kappa = z^2 - B t^2.
+  - The plane maps to the images with degree 6.
+  - At level 1 the plane section is the ruling with its mirror ruling.
+- PRL, PROVED: a root in K_(v-1) of the 39-i polynomial is a point on the same plane over the same image, and is
+  integral when the root is.
+- 39-i(i), pre-registered, held: 248 test points and 518 reading points, with no second root of P in K_1.
+- The classes are planes.
+  - 17 classes have more than one point.
+  - TPB ("two pairs only where B is a square") is FALSE AS STATED: class 14 has N_1(B) = 127 and one g for both pairs.
+- The unit plane.
+  - A_2 is one equation in (z, t). The cone slice x y = 0 carries the S- and T-towers, and the columns' conjugate is
+    the T-tower.
+  - Off the cone, the hyperbolas x y = kappa are the level sets of sigma.
+  - UHY, pre-registered, held: at most one twin point per hyperbola up to the mirror, on file (9 planes) and in
+    [-5, 5]^6 (26 twin points).
+
+**The reason for failure.**
+- Inside an image the plane holds one point (39-i(i)), and inside a level set of sigma it holds one point up to the
+  mirror (UHY).
+- The only cross-image lines known in a plane are its cone lines, which exist only when B is a square.
+- Left untouched: the horizontal lines {z + Y_g} (g fixed), where class 14 holds two pairs with one g.
+
+**The shadow.** A curve in P_beta off the cone along which A_2 holds identically (N_1(a) + N_1(b) = 2 for every
+parameter value): a ruling for B not a square.
+
+- Idea 40-i. The horizontal lines.
+  - (i) Through the two points of class 14 with one g, take z(lambda) = (1, -1, -3) + lambda (1, -1, 2). Pre-register
+    that N_1(a) + N_1(b) - 2 is not identically 0 in lambda. Break it with the identity.
+  - (ii) On file, every pair of rows with the same g up to omega: the line through their z's, the same test.
+- Idea 40-ii. The plane's cubic form.
+  - (i) Phi(X, T) = N_rel(X - T Y_beta) is a norm form. A_2 on P_beta is N_1 Phi(1 - z, t) + N_1 Phi(1 + z, -t) = 2.
+    Ask for the substitutions (z, t) -> (z', t') of the plane that preserve that sum: the automorphisms of the pair
+    of forms. They would be the cross-image maps.
+  - (ii) On the unit plane, read the 26 twin points in x, y: are x and y units times powers of the prime over 3, as on
+    the two examples of the brief? Pre-register before reading.
+
+**Constraints:**
+- FG1, CHL, PN6;
+- PLN: a level set is a plane;
+- PRL and 39-i(i): one point per image in a plane;
+- UHY: one point per sigma on the unit plane;
+- LCU (S155): the cone slices are L and L_T;
+- TPB;
+- K107-K109.

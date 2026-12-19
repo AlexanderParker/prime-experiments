@@ -2322,6 +2322,8 @@
                                                                                                                               Next: 38-i (the level-1 fibration as the model).
                                                                                                                               - S164, idea 38-i: CE1 in the fibres (child of S163; `work/S/session164.md`). OPEN. RUL, CEF, CHL / CHL+, PN6
                                                                                                                                 PROVED; CHL test on the 584 rows 504 of 504. No level-2 producer (u^2/n^3 has degree 6). Next: 39-i.
+                                                                                                                                - S165, idea 39-i: the planes of w (child of S164; `work/S/session165.md`). OPEN. PLN, PRL PROVED; 39-i(i)
+                                                                                                                                  held on the test pairs; UHY held; TPB FALSE AS STATED. Next: 40-i (horizontal lines).
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3618,6 +3620,13 @@
     third points, 0 failures; 28 integral at level 2, 16 new points of A_2 (the manager's four among them).
   - PN6 PROVED: at level 2 the norm-one function u^2/n^3 has degree 6; no ruling off kappa = 0. No level-2 producer.
   - No kernel file. Verdict: S164 OPEN. Next: 39-i.
+- 2026-12-19, session 165 (`work/S/session165.md`). Idea 39-i: the level sets and fibres of w = u/ubar.
+  - PLN PROVED: the level sets of w are the planes P_beta; a = Phi(1 - z, t), b = Phi(1 + z, -t); degree 6 to the
+    images; at level 1 the section is the ruling and its mirror. PRL PROVED: K_1-roots of the 39-i polynomial are
+    points on the plane over the same image.
+  - 39-i(i) held (pre-registered): 248 test + 518 reading points, no second K_1-root. UHY held (pre-registered): one
+    twin point per hyperbola of the unit plane, file and [-5, 5]^6. TPB FALSE AS STATED (N_1(B) = 127, one g, two pairs).
+  - No kernel file. Verdict: S165 OPEN. Next: 40-i.
 
 ## Law register
 

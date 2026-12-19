@@ -345,6 +345,15 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   cone's lines are the fibres of w = u/z^3 (norm 1, degree 3) on every C_delta [PROVED, S164, RUL, CEF]; at level 2 the
   norm-one function u^2/n^3 has degree 6 and is a square only at kappa = 0 [PROVED, S164, PN6]. OPEN: a curve family in
   A_v carrying the pencil of u^2/n^3 across the images.
+- The planes of w (S165). Two points have the same w = u/ubar iff g_1 = t g_2 omega^j, t in K_(v-1): the level set
+  is the plane P_beta = {z + t Y_beta}, where a = Phi(1 - z, t), b = Phi(1 + z, -t), Phi(X, T) = X^3 - 3B X T^2 - Q T^3,
+  kappa = z^2 - B t^2, and the plane maps to the images with degree 6 [PROVED, S165, PLN]. A K_(v-1)-root of
+  n_0^3 q^2 - q_0^2 n^3 is a point on the plane over the same image, integral with the root [PROVED, S165, PRL]. Through
+  every point on file the plane holds no second K_1-point of its image [MEASURED, S165, 39-i(i), 766 points, 0
+  exceptions; at level 1 the section is the ruling and its mirror]. On the unit plane each hyperbola xy = kappa != 0
+  carries at most one twin point up to the mirror [MEASURED, S165, UHY, file and [-5, 5]^6]. Two pairs in one class
+  need no cone line [TPB FALSE AS STATED, S165, N_1(B) = 127]. OPEN: a curve in P_beta off the cone on which A_2 holds
+  identically.
 ## 14. The constraints any law on the split must respect
 
 | # | Kernel fact | Theorem, file | What a candidate law must do with it |
@@ -673,3 +682,5 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   be pre-registered (T1-T4 blocked on the reading rows). Next: the level-1 fibration as the model (idea 38-i).
 - Session 164: CE1 read in the fibres (RUL, CEF: the cone's lines are the fibres of w = u/z^3); CHL / CHL+ PROVED and
   tested on the 584 rows (504 of 504); no level-2 producer: u^2/n^3 has degree 6 (PN6). Next: idea 39-i.
+- Session 165: the level sets of w are planes (PLN, PRL); 39-i(i) held on the test pairs (no second K_1-root); the
+  unit plane's hyperbolas carry one twin point each (UHY); TPB false (class N_1(B) = 127). Next: idea 40-i.
