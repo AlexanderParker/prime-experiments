@@ -2324,6 +2324,10 @@
                                                                                                                                 PROVED; CHL test on the 584 rows 504 of 504. No level-2 producer (u^2/n^3 has degree 6). Next: 39-i.
                                                                                                                                 - S165, idea 39-i: the planes of w (child of S164; `work/S/session165.md`). OPEN. PLN, PRL PROVED; 39-i(i)
                                                                                                                                   held on the test pairs; UHY held; TPB FALSE AS STATED. Next: 40-i (horizontal lines).
+                                                                                                                                  - S166, the goal test: window points of A_v against the lattice O_v (child of S165; `work/S/session166.md`).
+                                                                                                                                    OPEN. DSC, WCV PROVED (Vol(W_v)/covol <= e^-103.5 at v = 5, sum over v >= 5 below 10^-45); level-1
+                                                                                                                                    count 19 points (two box sizes); gate passed; outcome against the converging statement from v = 5
+                                                                                                                                    (generic). 40-i answered by the manager (12 lines, no producer). Next: bandOpen (goal test), DT2.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3627,6 +3631,18 @@
   - 39-i(i) held (pre-registered): 248 test + 518 reading points, no second K_1-root. UHY held (pre-registered): one
     twin point per hyperbola of the unit plane, file and [-5, 5]^6. TPB FALSE AS STATED (N_1(B) = 127, one g, two pairs).
   - No kernel file. Verdict: S165 OPEN. Next: 40-i.
+- 2026-12-21, session 166 (`work/S/session166.md`). The goal test: how many points of A_v the window can hold.
+  - DSC PROVED: disc O_v = 3^((3^v(2v + 1) - 1)/2) (conductor-discriminant). WCV PROVED (inequality, Rankin with the
+    Mellin identity m(s, t)^n): Vol(W_v)/covol(O_v) <= e^-103.5 at v = 5, tending to 0; per-embedding crossover
+    v* = 4.07 (m_min = 12.30 against 3^((2v+1)/4)).
+  - Level 1: 19 window points of A_1 up to Galois and mirror (10 twin points), the same at N(beta) <= 10^4 and 10^6;
+    completeness OPEN. Gate passed within the factor 10 (total 1.15, twin mean 8.4).
+  - Estimate (lattice step HEURISTIC): E_v = 21.9, 1870, 4.65 * 10^5, 1.22, 4 * 10^-56; per window twin e_5 =
+    2 * 10^-53 against 61 window twins. No contradiction with the record at v <= 3; v = 4 undecided.
+  - Pre-registered outcome: against the converging statement from v = 5 as a generic expectation. The converging
+    statement and EW (=>) for every v stay OPEN and need a named structure; windowFree and the chain untouched.
+  - Idea 40-i answered by the manager (12 lines, D nonzero, no producer line), recorded in `session165.md` section 9.
+  - No kernel file. Verdict: S166 OPEN. Next: bandOpen (band twin counts at v = 1..5), then DT2.
 
 ## Law register
 

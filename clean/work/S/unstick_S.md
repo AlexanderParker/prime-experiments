@@ -1959,3 +1959,68 @@ parameter value): a ruling for B not a square.
 - LCU (S155): the cone slices are L and L_T;
 - TPB;
 - K107-K109.
+
+## 41. Session 166: the goal test, window points of A_v against the lattice O_v (`session166.md`)
+
+**The object.** The window region W_v = {x in R^(3^v) : |N(1 - x)|, |N(1 + x)| <= F_v^2} and its part on A_v, read
+against the lattice O_v of covolume 3^((3^v(2v + 1) - 1)/4): how many window points a lattice of that covolume holds,
+level by level.
+
+**The vectors used.**
+- DSC (PROVED, conductor-discriminant) for the covolume.
+- The Mellin identity: Integral |a|^-s |b|^-t dx = m(s, t)^n, with m a sum of three beta functions.
+- WCV (PROVED inequality, Rankin): Vol(W_v) <= F_v^(4s) m(s, s)^n.
+- The saddle point of the inverse Laplace transform of m^n, for the density on A_v. At level 1 the density was also
+  computed exactly on the cone.
+- The local factors at 2 and 3 from exact norms mod 16 * 3^(v+2), with the gear factor below F_v.
+- The complete level-1 count from CE1 / CR1 at two box sizes.
+
+**What it found.**
+- Level 1: 19 window points up to Galois and mirror, 10 of them twin points, the same at N(beta) <= 10^4 and 10^6. The
+  gate passed (estimate / count 1.15 on the total, 8.4 on the twin mean).
+- The estimate is many points at v = 1, 2, 3 (no contradiction with EW (=>)), about one window point in all at v = 4,
+  and 2 * 10^-53 per window twin at v = 5.
+- Vol(W_v)/covol(O_v) <= e^-103.5 at v = 5. The sum over v >= 5 is below 10^-45. The per-embedding sizes cross at
+  v* = 4.07.
+- The per-twin local factors overcount (n^2 and the 3-adic class are one congruence at a twin of level >= v). This
+  does not reach the bound at v = 5, which uses no local factor.
+
+**The reason for failure** (of the converging statement as a generic expectation).
+- A window point needs the mean of log |1 -+ Z_J| below 2 ln F_v / 3^v at every embedding. The configurations that
+  satisfy this have per-embedding size at most 12.30.
+- The lattice spacing per embedding is 3^((2v+1)/4), because the prime above 3 is wildly ramified, with a different
+  exponent that grows with the level.
+- What the test leaves untouched:
+  - the structured points of O_v, that is the cyclotomic configurations (Z = 0, the tower point k = 1, members +-1
+    and +-3), which sit in the window at every level;
+  - windowFree, whose window twin counts 6, 8, 14, 26, 61 grow.
+
+**The shadow.** Two objects.
+- (a) The cyclotomic window points: the lattice points of W_v that the volume does not see. Their conjugates follow
+  the arcsine measure on [-2, 2], with log-potential 0 at +-1. A twin window point at v >= 5 would be one of them
+  deformed to prime members.
+- (b) The alignment free of the window: the two legs align at every deep column (K108), and the band certificate
+  (K107 with TT) reaches F_v^3 with located teeth. This is the owner's third direction, and it needs no point of A_v.
+
+- Idea 41-i. The cyclotomic window points.
+  - (i) At v = 1, 2, 3, list every window point of A_v with members in {+-1, +-3} from the files and the level-1 table.
+    Read them as sums of roots of unity (which cosines, which signs) and as an orbit of the units. Pre-register that
+    they form finitely many unit-orbit families that are the same at every level (break it with a family present at
+    one level only).
+  - (ii) For one family, write the first-order deformation that moves a member from 1 to a prime: the change of
+    N(1 - Z) along a lattice direction, against the mean-log budget 2 ln F_v / 3^v. Measure at v = 1, 2, 3 whether the
+    budget is met by any lattice direction.
+- Idea 41-ii. The band, read through the teeth (22b, never run; the next statement bandOpen).
+  - (i) The goal test first: the twin columns of level >= v in the band (F_v^2, F_v^3) at v = 1..5, counted. The
+    estimate is about 2 C_2 F_v^3 / (3^v (ln F_v^3)^2), roughly 30 at v = 1 and 3.5 * 10^4 at v = 5.
+  - (ii) DT2: no aligned band column has both members on a tooth. Pre-register it with its breaking instance (both
+    members products of two leg primes) and test at v = 1..5. If it holds, read why two teeth of different pairs (a, b)
+    cannot meet one column: their origins abN and offsets e(a + b), b - a against y's double tooth.
+- Constraints:
+  - WCV: no step may need a twin window point of A_v at v >= 5 found by size;
+  - DSC;
+  - FG1, CHL, PN6, PLN, PRL, UHY, TPB;
+  - LTW, C20 (the towers leave the window);
+  - LSF6, LST, LDS4;
+  - C16, C17, C23-C25;
+  - K107-K109.

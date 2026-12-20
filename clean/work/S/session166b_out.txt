@@ -1,0 +1,140 @@
+Session 166 part 2: the goal test, v = 1..5
+
+== 1. m(s, s) and its minimum (the per-embedding size of the region)
+argmin_s m(s, s) = 0.70583592   m = 12.296288   ln m = 2.5092974
+crossover: ln m_min against (2v+1) ln3 / 4: v* = (4 ln m_min / ln 3 - 1)/2 = 4.0681219
+  v=1  (2v+1) ln3/4 = 0.823959
+  v=2  (2v+1) ln3/4 = 1.37327
+  v=3  (2v+1) ln3/4 = 1.92257
+  v=4  (2v+1) ln3/4 = 2.47188
+  v=5  (2v+1) ln3/4 = 3.02118
+  v=6  (2v+1) ln3/4 = 3.57049
+  v=7  (2v+1) ln3/4 = 4.1198
+  v=8  (2v+1) ln3/4 = 4.6691
+
+== 2. Rankin: ln V_v <= min_s [2 s ln X_v + n ln m(s, s)]; against ln covol_v (PROVED inequality)
+| v | n | X_v | s* | ln V bound | ln covol | ln U_v = ln(V bound / covol) | U_v |
+|---|---|---|---|---|---|---|---|
+| 1 | 3 | 289 | 0.621447 | 14.984191 | 2.1972246 | 12.786967 | 3.575e+5 |
+| 2 | 9 | 2809 | 0.657782 | 33.389396 | 12.084735 | 21.304661 | 1.789e+9 |
+| 3 | 27 | 25921 | 0.683278 | 81.863359 | 51.634778 | 30.228582 | 1.343e+13 |
+| 4 | 81 | 235225 | 0.696333 | 220.59459 | 199.94744 | 20.647156 | 9.267e+8 |
+| 5 | 243 | 2122849 | 0.702051 | 630.26958 | 733.87301 | -103.60343 | 1.013e-45 |
+| 6 | 729 | 19123129 | 0.704376 | 1852.922 | 2602.6125 | -749.69055 | 2.591e-326 |
+| 7 | 2187 | 172160641 | 0.705284 | 5514.5938 | 9009.7194 | -3495.1256 | 1.22e-1518 |
+| 8 | 6561 | 1549603225 | 0.705631 | 16493.369 | 30633.705 | -14140.336 | 8.51e-6142 |
+sum of U_v over v = 5..8: 1.013e-45
+fixed-s bound for every v (s = s0): ln U_v <= 3^v (ln m(s0) - (2v+1) ln3/4) + 2 s0 ln X_v + ln3/4:
+  v=5  bound -103.54812
+  v=6  bound -749.66604
+  v=7  bound -3495.1151
+  v=8  bound -14140.332
+
+== 3. level 1 exactly on the cone (window |c| <= 288)
+J_1 = 104.0671856
+  j_1 at c = p + 1 = 18: 0.40781081
+  j_1 at c = p + 1 = 72: 0.15654767
+  j_1 at c = p + 1 = 108: 0.11884646
+  j_1 at c = p + 1 = 180: 0.084134183
+  j_1 at c = p + 1 = 198: 0.078896151
+  j_1 at c = p + 1 = 270: 0.064023611
+
+== 4. the saddle point for j_v at the window twins; J_v by integration over ln|a|
+v=1  J_v (saddle, trapezoid on 41 points of ln|a| in [0, ln X]) = 70.8255   ln J_v = 4.2602189
+   saddle at the smallest twin p=17: (s,t)=(0.622375, 0.621821), quadrant factor 0.273631, ln j = -1.0753687
+   level-1 check, saddle against exact: J_1 70.8255 vs 104.067; j_1 at the six twins:
+     p=17  saddle 0.341172  exact 0.407811
+     p=71  saddle 0.127197  exact 0.156548
+     p=107  saddle 0.0943536  exact 0.118846
+     p=179  saddle 0.0643959  exact 0.0841342
+     p=197  saddle 0.0599263  exact 0.0788962
+     p=269  saddle 0.0473549  exact 0.0640236
+v=2  J_v (saddle, trapezoid on 41 points of ln|a| in [0, ln X]) = 2.29592e+8   ln J_v = 19.251814
+   saddle at the smallest twin p=107: (s,t)=(0.658192, 0.658178), quadrant factor 0.250022, ln j = 11.791872
+v=3  J_v (saddle, trapezoid on 41 points of ln|a| in [0, ln X]) = 8.80673e+27   ln J_v = 64.345314
+   saddle at the smallest twin p=809: (s,t)=(0.683709, 0.683709), quadrant factor 0.25, ln j = 54.705279
+v=4  J_v (saddle, trapezoid on 41 points of ln|a| in [0, ln X]) = 5.48707e+86   ln J_v = 199.72471
+   saddle at the smallest twin p=9719: (s,t)=(0.696344, 0.696344), quadrant factor 0.25, ln j = 187.67207
+v=5  J_v (saddle, trapezoid on 41 points of ln|a| in [0, ln X]) = 1.64308e+263   ln J_v = 606.07645
+   saddle at the smallest twin p=42281: (s,t)=(0.702058, 0.702058), quadrant factor 0.25, ln j = 592.24255
+
+== 5. local factors at 2 and 3 (exact norms mod 16 * 3^(v+2))
+v=1  samples 20000
+   3^1: P(a+b=2) hits 20000 -> c_3 = 3.0;  P(a=b=1) hits 6574 -> c_3tw = 2.9583
+   3^2: P(a+b=2) hits 11089 -> c_3 = 4.99005;  P(a=b=1) hits 6574 -> c_3tw = 26.6247
+   3^3: P(a+b=2) hits 3740 -> c_3 = 5.049;  P(a=b=1) hits 743 -> c_3tw = 27.08235
+   2^1: P(a+b=2) hits 20000 -> c_2 = 2.0
+   2^2: P(a+b=2) hits 9988 -> c_2 = 1.9976
+   2^3: P(a+b=2) hits 6276 -> c_2 = 2.5104
+   2^4: P(a+b=2) hits 3194 -> c_2 = 2.5552
+   2: P(a, b odd) hits 17554 -> c_2tw = 3.5108
+   chosen (largest K with >= 30 hits): c_3 = 5.049 (K=3), c_3tw = 26.6247 (K=2), c_2 = 2.5552 (K=4), c_2tw = 3.5108
+v=2  samples 20000
+   3^1: P(a+b=2) hits 20000 -> c_3 = 3.0;  P(a=b=1) hits 6682 -> c_3tw = 3.0069
+   3^2: P(a+b=2) hits 11108 -> c_3 = 4.9986;  P(a=b=1) hits 6682 -> c_3tw = 27.0621
+   3^3: P(a+b=2) hits 11108 -> c_3 = 14.9958;  P(a=b=1) hits 6682 -> c_3tw = 243.5589
+   3^4: P(a+b=2) hits 3710 -> c_3 = 15.0255;  P(a=b=1) hits 747 -> c_3tw = 245.05335
+   2^1: P(a+b=2) hits 20000 -> c_2 = 2.0
+   2^2: P(a+b=2) hits 9979 -> c_2 = 1.9958
+   2^3: P(a+b=2) hits 4961 -> c_2 = 1.9844
+   2^4: P(a+b=2) hits 2455 -> c_2 = 1.964
+   2: P(a, b odd) hits 19964 -> c_2tw = 3.9928
+   chosen (largest K with >= 30 hits): c_3 = 15.0255 (K=4), c_3tw = 243.5589 (K=3), c_2 = 1.964 (K=4), c_2tw = 3.9928
+v=3  samples 5000
+   3^1: P(a+b=2) hits 5000 -> c_3 = 3.0;  P(a=b=1) hits 1650 -> c_3tw = 2.97
+   3^2: P(a+b=2) hits 2782 -> c_3 = 5.0076;  P(a=b=1) hits 1650 -> c_3tw = 26.73
+   3^3: P(a+b=2) hits 2782 -> c_3 = 15.0228;  P(a=b=1) hits 1650 -> c_3tw = 240.57
+   3^4: P(a+b=2) hits 2782 -> c_3 = 45.0684;  P(a=b=1) hits 1650 -> c_3tw = 2165.13
+   3^5: P(a+b=2) hits 918 -> c_3 = 44.6148;  P(a=b=1) hits 173 -> c_3tw = 2043.0954
+   2^1: P(a+b=2) hits 5000 -> c_2 = 2.0
+   2^2: P(a+b=2) hits 2454 -> c_2 = 1.9632
+   2^3: P(a+b=2) hits 1186 -> c_2 = 1.8976
+   2^4: P(a+b=2) hits 603 -> c_2 = 1.9296
+   2: P(a, b odd) hits 5000 -> c_2tw = 4.0
+   chosen (largest K with >= 30 hits): c_3 = 44.6148 (K=5), c_3tw = 2165.13 (K=4), c_2 = 1.9296 (K=4), c_2tw = 4.0
+v=4  samples 2000
+   3^1: P(a+b=2) hits 2000 -> c_3 = 3.0;  P(a=b=1) hits 678 -> c_3tw = 3.051
+   3^2: P(a+b=2) hits 1097 -> c_3 = 4.9365;  P(a=b=1) hits 678 -> c_3tw = 27.459
+   3^3: P(a+b=2) hits 1097 -> c_3 = 14.8095;  P(a=b=1) hits 678 -> c_3tw = 247.131
+   3^4: P(a+b=2) hits 1097 -> c_3 = 44.4285;  P(a=b=1) hits 678 -> c_3tw = 2224.179
+   3^5: P(a+b=2) hits 1097 -> c_3 = 133.2855;  P(a=b=1) hits 678 -> c_3tw = 20017.611
+   3^6: P(a+b=2) hits 379 -> c_3 = 138.1455;  P(a=b=1) hits 72 -> c_3tw = 19131.876
+   2^1: P(a+b=2) hits 2000 -> c_2 = 2.0
+   2^2: P(a+b=2) hits 996 -> c_2 = 1.992
+   2^3: P(a+b=2) hits 503 -> c_2 = 2.012
+   2^4: P(a+b=2) hits 254 -> c_2 = 2.032
+   2: P(a, b odd) hits 2000 -> c_2tw = 4.0
+   chosen (largest K with >= 30 hits): c_3 = 138.1455 (K=6), c_3tw = 20017.611 (K=5), c_2 = 2.032 (K=4), c_2tw = 4.0
+v=5  samples 500
+   3^1: P(a+b=2) hits 500 -> c_3 = 3.0;  P(a=b=1) hits 165 -> c_3tw = 2.97
+   3^2: P(a+b=2) hits 276 -> c_3 = 4.968;  P(a=b=1) hits 165 -> c_3tw = 26.73
+   3^3: P(a+b=2) hits 276 -> c_3 = 14.904;  P(a=b=1) hits 165 -> c_3tw = 240.57
+   3^4: P(a+b=2) hits 276 -> c_3 = 44.712;  P(a=b=1) hits 165 -> c_3tw = 2165.13
+   3^5: P(a+b=2) hits 276 -> c_3 = 134.136;  P(a=b=1) hits 165 -> c_3tw = 19486.17
+   3^6: P(a+b=2) hits 276 -> c_3 = 402.408;  P(a=b=1) hits 165 -> c_3tw = 175375.53
+   3^7: P(a+b=2) hits 94 -> c_3 = 411.156;  P(a=b=1) hits 18 -> c_3tw = 172186.884
+   2^1: P(a+b=2) hits 500 -> c_2 = 2.0
+   2^2: P(a+b=2) hits 243 -> c_2 = 1.944
+   2^3: P(a+b=2) hits 121 -> c_2 = 1.936
+   2^4: P(a+b=2) hits 55 -> c_2 = 1.76
+   2: P(a, b odd) hits 500 -> c_2tw = 4.0
+   chosen (largest K with >= 30 hits): c_3 = 411.156 (K=7), c_3tw = 175375.53 (K=6), c_2 = 1.76 (K=4), c_2tw = 4.0
+
+== 6. the estimates
+line factor prod_(5 <= l < 10^6) (1 - 1/(l-1)^2) = 0.88021581
+| v | n | F_v^2 | window twins | ln V bound - ln covol | ln J_v | ln covol | E_v (all window points / (Gal x mirror)) | gear factor G_v | e_v (per window twin, mean) | e_v min | e_v max |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 3 | 289 | 6 | 12.787 | 4.64504 | 2.19722 | 21.88 | 2.9473 | 13.93 | 5.879 | 37.45 |
+| 2 | 9 | 2809 | 8 | 21.3047 | 19.2518 | 12.0847 | 1870.0 | 5.7626 | 1.307e+4 | 4522.0 | 3.763e+4 |
+| 3 | 27 | 25921 | 14 | 30.2286 | 64.3453 | 51.6348 | 4.648e+5 | 9.3189 | 1.6e+7 | 6.162e+6 | 4.696e+7 |
+| 4 | 81 | 235225 | 26 | 20.6472 | 199.725 | 199.947 | 1.221 | 13.669 | 123.5 | 60.96 | 413.6 |
+| 5 | 243 | 2122849 | 61 | -103.603 | 606.076 | 733.873 | 4.132e-56 | 18.814 | 2.135e-53 | 9.842e-54 | 9.926e-53 |
+
+level-1 gate inputs: E_1 = 21.8846, e_1 mean = 13.932
+per-twin at level 1 (exact j_1):
+  (17, 19): e_1 = 37.451
+  (71, 73): e_1 = 14.376
+  (107, 109): e_1 = 10.914
+  (179, 181): e_1 = 7.7263
+  (197, 199): e_1 = 7.2453
+  (269, 271): e_1 = 5.8795

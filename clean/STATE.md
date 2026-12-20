@@ -1,16 +1,20 @@
 # State
 
-Updated: 2026-12-14. Updated by each working session before it ends.
+Updated: 2026-12-21. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 165).
+**S** (worked on the owner's go; records in `work/S/`, latest session 166).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
 - What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK108`, audited in
   `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C34.
+- The converging statement (A_v has a twin window point at unboundedly many v): OPEN, with the goal test of S166
+  against it as a generic expectation. Vol(W_v)/covol(O_v) <= e^-103.5 at v = 5 and tends to 0 (WCV, PROVED
+  inequality), so from v = 5 on such points need a named structure of O_v. EW (=>) for every v: OPEN, same goal test.
+  windowFree (K87): OPEN, untouched.
 - Next test: the last session note below.
 
 ## Line R (the current line until line S was taken up)
@@ -1791,3 +1795,14 @@ now stands, the next test.)
     off the cone each hyperbola xy = kappa carries one twin point up to the mirror (UHY, pre-registered, held on file
     and in [-5, 5]^6, 26 twin points). TPB FALSE AS STATED (class N_1(B) = 127 holds both pairs at one g).
   - Next: idea 40-i (the horizontal line of class 14, g fixed).
+- Session 166 (`work/S/session166.md`; `unstick_S.md` section 41). No kernel file. Record: the manager's check of
+  S165 and the answer to idea 40-i (12 lines, no producer line) are written in `session165.md` section 9.
+  - The goal test. DSC PROVED (covol O_v = 3^((3^v(2v + 1) - 1)/4)); WCV PROVED: Vol(W_v)/covol(O_v) <= e^-103.5 at
+    v = 5, the sum over v >= 5 below 10^-45; the per-embedding sizes cross at v* = 4.07.
+  - Level 1 complete within N(beta) <= 10^6 (19 points up to Galois and mirror, 10 twin points; the same at 10^4).
+    Gate passed (factor 1.15 on the total, 8.4 on the twin mean).
+  - Estimate (lattice step HEURISTIC): about one window point in all at v = 4; 2 * 10^-53 per window twin at v = 5.
+    Outcome against the converging statement from v = 5 (generic); only cyclotomic points (members +-1, +-3) are known
+    in the window at every level.
+  - Next: bandOpen (an aligned column of the band (F_v^2, F_v^3) off every deep tooth; K107 with TT), its goal test
+    (band twin counts at v = 1..5), then DT2 (no aligned band column has both members on a tooth).

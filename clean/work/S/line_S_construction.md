@@ -321,6 +321,10 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   - At a level where EW holds in both directions (v = 1, 2, MEASURED in the S151 box with 0 exceptions; v = 3, all 14 by
     exact instance, S160), "A_v has a window point" and "a window twin of level >= v exists below F_v^2" are one
     statement. So the converging statement is windowFree once EW => holds at every level. EW => for every v is OPEN.
+  - Status after the goal test of S166: the converging statement is OPEN, with the goal test against it as a generic
+    expectation from v = 5 on. Vol(W_v)/covol(O_v) <= e^-103.5 at v = 5 and tends to 0 [WCV, PROVED inequality, S166],
+    so a twin window point of A_v at v >= 5 needs a named structure of O_v. EW => for every v is OPEN under the same
+    test (61 window twins at v = 5, each of generic expectation 2 * 10^-53). windowFree is untouched.
 - The image across levels (S161). The relative norm sends the prime pair of a window point of A_v to the pair below it;
   the class d = t_Q / t_P of the image is the class of the point mod 3^v [PROVED, S161, LCD, written; 1377 of 1377]. The
   image is a lower point times a unit pair exactly when its class carries a point of A_(v-1) [LPP FALSE AS STATED for the
@@ -353,7 +357,16 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   exceptions; at level 1 the section is the ruling and its mirror]. On the unit plane each hyperbola xy = kappa != 0
   carries at most one twin point up to the mirror [MEASURED, S165, UHY, file and [-5, 5]^6]. Two pairs in one class
   need no cone line [TPB FALSE AS STATED, S165, N_1(B) = 127]. OPEN: a curve in P_beta off the cone on which A_2 holds
-  identically.
+  identically. The horizontal lines (g fixed) are not producers: 12 lines on the reading rows, D nonzero at four values
+  each [MEASURED, the manager's check of S165, idea 40-i].
+- The goal test (S166). disc O_v = 3^((3^v(2v + 1) - 1)/2) [PROVED, S166, DSC; conductor-discriminant]. The window
+  region W_v = {|N(1 - x)|, |N(1 + x)| <= F_v^2} in R^(3^v) has Vol(W_v) <= F_v^(4s) m(s, s)^(3^v) with
+  m(s, t) = Integral |1 - x|^-s |1 + x|^-t dx (beta functions), so Vol(W_v)/covol(O_v) <= e^-103.5 at v = 5 and tends
+  to 0; the per-embedding sizes (m_min = 12.30 against 3^((2v+1)/4)) cross at v* = 4.07 [PROVED inequality, S166, WCV].
+  Level 1: 19 window points of A_1 up to Galois and mirror, 10 of them twin points [MEASURED at N(beta) <= 10^4 and
+  10^6; completeness OPEN]. The generic estimate (lattice step HEURISTIC, gate passed at level 1) is about one window
+  point in all at v = 4 and 2 * 10^-53 per window twin at v = 5. Only cyclotomic points (members +-1, +-3) are known in
+  the window at every level. Next: bandOpen (an aligned band column off every deep tooth, K107 with TT) and DT2.
 ## 14. The constraints any law on the split must respect
 
 | # | Kernel fact | Theorem, file | What a candidate law must do with it |
@@ -684,3 +697,6 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   tested on the 584 rows (504 of 504); no level-2 producer: u^2/n^3 has degree 6 (PN6). Next: idea 39-i.
 - Session 165: the level sets of w are planes (PLN, PRL); 39-i(i) held on the test pairs (no second K_1-root); the
   unit plane's hyperbolas carry one twin point each (UHY); TPB false (class N_1(B) = 127). Next: idea 40-i.
+- Session 166: the goal test. DSC and WCV PROVED (Vol(W_v)/covol(O_v) <= e^-103.5 at v = 5, tending to 0); level-1
+  count 19 points; the generic estimate goes against the converging statement from v = 5 (the converging statement and
+  EW => stay OPEN and need a named structure). 40-i answered by the manager. Next: bandOpen and DT2.

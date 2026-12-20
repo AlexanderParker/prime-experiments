@@ -494,3 +494,41 @@ They lie on the horizontal line {z + Y_g}, and they belong to two different pair
 - Breaking instance: it vanishes identically. Then the line is a producer line off the cone, with members varying in
   lambda.
 - Then the same question on file for every pair of rows that share g up to omega. K50-K109 do not decide it.
+
+## 9. Record (S166)
+
+**The manager's check of this session** (from the S166 brief):
+- Session 165 is committed and pushed (e4cbc81). There was no kernel file, so there was no build and no axiom audit.
+- The fibre test, reproduced by an independent script (exact arithmetic with fractions, a different method):
+  - all eight pairs: 766 points (reading pairs 378 and 140; test pairs 108, 46, 36, 18, 28, 12);
+  - no second root in O_1, and none in K_1 outside O_1;
+  - z_0 simple at every point.
+- The classes:
+  - 63 classes, of which 17 hold more than one point and 9 hold both reading pairs;
+  - the manager's class invariant (the squarefree part of N_1(n)) agrees with the table of section 6 on all 17;
+  - the class with N_1(n) = 127 holds (107, 109) and (269, 271) at the same g up to omega, on six rows, so TPB is
+    FALSE AS STATED as written.
+- The nine planes on file:
+  - rows 16, 16, 18, 16, 16, 18, 16, 16, 18 for k = 0..8;
+  - every sigma != 1 on them holds exactly a point and its mirror.
+- The box [-5, 5]^6, enumerated by the manager (all 1771561 pairs (z, t)):
+  - 93 points of A_2;
+  - 26 twin points, 4 of them on the cone;
+  - 11 hyperbolas off the cone carry twin points, each with exactly a point and its mirror;
+  - 67 non-twin points, 45 of them with a member of absolute value 1 or 3;
+  - the 13 twin rows match section 7, including (5021, 5023) and (1119527, 1119529).
+- The manager read the proofs of PLN and PRL. They read the degree-6 argument but did not check it further.
+- Not checked by the manager:
+  - the beta of each class;
+  - the text changes in STATE.md, TREE.md and line_S_construction.md.
+- The manager read unstick_S.md section 40.
+
+**Idea 40-i, answered on the reading pairs by the manager's check** (recorded here, not rerun):
+- The reading rows carry 506 values of g up to omega.
+- 12 pairs of rows have one g and two z; 6 of the 12 join the two reading pairs.
+- On each of the 12 lines (g fixed), D(lambda) = N_1(a) + N_1(b) - 2 is nonzero at lambda = 2, -1, 3 and 1/2.
+  - So D is not the zero polynomial on any of them, and none is a producer line.
+- On the class-14 line from z = (2, -2, -1) with step (-1, 1, -2), D = 144828, -601128, -12291480 and -4185/16 at
+  lambda = 2, -1, 3 and 1/2.
+- So 40-i(i) and 40-i(ii) hold as pre-registered: MEASURED, 12 lines, 0 exceptions.
+- The six test pairs were not read for it.
