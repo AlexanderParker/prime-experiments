@@ -2024,3 +2024,59 @@ level by level.
   - LSF6, LST, LDS4;
   - C16, C17, C23-C25;
   - K107-K109.
+
+## 42. Session 167: the band step in the kernel, K110 (`session167.md`)
+
+**The object.** The band (F_v^2, F_v^3) of level v read through the teeth: an aligned column y = 3^v w (both members
+all-deep at v), and the positions w where a deep gear can make an aligned member composite.
+
+**The vectors used.**
+- K110 (PROVED, `LineSK110Tooth`):
+  - the all-deep two-factor form (`deep_two`);
+  - TT in both directions (`toothP_comp`, `toothP_of_deep`, `toothM_comp`, `toothM_of_deep`);
+  - the band certificate and its converse (`band_cert`, `band_conv`);
+  - the strips of the teeth (`tooth_strip`, `zone_twin`);
+  - `bandOpen`, `band_open_iff`, `band_twin_unb`.
+- The manager's band table at v = 1..5 and the four DT2 columns, regated at v = 1.
+- DSO on the double strikes (written).
+- The goal test of ZAL (aligned columns in the zone segments, against Hardy-Littlewood).
+
+**What it found.**
+- bandOpen stands on kernel laws only. bandOpen v is exactly a twin column of level >= v with both members in the band
+  (`band_open_iff`). At unboundedly many v it gives twinUnb (`band_twin_unb`).
+- TZF: every tooth lies within o + 1 of its origin o N. Between two strips no deep gear can strike, so an aligned
+  column there is a twin column by construction (`zone_twin`).
+- DT2 is FALSE AS STATED at v = 1, 2, 3. DSO: the two origins of a double strike are equal or adjacent. Equal origins
+  are integer right triangles (hypotenuse the offset, area the origin), one position per triangle at every level.
+- ZAL's goal test passes. The zone segments o <= N/8 hold 5, 21, 148, 860, 5135 aligned columns at v = 1..5, all of
+  them twin columns, within a factor 1.2 of the estimate.
+
+**The reason it stops** (no failure: the band step is complete).
+- After K110 the certificate side of bandOpen is closed. What is left is the producer: an aligned column of level v in
+  the band, off the teeth, or anywhere in a zone segment.
+- What the session leaves untouched: why alignments land between the strips at every level. Alignment is depth: no
+  non-deep gear of any size divides either member. That is a residue condition at every modulus, and the record
+  supplies no law for where it holds.
+
+**The shadow.** The aligned set in the coordinates (o, f) of the band, read against the strips.
+- (a) The gaps of the aligned set inside a zone segment: what makes a run of columns between two strips carry no
+  alignment.
+- (b) The producer behind it: a tower point on y's double tooth (K108), with y = 3^v w and w in a zone segment.
+
+- Idea 42-i. ZAL (selected; pre-registered in `session167.md` section 6a).
+  - (i) The test: at v = 3, 4, 5, every zone segment o <= N/8 holds an aligned column. Predicted: 0 empty segments.
+  - (ii) If a segment is empty, read its columns' non-deep strikers as residues against the origin o N. Check whether
+    a fixed small set of non-deep gears covers it; that would be a local block, and its pattern repeats with the
+    origin.
+- Idea 42-ii. The double-tooth base of a zone column.
+  - (i) For each aligned zone column at v = 1, 2, 3, take the least base n of K108 (n with
+    (36y^2 - 1) | T^v(6n) - 6y). Read it against the segment's origin o and offset f: is n a function of (o, f) with
+    a fixed form across levels?
+  - (ii) The same for the mirror column -y and for the reflected column 2oN - w about the origin.
+- Constraints:
+  - K110 (all), K107-K109, C16, C17, C23-C25;
+  - `band_open_iff`: a producer of bandOpen produces twins with 6 * 3^v | p + 1 in the band;
+  - DSO: double strikes exist at every level (the triangle positions); no step may assume one member of an aligned band
+    column is prime;
+  - WCV (no twin window point of A_v at v >= 5 found by size);
+  - the section 12 filter (P1 in statement for ZAL).

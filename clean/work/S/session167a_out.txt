@@ -1,0 +1,94 @@
+1. Frame facts
+v=1: N=18 = 2*3^(v+1)=18, F=17, F^2=289, F^3=4913, brief 4913, match True
+v=2: N=54 = 2*3^(v+1)=54, F=53, F^2=2809, F^3=148877, brief 148877, match True
+v=3: N=162 = 2*3^(v+1)=162, F=161, F^2=25921, F^3=4173281, brief 4173281, match True
+v=4: N=486 = 2*3^(v+1)=486, F=485, F^2=235225, F^3=114084125, brief 114084125, match True
+v=5: N=1458 = 2*3^(v+1)=1458, F=1457, F^2=2122849, F^3=3092990993, brief 3092990993, match True
+(aN+1)(bN+1) - (N(abN + (a+b)) + 1) = 0
+(aN-1)(bN-1) - (N(abN - (a+b)) + 1) = 0
+(aN+1)(bN-1) - (N(abN + (b-a)) - 1) = 0
+
+2. The v = 1 row of the band table
+columns in the band 256; no prime below F in either member 74; aligned 49; off both teeth 32; on one tooth 16; on both teeth 1
+manager: 256, 74, 49, 32, 16, 1
+twin columns in the band (direct) 32; TT exceptions on aligned members 0; TZF exceptions (tooth outside its strip) 0
+aligned columns at v = 1 (y, w, p-, factors, teeth of p-, p+, factors, teeth of p+):
+  y=60 w=20 p-=359=359 M[] p+=361=19^2 P[(1, 1, 1)]
+  y=72 w=24 p-=431=431 M[] p+=433=433 P[]
+  y=87 w=29 p-=521=521 M[] p+=523=523 P[]
+  y=105 w=35 p-=629=17 * 37 M[(2, 1)] p+=631=631 P[]
+  y=117 w=39 p-=701=701 M[] p+=703=19 * 37 P[(1, 2, 1)]
+  y=135 w=45 p-=809=809 M[] p+=811=811 P[]
+  y=138 w=46 p-=827=827 M[] p+=829=829 P[]
+  y=147 w=49 p-=881=881 M[] p+=883=883 P[]
+  y=168 w=56 p-=1007=19 * 53 M[(1, 3)] p+=1009=1009 P[]
+  y=177 w=59 p-=1061=1061 M[] p+=1063=1063 P[]
+  y=192 w=64 p-=1151=1151 M[] p+=1153=1153 P[]
+  y=213 w=71 p-=1277=1277 M[] p+=1279=1279 P[]
+  y=228 w=76 p-=1367=1367 M[] p+=1369=37^2 P[(2, 2, 1)]
+  y=252 w=84 p-=1511=1511 M[] p+=1513=17 * 89 P[(1, 5, -1)]
+  y=270 w=90 p-=1619=1619 M[] p+=1621=1621 P[]
+  y=282 w=94 p-=1691=19 * 89 M[(1, 5)] p+=1693=1693 P[]
+  y=312 w=104 p-=1871=1871 M[] p+=1873=1873 P[]
+  y=333 w=111 p-=1997=1997 M[] p+=1999=1999 P[]
+  y=345 w=115 p-=2069=2069 M[] p+=2071=19 * 109 P[(1, 6, 1)]
+  y=348 w=116 p-=2087=2087 M[] p+=2089=2089 P[]
+  y=357 w=119 p-=2141=2141 M[] p+=2143=2143 P[]
+  y=360 w=120 p-=2159=17 * 127 M[(7, 1)] p+=2161=2161 P[]
+  y=378 w=126 p-=2267=2267 M[] p+=2269=2269 P[]
+  y=390 w=130 p-=2339=2339 M[] p+=2341=2341 P[]
+  y=402 w=134 p-=2411=2411 M[] p+=2413=19 * 127 P[(1, 7, 1)]
+  y=432 w=144 p-=2591=2591 M[] p+=2593=2593 P[]
+  y=450 w=150 p-=2699=2699 M[] p+=2701=37 * 73 P[(2, 4, 1)]
+  y=465 w=155 p-=2789=2789 M[] p+=2791=2791 P[]
+  y=495 w=165 p-=2969=2969 M[] p+=2971=2971 P[]
+  y=507 w=169 p-=3041=3041 M[] p+=3043=17 * 179 P[(1, 10, -1)]
+  y=513 w=171 p-=3077=17 * 181 M[(10, 1)] p+=3079=3079 P[]
+  y=528 w=176 p-=3167=3167 M[] p+=3169=3169 P[]
+  y=543 w=181 p-=3257=3257 M[] p+=3259=3259 P[]
+  y=555 w=185 p-=3329=3329 M[] p+=3331=3331 P[]
+  y=558 w=186 p-=3347=3347 M[] p+=3349=17 * 197 P[(1, 11, -1)]
+  y=588 w=196 p-=3527=3527 M[] p+=3529=3529 P[]
+  y=597 w=199 p-=3581=3581 M[] p+=3583=3583 P[]
+  y=612 w=204 p-=3671=3671 M[] p+=3673=3673 P[]
+  y=627 w=209 p-=3761=3761 M[] p+=3763=53 * 71 P[(3, 4, -1)]
+  y=630 w=210 p-=3779=3779 M[] p+=3781=19 * 199 P[(1, 11, 1)]
+  y=642 w=214 p-=3851=3851 M[] p+=3853=3853 P[]
+  y=660 w=220 p-=3959=37 * 107 M[(2, 6)] p+=3961=17 * 233 P[(1, 13, -1)]
+  y=675 w=225 p-=4049=4049 M[] p+=4051=4051 P[]
+  y=693 w=231 p-=4157=4157 M[] p+=4159=4159 P[]
+  y=705 w=235 p-=4229=4229 M[] p+=4231=4231 P[]
+  y=723 w=241 p-=4337=4337 M[] p+=4339=4339 P[]
+  y=747 w=249 p-=4481=4481 M[] p+=4483=4483 P[]
+  y=753 w=251 p-=4517=4517 M[] p+=4519=4519 P[]
+  y=798 w=266 p-=4787=4787 M[] p+=4789=4789 P[]
+
+3. The four DT2 columns and the double-strike law DSO
+v=1 N=18 y=660 3^v|y True w=220; band True; deep True, True
+  p- = 3959 = 37 * 107; p+ = 3961 = 17 * 233
+  p- tooth (a,b)=(2,6): (2N+1)(6N-1) = 3959, origin 12, offset 4
+  p+ tooth (a,b,e)=(1,13,-1): (1N-1)(13N-1) = 3961, origin 13, offset -14
+  DSO: origin difference oP - oM = 1; offset difference fM - fP = 18 = (oP - oM) * N: True; bounds a+b=14 <= N+2, |d-c|=4 <= N-3
+v=2 N=54 y=14697 3^v|y True w=1633; band True; deep True, True
+  p- = 88181 = 109 * 809; p+ = 88183 = 163 * 541
+  p- tooth (a,b)=(2,15): (2N+1)(15N-1) = 88181, origin 30, offset 13
+  p+ tooth (a,b,e)=(3,10,1): (3N+1)(10N+1) = 88183, origin 30, offset 13
+  DSO: origin difference oP - oM = 0; offset difference fM - fP = 0 = (oP - oM) * N: True; bounds a+b=13 <= N+2, |d-c|=13 <= N-3
+    equal origin o=30, offset s=13: s^2-4o=49 = (a-b)^2=49; s^2+4o=289 = (c+d)^2=289; triangle legs 12, 5, hypotenuse 13, area 30
+v=2 N=54 y=17640 3^v|y True w=1960; band True; deep True, True
+  p- = 105839 = 109 * 971; p+ = 105841 = 53 * 1997
+  p- tooth (a,b)=(2,18): (2N+1)(18N-1) = 105839, origin 36, offset 16
+  p+ tooth (a,b,e)=(1,37,-1): (1N-1)(37N-1) = 105841, origin 37, offset -38
+  DSO: origin difference oP - oM = 1; offset difference fM - fP = 54 = (oP - oM) * N: True; bounds a+b=38 <= N+2, |d-c|=16 <= N-3
+v=3 N=162 y=629370 3^v|y True w=23310; band True; deep True, True
+  p- = 3776219 = 971 * 3889; p+ = 3776221 = 163 * 23167
+  p- tooth (a,b)=(24,6): (24N+1)(6N-1) = 3776219, origin 144, offset -18
+  p+ tooth (a,b,e)=(1,143,1): (1N+1)(143N+1) = 3776221, origin 143, offset 144
+  DSO: origin difference oP - oM = -1; offset difference fM - fP = -162 = (oP - oM) * N: True; bounds a+b=144 <= N+2, |d-c|=18 <= N-3
+
+4. The equal-origin family w = 30N + 13 (p+ = (3N+1)(10N+1), p- = (2N+1)(15N-1)) at v = 1..5
+v=1 N=18 w=553: p+ - (3N+1)(10N+1) = 0, p- - (2N+1)(15N-1) = 0; in band False; factors 2N+1, 15N-1, 3N+1, 10N+1: 37 = 37, 269 = 269, 55 = 5 * 11, 181 = 181; all prime False
+v=2 N=54 w=1633: p+ - (3N+1)(10N+1) = 0, p- - (2N+1)(15N-1) = 0; in band True; factors 2N+1, 15N-1, 3N+1, 10N+1: 109 = 109, 809 = 809, 163 = 163, 541 = 541; all prime True
+v=3 N=162 w=4873: p+ - (3N+1)(10N+1) = 0, p- - (2N+1)(15N-1) = 0; in band True; factors 2N+1, 15N-1, 3N+1, 10N+1: 325 = 5^2 * 13, 2429 = 7 * 347, 487 = 487, 1621 = 1621; all prime False
+v=4 N=486 w=14593: p+ - (3N+1)(10N+1) = 0, p- - (2N+1)(15N-1) = 0; in band True; factors 2N+1, 15N-1, 3N+1, 10N+1: 973 = 7 * 139, 7289 = 37 * 197, 1459 = 1459, 4861 = 4861; all prime False
+v=5 N=1458 w=43753: p+ - (3N+1)(10N+1) = 0, p- - (2N+1)(15N-1) = 0; in band True; factors 2N+1, 15N-1, 3N+1, 10N+1: 2917 = 2917, 21869 = 19 * 1151, 4375 = 5^4 * 7, 14581 = 7 * 2083; all prime False

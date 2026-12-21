@@ -4,13 +4,17 @@ Updated: 2026-12-21. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 166).
+**S** (worked on the owner's go; records in `work/S/`, latest session 167).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK108`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C34.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK110`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C35.
+- bandOpen v (an aligned column of level v in (F_v^2, F_v^3) off the teeth): stands on kernel laws only (K110). It is
+  exactly a twin column of level >= v with both members in the band (`band_open_iff`), and at unboundedly many v it
+  gives twinUnb (`band_twin_unb`). bandOpen at unboundedly many v: OPEN, MEASURED at v = 1..5. TT and the band
+  certificate: PROVED (K110). Next test for it: ZAL (session 167 section 6a).
 - The converging statement (A_v has a twin window point at unboundedly many v): OPEN, with the goal test of S166
   against it as a generic expectation. Vol(W_v)/covol(O_v) <= e^-103.5 at v = 5 and tends to 0 (WCV, PROVED
   inequality), so from v = 5 on such points need a named structure of O_v. EW (=>) for every v: OPEN, same goal test.
@@ -1806,3 +1810,16 @@ now stands, the next test.)
     in the window at every level.
   - Next: bandOpen (an aligned column of the band (F_v^2, F_v^3) off every deep tooth; K107 with TT), its goal test
     (band twin counts at v = 1..5), then DT2 (no aligned band column has both members on a tooth).
+- Session 167 (`work/S/session167.md`; `unstick_S.md` section 42). Kernel file `proofs/LineSK110Tooth.lean` (23
+  theorems, built clean, audit 1441 lines with no sorryAx, `work/S/session167_axioms.txt`). Record: the manager's check
+  of S166 and the unconverged level-1 local factors (limits 6 and 3; E_1 = 30.5, gate ratio 1.6) are written in
+  `session166.md` section 9; the manager's band table and the four DT2 columns in `session167.md` section 1.
+  - K110: `deep_two` (an all-deep number below F_v^3 is a prime or a product of two primes +-1 mod N_v); TT both ways
+    (`toothP_comp`, `toothP_of_deep`, `toothM_comp`, `toothM_of_deep`); the band certificate (`band_cert`,
+    `band_conv`); TZF (`tooth_strip`, `zone_twin`: a tooth lies within o + 1 of its origin o N, and an aligned column
+    outside every strip is a twin column); `bandOpen`, `band_open_iff`, `band_twin_unb`.
+  - DT2 FALSE AS STATED at v = 1, 2, 3 (y = 660, 14697, 17640, 629370). DSO (PROVED, written): the origins of a double
+    strike are equal or adjacent; equal origins are integer right triangles (hypotenuse = offset, area = origin), one
+    double position per triangle at every level.
+  - Next: ZAL at v = 3, 4, 5 (every zone segment o <= N/8 holds an aligned column; predicted 0 empty segments). Its goal
+    test passed: aligned zone columns 5, 21, 148, 860, 5135 at v = 1..5, all twin columns, estimate within a factor 1.2.

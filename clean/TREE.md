@@ -2328,6 +2328,10 @@
                                                                                                                                     OPEN. DSC, WCV PROVED (Vol(W_v)/covol <= e^-103.5 at v = 5, sum over v >= 5 below 10^-45); level-1
                                                                                                                                     count 19 points (two box sizes); gate passed; outcome against the converging statement from v = 5
                                                                                                                                     (generic). 40-i answered by the manager (12 lines, no producer). Next: bandOpen (goal test), DT2.
+                                                                                                                                    - S167, the band step in the kernel (child of S166; `work/S/session167.md`). OPEN. K110 `LineSK110Tooth`
+                                                                                                                                      PROVED: TT both ways, the band certificate, TZF (`zone_twin`), bandOpen iff a band twin of level >= v,
+                                                                                                                                      bandOpen at unboundedly many v gives twinUnb. DT2 FALSE AS STATED (four columns); DSO PROVED (written).
+                                                                                                                                      Next: ZAL (zone segments hold aligned columns; goal test passed).
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3643,6 +3647,21 @@
     statement and EW (=>) for every v stay OPEN and need a named structure; windowFree and the chain untouched.
   - Idea 40-i answered by the manager (12 lines, D nonzero, no producer line), recorded in `session165.md` section 9.
   - No kernel file. Verdict: S166 OPEN. Next: bandOpen (band twin counts at v = 1..5), then DT2.
+- 2026-12-21, session 167 (`work/S/session167.md`). The band step in the kernel: K110 `LineSK110Tooth` (23 theorems,
+  built clean, audit 1441 lines, no sorryAx).
+  - `deep_two`: an all-deep number below F_v^3 is a prime or a product of two primes +-1 mod N_v. TT both ways: a tooth
+    (w = abN + e(a + b) for p+, abN + (b - a) for p-) makes the member composite, and every all-deep composite member
+    below F_v^3 is on one. `band_cert`, `band_conv`: in the band an aligned column is a twin column iff w is off the
+    teeth. `band_open_iff`: bandOpen v is exactly a twin column of level >= v in (F_v^2, F_v^3); `band_twin_unb`.
+  - TZF (`tooth_strip`, `zone_twin`): every tooth lies within o + 1 of its origin o N; an aligned column outside every
+    strip is a twin column by construction. Prior art: Brillhart-Lehmer-Selfridge 1975, Theorem 5.
+  - The manager's band table recorded (twin columns 32, 180, 1029, 5934, 38967 = aligned off both teeth; bandOpen's
+    goal test passed). DT2 FALSE AS STATED at v = 1, 2, 3 (y = 660, 14697, 17640, 629370); holds at v = 4, 5. DSO
+    (written): origins of a double strike equal or adjacent; equal origins are integer right triangles, one double
+    position per triangle at every level (5-12-13: w = 30N + 13 is the column 14697).
+  - ZAL goal test: aligned zone columns (o <= N/8) 5, 21, 148, 860, 5135 at v = 1..5, all twin columns (0 exceptions),
+    estimate within a factor 1.2; v0 = 3.
+  - Verdict: S167 OPEN (the band step is closed; the producer of bandOpen is open). Next: ZAL at v = 3, 4, 5.
 
 ## Law register
 

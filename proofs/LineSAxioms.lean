@@ -110,6 +110,7 @@ import LineSK106Cover
 import LineSK107Band
 import LineSK108Glue
 import LineSK109Window
+import LineSK110Tooth
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1637,3 +1638,26 @@ import LineSK109Window
 #print axioms LineS.cone_window_prime
 #print axioms LineS.cone_window_pair
 #print axioms LineS.deep_window_twin
+#print axioms LineS.deep_dvd
+#print axioms LineS.deep_odd
+#print axioms LineS.deep_six
+#print axioms LineS.deep_two
+#print axioms LineS.int_not_prime_mul
+#print axioms LineS.six_pow_ge
+#print axioms LineS.toothP_comp
+#print axioms LineS.toothM_comp
+#print axioms LineS.pm_form
+#print axioms LineS.abs_class
+#print axioms LineS.prime_abs_two
+#print axioms LineS.N_not_dvd_two
+#print axioms LineS.toothP_alg
+#print axioms LineS.toothM_alg
+#print axioms LineS.toothP_of_deep
+#print axioms LineS.toothM_of_deep
+#print axioms LineS.band_cert
+#print axioms LineS.prime_deep
+#print axioms LineS.band_conv
+#print axioms LineS.tooth_strip
+#print axioms LineS.zone_twin
+#print axioms LineS.band_open_iff
+#print axioms LineS.band_twin_unb

@@ -439,3 +439,35 @@ carries it to F_v^3 with located teeth.
 
 **Next test.** bandOpen's goal test (the band twin counts at v = 1..5), then DT2 at v = 1..5 with its breaking instance
 pre-registered.
+
+## 9. Record (S167)
+
+**The manager's independent check of this session** (own script, recorded in the S167 brief).
+- Reproduced:
+  - DSC: the exponent sum against the formula at v = 1..8 (4, 22, 94, 364, 1336, 4738, 16402, 55768). The proof was
+    read and not checked further.
+  - The Mellin identity against numerical quadrature at (s, t) = (0.7, 0.7) and (0.6, 0.8), to 4 * 10^(-11) and
+    7 * 10^(-8). At (0.9, 0.55) the two agree to 3 * 10^(-4); the manager's quadrature was not converged there.
+  - s_0 = 0.70584, m(s_0, s_0) = 12.2963, v* = 4.068. The bounds ln(Vol/covol) <= 12.79, 21.30, 30.23, 20.65, -103.60,
+    -749.69, -3495.1, -14140.3 at v = 1..8. The sum over v = 5..8 is 1.013 * 10^(-45).
+  - Level 1 by a different method: a box in the coordinates Z = (z0, z1, z2) with the exact norm form, at
+    |z_i| <= 150 and at |z_i| <= 300. Both boxes give 109 lattice points in 19 orbits under Galois and the mirror, the
+    same 19 as section 4.1: 10 twin points (5 at (17, 19), 1 at each of the other five), 4 points with a member 1 or 3.
+  - J_1 = 104.0668 by direct integration on the cone (section 4: 104.0672); j_1 at 18 is 0.407811.
+  - The 61 window twins of level >= 5: the same list.
+  - E_4 and E_5 from the inputs of section 4.3.
+- Not checked: the saddle-point values J_2 to J_5, every local factor above level 1, the twin-class factors, and the
+  statement that c_3tw is close to 3^(2v+1).
+
+**The level-1 local factors of section 4.3 are not converged.**
+- At level 1, a + b - 2 = 6 (z0^2 - z1^2 + z1 z2 - z2^2) in the basis 1, c_1, c_2.
+- The manager enumerated Z mod q^K completely, with c_q(K) = q^K times the share of Z with a + b = 2 mod q^K:
+  - c_3(K) = 3, 5, 5, 17/3, 17/3, 53/9 at K = 1..6;
+  - c_2(K) = 2, 2, 5/2, 5/2, 11/4, 11/4, 23/8, 23/8, 47/16 at K = 1..9.
+- On that range c(K) = c(K - 2)/q + 4 for q = 3 and c(K) = c(K - 2)/q + 3/2 for q = 2. The limits of that recursion
+  are 6 and 3. Section 4.3 used the sampled values 5.05 (K = 3) and 2.56 (K = 4).
+- With 6 and 3, E_1 = 30.5 and the gate ratio on the total is 1.6 (section 4.4: 21.9 and 1.15). The gate still passes
+  within the factor 10. The bound at v = 5 (WCV) uses no local factor and stands as written.
+
+**bandOpen's goal test and DT2 are answered by the manager's check.** They are recorded in `session167.md` section 1
+and are not rerun.

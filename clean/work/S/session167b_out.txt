@@ -1,0 +1,8 @@
+v | N | segments | zone columns | aligned in zone | twin in zone | aligned not twin | TZF check | aligned in Z(v,1) | Z(v,1) columns | estimate in zone | measured / estimate | min lambda | predicted empty segments
+1 | 18 | 2 | 22 | 5 | 5 | 0 | 0 exceptions | 2 | 12 | 4.3 | 1.167 | 1.77 | 0.251
+2 | 54 | 6 | 258 | 21 | 21 | 0 | 0 exceptions | 6 | 48 | 24.3 | 0.862 | 3.10 | 0.134
+3 | 162 | 20 | 2740 | 148 | 148 | 0 | 0 exceptions | 12 | 156 | 144.8 | 1.022 | 5.37 | 0.0302
+4 | 486 | 60 | 25260 | 860 | 860 | 0 | 0 exceptions | 19 | 480 | 842.9 | 1.020 | 10.57 | 0.000301
+5 | 1458 | 182 | 231322 | 5135 | 5135 | 0 | 0 exceptions | 48 | 1452 | 5263.5 | 0.976 | 22.08 | 4.79e-09
+
+v0 (least level with predicted empty segments below 0.05 at it and every level above, to 5): 3
