@@ -30,8 +30,10 @@ Kernel file: `C:/dev/primes/proofs/LineSK110Tooth.lean` (imports `LineSK109Windo
 - **New law TZF** (`tooth_strip`, `zone_twin`, PROVED): every tooth lies within o + 1 of its origin o N. Between the
   strips nothing can strike an aligned member, so an aligned column there is a twin column by construction.
 - **DT2: FALSE AS STATED** at v = 1, 2, 3 (four columns). **DSO** (PROVED, written): the two origins of a double
-  strike differ by at most 1; equal origins are integer right triangles (hypotenuse = offset, area = origin), one
-  double position per triangle at every level (3-4-5: w = 6N + 5; 5-12-13: w = 30N + 13, the column 14697 at v = 2).
+  strike differ by at most 1; equal origins are integer right triangles (hypotenuse = offset, area = origin), two
+  double positions per triangle at every level, w = oN + h and its mirror w = oN - h about the origin (3-4-5:
+  w = 6N +- 5; 5-12-13: w = 30N +- 13, the column 14697 = 30N + 13 at v = 2). Corrected in S168 from "one double
+  position per triangle" on the manager's check (section 9).
 - **Next statement: ZAL**, every zone segment o <= N/8 holds an aligned column of level v, v >= 3. Its goal test passed
   (aligned zone columns 5, 21, 148, 860, 5135, all twin columns, estimate within a factor 1.2). The test at v = 3..5 is
   pre-registered for the next session.
@@ -236,6 +238,9 @@ and a p- tooth (c, d), with both members in the band (F^2, F^3).
   are the legs of a right triangle with hypotenuse |s| and area o. Conversely every integer right triangle (legs
   l1 > l2, hypotenuse h, area o) gives a = (h - l1 + l2)/2, b = (h + l1 - l2)/2, c = (l1 + l2 - h)/2,
   d = (l1 + l2 + h)/2 with a b = c d = o and a + b = d - c = h: the column w = o N + h is on both teeth at every level.
+  Its mirror about the origin, w = o N - h, is on both teeth as well (S168 correction, from the manager's check):
+  (aN - 1)(bN - 1) = N(oN - h) + 1 and (dN + 1)(cN - 1) = N(oN - h) - 1. So each triangle gives two double
+  positions at every level.
   - The 3-4-5 triangle: w = 6N + 5, p+ = (2N + 1)(3N + 1), p- = (N + 1)(6N - 1).
   - The 5-12-13 triangle: w = 30N + 13, p+ = (3N + 1)(10N + 1), p- = (2N + 1)(15N - 1). This is the column 14697 at
     v = 2 (109, 809, 163, 541 all prime). At v = 3, 4, 5 one of the four factors is composite (gate, section 4 of
@@ -247,8 +252,8 @@ and a p- tooth (c, d), with both members in the band (F^2, F^3).
 **Counterpoint.** DT2 holds at v = 4 and 5 on every aligned column, and the manager's table shows the double strikes
 falling: 1, 2, 1, 0, 0.
 
-**Adjudication.** DT2 stays FALSE AS STATED. DSO locates every double strike: one position per right triangle at
-every level (equal origins), plus positions one origin apart that depend on N. A position strikes both members of an
+**Adjudication.** DT2 stays FALSE AS STATED. DSO locates every double strike: two positions per right triangle at
+every level, oN + h and its mirror oN - h (equal origins; mirror added in S168), plus positions one origin apart that depend on N. A position strikes both members of an
 aligned column exactly when its four factors aN +- 1, bN +- 1, cN + 1, dN - 1 are prime. These are four numbers of the
 form k * 3^v +- 1; nothing in the machine keeps them from being prime together (v = 2 has one such family). So DT2
 holding at v = 4, 5 is the rarity of four primes at once, and no law. DT2 is a step of no rung: `band_cert` and
@@ -339,10 +344,10 @@ producer: a tower point on y's double tooth (K108) with y in a zone segment.
 |---|---|---|
 | K110 (a)-(f) | section 4 | PROVED, kernel `LineSK110Tooth` |
 | TZF | teeth inside the strips; aligned outside every strip gives a twin column | PROVED, K110 `tooth_strip`, `zone_twin`; check: 0 exceptions on 6169 aligned zone columns at v = 1..5 |
-| DSO | double strikes: origins within 1 in the band; equal origins are right triangles (one position per triangle at every level) | PROVED (written, section 6) |
+| DSO | double strikes: origins within 1 in the band; equal origins are right triangles (two positions per triangle at every level, oN +- h; mirror added in S168) | PROVED (written, section 6) |
 | DT2 | no aligned band column has both members on a tooth | FALSE AS STATED at v = 1, 2, 3 (four columns); holds at v = 4, 5 on the manager's table |
 | bandOpen at unboundedly many v | as in S166 section 6 | OPEN; MEASURED at v = 1..5; next test ZAL |
-| ZAL | every zone segment o <= N/8 holds an aligned column of level v, v >= 3 | OPEN; goal test passed; test pre-registered for the next session |
+| ZAL | every zone segment o <= N/8 holds an aligned column of level v, v >= 3 | OPEN; goal test passed; the pre-registered test held at v = 3, 4, 5 on the manager's check (section 9) |
 
 | pre-registered | outcome |
 |---|---|
@@ -350,3 +355,37 @@ producer: a tower point on y's double tooth (K108) with y in a zone segment.
 | TZF true | held: proved; 0 exceptions on the gate's teeth at v = 1 and on the 6169 aligned zone columns |
 | band_open_iff true | held: proved |
 | ZAL goal test: aimed at something unless the zone is empty, falls, or the estimate is off by a factor 3 at v = 4, 5 | held: counts 5, 21, 148, 860, 5135; ratios 0.98 to 1.17; v0 = 3 |
+
+## 9. Record (S168): the manager's independent check of S167
+
+What the manager checked independently:
+- S167 is committed and pushed (e3f0756).
+- `proofs/LineSK110Tooth.lean` rebuilt alone on one thread: exit 0, empty log; the olean written from that build.
+- The manager's own audit of the 23 names: propext, Classical.choice and Quot.sound at most (`deep_dvd`: propext
+  only). `LineSAxioms.lean` rebuilt: 1441 lines, 0 sorryAx, identical to `session167_axioms.txt`.
+- Every statement of the file read: (a) to (f) are the statements of the brief; `tooth_strip` and `zone_twin` are as
+  reported.
+- The manager's own script reproduces:
+  - DSO (i) on every band position lying on a p+ tooth and a p- tooth (formal factors, primality not asked): 4, 9 and
+    23 positions at v = 1, 2, 3. The origins never differ by more than 1 (equal on 2, 6, 18 pairs of teeth; one apart
+    on 2, 3, 5). No tooth lies outside its strip.
+  - The zone table: zone columns 22, 258, 2740, 25260, 231322; aligned 5, 21, 148, 860, 5135, all twin columns;
+    aligned in Z(v, 1): 2, 6, 12, 19, 48; the estimates 4.3, 24.3, 144.8, 842.9, 5263.5. Every zone column lies
+    outside the strip of every origin.
+  - The 5-12-13 position at v = 1..5: all four factors prime at v = 2 only.
+
+What the manager did not check: the predicted numbers of empty segments, the two scripts line by line, and the proof
+of DSO beyond reading it.
+
+ZAL's pre-registered test (section 6a), answered by the manager's check and not rerun here:
+- Empty segments at v = 1..5: 0, 0, 0, 0, 0, on 2, 6, 20, 60 and 182 segments.
+- Aligned columns per segment, fewest and most: 2 and 3; 2 and 6; 4 and 12; 6 and 28; 15 and 49.
+- At v = 3, per segment o = 1..20: 12, 11, 11, 7, 5, 10, 6, 8, 4, 11, 5, 7, 7, 5, 5, 4, 7, 5, 7, 11.
+- ZAL held at v = 3, 4, 5 as pre-registered (0 empty segments). ZAL stays OPEN for every v.
+
+The mirror-position correction to DSO (ii) (applied in sections 0, 6 and 8):
+- A right triangle gives two double positions at every level, w = oN + h and its mirror about the origin, w = oN - h.
+  With a, b, c, d as in section 6: (aN - 1)(bN - 1) = N(oN - h) + 1 and (dN + 1)(cN - 1) = N(oN - h) - 1.
+- The manager checked the four identities for the triangles 3-4-5, 5-12-13, 8-15-17, 7-24-25, 20-21-29 and 12-35-37.
+- At v = 1..5 the positions 6N + 5, 6N - 5 and 30N - 13 have a composite factor at every level; 30N + 13 has four
+  prime factors at v = 2 only.

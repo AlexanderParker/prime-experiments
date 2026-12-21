@@ -378,9 +378,29 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   reads N^2 o + N f +- 1 and the tooth is f^2 -+ 4o a square (prior art: Brillhart-Lehmer-Selfridge 1975, Theorem 5).
   DT2 (no aligned band column on two teeth) is FALSE AS STATED at v = 1, 2, 3 (y = 660, 14697, 17640, 629370); the two
   origins of a double strike are equal or adjacent, and equal origins are integer right triangles with hypotenuse the
-  offset and area the origin, one position per triangle at every level (3-4-5: w = 6N + 5; 5-12-13: w = 30N + 13)
-  [PROVED, S167, DSO, written]. Next: ZAL, every zone segment between the strips of origins o and o + 1, o <= N/8,
-  holds an aligned column of level v (v >= 3) [OPEN; goal test passed, S167].
+  offset and area the origin, two positions per triangle at every level, oN + h and its mirror oN - h (3-4-5:
+  w = 6N +- 5; 5-12-13: w = 30N +- 13) [PROVED, S167, DSO, written; mirror added in S168 on the manager's check]. Next: ZAL, every zone segment between the strips of origins o and o + 1, o <= N/8,
+  holds an aligned column of level v (v >= 3) [OPEN; goal test passed, S167; held at v = 3, 4, 5 on the manager's
+  check, 0 empty segments].
+- The producer against the band (S168).
+  - Both towers leave the band from level 3 on.
+    - T^j(X) + 1 < F_j^3 (X in 3Z, X >= 3) iff (j = 1, X <= 15) or (j = 2, X = 3) [KERNEL `band_tower`,
+      LineSK111TowerBand].
+    - S^j(m) + 1 < F_j^3 (m >= 2) iff (j = 1, m <= 11) or (j = 2, m = 2) [KERNEL `band_twist`].
+    - From the third step both are at least (6 * 3^j)^3.
+  - T^d(X) = lambda^(3^d) + lambda^(-3^d) and S^d(m) = (mu^(3^d) + mu^(-3^d))/sqrt3, so rho_d -> infinity
+    [PROVED, S168, CHB, written].
+  - Own level [PROVED, S168, OWN, written]:
+    - The column T^d(X)/6 has own level v_3(X) + d - 1.
+    - At d = 1 the columns T(3^L u), u in {1, 2, 4, 5}, lie below F_L^3 at every L, with depth at level 1 only.
+    - Each level-1 ruling gives a bounded number of own-level band columns per level.
+  - No construction on the record supplies depth at a growing level with bounded rho [S168, outcome B]:
+    - the A_1 constructions have depth at level 1;
+    - LMAP gives no point beyond the integer tower; its size law is MISSING;
+    - lifts, chords, planes, short forms and the glue take the pair.
+  - WCV holds with F_v^3 as written (e^-93.4 at v = 5).
+  - Next: OLE, an own-level band column of A_1 all-deep at its own level L is a point of A_L [OPEN; test
+    pre-registered, S168].
 
 ## 14. The constraints any law on the split must respect
 
@@ -421,6 +441,7 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
 | C33 | A kept step (to a gear of depth >= k) costs a factor F_k and leaves a cofactor of depth >= k; the slot of a prime of depth >= k is D * E, both parts of depth k, a kept step exists iff D != 1; E has its least depth at least twice with multiplicity, and a single shallow prime power q^e in it has 3 \| e (q^e keeps the exact depth of q when 3 does not divide e); a kept step from the column x lands on the twin column z iff x = -z mod \|1 - 6z\| or x = z mod \|1 + 6z\| (two teeth); the base fixes the leg mod q, not which primes divide it, and every class of n mod q holds bases with any reaching prime as a row (WRITTEN, CRT and `window_order`); the slot of a row is the other leg moved by 6 t r* (t the cofactor column), so the two legs' kept walks are tied only through d \| t, by construction only when a leg is prime | `keep_gear`, `keep_both`, `keep_step`, LineSK102Keep; `pow_lift`, `pow_keep_one`, `pow_keep`, `shallow_single`, `slot_single`, `slot_tooth`, LineSK103Shallow; K82 `slot_shift`, `opposite_slot`, `slot_prime_leg` | the keep tree reaches twin columns of level >= k with members >= F_k; at level 1 it reaches them at 230 bases <= 3000 without a row twin (209 by one step, 21 by two or three); its gap is the split of the leg read at two residues (the teeth of q and the depth class), the same object as levelFree n: ROOT as a route for keepFree n (session 143 adjudication: the verdict does not transfer to highSink n read by depth, see C34) |
 | C34 | highSink n is equivalent to its reach form at one base (a column x != 0 of a leg tree all of whose reached twin columns are above N); the full reach tree R_k(n) of the leg column (every divisor of every member, every level) reaches twin columns of level >= k that the keep tree does not: by a subproduct of shallow gears that is deep (7^6 = 1 mod 18) or through a column of level 0 whose other member carries a deep twin member; a number coprime to 6 with at least 3^k + 1 prime factors has a proper divisor +-1 mod N_k (WRITTEN, law ZS) | `high_reach`, LineSK104Reach; K96 `sink_closed`, `twin_sink`; K66 `step_iff_dvd`, `creach_trans` | level 1, n <= 3000: 157 of the 169 bases without keepSink have a twin column of level >= 1 in R_1(n), 0 of 777 shortest paths prime-kept; ends up to level 7 (n = 1660, (183707, 183709), in its own window); 561 of 777 ends in their own window; 12 bases with no deep end |
 | C35 | In the band (F_v^2, F_v^3) an aligned column is a twin column iff w = y / 3^v is on no tooth; bandOpen v is exactly a twin column of level >= v in the band; every tooth lies within o + 1 of its origin o N, and an aligned column outside every strip is a twin column | `deep_two`, `toothP_of_deep`, `toothM_of_deep`, `band_cert`, `band_conv`, `tooth_strip`, `zone_twin`, `band_open_iff`, `band_twin_unb`, LineSK110Tooth | not count the certificate as the producer: a law aimed at bandOpen must place an alignment (both members all-deep) in the band, in a zone segment or off the teeth; double strikes exist at every level (DSO), so it must not assume one member of an aligned band column is prime |
+| C36 | The T-tower column of level j lies below F_j^3 only at j = 1 (X <= 15) and j = 2 (X = 3); the S-tower only at j = 1 (m <= 11) and j = 2 (m = 2); from level 3 both are at least (6 * 3^j)^3 | `tc_27`, `tower_cube`, `cube_floor_lt`, `band_tower`, `sc_ge`, `sc_27`, `twist_cube`, `band_twist`, LineSK111TowerBand | not take a tower column of level >= 3 as a band column of its level; a producer of bandOpen must supply depth at d with size below F_d^3, which the norm forms of degree 3^d on the record do not (S168: the A_1 cone fits the size only at its own level, with depth at level 1) |
 
 ## 15. The shape of a law, and the missing object
 
@@ -718,4 +739,8 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   EW => stay OPEN and need a named structure). 40-i answered by the manager. Next: bandOpen and DT2.
 - Session 167: K110 `LineSK110Tooth` (the band step): the all-deep two-factor form, TT both ways, the band certificate
   and its converse, the strips of the teeth (TZF), bandOpen with band_open_iff and band_twin_unb. DT2 FALSE AS STATED
-  (four columns); DSO (double strikes at equal or adjacent origins; equal origins are right triangles). Next: ZAL.
+  (four columns); DSO (double strikes at equal or adjacent origins; equal origins are right triangles, two positions
+  oN +- h each). Next: ZAL.
+- Session 168: K111 `LineSK111TowerBand` (`band_tower`, `band_twist`: both towers leave the band from level 3). The
+  producer test: outcome B. No construction on the record supplies depth at a growing level with rho bounded. The
+  closed forms of the towers and the own-level law are written. WCV holds at F^3. Next: OLE.

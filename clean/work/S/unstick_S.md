@@ -2047,7 +2047,8 @@ all-deep at v), and the positions w where a deep gear can make an aligned member
 - TZF: every tooth lies within o + 1 of its origin o N. Between two strips no deep gear can strike, so an aligned
   column there is a twin column by construction (`zone_twin`).
 - DT2 is FALSE AS STATED at v = 1, 2, 3. DSO: the two origins of a double strike are equal or adjacent. Equal origins
-  are integer right triangles (hypotenuse the offset, area the origin), one position per triangle at every level.
+  are integer right triangles (hypotenuse the offset, area the origin), two positions per triangle at every level,
+  oN + h and its mirror oN - h (mirror added in S168 on the manager's check).
 - ZAL's goal test passes. The zone segments o <= N/8 hold 5, 21, 148, 860, 5135 aligned columns at v = 1..5, all of
   them twin columns, within a factor 1.2 of the estimate.
 
@@ -2080,3 +2081,54 @@ all-deep at v), and the positions w where a deep gear can make an aligned member
     column is prime;
   - WCV (no twin window point of A_v at v >= 5 found by size);
   - the section 12 filter (P1 in statement for ZAL).
+
+## 43. Session 168: the producer tested against the band (`session168.md`)
+
+**The object.** Every construction on the record that yields a column with both members all-deep by construction, read
+by its size against the floor of the level where the depth is supplied: rho = ln(6y)/ln F_d.
+
+**The vectors used.**
+- K111 (PROVED, `LineSK111TowerBand`): `band_tower`, `band_twist`, the band analog of `window_tower` for both towers.
+- The closed forms of the towers (Chebyshev conjugacy, written).
+- The own-level law (written): the column T^d(X)/6 has own level v_3(X) + d - 1.
+- The three named rulings of A_1 (T, S, the 7-line) read at the own level L = 1..5, factored completely.
+- WCV with F_v^3 in place of F_v^2.
+
+**What it found.**
+- Outcome B: no construction on the record has depth at a growing level with bounded rho.
+  - The towers have rho_d -> infinity and no band column from level 3 on.
+  - The A_1 constructions have depth at level 1 only.
+  - LMAP gives no point beyond the integer tower.
+  - Lifts, chords, planes, short forms and the glue take the pair.
+- The own-level reading of the A_1 rulings fits the size at every level: T(3^L u), u in {1, 2, 4, 5}, sits below
+  F_L^3 at every L. But the depth at L is reached at the rate of chance (7, 2, 2, 0 at L = 2..5), and each ruling gives
+  a bounded number of candidates per level.
+- WCV covers F^3 as written: e^-93.4 at v = 5.
+
+**The reason it stops.** The record's depth is a norm of degree 3^d. A linear element with rational coefficient has
+norm a 3^d-th power, so its size passes any fixed power of F_d. Where the size fits (the A_1 cone read at its own
+level), the depth sits at level 1.
+
+**The shadow.** The depth lift from level 1 to the own level: what makes the members of an A_1 column of 3-adic
+valuation L split completely in K_L.
+- (a) A point of A_L with the same members (OLE).
+- (b) One tower base of level L carrying both members with mirror cofactors (LDF in integers, K108).
+- (c) A relative-norm chain from A_L down to the column's A_1 point (LHN, UCN).
+
+- Idea 43-i. OLE (selected; pre-registered in `session168.md` section 8.5).
+  - (i) The coset enumeration of S157 on the six open own-level columns (2970, 128520 at L = 2; 1259388, 3776868 at
+    L = 3; 12991752, 1592622 at L = 4). Predicted: points at L = 2; none for at least one column at L = 3, 4 within
+    B_L.
+  - (ii) If OLE fails at a column, read its members against the level-L tower legs: is there one base n with
+    T^L(6n) - 1 = (6y - 1)(1 + (6y + 1) j) and T^L(6n) + 1 = (6y + 1)(1 + (6y - 1) j)?
+- Idea 43-ii. The A_1 cone near its axes.
+  - (i) The d = 1 points of A_1 with |A - 3N(beta)| < F_L^3 lie at lattice points beta near fixed rays.
+  - (ii) Count those of own level L at L = 2, 3, 4 against the estimate sqrt3^L, then read their depth at L against
+    OLE.
+- Constraints:
+  - C36 (new: the towers leave the band from level 3, K111), C35, C20;
+  - WCV at F^2 and F^3;
+  - LSF6, LST, LDS4;
+  - 22a(i) FALSE AS STATED at b = 6;
+  - DSO;
+  - the section 12 filter (OLE passes in statement: the generator pair is P2).

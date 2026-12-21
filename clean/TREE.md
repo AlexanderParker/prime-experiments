@@ -2332,6 +2332,11 @@
                                                                                                                                       PROVED: TT both ways, the band certificate, TZF (`zone_twin`), bandOpen iff a band twin of level >= v,
                                                                                                                                       bandOpen at unboundedly many v gives twinUnb. DT2 FALSE AS STATED (four columns); DSO PROVED (written).
                                                                                                                                       Next: ZAL (zone segments hold aligned columns; goal test passed).
+                                                                                                                                      - S168, the producer tested against the band (child of S167; `work/S/session168.md`). FACT for the record's
+                                                                                                                                        constructions; OPEN for the producer. K111 `LineSK111TowerBand` PROVED: both towers leave the band from level 3
+                                                                                                                                        (`band_tower`, `band_twist`). No construction on the record supplies depth at a growing level with rho bounded;
+                                                                                                                                        the A_1 cone fits the size only at its own level, where its depth sits at level 1. Next: OLE (an own-level band
+                                                                                                                                        column of A_1 all-deep at L is a point of A_L), test pre-registered.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3657,11 +3662,31 @@
     strip is a twin column by construction. Prior art: Brillhart-Lehmer-Selfridge 1975, Theorem 5.
   - The manager's band table recorded (twin columns 32, 180, 1029, 5934, 38967 = aligned off both teeth; bandOpen's
     goal test passed). DT2 FALSE AS STATED at v = 1, 2, 3 (y = 660, 14697, 17640, 629370); holds at v = 4, 5. DSO
-    (written): origins of a double strike equal or adjacent; equal origins are integer right triangles, one double
-    position per triangle at every level (5-12-13: w = 30N + 13 is the column 14697).
+    (written): origins of a double strike equal or adjacent; equal origins are integer right triangles, two double
+    positions per triangle at every level, oN + h and its mirror oN - h (mirror added in S168; 5-12-13: w = 30N + 13
+    is the column 14697).
   - ZAL goal test: aligned zone columns (o <= N/8) 5, 21, 148, 860, 5135 at v = 1..5, all twin columns (0 exceptions),
     estimate within a factor 1.2; v0 = 3.
   - Verdict: S167 OPEN (the band step is closed; the producer of bandOpen is open). Next: ZAL at v = 3, 4, 5.
+- 2026-12-21, session 168 (`work/S/session168.md`). The producer tested against the band.
+  - K111 `LineSK111TowerBand` (8 theorems, built clean, audit 1449 lines, no sorryAx): `band_tower` (T^j(X) + 1 <
+    F_j^3 iff j = 1, X <= 15 or j = 2, X = 3) and `band_twist` (the S-tower: j = 1, m <= 11 or j = 2, m = 2).
+  - Closed forms (written): T^d(X) = lambda^(3^d) + lambda^(-3^d), S^d(m) = (mu^(3^d) + mu^(-3^d))/sqrt3, so
+    rho_d -> infinity.
+  - Own-level law (written): the column T^d(X)/6 has own level v_3(X) + d - 1. T(3^L u), u in {1, 2, 4, 5}, lies
+    below F_L^3 at every L. Each level-1 ruling gives a bounded number of own-level band columns per level, all-deep at
+    their own level at the rate of chance (7, 2, 2, 0 at L = 2..5).
+  - Outcome B, as pre-registered: no construction on the record has depth at a growing level with bounded rho.
+    - The A_1 constructions have depth at level 1 only.
+    - LMAP gives no point beyond the integer tower (its size law is MISSING).
+    - Lifts, chords, planes, short forms and the glue take the pair.
+  - WCV holds with F^3 as written (e^-93.4 at v = 5). The gate reproduced the manager's frame exactly.
+  - Record points:
+    - the manager's check of S167 is in `session167.md` section 9;
+    - ZAL held at v = 3, 4, 5 (0 empty segments);
+    - DSO (ii) is corrected to two double positions per triangle, oN +- h.
+  - Verdict: S168 FACT (the record's constructions read against the band); the producer stays OPEN. Next: OLE, the
+    test pre-registered in section 8.5 (six own-level columns at L = 2, 3, 4).
 
 ## Law register
 

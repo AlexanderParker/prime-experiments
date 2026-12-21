@@ -4,17 +4,20 @@ Updated: 2026-12-21. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 167).
+**S** (worked on the owner's go; records in `work/S/`, latest session 168).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK110`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C35.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK111`, audited in
+  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C36.
 - bandOpen v (an aligned column of level v in (F_v^2, F_v^3) off the teeth): stands on kernel laws only (K110). It is
   exactly a twin column of level >= v with both members in the band (`band_open_iff`), and at unboundedly many v it
   gives twinUnb (`band_twin_unb`). bandOpen at unboundedly many v: OPEN, MEASURED at v = 1..5. TT and the band
-  certificate: PROVED (K110). Next test for it: ZAL (session 167 section 6a).
+  certificate: PROVED (K110). ZAL held at v = 1..5 (manager's check), OPEN for every v.
+- The producer of bandOpen (S168): no construction on the record supplies depth at a growing level with size
+  below F_d^3. Both towers leave the band from level 3 (K111 `band_tower`, `band_twist`). The A_1 cone fits the size
+  only at its own level, where the depth sits at level 1. Next statement: OLE (session 168 section 8).
 - The converging statement (A_v has a twin window point at unboundedly many v): OPEN, with the goal test of S166
   against it as a generic expectation. Vol(W_v)/covol(O_v) <= e^-103.5 at v = 5 and tends to 0 (WCV, PROVED
   inequality), so from v = 5 on such points need a named structure of O_v. EW (=>) for every v: OPEN, same goal test.
@@ -1819,7 +1822,21 @@ now stands, the next test.)
     `band_conv`); TZF (`tooth_strip`, `zone_twin`: a tooth lies within o + 1 of its origin o N, and an aligned column
     outside every strip is a twin column); `bandOpen`, `band_open_iff`, `band_twin_unb`.
   - DT2 FALSE AS STATED at v = 1, 2, 3 (y = 660, 14697, 17640, 629370). DSO (PROVED, written): the origins of a double
-    strike are equal or adjacent; equal origins are integer right triangles (hypotenuse = offset, area = origin), one
-    double position per triangle at every level.
+    strike are equal or adjacent; equal origins are integer right triangles (hypotenuse = offset, area = origin), two
+    double positions per triangle at every level, oN + h and its mirror oN - h (mirror added in S168).
   - Next: ZAL at v = 3, 4, 5 (every zone segment o <= N/8 holds an aligned column; predicted 0 empty segments). Its goal
     test passed: aligned zone columns 5, 21, 148, 860, 5135 at v = 1..5, all twin columns, estimate within a factor 1.2.
+- Session 168 (`work/S/session168.md`; `unstick_S.md` section 43). Kernel file `proofs/LineSK111TowerBand.lean`
+  (8 theorems, built clean, audit 1449 lines with no sorryAx, `work/S/session168_axioms.txt`).
+  - Record: the manager's check of S167 is in `session167.md` section 9: ZAL held at v = 3, 4, 5 (0 empty segments),
+    and DSO (ii) is corrected to two double positions per triangle, oN +- h.
+  - The producer test (outcome B): no construction on the record yields depth at a growing level with rho bounded.
+    - K111 `band_tower`, `band_twist`: both towers leave the band from level 3.
+    - Closed forms (written): rho_d -> infinity for both towers.
+    - The own-level law (written): T(3^L u), u in {1, 2, 4, 5}, lie below F_L^3 at every L, with depth at level 1 only.
+      Own-level depth occurs at the rate of chance: 7, 2, 2, 0 at L = 2..5.
+    - LMAP: no point beyond the integer tower; its size law is MISSING.
+    - WCV holds with F^3 as written: e^-93.4 at v = 5.
+  - Next: OLE, the test pre-registered in `session168.md` section 8.5. Run the S157 coset enumeration on 2970 and
+    128520 (L = 2), 1259388 and 3776868 (L = 3), and 12991752 and 1592622 (L = 4). Predicted: points at L = 2; none
+    within B_L for at least one column at L = 3, 4.

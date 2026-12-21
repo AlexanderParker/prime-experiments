@@ -1,0 +1,220 @@
+== 1. gate of the manager's frame
+T-tower from X = 3: rho at d = 1..5: 1.02, 2.18, 5.11, 12.61, 32.11
+T-tower from X = 6: rho at d = 1..5: 1.87, 4.00, 9.37, 23.09, 58.81
+S-tower from m = 2: rho at d = 1..5: 1.02, 2.46, 5.98, 14.92, 38.16
+T(3) = 18, T^2(3) = 5778, T(6) = 198, T^2(6) = 7761798; S(2) = 18, S^2(2) = 17442
+level 1, columns T(X) below F_1^3 = 4913:
+  X = 3: 6y = 18, y = 3, members 17 | 19; deep at 1: True, True; twin: yes
+  X = 6: 6y = 198, y = 33, members 197 | 199; deep at 1: True, True; twin: yes
+  X = 9: 6y = 702, y = 117, members 701 | 19 * 37; deep at 1: True, True; twin: no
+  X = 12: 6y = 1692, y = 282, members 19 * 89 | 1693; deep at 1: True, True; twin: no
+  X = 15: 6y = 3330, y = 555, members 3329 | 3331; deep at 1: True, True; twin: yes
+  X = 18: T(18) + 1 = 5779 >= F_1^3: True
+level 2, F_2^3 = 148877:
+  T^2(3): 6y = 5778, y = 963, members 53 * 109 | 5779; deep at 2: True, True; twin: no
+  T^2(6) = 7761798: members 53 * 146449 | 7761799 (above the band: True)
+  S^2(2): 6y = 17442, y = 2907, members 107 * 163 | 17443; deep at 2: True, True; twin: no; w = 323, on p+ tooth False, on p- tooth True (107 = 2*54 - 1, 163 = 3*54 + 1: w = 6*54 + (2 - 3))
+WCV with the size X_v = F_v^3: ln(bound/covol) = min over s in (1/2, 1) of
+  3^v ln m(s, s) + 2 s ln X_v - ((3^v (2v + 1) - 1)/4) ln 3
+  v = 1: s = 0.59915, ln(bound/covol) = 16.24
+  v = 2: s = 0.63980, ln(bound/covol) = 26.45
+  v = 3: s = 0.67314, ln(bound/covol) = 37.12
+  v = 4: s = 0.69176, ln(bound/covol) = 29.23
+  v = 5: s = 0.70018, ln(bound/covol) = -93.39
+  v = 6: s = 0.70365, ln(bound/covol) = -737.89
+  v = 7: s = 0.70501, ln(bound/covol) = -3481.75
+  v = 8: s = 0.70553, ln(bound/covol) = -14125.41
+  list: 16.24, 26.45, 37.12, 29.23, -93.39, -737.89, -3481.75, -14125.41
+
+== 2. size laws: closed forms and least columns
+T^d(3) = L_(2 * 3^d) (Lucas): True, True, True, True, True
+ln lambda_3 = 0.962424 (lambda_3 = phi^2), ln mu_2 = 1.146216 (mu_2 = sqrt3 + sqrt2)
+ d | ln F_d | ln T^d(3) | 3^d ln lambda_3 | rho_d(T, 3) | ln S^d(2) | 3^d ln mu_2 - ln sqrt3 | rho_d(S, 2)
+ 1 | 2.8332 | 2.8904 | 2.8873 | 1.0202 | 2.8904 | 2.8893 | 1.0202
+ 2 | 3.9703 | 8.6618 | 8.6618 | 2.1817 | 9.7666 | 9.7666 | 2.4599
+ 3 | 5.0814 | 25.9854 | 25.9854 | 5.1138 | 30.3985 | 30.3985 | 5.9823
+ 4 | 6.1841 | 77.9563 | 77.9563 | 12.6058 | 92.2942 | 92.2942 | 14.9243
+ 5 | 7.2841 | 233.8689 | 233.8689 | 32.1066 | 277.9811 | 277.9811 | 38.1625
+monotone in the parameter (least column at X = 3, m = 2): T^d(X) < T^d(X + 3) for X in 3..60, d = 1..3: True; S^d(m) < S^d(m + 1) for m in 2..60, d = 1..3: True
+band analog of window_tower, by the iff of section 5 (checked on X <= 300, m <= 300, d = 1..5):
+  T: True; S: True
+
+== 3. every column with rho_d < 3 at d = 1..5, depth supplied at d by construction
+-- T-tower (X in 3Z)
+  d = 1, parameter 3: rho = 1.020; 6y = 18, y = 3, members 17 | 19; deep at 1: True, True; twin: yes
+  d = 1, parameter 6: rho = 1.867; 6y = 198, y = 33, members 197 | 199; deep at 1: True, True; twin: yes
+  d = 1, parameter 9: rho = 2.313; 6y = 702, y = 117, members 701 | 19 * 37; deep at 1: True, True; twin: no
+  d = 1, parameter 12: rho = 2.624; 6y = 1692, y = 282, members 19 * 89 | 1693; deep at 1: True, True; twin: no
+  d = 1, parameter 15: rho = 2.863; 6y = 3330, y = 555, members 3329 | 3331; deep at 1: True, True; twin: yes
+  d = 1: 5 columns
+  d = 2, parameter 3: rho = 2.182; 6y = 5778, y = 963, members 53 * 109 | 5779; deep at 2: True, True; twin: no
+  d = 2: 1 columns
+  d = 3: 0 columns
+  d = 4: 0 columns
+  d = 5: 0 columns
+-- S-tower
+  d = 1, parameter 2: rho = 1.020; 6y = 18, y = 3, members 17 | 19; deep at 1: True, True; twin: yes
+  d = 1, parameter 3: rho = 1.509; 6y = 72, y = 12, members 71 | 73; deep at 1: True, True; twin: yes
+  d = 1, parameter 4: rho = 1.833; 6y = 180, y = 30, members 179 | 181; deep at 1: True, True; twin: yes
+  d = 1, parameter 5: rho = 2.078; 6y = 360, y = 60, members 359 | 19^2; deep at 1: True, True; twin: no
+  d = 1, parameter 6: rho = 2.275; 6y = 630, y = 105, members 17 * 37 | 631; deep at 1: True, True; twin: no
+  d = 1, parameter 7: rho = 2.441; 6y = 1008, y = 168, members 19 * 53 | 1009; deep at 1: True, True; twin: no
+  d = 1, parameter 8: rho = 2.584; 6y = 1512, y = 252, members 1511 | 17 * 89; deep at 1: True, True; twin: no
+  d = 1, parameter 9: rho = 2.710; 6y = 2160, y = 360, members 17 * 127 | 2161; deep at 1: True, True; twin: no
+  d = 1, parameter 10: rho = 2.822; 6y = 2970, y = 495, members 2969 | 2971; deep at 1: True, True; twin: yes
+  d = 1, parameter 11: rho = 2.924; 6y = 3960, y = 660, members 37 * 107 | 17 * 233; deep at 1: True, True; twin: no
+  d = 1: 10 columns
+  d = 2, parameter 2: rho = 2.460; 6y = 17442, y = 2907, members 107 * 163 | 17443; deep at 2: True, True; twin: no
+  d = 2: 1 columns
+  d = 3: 0 columns
+  d = 4: 0 columns
+  d = 5: 0 columns
+-- 7-line 6y = 3m(m^2 - 7) (depth at d = 1 only), columns below F_1^3
+  m = 1: rho_1 = 1.020; 6y = 18, y = 3, members 17 | 19; deep at 1: True, True; twin: yes
+  m = 2: 6y = 18, same column as before
+  m = 3: 6y = 18, same column as before
+  m = 4: rho_1 = 1.653; 6y = 108, y = 18, members 107 | 109; deep at 1: True, True; twin: yes
+  m = 5: rho_1 = 1.976; 6y = 270, y = 45, members 269 | 271; deep at 1: True, True; twin: yes
+  m = 6: rho_1 = 2.209; 6y = 522, y = 87, members 521 | 523; deep at 1: True, True; twin: yes
+  m = 7: rho_1 = 2.394; 6y = 882, y = 147, members 881 | 883; deep at 1: True, True; twin: yes
+  m = 8: rho_1 = 2.549; 6y = 1368, y = 228, members 1367 | 37^2; deep at 1: True, True; twin: no
+  m = 9: rho_1 = 2.682; 6y = 1998, y = 333, members 1997 | 1999; deep at 1: True, True; twin: yes
+  m = 10: rho_1 = 2.800; 6y = 2790, y = 465, members 2789 | 2791; deep at 1: True, True; twin: yes
+  m = 11: rho_1 = 2.906; 6y = 3762, y = 627, members 3761 | 53 * 71; deep at 1: True, True; twin: no
+  m = 12: 6y = 4932, above F_1^3
+
+== 4. counterpoint: the named rulings of A_1 read at the column's own level L = v_3(y), L = 1..5
+every parameter p >= 1 with 6 | c = |f(p)| > 0, v_3(c/6) = L exactly and c + 1 < F_L^3 (depth at 1 by
+construction; depth at L read off the factors)
+-- T, L = 1: 4 columns
+  p = 3: rho_L = 1.020; 6y = 18, y = 3, members 17 | 19; deep at 1: True, True; twin: yes; own level 1, deep at 1: True, True
+  p = 6: rho_L = 1.867; 6y = 198, y = 33, members 197 | 199; deep at 1: True, True; twin: yes; own level 1, deep at 1: True, True
+  p = 12: rho_L = 2.624; 6y = 1692, y = 282, members 19 * 89 | 1693; deep at 1: True, True; twin: no; own level 1, deep at 1: True, True
+  p = 15: rho_L = 2.863; 6y = 3330, y = 555, members 3329 | 3331; deep at 1: True, True; twin: yes; own level 1, deep at 1: True, True
+-- T, L = 2: 4 columns
+  p = 9: rho_L = 1.651; 6y = 702, y = 117, members 701 | 19 * 37; deep at 1: True, True; twin: no; own level 2, deep at 2: True, False
+  p = 18: rho_L = 2.182; 6y = 5778, y = 963, members 53 * 109 | 5779; deep at 1: True, True; twin: no; own level 2, deep at 2: True, True
+  p = 36: rho_L = 2.707; 6y = 46548, y = 7758, members 89 * 523 | 46549; deep at 1: True, True; twin: no; own level 2, deep at 2: False, True
+  p = 45: rho_L = 2.876; 6y = 90990, y = 15165, members 90989 | 19 * 4789; deep at 1: True, True; twin: no; own level 2, deep at 2: True, False
+-- T, L = 3: 4 columns
+  p = 27: rho_L = 1.945; 6y = 19602, y = 3267, members 17 * 1153 | 19603; deep at 1: True, True; twin: no; own level 3, deep at 3: False, True
+  p = 54: rho_L = 2.355; 6y = 157302, y = 26217, members 17 * 19 * 487 | 157303; deep at 1: True, True; twin: no; own level 3, deep at 3: False, True
+  p = 108: rho_L = 2.764; 6y = 1259388, y = 209898, members 971 * 1297 | 1259389; deep at 1: True, True; twin: no; own level 3, deep at 3: True, True
+  p = 135: rho_L = 2.896; 6y = 2459970, y = 409995, members 613 * 4013 | 181 * 13591; deep at 1: True, True; twin: no; own level 3, deep at 3: False, False
+-- T, L = 4: 4 columns
+  p = 81: rho_L = 2.132; 6y = 531198, y = 88533, members 531197 | 17 * 31247; deep at 1: True, True; twin: no; own level 4, deep at 4: True, False
+  p = 162: rho_L = 2.468; 6y = 4251042, y = 708507, members 19 * 37 * 6047 | 4251043; deep at 1: True, True; twin: no; own level 4, deep at 4: False, True
+  p = 324: rho_L = 2.804; 6y = 34011252, y = 5668542, members 37 * 919223 | 179 * 251 * 757; deep at 1: True, True; twin: no; own level 4, deep at 4: False, False
+  p = 405: rho_L = 2.913; 6y = 66428910, y = 11071485, members 2467 * 26927 | 17 * 3907583; deep at 1: True, True; twin: no; own level 4, deep at 4: False, False
+-- T, L = 5: 4 columns
+  p = 243: rho_L = 2.262; 6y = 14348178, y = 2391363, members 71 * 202087 | 14348179; deep at 1: True, True; twin: no; own level 5, deep at 5: False, True
+  p = 486: rho_L = 2.548; 6y = 114789798, y = 19131633, members 17 * 89 * 75869 | 37 * 73 * 42499; deep at 1: True, True; twin: no; own level 5, deep at 5: False, False
+  p = 972: rho_L = 2.833; 6y = 918327132, y = 153054522, members 17 * 53 * 271 * 3761 | 19 * 3673 * 13159; deep at 1: True, True; twin: no; own level 5, deep at 5: False, False
+  p = 1215: rho_L = 2.925; 6y = 1793609730, y = 298934955, members 53 * 33841693 | 1793609731; deep at 1: True, True; twin: no; own level 5, deep at 5: False, True
+-- S, L = 1: 7 columns
+  p = 2: rho_L = 1.020; 6y = 18, y = 3, members 17 | 19; deep at 1: True, True; twin: yes; own level 1, deep at 1: True, True
+  p = 3: rho_L = 1.509; 6y = 72, y = 12, members 71 | 73; deep at 1: True, True; twin: yes; own level 1, deep at 1: True, True
+  p = 4: rho_L = 1.833; 6y = 180, y = 30, members 179 | 181; deep at 1: True, True; twin: yes; own level 1, deep at 1: True, True
+  p = 5: rho_L = 2.078; 6y = 360, y = 60, members 359 | 19^2; deep at 1: True, True; twin: no; own level 1, deep at 1: True, True
+  p = 6: rho_L = 2.275; 6y = 630, y = 105, members 17 * 37 | 631; deep at 1: True, True; twin: no; own level 1, deep at 1: True, True
+  p = 7: rho_L = 2.441; 6y = 1008, y = 168, members 19 * 53 | 1009; deep at 1: True, True; twin: no; own level 1, deep at 1: True, True
+  p = 11: rho_L = 2.924; 6y = 3960, y = 660, members 37 * 107 | 17 * 233; deep at 1: True, True; twin: no; own level 1, deep at 1: True, True
+-- S, L = 2: 8 columns
+  p = 8: rho_L = 1.844; 6y = 1512, y = 252, members 1511 | 17 * 89; deep at 1: True, True; twin: no; own level 2, deep at 2: True, False
+  p = 9: rho_L = 1.934; 6y = 2160, y = 360, members 17 * 127 | 2161; deep at 1: True, True; twin: no; own level 2, deep at 2: False, True
+  p = 10: rho_L = 2.014; 6y = 2970, y = 495, members 2969 | 2971; deep at 1: True, True; twin: yes; own level 2, deep at 2: True, True
+  p = 17: rho_L = 2.417; 6y = 14688, y = 2448, members 19 * 773 | 37 * 397; deep at 1: True, True; twin: no; own level 2, deep at 2: False, False
+  p = 18: rho_L = 2.460; 6y = 17442, y = 2907, members 107 * 163 | 17443; deep at 1: True, True; twin: no; own level 2, deep at 2: True, True
+  p = 19: rho_L = 2.501; 6y = 20520, y = 3420, members 17^2 * 71 | 20521; deep at 1: True, True; twin: no; own level 2, deep at 2: False, True
+  p = 35: rho_L = 2.963; 6y = 128520, y = 21420, members 128519 | 128521; deep at 1: True, True; twin: yes; own level 2, deep at 2: True, True
+  p = 36: rho_L = 2.984; 6y = 139860, y = 23310, members 17 * 19 * 433 | 139861; deep at 1: True, True; twin: no; own level 2, deep at 2: False, True
+-- S, L = 3: 9 columns
+  p = 26: rho_L = 2.139; 6y = 52650, y = 8775, members 17 * 19 * 163 | 37 * 1423; deep at 1: True, True; twin: no; own level 3, deep at 3: False, False
+  p = 27: rho_L = 2.162; 6y = 58968, y = 9828, members 58967 | 109 * 541; deep at 1: True, True; twin: no; own level 3, deep at 3: True, False
+  p = 28: rho_L = 2.183; 6y = 65772, y = 10962, members 89 * 739 | 17 * 53 * 73; deep at 1: True, True; twin: no; own level 3, deep at 3: False, False
+  p = 53: rho_L = 2.560; 6y = 446472, y = 74412, members 17 * 26263 | 446473; deep at 1: True, True; twin: no; own level 3, deep at 3: False, True
+  p = 54: rho_L = 2.571; 6y = 472230, y = 78705, members 181 * 2609 | 37 * 12763; deep at 1: True, True; twin: no; own level 3, deep at 3: False, False
+  p = 55: rho_L = 2.582; 6y = 498960, y = 83160, members 19 * 26261 | 498961; deep at 1: True, True; twin: no; own level 3, deep at 3: False, True
+  p = 107: rho_L = 2.975; 6y = 3674808, y = 612468, members 1621 * 2267 | 19 * 269 * 719; deep at 1: True, True; twin: no; own level 3, deep at 3: True, False
+  p = 108: rho_L = 2.980; 6y = 3778812, y = 629802, members 17 * 199 * 1117 | 521 * 7253; deep at 1: True, True; twin: no; own level 3, deep at 3: False, False
+  p = 109: rho_L = 2.986; 6y = 3884760, y = 647460, members 19 * 204461 | 89 * 43649; deep at 1: True, True; twin: no; own level 3, deep at 3: False, False
+-- S, L = 4: 9 columns
+  p = 80: rho_L = 2.303; 6y = 1535760, y = 255960, members 37 * 41507 | 1535761; deep at 1: True, True; twin: no; own level 4, deep at 4: False, True
+  p = 81: rho_L = 2.309; 6y = 1594080, y = 265680, members 89 * 17911 | 19 * 53 * 1583; deep at 1: True, True; twin: no; own level 4, deep at 4: False, False
+  p = 82: rho_L = 2.315; 6y = 1653858, y = 275643, members 109 * 15173 | 883 * 1873; deep at 1: True, True; twin: no; own level 4, deep at 4: False, False
+  p = 161: rho_L = 2.643; 6y = 12519360, y = 2086560, members 71 * 176329 | 17 * 736433; deep at 1: True, True; twin: no; own level 4, deep at 4: False, False
+  p = 162: rho_L = 2.646; 6y = 12754098, y = 2125683, members 17 * 269 * 2789 | 12754099; deep at 1: True, True; twin: no; own level 4, deep at 4: False, True
+  p = 163: rho_L = 2.649; 6y = 12991752, y = 2165292, members 12991751 | 12991753; deep at 1: True, True; twin: yes; own level 4, deep at 4: True, True
+  p = 323: rho_L = 2.980; 6y = 101093832, y = 16848972, members 73 * 1384847 | 101093833; deep at 1: True, True; twin: no; own level 4, deep at 4: False, True
+  p = 324: rho_L = 2.982; 6y = 102035700, y = 17005950, members 449 * 227251 | 5399 * 18899; deep at 1: True, True; twin: no; own level 4, deep at 4: False, False
+  p = 325: rho_L = 2.983; 6y = 102983400, y = 17163900, members 17 * 53 * 114299 | 19 * 5420179; deep at 1: True, True; twin: no; own level 4, deep at 4: False, False
+-- S, L = 5: 9 columns
+  p = 242: rho_L = 2.411; 6y = 42516738, y = 7086123, members 19 * 37 * 197 * 307 | 1747 * 24337; deep at 1: True, True; twin: no; own level 5, deep at 5: False, False
+  p = 243: rho_L = 2.413; 6y = 43045992, y = 7174332, members 43045991 | 107 * 402299; deep at 1: True, True; twin: no; own level 5, deep at 5: True, False
+  p = 244: rho_L = 2.415; 6y = 43579620, y = 7263270, members 17 * 2563507 | 53 * 233 * 3529; deep at 1: True, True; twin: no; own level 5, deep at 5: False, False
+  p = 485: rho_L = 2.698; 6y = 342250920, y = 57041820, members 17 * 20132407 | 397 * 811 * 1063; deep at 1: True, True; twin: no; own level 5, deep at 5: False, False
+  p = 486: rho_L = 2.699; 6y = 344372310, y = 57395385, members 344372309 | 109 * 127 * 24877; deep at 1: True, True; twin: no; own level 5, deep at 5: True, False
+  p = 487: rho_L = 2.699; 6y = 346502448, y = 57750408, members 37 * 2017 * 4643 | 17 * 19 * 1072763; deep at 1: True, True; twin: no; own level 5, deep at 5: False, False
+  p = 971: rho_L = 2.984; 6y = 2746492920, y = 457748820, members 17 * 89 * 557 * 3259 | 19 * 144552259; deep at 1: True, True; twin: no; own level 5, deep at 5: False, False
+  p = 972: rho_L = 2.984; 6y = 2754987228, y = 459164538, members 71 * 38802637 | 6263 * 439883; deep at 1: True, True; twin: no; own level 5, deep at 5: False, False
+  p = 973: rho_L = 2.985; 6y = 2763499032, y = 460583172, members 37 * 74689163 | 2763499033; deep at 1: True, True; twin: no; own level 5, deep at 5: False, True
+-- 7-line, L = 1: 6 columns
+  p = 1,2,3: rho_L = 1.020; 6y = 18, y = 3, members 17 | 19; deep at 1: True, True; twin: yes; own level 1, deep at 1: True, True
+  p = 6: rho_L = 2.209; 6y = 522, y = 87, members 521 | 523; deep at 1: True, True; twin: yes; own level 1, deep at 1: True, True
+  p = 7: rho_L = 2.394; 6y = 882, y = 147, members 881 | 883; deep at 1: True, True; twin: yes; own level 1, deep at 1: True, True
+  p = 8: rho_L = 2.549; 6y = 1368, y = 228, members 1367 | 37^2; deep at 1: True, True; twin: no; own level 1, deep at 1: True, True
+  p = 10: rho_L = 2.800; 6y = 2790, y = 465, members 2789 | 2791; deep at 1: True, True; twin: yes; own level 1, deep at 1: True, True
+  p = 11: rho_L = 2.906; 6y = 3762, y = 627, members 3761 | 53 * 71; deep at 1: True, True; twin: no; own level 1, deep at 1: True, True
+-- 7-line, L = 2: 9 columns
+  p = 4: rho_L = 1.179; 6y = 108, y = 18, members 107 | 109; deep at 1: True, True; twin: yes; own level 2, deep at 2: True, True
+  p = 5: rho_L = 1.410; 6y = 270, y = 45, members 269 | 271; deep at 1: True, True; twin: yes; own level 2, deep at 2: True, True
+  p = 9: rho_L = 1.914; 6y = 1998, y = 333, members 1997 | 1999; deep at 1: True, True; twin: yes; own level 2, deep at 2: True, True
+  p = 18: rho_L = 2.455; 6y = 17118, y = 2853, members 17117 | 17 * 19 * 53; deep at 1: True, True; twin: no; own level 2, deep at 2: True, False
+  p = 22: rho_L = 2.609; 6y = 31482, y = 5247, members 31481 | 19 * 1657; deep at 1: True, True; twin: no; own level 2, deep at 2: True, False
+  p = 23: rho_L = 2.643; 6y = 36018, y = 6003, members 36017 | 181 * 199; deep at 1: True, True; twin: no; own level 2, deep at 2: True, False
+  p = 31: rho_L = 2.870; 6y = 88722, y = 14787, members 88721 | 17^2 * 307; deep at 1: True, True; twin: no; own level 2, deep at 2: True, False
+  p = 32: rho_L = 2.894; 6y = 97632, y = 16272, members 17 * 5743 | 89 * 1097; deep at 1: True, True; twin: no; own level 2, deep at 2: False, False
+  p = 36: rho_L = 2.983; 6y = 139212, y = 23202, members 73 * 1907 | 17 * 19 * 431; deep at 1: True, True; twin: no; own level 2, deep at 2: False, False
+-- 7-line, L = 3: 8 columns
+  p = 14: rho_L = 1.767; 6y = 7938, y = 1323, members 7937 | 17 * 467; deep at 1: True, True; twin: no; own level 3, deep at 3: True, False
+  p = 27: rho_L = 2.160; 6y = 58482, y = 9747, members 58481 | 233 * 251; deep at 1: True, True; twin: no; own level 3, deep at 3: True, False
+  p = 40: rho_L = 2.393; 6y = 191160, y = 31860, members 19 * 10061 | 191161; deep at 1: True, True; twin: no; own level 3, deep at 3: False, True
+  p = 41: rho_L = 2.408; 6y = 205902, y = 34317, members 109 * 1889 | 19 * 10837; deep at 1: True, True; twin: no; own level 3, deep at 3: False, False
+  p = 54: rho_L = 2.571; 6y = 471258, y = 78543, members 17 * 19 * 1459 | 471259; deep at 1: True, True; twin: no; own level 3, deep at 3: False, True
+  p = 67: rho_L = 2.698; 6y = 900882, y = 150147, members 17 * 197 * 269 | 379 * 2377; deep at 1: True, True; twin: no; own level 3, deep at 3: False, False
+  p = 95: rho_L = 2.905; 6y = 2570130, y = 428355, members 53 * 71 * 683 | 37 * 69463; deep at 1: True, True; twin: no; own level 3, deep at 3: False, False
+  p = 108: rho_L = 2.980; 6y = 3776868, y = 629478, members 3776867 | 3776869; deep at 1: True, True; twin: yes; own level 3, deep at 3: True, True
+-- 7-line, L = 4: 8 columns
+  p = 13: rho_L = 1.415; 6y = 6318, y = 1053, members 6317 | 71 * 89; deep at 1: True, True; twin: no; own level 4, deep at 4: True, False
+  p = 81: rho_L = 2.309; 6y = 1592622, y = 265437, members 1592621 | 1592623; deep at 1: True, True; twin: yes; own level 4, deep at 4: True, True
+  p = 94: rho_L = 2.382; 6y = 2489778, y = 414963, members 2489777 | 19 * 131041; deep at 1: True, True; twin: no; own level 4, deep at 4: True, False
+  p = 149: rho_L = 2.605; 6y = 9920718, y = 1653453, members 19 * 179 * 2917 | 107 * 92717; deep at 1: True, True; twin: no; own level 4, deep at 4: False, False
+  p = 162: rho_L = 2.646; 6y = 12751182, y = 2125197, members 127 * 100403 | 2053 * 6211; deep at 1: True, True; twin: no; own level 4, deep at 4: False, False
+  p = 230: rho_L = 2.816; 6y = 36496170, y = 6082695, members 19 * 1920851 | 37^2 * 53 * 503; deep at 1: True, True; twin: no; own level 4, deep at 4: False, False
+  p = 256: rho_L = 2.868; 6y = 50326272, y = 8387712, members 50326271 | 17 * 73 * 107 * 379; deep at 1: True, True; twin: no; own level 4, deep at 4: True, False
+  p = 324: rho_L = 2.982; 6y = 102029868, y = 17004978, members 19 * 89 * 60337 | 17 * 6001757; deep at 1: True, True; twin: no; own level 4, deep at 4: False, False
+-- 7-line, L = 5: 8 columns
+  p = 68: rho_L = 1.888; 6y = 941868, y = 156978, members 199 * 4733 | 109 * 8641; deep at 1: True, True; twin: no; own level 5, deep at 5: False, False
+  p = 243: rho_L = 2.413; 6y = 43041618, y = 7173603, members 163 * 264059 | 37 * 181 * 6427; deep at 1: True, True; twin: no; own level 5, deep at 5: False, False
+  p = 311: rho_L = 2.515; 6y = 90234162, y = 15039027, members 90234161 | 89 * 829 * 1223; deep at 1: True, True; twin: no; own level 5, deep at 5: True, False
+  p = 418: rho_L = 2.637; 6y = 219095118, y = 36515853, members 593 * 369469 | 73 * 3001303; deep at 1: True, True; twin: no; own level 5, deep at 5: False, False
+  p = 486: rho_L = 2.699; 6y = 344363562, y = 57393927, members 71 * 4850191 | 344363563; deep at 1: True, True; twin: no; own level 5, deep at 5: False, True
+  p = 661: rho_L = 2.825; 6y = 866400462, y = 144400077, members 17 * 50964733 | 8117 * 106739; deep at 1: True, True; twin: no; own level 5, deep at 5: False, False
+  p = 797: rho_L = 2.902; 6y = 1518767982, y = 253127997, members 17 * 127 * 703459 | 19 * 773 * 103409; deep at 1: True, True; twin: no; own level 5, deep at 5: False, False
+  p = 972: rho_L = 2.984; 6y = 2754969732, y = 459161622, members 17 * 199 * 503 * 1619 | 19 * 53 * 613 * 4463; deep at 1: True, True; twin: no; own level 5, deep at 5: False, False
+counts of own-level band columns (ruling: L = 1..5): T: 4, 4, 4, 4, 4; S: 7, 8, 9, 9, 9; 7-line: 6, 9, 8, 8, 8
+d >= 2 read at the own level: T^2(X), X in 3Z, X <= 300, own level L = v_3(T^2(X)/6), T^2(X) + 1 < F_L^3:
+  X = [3]
+  S^2(m), m <= 300, same reading: m = [2]
+
+== 5. goal-test estimate for the own-level reading (HEURISTIC): a column with members c -+ 1, both
++-1 mod N_L, is all-deep at L with chance about 12 C_2 / (ln c)^2 = 7.92 / (ln c)^2 (prime members; the
+two-factor all-deep members add a share below 3^-L ln ln c and are left out)
+  L = 1: columns 17, expected all-deep at L: 5.588
+  L = 2: columns 21, expected all-deep at L: 2.347
+  L = 3: columns 21, expected all-deep at L: 1.083
+  L = 4: columns 21, expected all-deep at L: 0.719
+  L = 5: columns 21, expected all-deep at L: 0.463
+  levels 6..20000 (L = 5 columns scaled by 27 per level): expected 2.426; the sum converges (terms ~ 1/L^2)
+  tail beyond 20000 below 0.0008
+
