@@ -399,8 +399,25 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
     - LMAP gives no point beyond the integer tower; its size law is MISSING;
     - lifts, chords, planes, short forms and the glue take the pair.
   - WCV holds with F_v^3 as written (e^-93.4 at v = 5).
-  - Next: OLE, an own-level band column of A_1 all-deep at its own level L is a point of A_L [OPEN; test
-    pre-registered, S168].
+  - Next: OLE, an own-level band column of A_1 all-deep at its own level L is a point of A_L [OPEN; the test of S168
+    8.5 not run, and as written it cannot return FALSE AS STATED (S169)].
+- The coupling of the two members (S169).
+  - One base carries both members of every all-deep column: T^L(6n) - 1 = (6y - 1)(1 + (6y + 1) j) and
+    T^L(6n) + 1 = (6y + 1)(1 + (6y - 1) j) with one j [PROVED, S169, DTA, from `aligned_iff_deep` (K94),
+    `tooth_glue_iff` (K108), `iter_modEq`].
+  - For v_3(y) = L, both members all-deep at L below F_L^3 iff each is prime or a two-prime tooth -+1 mod N_L
+    [PROVED, S169, OLD, from `prime_deep`, `deep_two` (K110)].
+  - The right-deep set is the reflection w -> -w of the left-deep set; the aligned set is L_v cap (-L_v) [PROVED,
+    S169, MIR, from `deep_natAbs`].
+  - A polynomial whose value prime divisors are all deep at v has every irreducible factor of degree divisible by 3^v
+    [WRITTEN, S169, DGB; prior art: Bauer]. The towers are the least case.
+  - At one fixed base the expected number of double-tooth levels converges, about 0.59/k^2 [S169, FBD; 15, 3, 1, 0, 0
+    hits over n <= 200 at k = 1..5].
+  - The A_1 cone: 13, 43, 113, 292, 720 columns below 10^3..10^7; 17, 27, 31, 39, 36 at the own level, L = 1..5;
+    8, 5, 5, 1 all-deep at the own level, L = 2..5 [MEASURED, manager and S169].
+  - The cyclotomic units map onto F_m* at the ten prime members of the six open OLE columns [COMPUTED, S169].
+  - Next: OLE2, OLE at 2970 and 128520 by the complete solution of the two-unit equation u pi + u' rho = 2 in
+    Q(zeta_27)^+ [OPEN; test pre-registered, S169 section 7.5].
 
 ## 14. The constraints any law on the split must respect
 
@@ -442,6 +459,8 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
 | C34 | highSink n is equivalent to its reach form at one base (a column x != 0 of a leg tree all of whose reached twin columns are above N); the full reach tree R_k(n) of the leg column (every divisor of every member, every level) reaches twin columns of level >= k that the keep tree does not: by a subproduct of shallow gears that is deep (7^6 = 1 mod 18) or through a column of level 0 whose other member carries a deep twin member; a number coprime to 6 with at least 3^k + 1 prime factors has a proper divisor +-1 mod N_k (WRITTEN, law ZS) | `high_reach`, LineSK104Reach; K96 `sink_closed`, `twin_sink`; K66 `step_iff_dvd`, `creach_trans` | level 1, n <= 3000: 157 of the 169 bases without keepSink have a twin column of level >= 1 in R_1(n), 0 of 777 shortest paths prime-kept; ends up to level 7 (n = 1660, (183707, 183709), in its own window); 561 of 777 ends in their own window; 12 bases with no deep end |
 | C35 | In the band (F_v^2, F_v^3) an aligned column is a twin column iff w = y / 3^v is on no tooth; bandOpen v is exactly a twin column of level >= v in the band; every tooth lies within o + 1 of its origin o N, and an aligned column outside every strip is a twin column | `deep_two`, `toothP_of_deep`, `toothM_of_deep`, `band_cert`, `band_conv`, `tooth_strip`, `zone_twin`, `band_open_iff`, `band_twin_unb`, LineSK110Tooth | not count the certificate as the producer: a law aimed at bandOpen must place an alignment (both members all-deep) in the band, in a zone segment or off the teeth; double strikes exist at every level (DSO), so it must not assume one member of an aligned band column is prime |
 | C36 | The T-tower column of level j lies below F_j^3 only at j = 1 (X <= 15) and j = 2 (X = 3); the S-tower only at j = 1 (m <= 11) and j = 2 (m = 2); from level 3 both are at least (6 * 3^j)^3 | `tc_27`, `tower_cube`, `cube_floor_lt`, `band_tower`, `sc_ge`, `sc_27`, `twist_cube`, `band_twist`, LineSK111TowerBand | not take a tower column of level >= 3 as a band column of its level; a producer of bandOpen must supply depth at d with size below F_d^3, which the norm forms of degree 3^d on the record do not (S168: the A_1 cone fits the size only at its own level, with depth at level 1) |
+| C37 | A polynomial whose value prime divisors are all deep at v has every irreducible factor of degree divisible by 3^v (DGB, S169) | written (Bauer: the degree-1 primes of Q(alpha) lie among the split primes of K_v, so K_v is in Q(alpha)); the towers T^v(6n) -+ 1 are the least case | not take a polynomial family of degree below 3^v as a producer of depth at v; a polynomial producer of degree 3^v has size of order t^(3^v) and leaves the band (C36) |
+| C38 | Every all-deep column of level L has a base n with T^L(6n) - 1 = (6y - 1)(1 + (6y + 1) j) and T^L(6n) + 1 = (6y + 1)(1 + (6y - 1) j), one j (DTA, S169) | `aligned_iff_deep` (K94), `tooth_glue_iff` (K108), `iter_modEq` | not count the base carrying both members as a coupling beyond depth; the coupling is the primality of both members |
 
 ## 15. The shape of a law, and the missing object
 
@@ -744,3 +763,7 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
 - Session 168: K111 `LineSK111TowerBand` (`band_tower`, `band_twist`: both towers leave the band from level 3). The
   producer test: outcome B. No construction on the record supplies depth at a growing level with rho bounded. The
   closed forms of the towers and the own-level law are written. WCV holds at F^3. Next: OLE.
+- Session 169: the coupling devices read together. DTA (one base for both members of every all-deep column), OLD
+  (own-level depth is primality or a two-prime tooth), MIR (the aligned set is L cap (-L)), DGB (polynomial producers
+  of depth at v have degree divisible by 3^v; C37), FBD converges. No new coupling object passes. OLE's test of 8.5
+  cannot fail as written; the unit index is 1 at the six columns. Next: OLE2 (the two-unit equation at L = 2).

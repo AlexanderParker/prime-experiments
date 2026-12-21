@@ -2109,22 +2109,26 @@ by its size against the floor of the level where the depth is supplied: rho = ln
 norm a 3^d-th power, so its size passes any fixed power of F_d. Where the size fits (the A_1 cone read at its own
 level), the depth sits at level 1.
 
-**The shadow.** The depth lift from level 1 to the own level: what makes the members of an A_1 column of 3-adic
-valuation L split completely in K_L.
+**The shadow.** The depth lift from level 1 to the own level: what makes both members of an A_1 column of 3-adic
+valuation L prime, or two-prime teeth -+1 mod N_L (corrected in S169: a prime member of such a column is deep at L by
+`prime_deep`, so the splitting in K_L is automatic for it).
 - (a) A point of A_L with the same members (OLE).
-- (b) One tower base of level L carrying both members with mirror cofactors (LDF in integers, K108).
+- (b) Struck in S169: one tower base of level L carrying both members exists for every all-deep column (K94
+  `aligned_iff_deep`, K108 `tooth_glue_iff`, `iter_modEq`).
 - (c) A relative-norm chain from A_L down to the column's A_1 point (LHN, UCN).
 
 - Idea 43-i. OLE (selected; pre-registered in `session168.md` section 8.5).
   - (i) The coset enumeration of S157 on the six open own-level columns (2970, 128520 at L = 2; 1259388, 3776868 at
     L = 3; 12991752, 1592622 at L = 4). Predicted: points at L = 2; none for at least one column at L = 3, 4 within
-    B_L.
-  - (ii) If OLE fails at a column, read its members against the level-L tower legs: is there one base n with
-    T^L(6n) - 1 = (6y - 1)(1 + (6y + 1) j) and T^L(6n) + 1 = (6y + 1)(1 + (6y - 1) j)?
+    B_L. Not run; as written it cannot return FALSE AS STATED (S169 record point 5). A test that can fail: the
+    complete solution of the two-unit equation (`session169.md` 7.4, 7.5).
+  - (ii) Struck in S169 (decided by the kernel): one base n with T^L(6n) - 1 = (6y - 1)(1 + (6y + 1) j) and
+    T^L(6n) + 1 = (6y + 1)(1 + (6y - 1) j) exists for every all-deep column.
 - Idea 43-ii. The A_1 cone near its axes.
   - (i) The d = 1 points of A_1 with |A - 3N(beta)| < F_L^3 lie at lattice points beta near fixed rays.
-  - (ii) Count those of own level L at L = 2, 3, 4 against the estimate sqrt3^L, then read their depth at L against
-    OLE.
+  - (ii) Run (manager's check of S168 and S169 section 2.3): own-level band columns 17, 27, 31, 39, 36 at L = 1..5,
+    all-deep at the own level 8, 5, 5, 1 at L = 2..5; the counts do not follow sqrt3^L (growth 1.59, 1.15, 1.26,
+    0.92 per level).
 - Constraints:
   - C36 (new: the towers leave the band from level 3, K111), C35, C20;
   - WCV at F^2 and F^3;
@@ -2132,3 +2136,70 @@ valuation L split completely in K_L.
   - 22a(i) FALSE AS STATED at b = 6;
   - DSO;
   - the section 12 filter (OLE passes in statement: the generator pair is P2).
+
+## 44. Session 169: the coupling of the two members, read across the devices (`session169.md`)
+
+**The object.** The coupling of the two members of a column: what on the record ties the primality (depth) of 6y - 1
+to that of 6y + 1, device by device (C20: depth is supplied at every prime, the coupling is not).
+
+**The vectors used.**
+- The gate of the manager's points 4, 6, 7 (`session169a.py`): the double tooth at one base for every all-deep column
+  (K94, K108, `iter_modEq`; 7 instances); own-level depth as primality or a two-prime tooth (K110); the A_1 cone
+  counted in the S150 coordinates at four boxes.
+- The table of eight devices: one element and two norms; one base and both legs; the slot; edges and duality; the
+  mirror; across levels; the link and LDF; the product.
+- Three new ideas with their goal tests (`session169b.py`): FBD, PRD with DGB, MIR.
+- The unit index at the members (`session169b.py` part 2, `session169c.py`).
+
+**What it found.**
+- DTA (PROVED from kernel names): every all-deep column of level L has a base n with both factorizations, one j.
+- OLD (PROVED from K110): for v_3(y) = L, all-deep at L below F_L^3 iff each member is prime or a two-prime tooth.
+- The cone count does not follow sqrt C or sqrt3^L: 13, 43, 113, 292, 720 below 10^3..10^7; 17, 27, 31, 39, 36
+  at the own level, L = 1..5; all-deep at the own level 8, 5, 5, 1 at L = 2..5 [MEASURED].
+- FBD: at one fixed base the expected number of double-tooth levels converges (about 0.59/k^2 per level, 0.079 per
+  base beyond k = 5; COMPUTED 15, 3, 1, 0, 0 hits over n <= 200 against 12.47, 3.50, 0.71, 0.05, 0.03). One
+  divisibility with the other member's primality diverges like log K (about 3.2/k per level).
+- DGB (WRITTEN, Bauer): a polynomial whose value prime divisors are all deep at v has every irreducible factor of
+  degree divisible by 3^v. The towers are the least case.
+- MIR (PROVED from `deep_natAbs`): the right-deep set is the reflection w -> -w of the left-deep set; the aligned set
+  is L_v cap (-L_v); each non-deep gear strikes it at the two classes +-N^(-1). Its band count is bandOpen.
+- The cyclotomic units map onto F_m* at all ten prime members of the six open OLE columns; at L = 1, 65 of 76
+  members; at L = 2, 375 of 376 (COMPUTED).
+
+**The reason it stops.** No idea passes. A coupling that is produced (polynomial, norm, base) has degree 3^v (DGB)
+and leaves the band, or is automatic given depth (DTA), or is composite (products). A coupling whose count diverges
+(slot, edges, mirror) is the primality of the second member: the open statement in another coordinate. What the
+session leaves untouched: the two-unit equation u pi + u' rho = 2 of a point of A_v, the one coupling on the record
+with no residue in it; its congruence part is empty at the members tested and its size part is open.
+
+**The shadow.** The primality of both members, read at one of three objects.
+- (a) A point of A_L with the same members: a solution of the two-unit equation (OLE, OLE2).
+- (c) A relative-norm chain from A_L down to the column's A_1 point (LHN, UCN).
+- (d) The cyclotomic window points (41-i): lattice points WCV does not see, deformed to prime members.
+
+- Idea 44-i. FBD (recorded with its count, not selected).
+  - (i) A fixed base: the levels at which it carries a double tooth. Converges (about 0.59/k^2).
+  - (ii) A base bounded by the level: diverges, with the twin column as input (Sh5).
+- Idea 44-ii. PRD (not selected; DGB kept as C37).
+  - (i) Polynomial producers of the one number M^2 - 1: degree >= 3^v (DGB).
+  - (ii) Products of deep numbers: teeth and Pell, composite members, 0 twins beyond the input.
+- Idea 44-iii. MIR (not selected: bandOpen in the mirror coordinate, produced by the sieve).
+  - (i) The aligned set as pairs {w, -w} of L_v, two struck classes per non-deep gear.
+  - (ii) The mirror walk of the legs: T^k(-6n) = -T^k(6n); a left walk and a right walk meet at one base (K108),
+    automatic given depth.
+- Next statement: OLE2, OLE at 2970 and 128520 by the complete solution of u pi + u' rho = 2 in Q(zeta_27)^+ (Baker-Gyory
+  bound, LLL reduction, complete enumeration); pre-registered in `session169.md` 7.5, not run.
+- Constraints:
+  - C37 (new, DGB): no polynomial family of degree below 3^v produces depth at v;
+  - C38 (new, DTA): the base carrying both members of an all-deep column exists; it adds nothing beyond depth;
+  - C36, C35, C20; WCV at F^2 and F^3; LSF6, LST, LDS4; 22a(i) FALSE AS STATED at b = 6; DSO;
+  - the section 12 filter (OLE2 passes in statement: the unit group is P2).
+
+**Never run, updated** (the list of section 35):
+- Struck since section 35: 22b (S167), 26-i (S163), 36 (S162), 38-i (S164), 39-i (S165), 40-i (manager), 41-ii (S167),
+  42-i (manager), 43-ii(ii) (manager and S169), 43-i(ii) (decided by the kernel).
+- Run in part: 34-i(ii) = 37-i(i) (unit index at levels 1, 2 and at the six OLE columns, S169).
+- Still never run: 21a; 23-ii(ii); 24-i(ii), 24-ii(ii); 25-ii; 26-ii(ii); 27-i(ii), 27-ii; 28-ii; 29-i, 29-ii; 30-i(i);
+  31-ii; 32-i(ii), 32-ii; 33-i, 33-ii; 34-i(i), 34-ii; 37-i(ii), 37-ii; 38-ii, 38-iii; 39-ii; 40-ii; 41-i; 42-ii;
+  43-i(i). The ones that bear on the coupling: 33-i, 33-ii (the mirror), 37-i(ii), 37-ii (the two-unit equation), 41-i
+  (cyclotomic points), 42-ii (the base's form); the table in `session169.md` section 4 gives each.

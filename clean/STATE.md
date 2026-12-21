@@ -1,10 +1,10 @@
 # State
 
-Updated: 2026-12-21. Updated by each working session before it ends.
+Updated: 2026-12-22. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 168).
+**S** (worked on the owner's go; records in `work/S/`, latest session 169).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
@@ -17,7 +17,11 @@ Updated: 2026-12-21. Updated by each working session before it ends.
   certificate: PROVED (K110). ZAL held at v = 1..5 (manager's check), OPEN for every v.
 - The producer of bandOpen (S168): no construction on the record supplies depth at a growing level with size
   below F_d^3. Both towers leave the band from level 3 (K111 `band_tower`, `band_twist`). The A_1 cone fits the size
-  only at its own level, where the depth sits at level 1. Next statement: OLE (session 168 section 8).
+  only at its own level, where the depth sits at level 1.
+- The coupling of the two members (S169): one base carries both members of every all-deep column (DTA, from K94,
+  K108); own-level depth is primality or a two-prime tooth (OLD, K110); polynomial producers of depth at v have degree
+  divisible by 3^v (DGB, written, C37). No new coupling object passes. Next statement: OLE2, OLE at 2970 and 128520 by
+  the complete solution of the two-unit equation (session 169 section 7.5).
 - The converging statement (A_v has a twin window point at unboundedly many v): OPEN, with the goal test of S166
   against it as a generic expectation. Vol(W_v)/covol(O_v) <= e^-103.5 at v = 5 and tends to 0 (WCV, PROVED
   inequality), so from v = 5 on such points need a named structure of O_v. EW (=>) for every v: OPEN, same goal test.
@@ -1839,4 +1843,20 @@ now stands, the next test.)
     - WCV holds with F^3 as written: e^-93.4 at v = 5.
   - Next: OLE, the test pre-registered in `session168.md` section 8.5. Run the S157 coset enumeration on 2970 and
     128520 (L = 2), 1259388 and 3776868 (L = 3), and 12991752 and 1592622 (L = 4). Predicted: points at L = 2; none
-    within B_L for at least one column at L = 3, 4.
+    within B_L for at least one column at L = 3, 4. (S169: not run; as written it cannot return FALSE AS STATED.)
+- Session 169 (`work/S/session169.md`; `unstick_S.md` section 44). No kernel file. Record: the manager's check of S168
+  is in `session168.md` section 12, with the corrections applied in place (7-line count, the estimate 2.4 to 2.5, the
+  child of OLE struck, the test of 8.5 not run, the shadow reworded, the cone count).
+  - Gate of the manager's points 4, 6, 7 reproduced (`session169a.py`): least double-tooth bases 168, 97165, 362947,
+    934 and three own; 16 twin and 3 tooth columns of 19; the cone counts 13, 43, 113-114, 292-293, 720-726 and the 18
+    own-level all-deep columns identical.
+  - Coupling devices (eight) read together. Produced couplings have degree 3^v (DGB) or are automatic (DTA) or composite;
+    diverging couplings (slot, edges, mirror) are the open statement in another coordinate.
+  - Ideas with goal tests: FBD converges (about 0.59/k^2 per base; 15, 3, 1, 0, 0 hits at k = 1..5 over n <= 200);
+    PRD gives DGB and no twins; MIR is bandOpen in the mirror coordinate. None selected.
+  - Unit index (the congruence part of the two-unit equation): 1 at the ten prime members of the six OLE columns; 65 of
+    76 members at L = 1, 375 of 376 at L = 2.
+  - Next: OLE2, pre-registered in `session169.md` section 7.5. For 2970 and 128520, solve u pi + u' rho = 2 completely
+    in the units of Q(zeta_27)^+ (rank 8) for each of the 9 prime pairs: Baker-Gyory bound, LLL reduction, complete
+    enumeration. Predicted: a solution for both. Breaking instance: a column with no solution (then OLE is FALSE AS
+    STATED there).

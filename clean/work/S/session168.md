@@ -26,6 +26,10 @@ covers rho < 3.
 - **Next statement: OLE.** An own-level band column of A_1 that is all-deep at its own level L is a point of A_L.
   Goal test passed (testable at L = 2..4; 5 of the 7 settled cases at L = 2 agree). Test pre-registered on six
   columns.
+- **Record (S169, section 12).** The manager's check reproduced the session. OLE stays OPEN with the test of 8.5 not
+  run: as written it cannot return FALSE AS STATED. Its child (one base for both members) is decided by the kernel.
+  Own-level depth is primality of the members or a two-prime tooth. The cone count does not follow the sqrt3^L
+  estimate of 8.4.
 
 ## 1. Record points (applied before the session's work)
 
@@ -120,7 +124,7 @@ in 4.1).
 | 2 | the tower's own columns read at the own level L (22a) | K89; depth at d only; L = v_3(X) + d - 1 [PROVED, 5.3] | none | d = 1: T(3^L u) = 27^L u^3 - 3^(L+1) u | read at d: row 1. Read at L: rho_L < 3 for u in {1, 2, 4, 5} at every L [PROVED, 5.3]; depth at L not supplied | at L: 4 columns per level (4.2) |
 | 3 | S-tower (S3T, LTW), m >= 2 | S151 S3T, S156 LTW (written); depth at d | none | S^d(m) = (mu^(3^d) + mu^(-3^d))/sqrt3, mu + 1/mu = sqrt3 m [PROVED, written, 5.2] | m = 2: 1.020, 2.460, 5.982, 14.924, 38.163 [COMPUTED]; rho_d >= (3^d ln(sqrt3 + sqrt2) - ln sqrt3) / ln F_d -> infinity [PROVED] | d = 1: m = 2..11 (10 columns); d = 2: m = 2; none from d = 3 [KERNEL `band_twist`] |
 | 4 | twisted towers of A_1 (AC; CE1/CR1 rulings) 6y = A m^3 + B m | S150, S153 (written); depth at 1 | none | A m^3 + B m, A = (a + b)^2 or 3(a - b)^2, beta^3 = a + b omega | level fixed at 1; no column at d >= 2 by construction | d = 1 only; the cone's points below F_1^3 are a search of the cone (completeness OPEN at level 1, S166), left out; the three named rulings are listed (4.1, 4.2) |
-| 5 | lines: LCR, LA1, the 7-line 3m(m^2 - 7) | S152 (written); LCR is a criterion; 7-line depth at 1 | none | 7-line: 3m^3 - 21m | at d >= 2 the only lines on the record are rows 1 and 3 (L20; LR FALSE AS STATED at v = 2); 7-line: level 1 only | 7-line, d = 1: m = 1..11 (10 columns) |
+| 5 | lines: LCR, LA1, the 7-line 3m(m^2 - 7) | S152 (written); LCR is a criterion; 7-line depth at 1 | none | 7-line: 3m^3 - 21m | at d >= 2 the only lines on the record are rows 1 and 3 (L20; LR FALSE AS STATED at v = 2); 7-line: level 1 only | 7-line, d = 1: m = 1..11 (10 signed values, -18 at m = 1, 2 and 18 at m = 3, 8 of them twin columns; or 9 sizes, 7 of them twin columns; corrected in S169) |
 | 6 | conics: CQR, CP1 | S153 (written); CQR a criterion; CP1 depth at 1 | none | d phi(beta_0 + m beta_1) | no conic at d >= 2 (CW2, CPR FALSE AS STATED); level 1 only | d = 1 only (part of row 4's search) |
 | 7 | level map LMAP | S152 (written); depth at v from N_v(X -+ theta_v) = N_1(T^(v-1)(X) -+ theta_1) | none | X in Z: row 1. X in O_1 not in Z: no point is given by a law on the record | X in 3Z: row 1. Otherwise no size law: MISSING (5.4) | as row 1 |
 | 8 | UCN, RCR1, LEQ | S154, S156 (written) | a lower point of the same pair (UCN, RCR1 keep the members); LEQ lifts a given image | - | - | - |
@@ -293,12 +297,14 @@ column; the excess at L = 2 is the three level-2 window twins 18, 45, 333 on the
   level. The depth comes from a norm form of degree 3^d (towers, LTW, LMAP), and its size is a 3^d-th power, against a
   floor whose cube grows by 27 per level. Where the size fits (the own-level reading of the A_1 rulings), the depth is
   supplied at level 1 and is reached at the own level L only at the rate of chance, and on each ruling the number of
-  candidates per level is bounded, so the expectation over all levels converges (2.43 beyond L = 5 on the three named
-  rulings).
+  candidates per level is bounded, so the expectation over all levels converges (2.4 to 2.5 beyond L = 5 on the three
+  named rulings, HEURISTIC; corrected in S169: the manager's coarser sum gives 2.52 against 2.43, and the 7-line count
+  is 8, 9, 9 at L = 6, 7, 8).
 - What it leaves open:
   - LMAP at an irrational X (no point given, no size law);
-  - the A_1 cone beyond the named rulings read at the own level (its own-level band points are not enumerated; the
-    count estimate in 8.4 grows like sqrt3^L);
+  - the A_1 cone beyond the named rulings read at the own level (counted in S169 section 2.3: 17, 27, 31, 39, 36
+    own-level band columns at L = 1..5, all-deep at the own level 8, 5, 5, 1 at L = 2..5; the sqrt3^L estimate of 8.4
+    is replaced by these counts);
   - any construction not on the record.
 - Prediction scorecard: outcome B held; the predicted readings for rows 1 to 12 held as written; the prediction for
   LMAP ("no size law can be written this session") held.
@@ -376,6 +382,10 @@ Result [COMPUTED, section 4 of the output; WCV numbers from section 3]:
   (S-type). So the number of points with |c| < C grows like sqrt C, and those of own level L in the band like
   sqrt(F_L^3)/3^L, about sqrt3^L. The named rulings give a bounded count; the rest of the cone, if the estimate
   holds, gives a growing one.
+  - Corrected in S169 (manager's point 7, gated in `session169.md` 2.3): the counts do not follow this estimate.
+    Columns of the cone below 10^3..10^7: 13, 43, 113, 292, 720 (local exponent 0.52, 0.42, 0.41, 0.39); own level
+    L below F_L^3: 17, 27, 31, 39, 36 at L = 1..5 (lower bounds at L = 4, 5); all-deep at the own level: 8, 5, 5, 1
+    at L = 2..5. MEASURED; the counts replace the estimate.
 - Decision: OLE is testable at L = 2, 3, 4, and the record agrees with it on the 5 settled cases. It is aimed at.
 
 ### 8.5 The test that could fail (pre-registered; not run this session)
@@ -396,7 +406,13 @@ Result [COMPUTED, section 4 of the output; WCV numbers from section 3]:
   - a point of A_L for all four columns at L = 3, 4. Then the own-level depth is carried by A_L through L = 4, and WCV
     at F^3 caps it from L = 5.
   - or no point for a column at L = 2.
-- Child to open if OLE fails at a column: read that column's two members against the tower legs of level L (K108).
+- Record (S169, manager's point 5): this test cannot return both verdicts. "None within B_L" is not FALSE AS STATED
+  (S157 found none for 2267, 2269 and 2591, 2593, then S158 found points; LSF6, LST, LDS4 at v = 4). OLE stays OPEN
+  with this test not run; a test that can fail needs a complete solution of the two-unit equation (`session169.md`
+  7.4, 7.5).
+- Record (S169, manager's point 4): the child below is decided by the kernel (K94 `aligned_iff_deep`, K108
+  `tooth_glue_iff`, `iter_modEq`): the base exists for every all-deep column. Struck as a child.
+- Child to open if OLE fails at a column (struck in S169): read that column's two members against the tower legs of level L (K108).
   Take the bases n_L, n_R with 6y - 1 | T^L(6 n_L) - 1 and 6y + 1 | T^L(6 n_R) + 1, and ask whether a single base
   carries both with mirror cofactors (the integer form of LDF):
   T^L(6n) - 1 = (6y - 1)(1 + (6y + 1) j) and T^L(6n) + 1 = (6y + 1)(1 + (6y - 1) j).
@@ -427,12 +443,14 @@ Result [COMPUTED, section 4 of the output; WCV numbers from section 3]:
 - The section 12 filter.
 
 **The shadow.** The depth lift from level 1 to the own level: for a column of A_1 whose 3-adic valuation is L, the
-object that would make its members split completely in K_L.
+object that would make both members prime, or two-prime teeth -+1 mod N_L (corrected in S169, manager's point 6: a
+prime member of such a column is deep at L by `prime_deep`, and the splitting in K_L is automatic for it).
 - Candidates:
   - a point of A_L with the same members (OLE);
-  - a single tower base of level L carrying both members with mirror cofactors (LDF in integers, K108);
+  - a single tower base of level L carrying both members with mirror cofactors (LDF in integers, K108); struck in
+    S169: it exists for every all-deep column (K94, K108, `iter_modEq`);
   - a relative norm chain A_L -> A_(L-1) -> ... -> A_1 ending at the column's A_1 point (LHN, UCN).
-- The three are one object if OLE holds; the test of 8.5 separates them.
+- The test of 8.5 cannot separate them (S169 record point 5).
 
 ## 10. Laws and scorecard
 
@@ -444,7 +462,7 @@ object that would make its members split completely in K_L.
 | OWN | own level of T^d(X)/6 is v_3(X) + d - 1; at d = 1 the band columns of own level L are T(3^L u), u in {1, 2, 4, 5}, at every L; at d >= 2 only (2, 3); for S, 9 per level from L = 3; every level-1 ruling gives a bounded number per level | PROVED (written, 5.3); counts COMPUTED at L = 1..5 |
 | WCV3 | Vol(B_v)/covol(O_v) <= F_v^(6s) m(s, s)^(3^v)/covol; e^-93.4 at v = 5, tending to 0 | PROVED inequality (the proof of WCV as written, with X_v = F_v^3); numbers COMPUTED |
 | PIQ | a producer gives, at unboundedly many d, depth at d with 6|y| + 1 < F_d^3 | OPEN; no construction on the record meets it |
-| OLE | an own-level band column of A_1 all-deep at its own level L >= 2 is a point of A_L | OPEN; 5 of 7 settled cases at L = 2 agree; test pre-registered (8.5) |
+| OLE | an own-level band column of A_1 all-deep at its own level L >= 2 is a point of A_L | OPEN; 5 of 7 settled cases at L = 2 agree; the test of 8.5 not run and cannot fail as written (S169); next: OLE2 (`session169.md` 7.5) |
 
 | pre-registered | outcome |
 |---|---|
@@ -463,3 +481,46 @@ object that would make its members split completely in K_L.
   import and print lines added to `LineSAxioms.lean`.
 - Record points applied in `session167.md` (sections 0, 6, 8, 9), `unstick_S.md` section 42, `STATE.md`, `TREE.md`,
   `line_S_construction.md`.
+
+## 12. Record (S169): the manager's check of S168
+
+**What the manager checked independently.**
+- S168 is committed and pushed (66a2808).
+- K111 rebuilt alone on one thread: exit 0, empty log; the olean written from the manager's own build.
+- Own audit of the 8 names: at most propext, Classical.choice, Quot.sound. LineSAxioms rebuilt: 1449 lines, 0 sorryAx,
+  identical to `session168_axioms.txt`.
+- Every statement of the file read; `band_tower` and `band_twist` are as reported.
+- The manager's own script reproduces:
+  - `band_tower` and `band_twist` against direct evaluation at j = 1..6 (X = 3..300 in 3Z, m = 2..300): 0 mismatches;
+  - T^d(3) = L_(2 * 3^d) and the closed form of S^d(2), d = 1..5; v_3(T^d(X)) = v_3(X) + d;
+  - own-level counts: T 4 per level; S 7, 8, 9, 9, 9; 7-line 6, 9, 8, 8, 8;
+  - the 11 columns all-deep at their own level and the estimates 2.35, 1.08, 0.72, 0.46;
+  - all 27 rows of table 4.1, the two teeth (w = 7774 and w = 323), and d = 2 at the own level (only X = 3 and m = 2).
+
+**What the manager did not check.** The script line by line; the proofs of CHB and OWN beyond reading (OWN's two
+inequalities for T checked by hand); section 5.4; "5 of the 7 settled cases at L = 2".
+
+**Corrections (applied in place above).**
+1. Table 4 row 5(e): the 7-line at d = 1, m = 1..11, gives 10 signed values (-18 at m = 1, 2; 18 at m = 3), 8 of them
+   twin columns; or 9 sizes, 7 of them twin columns.
+2. Section 6: the estimate beyond L = 5 is 2.4 to 2.5, HEURISTIC (coarser sum 2.52 against 2.43; the 7-line count is 8,
+   9, 9 at L = 6, 7, 8, not constant).
+3. Section 8.5: the child (one base carrying both members with one j) is decided by the kernel. Both factorizations
+   hold with one j exactly when 36y^2 - 1 | T^L(6n) - 6y, the left side of `tooth_glue_iff` (K108); `aligned_iff_deep`
+   (K94) gives a base X, and X + t(36y^2 - 1) lies in 6Z for some t (`iter_modEq`). Instances: y = 18, L = 2: n = 168;
+   y = 495, L = 2: n = 97165; y = 747, L = 2: n = 362947; y = 135, L = 3: n = 934 (reproduced in S169, with three
+   more). Struck as a child and as shadow candidate (b).
+4. Section 8.5: the test cannot return both verdicts as written. "None within B_L" is not FALSE AS STATED (S157 found
+   none for 2267, 2269 and 2591, 2593, then S158 found points; LSF6, LST and LDS4 at v = 4). OLE is OPEN with its test
+   not run. A test that can fail: `session169.md` 7.4.
+5. Section 9: in the band, "all-deep at its own level" means each member is prime (`prime_deep`) or a two-prime tooth
+   product (`deep_two`). Of the 11 columns, 8 are twin columns and 3 are tooth columns (5778, 17442, 1259388). The
+   splitting in K_L is automatic for a prime member; the shadow is reworded.
+6. Section 8.4 and idea 43-ii: the cone count does not follow sqrt C or sqrt3^L. The manager's coordinates:
+   O_1 = Z[theta], theta^3 = 3 theta + 1; Z = z0 + z1 theta + z2 theta^2; cone (z0 + z2)(z0 + 3 z2) = z1(z1 + z2);
+   c = Tr Z + N Z, counted when 18 | c and both members are all-deep at 1; box |z0 + z2|, |z1| <= R. Columns below
+   10^3..10^7 at R = 12000: 13, 43, 113, 292, 720 (box growth at 10^6: 279, 286, 290, 292; at 10^7: 667, 691, 710,
+   720). Own level exactly L, below F_L^3, at L = 1..5: 17, 27, 31, 39, 36 (L = 4: 35, 37, 38, 39 and L = 5: 23, 28,
+   33, 36 across the boxes; lower bounds). All-deep at the own level: 8, 5, 5, 1 at L = 2..5 (twin columns 6, 4, 5, 1).
+   Extra columns beyond the 11: 4482; 810, 103842, 3531600; 32562, 19030788, 107353512; 386370. Gated in my own
+   coordinates in `session169.md` 2.3.

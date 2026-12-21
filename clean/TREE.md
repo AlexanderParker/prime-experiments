@@ -2337,6 +2337,11 @@
                                                                                                                                         (`band_tower`, `band_twist`). No construction on the record supplies depth at a growing level with rho bounded;
                                                                                                                                         the A_1 cone fits the size only at its own level, where its depth sits at level 1. Next: OLE (an own-level band
                                                                                                                                         column of A_1 all-deep at L is a point of A_L), test pre-registered.
+                                                                                                                                        - S169, the coupling of the two members read across the devices (child of S168; `work/S/session169.md`). FACT for
+                                                                                                                                          the devices; OPEN for the coupling. DTA (one base for both members of every all-deep column, from K94, K108), OLD
+                                                                                                                                          (own-level depth is primality or a two-prime tooth), MIR (aligned = L cap (-L)), DGB (polynomial producers of depth
+                                                                                                                                          at v have degree divisible by 3^v, written). FBD converges; no new coupling object passes. Next: OLE2 (OLE at 2970
+                                                                                                                                          and 128520 by the complete two-unit solution), test pre-registered.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3687,6 +3692,21 @@
     - DSO (ii) is corrected to two double positions per triangle, oN +- h.
   - Verdict: S168 FACT (the record's constructions read against the band); the producer stays OPEN. Next: OLE, the
     test pre-registered in section 8.5 (six own-level columns at L = 2, 3, 4).
+- 2026-12-22, session 169 (`work/S/session169.md`). The coupling of the two members, read across the record's devices.
+  - Record: the manager's check of S168 is in `session168.md` section 12. Corrections applied in place: the 7-line
+    count (10 signed values, 8 twin; 9 sizes, 7 twin); the estimate beyond L = 5 is 2.4 to 2.5 (HEURISTIC); the child
+    of OLE is struck (decided by the kernel); the test of 8.5 is not run (as written it cannot return FALSE AS STATED);
+    the shadow is reworded (own-level depth is primality or a two-prime tooth); the cone count replaces sqrt3^L.
+  - Gate reproduced: least double-tooth bases 168, 97165, 362947, 934, plus 29, 85438609, 8063391322; 16 twin and 3
+    tooth columns of 19; the cone 13, 43, 113-114, 292-293, 720-726 below 10^3..10^7, own level 17, 27, 31, 39-40, 36,
+    and the same 18 own-level all-deep columns as the manager.
+  - DTA, OLD, MIR PROVED from kernel names; DGB written (Bauer): polynomial producers of depth at v have degree
+    divisible by 3^v (C37); C38 (the base for both members is automatic).
+  - Ideas: FBD converges (about 0.59/k^2 per base; 15, 3, 1, 0, 0 hits against 12.47, 3.50, 0.71, 0.05, 0.03); PRD
+    gives DGB and no twins; MIR is bandOpen in the mirror coordinate. None selected.
+  - The unit index is 1 at the ten prime members of the six OLE columns (65 of 76 members at L = 1, 375 of 376 at L = 2).
+  - Verdict: S169 FACT (the devices read together); the coupling stays OPEN. Next: OLE2, the complete solution of
+    u pi + u' rho = 2 in Q(zeta_27)^+ at 2970 and 128520 (pre-registered in section 7.5).
 
 ## Law register
 

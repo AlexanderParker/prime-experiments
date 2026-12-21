@@ -1,0 +1,290 @@
+﻿====================================================================================================
+Part 1. Idea 44-i: two divisibilities at one fixed base, against one divisibility
+====================================================================================================
+Columns y = 3^k w > 0 with 6y + 1 < F_k^3 and both members prime (twin columns of level >= k, window and band).
+For base n and sign s = +-1: the double tooth s*y at level k means (36y^2 - 1) | T^k(6n) - 6 s y, i.e.
+p = 6y - 1 | T^k(6n) - s and q = 6y + 1 | T^k(6n) + s. One divisibility: p or q divides one of the two legs.
+
+k = 1: twin columns of level >= k below F_k^3: 38 (6 in the window, 32 in the band)
+   two divisibilities (double tooth): expected per base 0.06234, over n <= 200: expected 12.47, observed 15 (15 in the window)
+   one divisibility (a member on a leg): expected per base 1.3411, over n <= 200: expected 268.2, observed 242
+   double-tooth hits (n, sign, y, w): [(1, '+', 33, 11), (8, '-', 3, 1), (21, '-', 3, 1), (29, '+', 3, 1), (30, '+', 3, 1), (59, '-', 3, 1), (123, '-', 3, 1), (131, '+', 3, 1), (141, '-', 3, 1), (161, '-', 3, 1), (162, '+', 3, 1), (182, '+', 3, 1), (192, '-', 3, 1), (197, '-', 12, 4), (200, '+', 3, 1)]
+k = 2: twin columns of level >= k below F_k^3: 188 (8 in the window, 180 in the band)
+   two divisibilities (double tooth): expected per base 0.01749, over n <= 200: expected 3.50, observed 3 (3 in the window)
+   one divisibility (a member on a leg): expected per base 0.8689, over n <= 200: expected 173.8, observed 175
+   double-tooth hits (n, sign, y, w): [(157, '+', 72, 8), (159, '-', 18, 2), (168, '+', 18, 2)]
+k = 3: twin columns of level >= k below F_k^3: 1043 (14 in the window, 1029 in the band)
+   two divisibilities (double tooth): expected per base 0.00353, over n <= 200: expected 0.71, observed 1 (1 in the window)
+   one divisibility (a member on a leg): expected per base 0.5827, over n <= 200: expected 116.5, observed 110
+   double-tooth hits (n, sign, y, w): [(44, '+', 1620, 60)]
+k = 4: twin columns of level >= k below F_k^3: 5960 (26 in the window, 5934 in the band)
+   two divisibilities (double tooth): expected per base 0.00024, over n <= 200: expected 0.05, observed 0 (0 in the window)
+   one divisibility (a member on a leg): expected per base 0.2769, over n <= 200: expected 55.4, observed 58
+   double-tooth hits (n, sign, y, w): none
+k = 5: twin columns of level >= k below F_k^3: 39028 (61 in the window, 38967 in the band)
+   two divisibilities (double tooth): expected per base 0.00015, over n <= 200: expected 0.03, observed 0 (0 in the window)
+   one divisibility (a member on a leg): expected per base 0.2603, over n <= 200: expected 52.1, observed 46
+   double-tooth hits (n, sign, y, w): none
+
+Summary table:
+ k  twins   E2/base  obs2    exp2  E1/base   obs1     exp1
+ 1     38   0.06234    15   12.47   1.3411    242    268.2
+ 2    188   0.01749     3    3.50   0.8689    175    173.8
+ 3   1043   0.00353     1    0.71   0.5827    110    116.5
+ 4   5960   0.00024     0    0.05   0.2769     58     55.4
+ 5  39028   0.00015     0    0.03   0.2603     46     52.1
+
+Smooth model over all levels (twin probability 7.92/ln(6y)^2 per column, HEURISTIC):
+  E2s(k) = sum_{w>=1} (7.92/ln(6 3^k w)^2) * 1/(18 w^2)         (two divisibilities, both signs)
+  E1s(k) = sum_{w<=W_k} (7.92/ln(6 3^k w)^2) * 4/(6 w), W_k: band (one divisibility, four leg events)
+   k      E2s(k)   k^2 E2s    E1s(k)    k E1s
+   1    0.069411    0.0694   1.61227   1.6123
+   2    0.037944    0.1518   1.08545   2.1709
+   3    0.023981    0.2158   0.81523   2.4457
+   4    0.016552    0.2648   0.65179   2.6071
+   5    0.012122    0.3030   0.54256   2.7128
+  10    0.004113    0.4113   0.29451   2.9451
+  20    0.001227    0.4909   0.15358   3.0715
+  50    0.000221    0.5517   0.06301   3.1504
+ 100    0.000057    0.5748   0.03177   3.1771
+sum over k >= 6 of E2s(k) per base: 0.07906 (finite: E2s ~ 0.587/k^2)
+partial sums of E1s(k) to K = 5, 20, 100, 400: 4.707, 8.578, 13.568, 17.977 (grows like log K: E1s ~ c/k)
+
+====================================================================================================
+Part 2. Goal test of UQL: the image of the cyclotomic units of O_L in F_m* at the members m, L = 1, 2
+====================================================================================================
+K_L = Q(zeta_(3^(L+1)))^+. r = a root of T^L(x) + 1 mod m (the reduction of 2cos(2 pi/3^(L+1)) at one prime
+above m). Cyclotomic units xi_a = (zeta^a - zeta^-a)/(zeta - zeta^-1) = U_(a-1)(r), 1 < a < 3^(L+1)/2, 3 not | a,
+and -1. The image subgroup is Galois-stable, so it does not depend on the prime above m. index = [F_m* : image].
+L = 1: 38 twin columns of level >= 1 below F_1^3 = 4913; units used: -1 and xi_a, a = [2, 4]
+   6y=     18 win   17:1  19:1
+   6y=     72 win   71:1  73:1
+   6y=    108 win   107:1  109:1
+   6y=    180 win   179:1  181:1
+   6y=    198 win   197:2(2^1)  199:1
+   6y=    270 win   269:1  271:1
+   6y=    432 band  431:1  433:1
+   6y=    522 band  521:2(2^1)  523:1
+   6y=    810 band  809:1  811:1
+   6y=    828 band  827:1  829:1
+   6y=    882 band  881:1  883:1
+   6y=   1062 band  1061:1  1063:1
+   6y=   1152 band  1151:1  1153:1
+   6y=   1278 band  1277:1  1279:1
+   6y=   1620 band  1619:1  1621:1
+   6y=   1872 band  1871:1  1873:1
+   6y=   1998 band  1997:1  1999:1
+   6y=   2088 band  2087:1  2089:1
+   6y=   2142 band  2141:1  2143:1
+   6y=   2268 band  2267:1  2269:6(2^1*3^1)
+   6y=   2340 band  2339:1  2341:3(3^1)
+   6y=   2592 band  2591:1  2593:1
+   6y=   2790 band  2789:2(2^1)  2791:1
+   6y=   2970 band  2969:1  2971:1
+   6y=   3168 band  3167:1  3169:1
+   6y=   3258 band  3257:2(2^1)  3259:1
+   6y=   3330 band  3329:1  3331:1
+   6y=   3528 band  3527:1  3529:2(2^1)
+   6y=   3582 band  3581:1  3583:1
+   6y=   3672 band  3671:1  3673:1
+   6y=   3852 band  3851:1  3853:1
+   6y=   4050 band  4049:1  4051:1
+   6y=   4158 band  4157:2(2^1)  4159:1
+   6y=   4230 band  4229:1  4231:1
+   6y=   4338 band  4337:2(2^1)  4339:1
+   6y=   4482 band  4481:1  4483:3(3^1)
+   6y=   4518 band  4517:1  4519:1
+   6y=   4788 band  4787:1  4789:2(2^1)
+   tally (member side, index): ('p', 1): 32, ('p', 2): 6, ('q', 1): 33, ('q', 2): 2, ('q', 3): 2, ('q', 6): 1
+
+L = 2: 188 twin columns of level >= 2 below F_2^3 = 148877; units used: -1 and xi_a, a = [2, 4, 5, 7, 8, 10, 11, 13]
+   6y=    108 win   107:1  109:1
+   6y=    270 win   269:1  271:1
+   6y=    432 win   431:1  433:1
+   6y=    810 win   809:1  811:1
+   6y=   1620 win   1619:1  1621:1
+   6y=   1998 win   1997:1  1999:1
+   6y=   2268 win   2267:1  2269:1
+   6y=   2592 win   2591:1  2593:1
+   6y=   2970 band  2969:1  2971:1
+   6y=   3672 band  3671:1  3673:1
+   6y=   4050 band  4049:1  4051:1
+   6y=   4158 band  4157:1  4159:1
+   6y=   4482 band  4481:1  4483:1
+   6y=   4968 band  4967:1  4969:1
+   6y=   5022 band  5021:1  5023:1
+   6y=   7128 band  7127:1  7129:1
+   6y=   7560 band  7559:1  7561:1
+   6y=   9342 band  9341:1  9343:1
+   6y=   9720 band  9719:1  9721:1
+   6y=  10530 band  10529:1  10531:1
+   6y=  11070 band  11069:1  11071:1
+   6y=  11718 band  11717:1  11719:1
+   6y=  12042 band  12041:1  12043:1
+   6y=  13338 band  13337:1  13339:1
+   6y=  13878 band  13877:1  13879:1
+   6y=  13932 band  13931:1  13933:1
+   6y=  16362 band  16361:1  16363:1
+   6y=  16632 band  16631:1  16633:1
+   6y=  16902 band  16901:1  16903:1
+   6y=  17388 band  17387:1  17389:1
+   6y=  17658 band  17657:1  17659:1
+   6y=  18252 band  18251:1  18253:1
+   6y=  18522 band  18521:1  18523:1
+   6y=  20358 band  20357:1  20359:1
+   6y=  20898 band  20897:1  20899:1
+   6y=  21060 band  21059:1  21061:1
+   6y=  21492 band  21491:1  21493:1
+   6y=  21600 band  21599:1  21601:1
+   6y=  22572 band  22571:1  22573:1
+   6y=  23058 band  23057:1  23059:1
+   6y=  26730 band  26729:1  26731:1
+   6y=  26892 band  26891:1  26893:1
+   6y=  27108 band  27107:1  27109:1
+   6y=  27540 band  27539:1  27541:1
+   6y=  27918 band  27917:1  27919:1
+   6y=  28350 band  28349:1  28351:1
+   6y=  28620 band  28619:1  28621:1
+   6y=  31320 band  31319:1  31321:1
+   6y=  32562 band  32561:1  32563:1
+   6y=  32832 band  32831:1  32833:1
+   6y=  32940 band  32939:1  32941:1
+   6y=  33588 band  33587:1  33589:1
+   6y=  33750 band  33749:1  33751:1
+   6y=  34128 band  34127:1  34129:1
+   6y=  35532 band  35531:1  35533:1
+   6y=  35802 band  35801:1  35803:1
+   6y=  36342 band  36341:1  36343:1
+   6y=  37692 band  37691:1  37693:1
+   6y=  38448 band  38447:1  38449:1
+   6y=  38610 band  38609:1  38611:1
+   6y=  39042 band  39041:1  39043:1
+   6y=  41202 band  41201:1  41203:1
+   6y=  41850 band  41849:1  41851:1
+   6y=  41958 band  41957:1  41959:1
+   6y=  42282 band  42281:1  42283:1
+   6y=  43578 band  43577:1  43579:1
+   6y=  44280 band  44279:1  44281:1
+   6y=  46440 band  46439:1  46441:1
+   6y=  46818 band  46817:1  46819:1
+   6y=  48870 band  48869:1  48871:1
+   6y=  49032 band  49031:1  49033:1
+   6y=  49410 band  49409:1  49411:1
+   6y=  49788 band  49787:1  49789:1
+   6y=  52542 band  52541:1  52543:1
+   6y=  54540 band  54539:1  54541:1
+   6y=  54918 band  54917:1  54919:1
+   6y=  55620 band  55619:1  55621:1
+   6y=  56268 band  56267:1  56269:1
+   6y=  56808 band  56807:1  56809:1
+   6y=  57348 band  57347:1  57349:1
+   6y=  59022 band  59021:1  59023:1
+   6y=  59670 band  59669:1  59671:1
+   6y=  60102 band  60101:1  60103:1
+   6y=  61560 band  61559:1  61561:1
+   6y=  64152 band  64151:1  64153:1
+   6y=  65448 band  65447:1  65449:1
+   6y=  65718 band  65717:1  65719:1
+   6y=  66852 band  66851:1  66853:1
+   6y=  67932 band  67931:1  67933:1
+   6y=  69498 band  69497:1  69499:1
+   6y=  69930 band  69929:1  69931:1
+   6y=  70200 band  70199:1  70201:1
+   6y=  71388 band  71387:1  71389:1
+   6y=  71550 band  71549:1  71551:1
+   6y=  71712 band  71711:1  71713:1
+   6y=  72090 band  72089:1  72091:1
+   6y=  72252 band  72251:1  72253:1
+   6y=  72468 band  72467:1  72469:1
+   6y=  73062 band  73061:1  73063:1
+   6y=  74412 band  74411:1  74413:1
+   6y=  75168 band  75167:1  75169:1
+   6y=  75708 band  75707:1  75709:1
+   6y=  77490 band  77489:1  77491:1
+   6y=  78138 band  78137:1  78139:1
+   6y=  78192 band  78191:1  78193:1
+   6y=  78570 band  78569:1  78571:1
+   6y=  79812 band  79811:1  79813:1
+   6y=  81648 band  81647:1  81649:1
+   6y=  81702 band  81701:1  81703:1
+   6y=  81972 band  81971:1  81973:1
+   6y=  82350 band  82349:1  82351:1
+   6y=  82728 band  82727:1  82729:1
+   6y=  82890 band  82889:1  82891:1
+   6y=  83268 band  83267:1  83269:1
+   6y=  84348 band  84347:1  84349:1
+   6y=  85428 band  85427:1  85429:1
+   6y=  86292 band  86291:1  86293:1
+   6y=  87588 band  87587:1  87589:1
+   6y=  87642 band  87641:1  87643:1
+   6y=  90018 band  90017:1  90019:1
+   6y=  90072 band  90071:1  90073:1
+   6y=  91098 band  91097:1  91099:1
+   6y=  91152 band  91151:1  91153:1
+   6y=  91368 band  91367:1  91369:1
+   6y=  92178 band  92177:1  92179:1
+   6y=  95958 band  95957:1  95959:1
+   6y=  96822 band  96821:1  96823:1
+   6y=  97578 band  97577:1  97579:1
+   6y=  97848 band  97847:1  97849:1
+   6y=  98010 band  98009:1  98011:1
+   6y=  98388 band  98387:1  98389:1
+   6y=  98712 band  98711:1  98713:1
+   6y=  98928 band  98927:1  98929:1
+   6y= 100548 band  100547:1  100549:1
+   6y= 102060 band  102059:1  102061:1
+   6y= 102762 band  102761:1  102763:1
+   6y= 103842 band  103841:1  103843:1
+   6y= 104382 band  104381:1  104383:1
+   6y= 104760 band  104759:1  104761:1
+   6y= 106218 band  106217:1  106219:1
+   6y= 106542 band  106541:2(2^1)  106543:1
+   6y= 107838 band  107837:1  107839:1
+   6y= 108108 band  108107:1  108109:1
+   6y= 108378 band  108377:1  108379:1
+   6y= 109620 band  109619:1  109621:1
+   6y= 110322 band  110321:1  110323:1
+   6y= 111780 band  111779:1  111781:1
+   6y= 113022 band  113021:1  113023:1
+   6y= 113778 band  113777:1  113779:1
+   6y= 114642 band  114641:1  114643:1
+   6y= 115020 band  115019:1  115021:1
+   6y= 116100 band  116099:1  116101:1
+   6y= 116532 band  116531:1  116533:1
+   6y= 117882 band  117881:1  117883:1
+   6y= 117990 band  117989:1  117991:1
+   6y= 118800 band  118799:1  118801:1
+   6y= 119772 band  119771:1  119773:1
+   6y= 120690 band  120689:1  120691:1
+   6y= 121608 band  121607:1  121609:1
+   6y= 122040 band  122039:1  122041:1
+   6y= 122148 band  122147:1  122149:1
+   6y= 122202 band  122201:1  122203:1
+   6y= 122742 band  122741:1  122743:1
+   6y= 123552 band  123551:1  123553:1
+   6y= 125118 band  125117:1  125119:1
+   6y= 125928 band  125927:1  125929:1
+   6y= 127710 band  127709:1  127711:1
+   6y= 127818 band  127817:1  127819:1
+   6y= 128412 band  128411:1  128413:1
+   6y= 128520 band  128519:1  128521:1
+   6y= 129222 band  129221:1  129223:1
+   6y= 130410 band  130409:1  130411:1
+   6y= 130842 band  130841:1  130843:1
+   6y= 131112 band  131111:1  131113:1
+   6y= 132948 band  132947:1  132949:1
+   6y= 133542 band  133541:1  133543:1
+   6y= 133812 band  133811:1  133813:1
+   6y= 134838 band  134837:1  134839:1
+   6y= 135432 band  135431:1  135433:1
+   6y= 135648 band  135647:1  135649:1
+   6y= 138078 band  138077:1  138079:1
+   6y= 138240 band  138239:1  138241:1
+   6y= 138402 band  138401:1  138403:1
+   6y= 139590 band  139589:1  139591:1
+   6y= 139968 band  139967:1  139969:1
+   6y= 143262 band  143261:1  143263:1
+   6y= 144072 band  144071:1  144073:1
+   6y= 146988 band  146987:1  146989:1
+   tally (member side, index): ('p', 1): 187, ('p', 2): 1, ('q', 1): 188
+
