@@ -2158,12 +2158,15 @@ to that of 6y + 1, device by device (C20: depth is supplied at every prime, the 
   at the own level, L = 1..5; all-deep at the own level 8, 5, 5, 1 at L = 2..5 [MEASURED].
 - FBD: at one fixed base the expected number of double-tooth levels converges (about 0.59/k^2 per level, 0.079 per
   base beyond k = 5; COMPUTED 15, 3, 1, 0, 0 hits over n <= 200 against 12.47, 3.50, 0.71, 0.05, 0.03). One
-  divisibility with the other member's primality diverges like log K (about 3.2/k per level).
+  divisibility with the other member's primality diverges like log K (about 3.2/k per level). (S170 record: the
+  one-divisibility table counts events 270, 183, 112, 58, 46 at k = 1..5, with 28, 8, 2, 0, 0 columns carrying two;
+  the reading is unchanged.)
 - DGB (WRITTEN, Bauer): a polynomial whose value prime divisors are all deep at v has every irreducible factor of
   degree divisible by 3^v. The towers are the least case.
 - MIR (PROVED from `deep_natAbs`): the right-deep set is the reflection w -> -w of the left-deep set; the aligned set
   is L_v cap (-L_v); each non-deep gear strikes it at the two classes +-N^(-1). Its band count is bandOpen.
-- The cyclotomic units map onto F_m* at all ten prime members of the six open OLE columns; at L = 1, 65 of 76
+- The cyclotomic units map onto F_m* at all eleven prime members of the six open OLE columns (S170 record: eleven,
+  not ten; the composite 1259387 = 971 * 1297 carries no index); at L = 1, 65 of 76
   members; at L = 2, 375 of 376 (COMPUTED).
 
 **The reason it stops.** No idea passes. A coupling that is produced (polynomial, norm, base) has degree 3^v (DGB)
@@ -2203,3 +2206,78 @@ with no residue in it; its congruence part is empty at the members tested and it
   31-ii; 32-i(ii), 32-ii; 33-i, 33-ii; 34-i(i), 34-ii; 37-i(ii), 37-ii; 38-ii, 38-iii; 39-ii; 40-ii; 41-i; 42-ii;
   43-i(i). The ones that bear on the coupling: 33-i, 33-ii (the mirror), 37-i(ii), 37-ii (the two-unit equation), 41-i
   (cyclotomic points), 42-ii (the base's form); the table in `session169.md` section 4 gives each.
+- S170 record: 41-i and 42-ii were run by the manager (COMPUTED) and are struck from this list (`session169.md`
+  section 11). 42-ii: the least K108 base sits where a random residue would (Kolmogorov distance 0.067, 0.021, 0.011 at
+  v = 2, 3, 4 against 5% lines 0.099, 0.042, 0.018); no form. 41-i: 875 shapes, no point of A_v at v = 3..5; slowest
+  growth 0.340 per conjugate against the band's 0.229 (v = 4) and 0.090 (v = 5).
+
+## 45. Session 170: what tells a prime member from a two-prime tooth member (`session170.md`)
+
+**The object.** The separation of the two kinds of all-deep member below F_L^3 at the own level: a prime against a
+two-prime tooth (aN + e1)(bN + e2). The test set: the 19 core columns (16 twin, 3 tooth) and the own-level all-deep
+columns below F^3 at L = 2 (147: 128 twin, 19 tooth) and L = 3 (744: 708, 36).
+
+**The vectors used.**
+- The gate: the hold-out recounted by a sieve, the manager's counts and tooth list reproduced; the square condition
+  (BLS Theorem 5) at every member, 0 exceptions (`session170a.py` parts 1 to 3).
+- The table: 20 objects from the record, each with a rule written before computing (`session170a.py` part 4).
+- Blindness by class: class S (depth and gears that do not strike), class O (counts multiplicative over distinct
+  primes), digit parity, fixed witnesses.
+- K112 in the kernel: the gear mirror offset (`gear_strike`) and the gear of every band tooth (`band_gear_P`,
+  `band_gear_M`).
+- The goal tests at L = 1..5: the tooth gears G_L, their strike mass, the tooth share, the tooth set (`session170b.py`).
+
+**What it found.**
+- GMS (PROVED, K112): a gear a N + e strikes N w + s iff w = s e a mod (a N + e). Its strikes are the walks from the
+  window column a and its mirror -a. A band tooth carries such a gear with a <= A_L ~ sqrt(N_L).
+- CLS (PROVED): an object built from depth and from gears below F_L or not deep at L is constant on the test set.
+  Depth, alignment, the mirror, the DTA base's existence, the towers' depth, the sieve of the non-deep gears: blind.
+- ROW (PROVED): root counts, edge counts and DTA class counts are 3^(k omega(m)). They miss exactly the square teeth
+  (1 at L = 2, 4 at L = 3).
+- BDN (PROVED): B in base N_L is +1 at a tooth iff both factors are = +1 mod N_L (13 of 19 and 21 of 36 teeth missed).
+- FWD (WRITTEN): fixed witnesses pass at 4 of 58 tooth columns, because depth puts N_L in the gcd of each factor's
+  group order and 6y.
+- UIB (COMPUTED): the unit index is 1 at all 57 hold-out tooth members for every Galois twist; blind.
+- TSC (PROVED): the strike mass of G_L is at most 4(1 + ln A_L)/(N_L - 1), summable over L: 0.315, 0.107, 0.033,
+  0.0115, 0.0039. TSH (MEASURED): the tooth share is about 1.3 * 3^-L (10/31, 19/143, 36/732, 64/3969, 143/26195).
+- SIGHTED, 0 exceptions: the square condition (= the strikes of G_L) and CK through the factored 6y.
+
+**The reason it stops.** None passes its goal test. The sighted objects read the strikes of G_L from the member
+given (as digits, a group, roots or divisors) and produce no column. The producers on the record supply depth (class
+S), which a tooth has too: the towers' band columns at L = 2, 5778 and 17442, are tooth columns. What the session
+leaves untouched: a producer whose outputs avoid the strikes of G_L by construction. The one avoidance on the record is
+by position: no tooth lies in a zone (`tooth_strip`), and there depth is primality (`zone_twin`).
+
+**The shadow.** A producer of depth below F_L^3 at growing L that lands in a zone. The tooth side needs no sighting
+there; it converges (TSC) and is confined to the strips.
+- (a) The zones read with the record's producers (A_1 cone, rulings, glue): which zone segments they reach.
+- (b) A producer that avoids the walks of G_L by construction: a CRT condition on the finite list G_L (4, 7, 11, 14,
+  21 gears).
+- (c) The base's legs read in the zones: one divisibility and the partner's depth suffice there.
+
+- Idea 45-i. ZLO, ZAL at the own level by segment (selected as the next statement).
+  - (i) For each segment 1 <= o <= N/8 at L = 3, 4, 5: the own-level aligned columns, their count and least column.
+  - (ii) The segments read against the strike classes +-N^(-1) of the non-deep gears (MIR): which gears empty a
+    segment, if one is empty.
+- Idea 45-ii. The walks of G_L as the coordinate of the band's composites.
+  - (i) The tooth set as the union of 4 |G_L| arithmetic walks from +-a; its complement in each zone is the full zone.
+  - (ii) The mirror pairs: the walk from a and the walk from -a meet the left and right members of one column; a
+    double tooth (88182, 105840) is a meeting of a left walk and a right walk.
+- Idea 45-iii. Sighting without factoring (not selected: each candidate decides only).
+  - (i) A witness set chosen against depth: witnesses whose order is prime to 3 at each deep factor.
+  - (ii) The square condition read in the zones: in a zone it has no solution for any (o, f) (`tooth_strip`).
+- Next statement: ZLO(L) for L = 3, 4, 5, pre-registered in `session170.md` 7.3, not run. Breaking instance: an
+  empty segment at L = 4 or 5.
+- Constraints:
+  - C39 (new, GMS): on the aligned set of the band, a tooth is a strike of a gear of G_L at its mirror offset; no
+    separation without reading these strikes;
+  - C40 (new, CLS): objects built from depth and the gears that do not strike are constant on the test set;
+  - C41 (new, TSC): the tooth side's strike mass converges; the teeth are not a growing share;
+  - C36, C37, C38, C20; WCV at F^2 and F^3; DSO; ZAL; the section 12 filter.
+
+**Never run, updated:**
+- Struck: 41-i, 42-ii (manager, S169 record).
+- Decided in S170: 45-iii(ii), by `tooth_strip`. 45-i(ii) is the child of ZLO if it breaks.
+- Still never run: 21a; 23-ii(ii); 24-i(ii), 24-ii(ii); 25-ii; 26-ii(ii); 27-i(ii), 27-ii; 28-ii; 29-i, 29-ii; 30-i(i);
+  31-ii; 32-i(ii), 32-ii; 33-i, 33-ii; 34-i(i), 34-ii; 37-i(ii), 37-ii; 38-ii, 38-iii; 39-ii; 40-ii; 43-i(i); 44-i(ii);
+  44-iii(ii); 45-i, 45-ii, 45-iii(i).

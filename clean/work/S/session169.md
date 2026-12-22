@@ -27,7 +27,8 @@ unit index at levels 1 and 2; `session169b_out.txt`), `session169c.py` (unit ind
   (K94 + K108 + `iter_modEq`; point 4, agreed). Depth at the own level is primality of the members, or a two-prime
   tooth (point 6, agreed). The cone count grows more slowly than sqrt C and sqrt3^L (point 7, agreed; section 2.3).
 - OLE stays OPEN with its test not run. The congruence part of its two-unit equation cannot obstruct at the six open
-  columns: the cyclotomic units map onto F_m* at all ten prime members (index 1, COMPUTED). A test of OLE that can fail
+  columns: the cyclotomic units map onto F_m* at all eleven prime members (index 1, COMPUTED; corrected from "ten" in
+  S170). A test of OLE that can fail
   needs the size part: an explicit bound for the two-unit equation u pi + u' rho = 2 (Baker-Gyory, reduced by LLL),
   under which the S157 enumeration is complete. Next statement: OLE at L = 2 by that complete solution (section 7).
 
@@ -113,8 +114,8 @@ Column c(X) = (N(X - theta) + N(X + theta))/2; cone a(2b - c) = c^2 - b^2 (membe
 
 - Agreement: exact at 10^3, 10^4 and at L = 1, 2, 3, 5; mine is 1 above at 10^5 (114), L = 4 (40), and 1 to 6 above at
   10^6, 10^7. Both are lower bounds beyond 10^4 (the counts still grow with R); the box shapes differ (my box is on
-  (b, c), the manager's on (z0 + z2, z1)). The 18 columns all-deep at their own level L >= 2 are identical to the
-  manager's (8 + 5 + 5 + 1; twin columns 6 + 4 + 5 + 1), including the manager's 8 beyond my 11: 4482; 810, 103842,
+  (b, c), the manager's on (z0 + z2, z1)). The 19 columns all-deep at their own level L >= 2 are identical to the
+  manager's (19 = 8 + 5 + 5 + 1, corrected from "18" in S170; twin columns 6 + 4 + 5 + 1), including the manager's 8 beyond my 11: 4482; 810, 103842,
   3531600; 32562, 19030788, 107353512; 386370. Gate passed.
 - Growth [MEASURED]: per decade 3.31, 2.63, 2.58, 2.47 (local exponent 0.52, 0.42, 0.41, 0.39 against 0.5 for
   sqrt C); own-level counts per level 1.59, 1.15, 1.26, 0.92 (against 1.73 for sqrt3^L). The counts replace the
@@ -169,8 +170,8 @@ windowFree) in another coordinate. DGB (5.2) makes this split a law for polynomi
 | 37-i(ii) | the unit image in F_p* x F_q* jointly | row 7: the congruence part of OLE, jointly |
 | 37-ii | the size part through the shared mu | row 7: the size part of OLE |
 | 38-ii, 38-iii, 39-ii, 40-ii | fibres, pencils, planes at level 2 | row 1 only |
-| 41-i | cyclotomic window points | row 1: the structured lattice points WCV does not see |
-| 42-ii | the least double-tooth base of a zone column | row 2: the base exists (2.1); its form in (o, f) is open |
+| 41-i | cyclotomic window points | run since (COMPUTED by the manager, S170 record): struck; see section 11 |
+| 42-ii | the least double-tooth base of a zone column | run since (COMPUTED by the manager, S170 record): struck; see section 11 |
 | 43-i(i) | the OLE enumeration | not run (brief); cannot fail as written (record point 5) |
 
 ## 5. New ideas, each with its goal test first
@@ -189,13 +190,18 @@ column must be given).
 
 Result [`session169b.py` part 1]:
 
-| k | twin columns of level >= k below F_k^3 | expected per base, two divisibilities | hits over n <= 200 | expected | expected per base, one divisibility | hits | expected |
-|---|---|---|---|---|---|---|---|
-| 1 | 38 | 0.06234 | 15 | 12.47 | 1.3411 | 242 | 268.2 |
-| 2 | 188 | 0.01749 | 3 | 3.50 | 0.8689 | 175 | 173.8 |
-| 3 | 1043 | 0.00353 | 1 | 0.71 | 0.5827 | 110 | 116.5 |
-| 4 | 5960 | 0.00024 | 0 | 0.05 | 0.2769 | 58 | 55.4 |
-| 5 | 39028 | 0.00015 | 0 | 0.03 | 0.2603 | 46 | 52.1 |
+| k | twin columns of level >= k below F_k^3 | expected per base, two divisibilities | hits over n <= 200 | expected | expected per base, one divisibility | leg events | expected events | (columns with an event; with two) |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 38 | 0.06234 | 15 | 12.47 | 1.3411 | 270 | 268.2 | (242; 28) |
+| 2 | 188 | 0.01749 | 3 | 3.50 | 0.8689 | 183 | 173.8 | (175; 8) |
+| 3 | 1043 | 0.00353 | 1 | 0.71 | 0.5827 | 112 | 116.5 | (110; 2) |
+| 4 | 5960 | 0.00024 | 0 | 0.05 | 0.2769 | 58 | 55.4 | (58; 0) |
+| 5 | 39028 | 0.00015 | 0 | 0.03 | 0.2603 | 46 | 52.1 | (46; 0) |
+
+Corrected in S170 (record point 3 of the manager's check): the table first compared columns with at least one leg
+event (242, 175, 110, 58, 46; `session169b.py` line 93) against the expected number of events. The events are 270, 183,
+112, 58, 46 [COMPUTED, the manager's count, reproduced in `session170a.py` part 0]; the 28, 8, 2 columns with two events
+make the difference. The reading does not change: the events track the expectation at every k.
 
 [COMPUTED: Miller-Rabin bases 2, 3, 5, 7, exact below 3.2 * 10^9; the expectation is 2 * 9^k/(pq) per column for two
 divisibilities (3^k roots of T^k(x) = -+1 on each side) and 2 * 3^k/p + 2 * 3^k/q for one.] The hits at k = 1 are 13 at
@@ -327,8 +333,9 @@ What it decides, written first: whether a local obstruction can refute OLE at th
 the equation forces u = 2/pi mod (rho); it is solvable at that prime exactly when 2/pi mod rho lies in the image of the
 units in F_q*. If the cyclotomic units already map onto F_q* (index 1), no prime pair is obstructed there.
 
-Result [`session169c.py`; COMPUTED]: index 1 at all ten prime members of the six columns (2969, 2971, 128519, 128521;
-1259389, 3776867, 3776869; 12991751, 12991753, 1592621, 1592623); 1259387 = 971 * 1297 is a tooth. The congruence part
+Result [`session169c.py`; COMPUTED]: index 1 at all eleven prime members of the six columns (2969, 2971, 128519, 128521;
+1259389, 3776867, 3776869; 12991751, 12991753, 1592621, 1592623; "ten" corrected in S170); 1259387 = 971 * 1297 is a
+tooth, and the row of `session169c_out.txt` that gives it an index is struck (the order test assumes a prime). The congruence part
 cannot obstruct OLE at any of the six. At levels 1 and 2 overall [`session169b.py` part 2]:
 - L = 1, the 38 twin columns of level >= 1 below 4913: index 1 at 65 of 76 members; index 2 at 197, 521, 2789, 3257,
   3529, 4157, 4337, 4789; 3 at 2341, 4483; 6 at 2269.
@@ -400,7 +407,7 @@ objects.
 | MIR | the right-deep set at v is the reflection of the left-deep set; aligned = L_v cap (-L_v) | PROVED from `deep_natAbs` |
 | DGB | a polynomial all of whose value prime divisors are deep at v has every irreducible factor of degree divisible by 3^v | WRITTEN (Bauer) |
 | FBD | at one fixed base the expected number of double-tooth levels converges (about 0.59/k^2) | HEURISTIC; COMPUTED k = 1..5 over n <= 200 |
-| UQ6 | the cyclotomic units map onto F_m* at the ten prime members of the six OLE columns | COMPUTED |
+| UQ6 | the cyclotomic units map onto F_m* at the eleven prime members of the six OLE columns | COMPUTED |
 | cone | columns of A_1 below 10^3..10^7: 13, 43, 113-114, 292-293, 720-726; own level 17, 27, 31, 39-40, 36 | MEASURED (lower bounds beyond 10^4) |
 | OLE | as in S168 | OPEN; the test of S168 8.5 not run (it cannot fail as written); a test that can fail: 7.4 |
 | OLE2 | OLE at 2970 and 128520 by the complete two-unit solution | OPEN; test pre-registered (7.5) |
@@ -417,3 +424,40 @@ objects.
   `session169c.py`, `session169c_out.txt`.
 - Record points applied in `session168.md` (row 5(e), sections 6, 8.4, 8.5, 9, 10, new section 12), `unstick_S.md`
   section 43 and new section 44, `line_S_construction.md`, `STATE.md`, `TREE.md`.
+
+## 11. Record (S170): the manager's check of S169
+
+**Checked independently by the manager** (own script):
+- S169 committed and pushed (19cdbca). No kernel file was written; `proofs/` unchanged, so no rebuild and no audit.
+- DTA, OLD and MIR read as consequences of the kernel names cited; DGB read as written (Bauer).
+- The least bases 29 (y = 3, L = 1), 168 (y = 18, L = 2), 97165 (y = 495), 85438609 (y = 21420) and 8063391322
+  (y = 2165292, L = 4), with both factorizations exact, and root counts 3, 9, 9, 9, 81.
+- FBD: twin columns 38, 188, 1043, 5960, 39028 at k = 1..5; two-divisibility hits 15, 3, 1, 0, 0 against 12.47, 3.50,
+  0.71, 0.05, 0.03.
+- The unit index: index 1 at every prime member of the six OLE columns; at L = 1, 76 members, index 1 at 65 and the
+  other 11 exactly the list of 7.3; at L = 2, 376 members, index 1 at 375, and 106541 has index 2.
+
+**Not checked by the manager:** the cone counts in my coordinates (the same 19 own-level columns as the manager's); the
+model sums beyond the two limits; the scripts line by line; DGB beyond reading.
+
+**Corrections applied here:**
+1. The prime members of the six OLE columns are eleven, not ten (sections 0, 7.3 and 9 corrected). The row of
+   `session169c_out.txt` giving the composite 1259387 = 971 * 1297 an index is struck (marked in the file).
+2. Section 5.1: the one-divisibility column compared columns with an event against expected events; corrected to events
+   (270, 183, 112, 58, 46); the difference is the 28, 8, 2 columns with two events; the reading does not change.
+3. Section 2.3: "18 columns" corrected to 19 (8 + 5 + 5 + 1).
+4. Two items of the never-run list were run by the manager (COMPUTED by the manager) and are struck:
+   - 42-ii (the least K108 base of a twin column, read against (o, f)). For every twin column of level >= v below
+     F_v^3, r = n * 9^v / (36y^2 - 1); a random residue gives Exp(1) (mean 1, median 0.693). v = 2: 188 columns, mean
+     0.957, median 0.663; v = 3: 1043, mean 1.015, median 0.708; v = 4: 5960, mean 1.016, median 0.711. Kolmogorov
+     distance from Exp(1): 0.067, 0.021, 0.011, against 5% lines 0.099, 0.042, 0.018. The least base sits where a
+     random residue would; no form in the size was found.
+   - 41-i (fixed cyclotomic shapes). Z = c0 + sum_{k=1..3} c_k 2cos(k phi), c0 in -3..3, c1, c2, c3 in -2..2 (875
+     shapes), levels 1..5. 26 shapes have both norms a power of 3 at every level (no prime member). The other 834 grow
+     at the rate of the larger Mahler measure of 1 -+ G (median difference 0.0034); the slowest rate is 0.340 per
+     conjugate, against the band's allowance 3 ln F_v / 3^v of 0.229 at v = 4 and 0.090 at v = 5. Shapes with both
+     norms below F_v^3: 32 at v = 3, 0 at v = 4, 0 at v = 5. Points of A_v among them: 24 at v = 1 (column 18), 2 at
+     v = 2 (the tooth column 5778), 0 at v = 3, 4, 5. The box is small: higher degree or larger coefficients are not
+     covered.
+5. OLE2 is not the target of S170. It stays OPEN with its test not run; in S170 it enters only as one object of the
+   table (its equation in prime generators).

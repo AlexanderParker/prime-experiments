@@ -415,9 +415,25 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
     hits over n <= 200 at k = 1..5].
   - The A_1 cone: 13, 43, 113, 292, 720 columns below 10^3..10^7; 17, 27, 31, 39, 36 at the own level, L = 1..5;
     8, 5, 5, 1 all-deep at the own level, L = 2..5 [MEASURED, manager and S169].
-  - The cyclotomic units map onto F_m* at the ten prime members of the six open OLE columns [COMPUTED, S169].
-  - Next: OLE2, OLE at 2970 and 128520 by the complete solution of the two-unit equation u pi + u' rho = 2 in
-    Q(zeta_27)^+ [OPEN; test pre-registered, S169 section 7.5].
+  - The cyclotomic units map onto F_m* at the eleven prime members of the six open OLE columns [COMPUTED, S169;
+    eleven, not ten, by the S170 record].
+  - OLE2, OLE at 2970 and 128520 by the complete solution of the two-unit equation u pi + u' rho = 2 in
+    Q(zeta_27)^+ [OPEN; test pre-registered, S169 section 7.5, not run].
+- What tells a prime member from a two-prime tooth member (S170).
+  - A gear a N + e (e = +-1) strikes the member N w + s iff w = s e a mod (a N + e): its strikes are the walks from the
+    window column a and its mirror -a [PROVED, K112 `gear_strike`]. Every composite all-deep member below F^3 is struck
+    so, by a tooth gear a N +- 1 with a <= A_L ~ sqrt(N_L) [PROVED, K112 `band_gear_P`, `band_gear_M`]. The tooth gears
+    G_L number 4, 7, 11, 14, 21 at L = 1..5.
+  - An object built from depth and from the gears below F_L or not deep at L is constant on the own-level all-deep
+    columns below F^3 [PROVED, S170 4.1, C40].
+  - Root counts, edge counts and DTA class counts are 3^(k omega(m)): they miss the square teeth [PROVED, S170 4.2].
+    B in base N_L sees only the teeth with both factors = +1 mod N_L [PROVED, S170 4.3].
+  - The strike mass of G_L is at most 4(1 + ln A_L)/(N_L - 1), summable over L [PROVED, S170, TSC, C41]. The tooth
+    share of the own-level aligned band columns is about 1.3 * 3^-L [MEASURED, L = 1..5].
+  - Only the square condition (the factorization) and the certificate through the factored 6y separate, 0 exceptions on
+    the 19 core and 891 hold-out columns; both decide a given column and produce none [COMPUTED, S170].
+  - Next: ZLO(L), every zone segment 1 <= o <= N_L/8 holds an own-level aligned column, at L = 3, 4, 5 [OPEN; test
+    pre-registered, S170 section 7.3].
 
 ## 14. The constraints any law on the split must respect
 
@@ -461,6 +477,9 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
 | C36 | The T-tower column of level j lies below F_j^3 only at j = 1 (X <= 15) and j = 2 (X = 3); the S-tower only at j = 1 (m <= 11) and j = 2 (m = 2); from level 3 both are at least (6 * 3^j)^3 | `tc_27`, `tower_cube`, `cube_floor_lt`, `band_tower`, `sc_ge`, `sc_27`, `twist_cube`, `band_twist`, LineSK111TowerBand | not take a tower column of level >= 3 as a band column of its level; a producer of bandOpen must supply depth at d with size below F_d^3, which the norm forms of degree 3^d on the record do not (S168: the A_1 cone fits the size only at its own level, with depth at level 1) |
 | C37 | A polynomial whose value prime divisors are all deep at v has every irreducible factor of degree divisible by 3^v (DGB, S169) | written (Bauer: the degree-1 primes of Q(alpha) lie among the split primes of K_v, so K_v is in Q(alpha)); the towers T^v(6n) -+ 1 are the least case | not take a polynomial family of degree below 3^v as a producer of depth at v; a polynomial producer of degree 3^v has size of order t^(3^v) and leaves the band (C36) |
 | C38 | Every all-deep column of level L has a base n with T^L(6n) - 1 = (6y - 1)(1 + (6y + 1) j) and T^L(6n) + 1 = (6y + 1)(1 + (6y - 1) j), one j (DTA, S169) | `aligned_iff_deep` (K94), `tooth_glue_iff` (K108), `iter_modEq` | not count the base carrying both members as a coupling beyond depth; the coupling is the primality of both members |
+| C39 | A gear a N + e (e = +-1) divides N w + s iff it divides w - s e a: its strikes are the walks from the window column a and its mirror -a; every composite all-deep member below F^3 is struck so by a tooth gear with a <= A_L ~ sqrt(N_L) (GMS, S170) | `gear_coprime`, `gear_strike`, `toothP_gear`, `toothM_gear`, `band_gear_P`, `band_gear_M`, LineSK112GearMirror | not separate a prime member from a tooth member without reading the strikes of the tooth gears G_L; every object that separates on the record (the square condition, the certificate through 6y) reads them from the member given and produces no column |
+| C40 | An object built from depth at L and from the strikes of gears below F_L or not deep at L is constant on the own-level all-deep columns below F^3; depth at any other level is blind too (CLS, S170) | written from `deep_two` (K110) and the definition of depth | not offer depth, alignment, the mirror, the DTA base, the towers' depth or a sieve of the non-deep gears as a separation of twin from tooth columns |
+| C41 | The strike mass of the tooth gears is at most 4(1 + ln A_L)/(N_L - 1), summable over L; the tooth share of own-level aligned band columns is about 1.3 * 3^-L (TSC PROVED, TSH MEASURED at L = 1..5, S170) | written (sum over a <= A_L of 4/(a N - 1)) | not treat the teeth as a growing share of the aligned band set; the open part is the aligned column, not the teeth |
 
 ## 15. The shape of a law, and the missing object
 
@@ -767,3 +786,9 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   (own-level depth is primality or a two-prime tooth), MIR (the aligned set is L cap (-L)), DGB (polynomial producers
   of depth at v have degree divisible by 3^v; C37), FBD converges. No new coupling object passes. OLE's test of 8.5
   cannot fail as written; the unit index is 1 at the six columns. Next: OLE2 (the two-unit equation at L = 2).
+- Session 170: K112 `LineSK112GearMirror` (GMS: a gear a N + e strikes at the mirror offsets +-a of its own column; every
+  band tooth carries such a gear). Twenty objects tested for telling a prime member from a two-prime tooth member on the
+  19 core and 891 hold-out columns: the square condition and the certificate through 6y separate (0 exceptions) and
+  decide only; root, edge and class counts see omega (miss square teeth); B, fixed witnesses and strips are partial;
+  depth, towers, A_v points, the unit index are blind (CLS, C40). The tooth side converges (TSC, C41). None passes.
+  Next: ZLO (ZAL at the own level by segment, L = 3, 4, 5).

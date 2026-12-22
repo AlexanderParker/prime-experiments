@@ -1,0 +1,45 @@
+﻿Goal tests, levels 1..5. Own level: v_3(y) = L exactly (3 not | w). Band: 6y + 1 >= F^2 and 6y + 1 < F^3.
+A member m < F^3 is all-deep at L iff m is prime, or m = d * (m/d) with d in G_L and m/d prime (or d^2 = m).
+
+L = 1: N = 18; G_L (4 gears, a <= 3): 17, 19, 37, 53
+   strike mass sum 2/d over G_L = 0.31470; bound 4(1 + ln A)/(N - 1) = 0.49379
+   own-level band columns: aligned 31, twin 21, tooth 10 (square teeth 2); tooth share 0.3226; 3^-L = 0.3333; share * 3^L = 0.968
+   tooth members by striking gear (the smaller factor): 17: 3, 19: 5, 37: 2, 53: 1
+   mirror-offset law on the tooth members: 11 hold, 0 fail
+   tooth set in the band: 87 of 257 values of w (0.3385); own level 58 of 172 (0.3372)
+
+L = 2: N = 54; G_L (7 gears, a <= 7): 53, 107, 109, 163, 269, 271, 379
+   strike mass sum 2/d over G_L = 0.10714; bound 4(1 + ln A)/(N - 1) = 0.22233
+   own-level band columns: aligned 143, twin 124, tooth 19 (square teeth 1); tooth share 0.1329; 3^-L = 0.1111; share * 3^L = 1.196
+   tooth members by striking gear (the smaller factor): 53: 8, 107: 3, 109: 6, 163: 3, 269: 1
+   mirror-offset law on the tooth members: 21 hold, 0 fail
+   tooth set in the band: 415 of 2705 values of w (0.1534); own level 276 of 1804 (0.1530)
+
+L = 3: N = 162; G_L (11 gears, a <= 11): 163, 487, 647, 809, 811, 971, 1297, 1459, 1619, 1621, 1783
+   strike mass sum 2/d over G_L = 0.03297; bound 4(1 + ln A)/(N - 1) = 0.08442
+   own-level band columns: aligned 732, twin 696, tooth 36 (square teeth 4); tooth share 0.0492; 3^-L = 0.0370; share * 3^L = 1.328
+   tooth members by striking gear (the smaller factor): 163: 14, 487: 3, 647: 4, 809: 2, 811: 2, 971: 5, 1297: 2, 1459: 1, 1619: 2, 1783: 1
+   mirror-offset law on the tooth members: 36 hold, 0 fail
+   tooth set in the band: 1644 of 25601 values of w (0.0642); own level 1098 of 17068 (0.0643)
+
+L = 4: N = 486; G_L (14 gears, a <= 20): 487, 971, 1459, 2917, 3889, 4373, 4861, 5347, 6317, 6803, 8263, 8747, 9719, 9721
+   strike mass sum 2/d over G_L = 0.01147; bound 4(1 + ln A)/(N - 1) = 0.03295
+   own-level band columns: aligned 3969, twin 3905, tooth 64 (square teeth 1); tooth share 0.0161; 3^-L = 0.0123; share * 3^L = 1.306
+   tooth members by striking gear (the smaller factor): 487: 21, 971: 9, 1459: 9, 2917: 6, 3889: 5, 4373: 3, 4861: 2, 5347: 2, 6317: 3, 6803: 3, 9721: 1
+   mirror-offset law on the tooth members: 64 hold, 0 fail
+   tooth set in the band: 6098 of 234257 values of w (0.0260); own level 4067 of 156172 (0.0260)
+
+L = 5: N = 1458; G_L (21 gears, a <= 36): 1459, 2917, 4373, 8747, 13121, 17497, 20411, 21871, 23327, 27701, 32077, 33533, 36451, 37907, 39367, 40823, 42281, 42283, 45197, 51031, 52489
+   strike mass sum 2/d over G_L = 0.00390; bound 4(1 + ln A)/(N - 1) = 0.01258
+   own-level band columns: aligned 26195, twin 26052, tooth 143 (square teeth 2); tooth share 0.0055; 3^-L = 0.0041; share * 3^L = 1.327
+   tooth members by striking gear (the smaller factor): 1459: 48, 2917: 23, 4373: 23, 8747: 13, 13121: 7, 17497: 3, 20411: 4, 21871: 6, 23327: 4, 27701: 2, 32077: 1, 33533: 2, 36451: 1, 37907: 1, 39367: 2, 40823: 1, 42281: 2
+   mirror-offset law on the tooth members: 143 hold, 0 fail
+   tooth set in the band: 21572 of 2119937 values of w (0.0102); own level 14380 of 1413292 (0.0102)
+
+Summary:
+ L     N  |G|   A     mass    bound  aligned    twin  tooth  sq   share    3^-L  teeth/band(own)
+ 1    18    4   3  0.31470  0.49379       31      21     10   2  0.3226  0.3333          0.33721
+ 2    54    7   7  0.10714  0.22233      143     124     19   1  0.1329  0.1111          0.15299
+ 3   162   11  11  0.03297  0.08442      732     696     36   4  0.0492  0.0370          0.06433
+ 4   486   14  20  0.01147  0.03295     3969    3905     64   1  0.0161  0.0123          0.02604
+ 5  1458   21  36  0.00390  0.01258    26195   26052    143   2  0.0055  0.0041          0.01017

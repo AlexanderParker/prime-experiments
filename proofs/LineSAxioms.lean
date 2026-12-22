@@ -112,6 +112,7 @@ import LineSK108Glue
 import LineSK109Window
 import LineSK110Tooth
 import LineSK111TowerBand
+import LineSK112GearMirror
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1670,3 +1671,9 @@ import LineSK111TowerBand
 #print axioms LineS.sc_27
 #print axioms LineS.twist_cube
 #print axioms LineS.band_twist
+#print axioms LineS.gear_coprime
+#print axioms LineS.gear_strike
+#print axioms LineS.toothP_gear
+#print axioms LineS.toothM_gear
+#print axioms LineS.band_gear_P
+#print axioms LineS.band_gear_M

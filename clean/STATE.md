@@ -1,16 +1,16 @@
 # State
 
-Updated: 2026-12-22. Updated by each working session before it ends.
+Updated: 2026-12-23. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 169).
+**S** (worked on the owner's go; records in `work/S/`, latest session 170).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK111`, audited in
-  `proofs/LineSAxioms.lean`; the construction document with constraints C1 to C36.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK112`, audited in
+  `proofs/LineSAxioms.lean` (1455 lines, 0 sorryAx); the construction document with constraints C1 to C41.
 - bandOpen v (an aligned column of level v in (F_v^2, F_v^3) off the teeth): stands on kernel laws only (K110). It is
   exactly a twin column of level >= v with both members in the band (`band_open_iff`), and at unboundedly many v it
   gives twinUnb (`band_twin_unb`). bandOpen at unboundedly many v: OPEN, MEASURED at v = 1..5. TT and the band
@@ -20,8 +20,12 @@ Updated: 2026-12-22. Updated by each working session before it ends.
   only at its own level, where the depth sits at level 1.
 - The coupling of the two members (S169): one base carries both members of every all-deep column (DTA, from K94,
   K108); own-level depth is primality or a two-prime tooth (OLD, K110); polynomial producers of depth at v have degree
-  divisible by 3^v (DGB, written, C37). No new coupling object passes. Next statement: OLE2, OLE at 2970 and 128520 by
-  the complete solution of the two-unit equation (session 169 section 7.5).
+  divisible by 3^v (DGB, written, C37). No new coupling object passes. OLE2 (the complete two-unit solution at 2970 and
+  128520): OPEN, test not run.
+- Prime member against tooth member (S170): a gear a N + e strikes at the mirror offsets +-a of its own column (K112
+  GMS); only the tooth gears G_L strike the aligned band set. The square condition and the certificate through 6y
+  separate and decide only; depth and every producer on the record are blind (CLS, C40); the tooth side converges
+  (TSC, C41). None passes. Next statement: ZLO, ZAL at the own level by segment (session 170 section 7.3).
 - The converging statement (A_v has a twin window point at unboundedly many v): OPEN, with the goal test of S166
   against it as a generic expectation. Vol(W_v)/covol(O_v) <= e^-103.5 at v = 5 and tends to 0 (WCV, PROVED
   inequality), so from v = 5 on such points need a named structure of O_v. EW (=>) for every v: OPEN, same goal test.
@@ -1848,15 +1852,28 @@ now stands, the next test.)
   is in `session168.md` section 12, with the corrections applied in place (7-line count, the estimate 2.4 to 2.5, the
   child of OLE struck, the test of 8.5 not run, the shadow reworded, the cone count).
   - Gate of the manager's points 4, 6, 7 reproduced (`session169a.py`): least double-tooth bases 168, 97165, 362947,
-    934 and three own; 16 twin and 3 tooth columns of 19; the cone counts 13, 43, 113-114, 292-293, 720-726 and the 18
-    own-level all-deep columns identical.
+    934 and three own; 16 twin and 3 tooth columns of 19; the cone counts 13, 43, 113-114, 292-293, 720-726 and the 19
+    own-level all-deep columns identical (S170 record).
   - Coupling devices (eight) read together. Produced couplings have degree 3^v (DGB) or are automatic (DTA) or composite;
     diverging couplings (slot, edges, mirror) are the open statement in another coordinate.
   - Ideas with goal tests: FBD converges (about 0.59/k^2 per base; 15, 3, 1, 0, 0 hits at k = 1..5 over n <= 200);
     PRD gives DGB and no twins; MIR is bandOpen in the mirror coordinate. None selected.
-  - Unit index (the congruence part of the two-unit equation): 1 at the ten prime members of the six OLE columns; 65 of
+  - Unit index (the congruence part of the two-unit equation): 1 at the eleven prime members (S170 record) of the six OLE columns; 65 of
     76 members at L = 1, 375 of 376 at L = 2.
   - Next: OLE2, pre-registered in `session169.md` section 7.5. For 2970 and 128520, solve u pi + u' rho = 2 completely
     in the units of Q(zeta_27)^+ (rank 8) for each of the 9 prime pairs: Baker-Gyory bound, LLL reduction, complete
     enumeration. Predicted: a solution for both. Breaking instance: a column with no solution (then OLE is FALSE AS
     STATED there).
+- Session 170 (`work/S/session170.md`; `unstick_S.md` section 45). Kernel K112 `LineSK112GearMirror` (6 theorems,
+  audit 1455 lines, 0 sorryAx). Record: the manager's check of S169 is in `session169.md` section 11; eleven prime
+  members of the six OLE columns; one-divisibility events 270, 183, 112, 58, 46 (two-event columns 28, 8, 2), reading
+  unchanged; 19 columns; 41-i and 42-ii struck as run.
+  - Gate: hold-out 147 (128, 19) at L = 2 and 744 (708, 36) at L = 3 reproduced; square condition 0 exceptions.
+  - Twenty objects: SIGHTED square condition and certificate through 6y (0 exceptions, decide only); PARTIAL root, edge,
+    class counts (omega; miss 1 and 4 square teeth), B base N_L (misses 13 of 19, 21 of 36), B base 6, fixed witnesses
+    (4 tooth columns pass), strips (one-sided); BLIND depth, towers, A_v points, unit index, band sizes.
+  - Tooth gears: 4, 7, 11, 14, 21 at L = 1..5; strike mass 0.315, 0.107, 0.033, 0.0115, 0.0039 (bound summable);
+    tooth share 10/31, 19/143, 36/732, 64/3969, 143/26195, about 1.3 * 3^-L.
+  - Next: ZLO(L) at L = 3, 4, 5, pre-registered in `session170.md` section 7.3: list the own-level aligned columns in
+    every zone segment 1 <= o <= N/8. Predicted: no empty segment at L = 4, 5; at most 2 at L = 3. Breaking instance:
+    an empty segment at L = 4 or 5.

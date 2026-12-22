@@ -2342,6 +2342,12 @@
                                                                                                                                           (own-level depth is primality or a two-prime tooth), MIR (aligned = L cap (-L)), DGB (polynomial producers of depth
                                                                                                                                           at v have degree divisible by 3^v, written). FBD converges; no new coupling object passes. Next: OLE2 (OLE at 2970
                                                                                                                                           and 128520 by the complete two-unit solution), test pre-registered.
+                                                                                                                                        - S170, what tells a prime member from a two-prime tooth member (child of S169; `work/S/session170.md`). FACT for
+                                                                                                                                          the separation; OPEN for the producer. K112 `LineSK112GearMirror` PROVED (GMS): a gear a N + e strikes N w + s iff
+                                                                                                                                          w = s e a mod (a N + e), the walks from the window column a and its mirror -a; every band tooth carries such a gear.
+                                                                                                                                          Twenty objects on 19 core and 891 hold-out columns: square condition and certificate through 6y separate and decide
+                                                                                                                                          only; counts see omega; B, witnesses, strips partial; depth, towers, A_v points, unit index blind (CLS). The tooth
+                                                                                                                                          side converges (TSC). None passes. Next: ZLO (ZAL at the own level by segment, L = 3, 4, 5), test pre-registered.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3699,14 +3705,26 @@
     the shadow is reworded (own-level depth is primality or a two-prime tooth); the cone count replaces sqrt3^L.
   - Gate reproduced: least double-tooth bases 168, 97165, 362947, 934, plus 29, 85438609, 8063391322; 16 twin and 3
     tooth columns of 19; the cone 13, 43, 113-114, 292-293, 720-726 below 10^3..10^7, own level 17, 27, 31, 39-40, 36,
-    and the same 18 own-level all-deep columns as the manager.
+    and the same 19 own-level (S170 record) all-deep columns as the manager.
   - DTA, OLD, MIR PROVED from kernel names; DGB written (Bauer): polynomial producers of depth at v have degree
     divisible by 3^v (C37); C38 (the base for both members is automatic).
   - Ideas: FBD converges (about 0.59/k^2 per base; 15, 3, 1, 0, 0 hits against 12.47, 3.50, 0.71, 0.05, 0.03); PRD
     gives DGB and no twins; MIR is bandOpen in the mirror coordinate. None selected.
-  - The unit index is 1 at the ten prime members of the six OLE columns (65 of 76 members at L = 1, 375 of 376 at L = 2).
+  - The unit index is 1 at the eleven prime members (S170 record) of the six OLE columns (65 of 76 members at L = 1, 375 of 376 at L = 2).
   - Verdict: S169 FACT (the devices read together); the coupling stays OPEN. Next: OLE2, the complete solution of
     u pi + u' rho = 2 in Q(zeta_27)^+ at 2970 and 128520 (pre-registered in section 7.5).
+- 2026-12-23, session 170 (`work/S/session170.md`). What tells a prime member from a two-prime tooth member.
+  - Record: the manager's check of S169 in `session169.md` section 11; eleven prime members of the six OLE columns;
+    one-divisibility events 270, 183, 112, 58, 46 (two-event columns 28, 8, 2), reading unchanged; 19 columns; 41-i and
+    42-ii struck as run (manager).
+  - Gate: hold-out 147 (128 twin, 19 tooth) at L = 2 and 744 (708, 36) at L = 3 reproduced; square condition 0
+    exceptions at 1760 prime and 60 tooth members.
+  - K112 `LineSK112GearMirror` (6 theorems; audit 1455 lines, 0 sorryAx): GMS, a gear a N + e strikes at the mirror
+    offsets +-a of its own column; every composite all-deep member below F^3 is struck so.
+  - CLS, ROW, BDN, TSC PROVED (written); FWD written. Separating with 0 exceptions: the square condition and the
+    certificate through 6y, both decide only. Tooth share about 1.3 * 3^-L (10/31, 19/143, 36/732, 64/3969, 143/26195);
+    tooth gear strike mass 0.315, 0.107, 0.033, 0.0115, 0.0039, summable.
+  - Verdict: S170 FACT (the separation is the strikes of G_L); none passes. Next: ZLO, pre-registered in section 7.3.
 
 ## Law register
 
