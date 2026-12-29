@@ -217,6 +217,18 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   filled through the teeth of each column [KERNEL `cover_tooth`] and B is missed with all its proper factors in the
   tree [KERNEL `miss_factor`]. The covering route leaves t_k < B_k(n) at unboundedly many k (t_k the least twin
   column of level >= k); "t_k exists for every k" alone implies twinUnb.
+- The split of deepFree (S171). deepFree n holds iff (a) for every j a twin column y with 3^j | y, and (b') at
+  unboundedly many k the tree of m_k holds a twin column of level >= k whenever one exists [KERNEL `deep_iff`,
+  LineSK113DeepLine]. (a) alone gives twinUnb [KERNEL `line_twin`]. (a) does not depend on the base, so deepFree at
+  one base makes deepFree at any base its reach half alone [KERNEL `deep_transfer`]. bandOpen at unboundedly many v
+  gives (a) [KERNEL `band_line`], and then deepFree n iff reachHalf n at every base [KERNEL `band_deep`]. So the twin
+  content of every rung from levelFree n to deepFree n is (a); the tree adds only the reach half.
+- The side tree of a leg member L is the mirror walk of numbers: the closure of L's proper divisors under divisors
+  and the partner map psi(d) = d +- 2 across 6 col(d); one web per maximal divisor L/q [PROVED, S171, PW, WU]. Its
+  bound is carried by the fresh partners L/q +- 2, not by the leg's primes (SL2 FALSE AS STATED at every side with
+  Omega >= 3) and not by the split of L (SL1 FALSE AS STATED, (23, 2) side + first). Measured: B ln B / |R| in 0.355 to
+  0.483 at 17 trees; the web bound of a number d is about d^0.14 [MEASURED, S171]. (b) is OPEN; B_3 > t_3 at
+  n = 1, 2, 7 and B_4(1) >= 89319 > t_4 = 1620 [COMPUTED].
 - The detour (S146): deepSink n k holds iff the deep tree D_k(n) holds a twin column of level >= k, or a column of
   R_k(n) of level < k has a member with a divisor of class 0 in G_k = Z/3^k whose partner chain at level >= k reaches
   a twin column [WRITTEN, S146]. The return is forced at >= 3^k prime factors (Davenport) [WRITTEN]; the twin landing
@@ -432,8 +444,8 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
     share of the own-level aligned band columns is about 1.3 * 3^-L [MEASURED, L = 1..5].
   - Only the square condition (the factorization) and the certificate through the factored 6y separate, 0 exceptions on
     the 19 core and 891 hold-out columns; both decide a given column and produce none [COMPUTED, S170].
-  - Next: ZLO(L), every zone segment 1 <= o <= N_L/8 holds an own-level aligned column, at L = 3, 4, 5 [OPEN; test
-    pre-registered, S170 section 7.3].
+  - ZLO(L), every zone segment 1 <= o <= N_L/8 holds an own-level aligned column: COMPUTED, holds at L = 3, 4, 5
+    (manager, S171 record: 20, 60, 182 segments, 0 empty); OPEN at unboundedly many L.
 
 ## 14. The constraints any law on the split must respect
 
@@ -480,6 +492,8 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
 | C39 | A gear a N + e (e = +-1) divides N w + s iff it divides w - s e a: its strikes are the walks from the window column a and its mirror -a; every composite all-deep member below F^3 is struck so by a tooth gear with a <= A_L ~ sqrt(N_L) (GMS, S170) | `gear_coprime`, `gear_strike`, `toothP_gear`, `toothM_gear`, `band_gear_P`, `band_gear_M`, LineSK112GearMirror | not separate a prime member from a tooth member without reading the strikes of the tooth gears G_L; every object that separates on the record (the square condition, the certificate through 6y) reads them from the member given and produces no column |
 | C40 | An object built from depth at L and from the strikes of gears below F_L or not deep at L is constant on the own-level all-deep columns below F^3; depth at any other level is blind too (CLS, S170) | written from `deep_two` (K110) and the definition of depth | not offer depth, alignment, the mirror, the DTA base, the towers' depth or a sieve of the non-deep gears as a separation of twin from tooth columns |
 | C41 | The strike mass of the tooth gears is at most 4(1 + ln A_L)/(N_L - 1), summable over L; the tooth share of own-level aligned band columns is about 1.3 * 3^-L (TSC PROVED, TSH MEASURED at L = 1..5, S170) | written (sum over a <= A_L of 4/(a N - 1)) | not treat the teeth as a growing share of the aligned band set; the open part is the aligned column, not the teeth |
+| C42 | deepFree n iff (a) and (b'); (a) alone gives twinUnb; bandOpen at unboundedly many v gives (a) (S171) | `deep_iff`, `line_twin`, `deep_transfer`, `band_line`, `band_deep`, `cover_half`, LineSK113DeepLine | not count the reach of a tree, (b) or (b'), as twin content; a law aimed at the twin statement through the tree must supply (a) |
+| C43 | The side tree of a leg member is the closure of its proper divisors under divisors and psi(d) = d +- 2; its bound is carried by the fresh partners L/q +- 2 (S171, PW, WU; SL1 and SL2 FALSE AS STATED) | written from `step_iff_dvd`, `creach_div`, `creach_trans` (K66) | not read B(L) from the split of L alone; the bound is the splits of the partners d +- 2 at every node of the web, which is the coupling of the two members of one column |
 
 ## 15. The shape of a law, and the missing object
 
@@ -791,4 +805,9 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   19 core and 891 hold-out columns: the square condition and the certificate through 6y separate (0 exceptions) and
   decide only; root, edge and class counts see omega (miss square teeth); B, fixed witnesses and strips are partial;
   depth, towers, A_v points, the unit index are blind (CLS, C40). The tooth side converges (TSC, C41). None passes.
-  Next: ZLO (ZAL at the own level by segment, L = 3, 4, 5).
+  Next: ZLO (ZAL at the own level by segment, L = 3, 4, 5); run by the manager, holds at L = 3, 4, 5.
+- Session 171: K113 `LineSK113DeepLine` (deepFree n iff (a) and the reach half; (a) gives twinUnb; bandOpen unbounded
+  gives (a)). The side bound: the side tree is the mirror walk of numbers (PW); its bound is carried by the fresh
+  partners of the leg's maximal divisors; SL1 and SL2 FALSE AS STATED; SL3 and WB measured. (b): B_3 > t_3 at
+  n = 1, 2, 7, B_4(1) >= 89319. No law reads B from the split of L; the missing law is the split of d +- 2 given d.
+  Next: ZLO(6).

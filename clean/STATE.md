@@ -1,16 +1,16 @@
 # State
 
-Updated: 2026-12-23. Updated by each working session before it ends.
+Updated: 2026-12-29. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 170).
+**S** (worked on the owner's go; records in `work/S/`, latest session 171).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
   n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
   whose mirror slot is prime. One base suffices for the twin statement. OPEN.
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK112`, audited in
-  `proofs/LineSAxioms.lean` (1455 lines, 0 sorryAx); the construction document with constraints C1 to C41.
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK113`, audited in
+  `proofs/LineSAxioms.lean` (1464 lines, 0 sorryAx); the construction document with constraints C1 to C43.
 - bandOpen v (an aligned column of level v in (F_v^2, F_v^3) off the teeth): stands on kernel laws only (K110). It is
   exactly a twin column of level >= v with both members in the band (`band_open_iff`), and at unboundedly many v it
   gives twinUnb (`band_twin_unb`). bandOpen at unboundedly many v: OPEN, MEASURED at v = 1..5. TT and the band
@@ -25,7 +25,12 @@ Updated: 2026-12-23. Updated by each working session before it ends.
 - Prime member against tooth member (S170): a gear a N + e strikes at the mirror offsets +-a of its own column (K112
   GMS); only the tooth gears G_L strike the aligned band set. The square condition and the certificate through 6y
   separate and decide only; depth and every producer on the record are blind (CLS, C40); the tooth side converges
-  (TSC, C41). None passes. Next statement: ZLO, ZAL at the own level by segment (session 170 section 7.3).
+  (TSC, C41). None passes. ZLO(3), ZLO(4), ZLO(5): COMPUTED, holds (manager); ZLO at every L: OPEN.
+- The split of deepFree (S171, K113): deepFree n iff (a) twin columns in the class 0 mod 3^j for every j, and the reach
+  half (b'); (a) alone gives twinUnb; bandOpen at unboundedly many v gives (a). The tree's twin content is (a). The side
+  tree is the mirror walk of numbers (d -> d +- 2, then divisors); its bound is carried by the fresh partners L/q +- 2;
+  no law reads it from the split of L (SL1, SL2 FALSE AS STATED). (b): OPEN, B_3 > t_3 at n = 1, 2, 7,
+  B_4(1) >= 89319. Next statement: ZLO(6) (session 171 section 8).
 - The converging statement (A_v has a twin window point at unboundedly many v): OPEN, with the goal test of S166
   against it as a generic expectation. Vol(W_v)/covol(O_v) <= e^-103.5 at v = 5 and tends to 0 (WCV, PROVED
   inequality), so from v = 5 on such points need a named structure of O_v. EW (=>) for every v: OPEN, same goal test.
@@ -1877,3 +1882,13 @@ now stands, the next test.)
   - Next: ZLO(L) at L = 3, 4, 5, pre-registered in `session170.md` section 7.3: list the own-level aligned columns in
     every zone segment 1 <= o <= N/8. Predicted: no empty segment at L = 4, 5; at most 2 at L = 3. Breaking instance:
     an empty segment at L = 4 or 5.
+- Session 171 (`work/S/session171.md`; `unstick_S.md` section 46). Kernel K113 `LineSK113DeepLine` (9 theorems,
+  audit 1464 lines, 0 sorryAx). Record: the manager's check of S170 in `session170.md` section 11; ZLO(3..5) holds
+  (manager); the band endpoint convention.
+  - Gate in own code: 8 trees exact.
+  - The side tree: PW, WU PROVED; SL1 FALSE AS STATED (5 of 14 sides; 1978 of 4991 at level 1); SL2 FALSE AS STATED
+    (every gate side with Omega >= 3; 2531 of 2676 at level 1); SL3 0.355 to 0.483; web bound about d^0.14.
+  - (b): B_4 >= 89319, 80007, 89453 > t_4 = 1620 at n = 1, 2, 7 (bounded walks, lower bounds); K113: (b) carries no
+    twin content.
+  - Next: ZLO(6), pre-registered in `session171.md` section 8.2: the 546 zone segments at L = 6, each with an
+    own-level aligned column. Predicted: 0 empty, least count >= 10. Breaking instance: an empty segment.

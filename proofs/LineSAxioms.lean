@@ -113,6 +113,7 @@ import LineSK109Window
 import LineSK110Tooth
 import LineSK111TowerBand
 import LineSK112GearMirror
+import LineSK113DeepLine
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1677,3 +1678,12 @@ import LineSK112GearMirror
 #print axioms LineS.toothM_gear
 #print axioms LineS.band_gear_P
 #print axioms LineS.band_gear_M
+#print axioms LineS.deep_line
+#print axioms LineS.deep_half
+#print axioms LineS.half_deep
+#print axioms LineS.deep_iff
+#print axioms LineS.deep_transfer
+#print axioms LineS.cover_half
+#print axioms LineS.line_twin
+#print axioms LineS.band_line
+#print axioms LineS.band_deep

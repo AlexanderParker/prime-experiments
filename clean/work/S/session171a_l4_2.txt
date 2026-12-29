@@ -1,0 +1,7 @@
+# Session 171, level 4 at base 2 (session171a.py l4 2): bounded walk, smallest number first
+leg column m_4 = 24471147723503409130... (87 digits); t_4 = 1620
+caps: 900 s, 2500000 classes; numbers above 10^30 factored to the limit 1000000 only (a subset of R_4)
+walk complete: False; classes 2500001; 227 s; numbers with a capped factorization: 5
+lower bound: B_4(2) >= 80007; against t_4 = 1620: B_4 > t_4
+twin columns of level >= 4 below the lower bound: 1620, 3483, 4455, 5427, 7047, 9153, 9558, 10692, 11583, 13608, 15228, 17010, 18063, 18387, 18630, 21303, 23328, 26082, 28350, 29403, 29970, 30618, 34587, 35478, 38070, 38637, 41877, 43335, 44550, 44793, 46008, 47547, 48195, 58077, 59778, 60912, 64395, 65772, 66258, 66582, 69417, 69660, 71118, 71523, 77355, 78732
+first missed columns below 3000: 

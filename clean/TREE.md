@@ -2249,6 +2249,12 @@
                                                                                                 unboundedly many k; "t_k exists for every k" implies twinUnb. Record point (primes-ce, S146 brief): (a), t_k exists
                                                                                                 for every k, is the open statement restated (it gives twinUnb by itself); the filter rejects covering; (b), B_k(n)
                                                                                                 outgrows t_k, stays OPEN. The side-bound test is not run.
+                                                                                                - S171, the side bound of one leg member and statement (b) (child of S145; `work/S/session171.md`). FACT for the
+                                                                                                  side tree; OPEN for (b). PW: the side tree is the mirror walk of numbers (divisors and d -> d +- 2), one web per
+                                                                                                  maximal divisor. SL1 (top web) and SL2 (prime webs) FALSE AS STATED: the bound is carried by the fresh partners
+                                                                                                  L/q +- 2, not read from the split of L. Measured: B ln B / |R| 0.355 to 0.483; web bound about d^0.14. B_3 > t_3 at
+                                                                                                  n = 1, 2, 7; B_4(1) >= 89319. K113 `LineSK113DeepLine` PROVED: deepFree n iff (a) and the reach half; (a) gives
+                                                                                                  twinUnb; bandOpen unbounded gives (a). (b) carries no twin content. Next: ZLO(6), test pre-registered.
                                                                                               - S146, the detour (child of S144, sibling of S145; `work/S/session146.md`). OPEN.
                                                                                                 Stops: minimal zero-sum class sequences in G_k = Z/3^k (Law ZS). RZ: return through a class-0 divisor, forced at
                                                                                                 >= 3^k factors. Partner law of shortest walks (cwalk step). RT (direct return) FALSE AS STATED: n = 368 and 7 more
@@ -2347,7 +2353,7 @@
                                                                                                                                           w = s e a mod (a N + e), the walks from the window column a and its mirror -a; every band tooth carries such a gear.
                                                                                                                                           Twenty objects on 19 core and 891 hold-out columns: square condition and certificate through 6y separate and decide
                                                                                                                                           only; counts see omega; B, witnesses, strips partial; depth, towers, A_v points, unit index blind (CLS). The tooth
-                                                                                                                                          side converges (TSC). None passes. Next: ZLO (ZAL at the own level by segment, L = 3, 4, 5), test pre-registered.
+                                                                                                                                          side converges (TSC). None passes. Next: ZLO (ZAL at the own level by segment, L = 3, 4, 5), run by the manager: holds.
   - **T. The walk's termination.** "a landing place exists in (sqrt q, q] for every q". The
     walk's steps PROVED; landings MEASURED on every machine to 20000, 0 exceptions. OPEN.
     Two-tooth reading (R.9.0, session 18): the reduced form is the lander chain, law WL.
@@ -3725,6 +3731,17 @@
     certificate through 6y, both decide only. Tooth share about 1.3 * 3^-L (10/31, 19/143, 36/732, 64/3969, 143/26195);
     tooth gear strike mass 0.315, 0.107, 0.033, 0.0115, 0.0039, summable.
   - Verdict: S170 FACT (the separation is the strikes of G_L); none passes. Next: ZLO, pre-registered in section 7.3.
+- 2026-12-29, session 171 (`work/S/session171.md`). The side bound of one leg member, and statement (b).
+  - Record: the manager's check of S170 in `session170.md` section 11; ZLO(3..5) COMPUTED, holds (manager); the band
+    endpoint w = N - 2 explains the one-column differences; the manager's level-3 goal test of (b) is the gate.
+  - Gate in own code (a walk on numbers): 8 trees exact, including B_3 = 542, 327, 9956 at n = 1, 2, 7.
+  - PW, WU PROVED: the side tree is the closure of L's proper divisors under divisors and psi(d) = d +- 2. SL1 FALSE
+    AS STATED (5 of 14 sides; 1978 of 4991 at level 1), SL2 FALSE AS STATED (every side with Omega >= 3 at the gate;
+    2531 of 2676 at level 1). SL3 and WB MEASURED. B_4(1) >= 89319 > t_4 = 1620 (bounded walk).
+  - K113 `LineSK113DeepLine` (9 theorems; audit 1464 lines, 0 sorryAx): deep_iff, line_twin, deep_transfer,
+    band_line, band_deep, cover_half.
+  - Verdict: S171 FACT (the side tree; the split of deepFree); (b) OPEN with no twin content. Next: ZLO(6),
+    pre-registered in section 8.2.
 
 ## Law register
 

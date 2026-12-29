@@ -357,7 +357,7 @@ band's own-level aligned density [HEURISTIC; densities from `session170b_out.txt
 Segments at smaller o are longer and sit lower in the band, where the density is larger. The expectation per segment
 grows like N_L/(ln N_L)^2, so ZLO passes its goal test from L = 4 on (HEURISTIC), and it can fail at L = 3.
 
-### 7.3 The test, pre-registered (not run)
+### 7.3 The test, pre-registered (run by the manager after the session: holds at L = 3, 4, 5; section 11)
 
 - Statement tested: ZLO(3), ZLO(4), ZLO(5).
 - Method: for each segment 1 <= o <= N/8, list the own-level w in it with both members all-deep at L (Miller-Rabin
@@ -436,3 +436,30 @@ side does not need sighting there, if the producer lands in a zone. Candidates:
 - Record points applied in `session169.md` (sections 0, 2.3, 4, 5.1, 7.3, 9, new section 11) and
   `session169c_out.txt` (the composite's row struck); `unstick_S.md` sections 44 and 45; `line_S_construction.md`;
   `STATE.md`; `TREE.md`.
+
+## 11. Record (S171): the manager's check of S170
+
+- Checked independently by the manager:
+  - S170 and K112 committed and pushed (929c025);
+  - `LineSK112GearMirror.lean` rebuilt alone, olean written, exit 0, empty log;
+  - own axiom audit: `gear_coprime`, `gear_strike`, `toothP_gear`, `toothM_gear` on [propext, Quot.sound],
+    `band_gear_P` and `band_gear_M` adding Classical.choice, no sorryAx;
+  - the six statements read and their algebra checked by hand;
+  - `LineSAxioms.lean` rebuilt, 1455 lines, 0 sorryAx, 0 errors, identical to `session170_axioms.txt`;
+  - in the manager's own script: G_L, A_L = 3, 7, 11, 20, 36 and |G_L| = 4, 7, 11, 14, 21; M_L and the bounds; the
+    aligned, twin, tooth and square-tooth counts at L = 1..5; the ZLO goal-test inputs (segments 2, 6, 20, 60, 182;
+    expectations 3.39, 6.12, 13.47; P(empty) 0.0338, 0.00219, 1.41e-6); the hold-out counts at L = 2, 3.
+- Not checked: the class S proof (read only), BDN at 57 of 57, the four fixed-witness passes, the unit index at the 57
+  hold-out tooth members, the strip counts, the root-count law.
+- ZLO(3), ZLO(4), ZLO(5): COMPUTED by the manager, holds. Every segment 1 <= o <= N/8 holds an own-level aligned
+  column: L = 3, 20 segments, 0 empty, least count 2, 105 columns; L = 4, 60 segments, 0 empty, least count 2, 580
+  columns; L = 5, 182 segments, 0 empty, least count 7, 3410 columns. All are twin columns, as `zone_twin` (K110)
+  forces; that part checks the script. The prediction of 7.3 held at the three levels. ZLO at unboundedly many L:
+  OPEN.
+- Endpoint convention. The band of `session170b.py` is the w with F^2 <= N w + 1 < F^3. It includes w = N - 2, whose
+  right member is N(N - 2) + 1 = F^2 = (N - 1)^2, itself a tooth (a = b = 1, e = -1). The manager's band starts at
+  w = N - 1. So my own-level band counts (17068, 156172, 1413292) and tooth-set counts (87, 415, 1644, 6098, 21572)
+  each exceed the manager's by that one column. The aligned counts agree: the column w = N - 2 is not aligned at L = 1..5 [COMPUTED: the left
+  member 287 = 7 * 41, 2807 = 7 * 401, 235223 = 71 * 3313, 2122847 = 1321 * 1607 is not all-deep at L = 1, 2, 4, 5; at
+  L = 3 the right member is 161^2 = (7 * 23)^2]. No law or verdict changes.
+- The manager's goal test of statement (b) of session 145 section 8 at level 3 is recorded in `session171.md`.

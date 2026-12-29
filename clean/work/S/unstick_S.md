@@ -2266,8 +2266,10 @@ there; it converges (TSC) and is confined to the strips.
 - Idea 45-iii. Sighting without factoring (not selected: each candidate decides only).
   - (i) A witness set chosen against depth: witnesses whose order is prime to 3 at each deep factor.
   - (ii) The square condition read in the zones: in a zone it has no solution for any (o, f) (`tooth_strip`).
-- Next statement: ZLO(L) for L = 3, 4, 5, pre-registered in `session170.md` 7.3, not run. Breaking instance: an
-  empty segment at L = 4 or 5.
+- Next statement: ZLO(L) for L = 3, 4, 5, pre-registered in `session170.md` 7.3. Breaking instance: an empty segment
+  at L = 4 or 5. (S171 record: run by the manager, COMPUTED, holds: 20, 60, 182 segments, 0 empty, least counts 2, 2,
+  7; the twin side is `zone_twin`. ZLO at unboundedly many L: OPEN. The manager checked K112, the audit and the
+  goal-test numbers independently; `session170.md` section 11 has the list and the endpoint convention.)
 - Constraints:
   - C39 (new, GMS): on the aligned set of the band, a tooth is a strike of a gear of G_L at its mirror offset; no
     separation without reading these strikes;
@@ -2281,3 +2283,70 @@ there; it converges (TSC) and is confined to the strips.
 - Still never run: 21a; 23-ii(ii); 24-i(ii), 24-ii(ii); 25-ii; 26-ii(ii); 27-i(ii), 27-ii; 28-ii; 29-i, 29-ii; 30-i(i);
   31-ii; 32-i(ii), 32-ii; 33-i, 33-ii; 34-i(i), 34-ii; 37-i(ii), 37-ii; 38-ii, 38-iii; 39-ii; 40-ii; 43-i(i); 44-i(ii);
   44-iii(ii); 45-i, 45-ii, 45-iii(i).
+
+## 46. Session 171: the side bound of one leg member, and statement (b) (`session171.md`)
+
+**The object.** The side bound B(L): the least column the tree of the proper divisors of one leg member L misses, and
+through it (b), B_k(n) > t_k at unboundedly many k at one base.
+
+**The vectors used.**
+- The gate in own code (a walk on numbers): B_2(23) = 389, B_2(69) = 1536, B_1(23) = 2, B_1(34) = 10, and the four
+  level-3 rows, all exact.
+- PW and WU: the side tree as the closure of L's proper divisors under divisors and the partner map psi(d) = d +- 2;
+  one web per maximal divisor L/q.
+- SL1 (the top web carries B), SL2 (the prime webs carry B), SL3 (coverage size) at the 14 sides of the seven trees,
+  the four level-3 sides and the 4991 composite sides at level 1.
+- WB, the web bound against the size of its number (53 webs).
+- Level-4 bounded walks at n = 1, 2, 7 (subset walks, lower bounds).
+- K113 (`LineSK113DeepLine`): deepFree n iff (a) and the reach half (b'); (a) gives twinUnb; bandOpen unbounded gives (a).
+
+**What it found.**
+- PW (PROVED): the side tree is the mirror walk of numbers: step from d to its mirror psi(d) across 6 col(d), then
+  split. Twin pairs are its fixed ends. WU (PROVED): one web per maximal divisor.
+- SL2 FALSE AS STATED at every side with Omega >= 3 (12 of 12; 2531 of 2676 at level 1). The leg's primes step to
+  numbers of their own size; the maximal divisors L/q step to fresh numbers of the size of L/q, which carry the run.
+- SL1 FALSE AS STATED at 5 of 14 sides, 2 of 4 at level 3 and 1978 of 4991 at level 1, more often as omega grows. The
+  carrier is read from the split of the fresh partner L/q +- 2.
+- SL3 (MEASURED): B ln B / |R| in 0.355 to 0.483 at 17 trees and sides. WB (MEASURED): log B(W(d)) / log d is about
+  0.14 (31 webs, d of 16 to 29 digits).
+- (b) at level 3: B_3 > t_3 at n = 1, 2, 7. At level 4: B_4(1) >= 89319 > t_4 = 1620 (bounded walk); B_4(2) >= 80007,
+  B_4(7) >= 89453.
+- K113 (PROVED in the kernel; audit 1464 lines, 0 sorryAx): `deep_iff`, `line_twin`, `deep_transfer`, `band_line`,
+  `band_deep`, `cover_half`.
+
+**The reason it stops.** The split of L gives no law for B(L): the bound is set by the splits of the fresh partners
+L/q +- 2 and of every partner below them. Reading those splits from the split of L is reading the split of d +- 2 from
+the split of d: the coupling of the two members of one column, at every node of the web. And (b) carries no twin
+content: deepFree n iff (a) and (b'), and (a) alone gives twinUnb (K113). What the session leaves untouched: (a), twin
+columns in the class 0 mod 3^j, the open statement restated.
+
+**The shadow.** The open part is (a). The tree carries depth and reach; it does not supply the twin pair.
+- (a) The band: bandOpen at unboundedly many v gives (a) (`band_line`), so the zones of S170 are (a)'s coordinate.
+- (b) The fixed ends of the mirror walk: a twin column of level >= k is a column of level >= k where the walk stops
+  at both members. A deep prime p of a leg sits in a column of level >= k, and it is a fixed end iff p +- 2 is prime.
+- (c) The thin webs: a web is thin exactly when its fresh partners are prime. The low tail of WB is a detector of
+  prime partners, the inverse use of the tree.
+
+- Idea 46-i. ZLO(6) (selected as the next statement).
+  - (i) The 546 zone segments at L = 6, each with its own-level aligned columns (pre-registered, `session171.md` 8.2).
+  - (ii) The segments read against the strike classes +-N^-1 of the non-deep gears, if one is empty.
+- Idea 46-ii. The fixed ends of the leg's first layer.
+  - (i) For each level k <= 4 and base n <= 10, the prime factors p of both leg members with p +- 2 prime: the first-
+    layer deep ends, against the expectation c/k.
+  - (ii) The same read as a mirror alignment: p | T^k(6n) - 1 and p + 2 prime is a left-leg factor whose mirror is a
+    prime of the line, the owner's alignment at one prime.
+- Idea 46-iii. WB as a law (not selected: it is a rate, and (b) has no twin content).
+  - (i) The web exponent at fixed size classes of d, against a model of random splits.
+  - (ii) The thin webs: whether every web with log B / log d < 0.1 has a prime fresh partner at its top.
+- Next statement: ZLO(6), pre-registered in `session171.md` 8.2, not run. Breaking instance: an empty segment.
+- Constraints:
+  - C42 (new, K113): deepFree n iff (a) and (b'); (a) gives twinUnb. No law may count a tree's reach as twin content.
+  - C43 (new, PW, SL1, SL2): the side tree is the mirror walk of numbers, and its bound is set by the splits of the fresh
+    partners L/q +- 2, not by the split of L. No law may read B(L) from the split of L alone.
+  - C36 to C41; WCV at F^2 and F^3; DSO; ZAL; the section 12 filter.
+
+**Never run, updated:**
+- Struck: 45-i(i) (ZLO at L = 3, 4, 5, run by the manager; S171 record).
+- Still never run: 21a; 23-ii(ii); 24-i(ii), 24-ii(ii); 25-ii; 26-ii(ii); 27-i(ii), 27-ii; 28-ii; 29-i, 29-ii; 30-i(i);
+  31-ii; 32-i(ii), 32-ii; 33-i, 33-ii; 34-i(i), 34-ii; 37-i(ii), 37-ii; 38-ii, 38-iii; 39-ii; 40-ii; 43-i(i); 44-i(ii);
+  44-iii(ii); 45-i(ii), 45-ii, 45-iii(i); 46-i, 46-ii, 46-iii.
