@@ -14,7 +14,8 @@ B(L) of one leg member. Labels: PROVED (kernel or written proof), WRITTEN, COMPU
 - **The bound is carried by the partners of the leg's large divisors, not by the leg's primes (SL2 FALSE AS STATED at
   every side with Omega >= 3: 12 of 12 at the gate trees and level 3, 2531 of 2676 at level 1).** A prime p of the leg
   steps to p +- 2, a number of the size of p, and its web is small. The bound of the prime webs is 3 to 4343 against
-  B(L) = 13 to 32293. The maximal divisor L/q steps to L/q +- 2, a fresh number of the size of L/q, and that number's
+  B(L) = 13 to 32293; this range is the bound of the union of the webs W(q) over the primes q of L (the closure of the
+  set of L's primes), not of one prime's web (S172 record, section 12). The maximal divisor L/q steps to L/q +- 2, a fresh number of the size of L/q, and that number's
   split carries the run.
 - **Which maximal divisor carries it is not read from the split of L (SL1 FALSE AS STATED: 5 of 14 sides, 2 of 4 at
   level 3, 1978 of 4991 at level 1).** It is read from the split of the fresh partner L/q +- 2. At (1, 3) side -, the
@@ -356,3 +357,43 @@ ZLO(6): every zone segment 1 <= o <= N_6/8 = 546 at level 6 (N_6 = 4374; w in [o
   `session171_axioms.txt`.
 - `C:/dev/primes/proofs/LineSK113DeepLine.lean` (imports `LineSK112GearMirror`), olean written; `LineSAxioms.lean`
   gains its import and nine print lines.
+
+## 12. Record (S172): the manager's check of S171
+
+1. Checked independently by the manager (COMPUTED / PROVED, the manager's own runs):
+   - S171 and K113 are committed and pushed (8044b25).
+   - `LineSK113DeepLine.lean` rebuilt alone on one thread with its olean written: exit 0, empty log. The axiom audit
+     agrees: `deep_line`, `deep_half`, `half_deep`, `deep_iff`, `deep_transfer`, `cover_half` use [propext];
+     `line_twin`, `band_line`, `band_deep` use [propext, Classical.choice, Quot.sound]; no sorryAx. The nine statements
+     were read, with `twinUnb` and `sinkCol` printed.
+   - `LineSAxioms.lean` rebuilt: 1464 output lines, 0 sorryAx, 0 errors, 0 differences from `session171_axioms.txt`.
+   - With the `session145a.py` walk unchanged: (23, 2) side +: B(L) = 217; the web of L/109 has bound 193; the union of
+     the three webs W(L/q) is the side tree (2768 classes, bound 217). (1, 3) side -: B(L) = 146; the web of L/10853 has
+     bound 4 and the web of L/244781 bound 146; the union is the side tree (2050 classes).
+   - The endpoint factorizations at w = N - 2 for L = 1..5: right members 17^2, 53^2, 7^2 * 23^2, 5^2 * 97^2,
+     31^2 * 47^2 (each (N - 1)^2); left members 7 * 41, 7 * 401, 25919 (prime), 71 * 3313, 1321 * 1607.
+   - ZLO(6) sizes: 546 segments; largest member 1.046 * 10^10, below 1.1 * 10^10.
+   Not checked by the manager: SL3 and WB; the level-1 wide percentages; the level-4 bounds; the c/k first-layer
+   heuristic.
+2. The manager's goal test of the residue part of (b) (COMPUTED). At layers <= 2 of the walk, whether a small member
+   divides a leg divisor d or its partner d +- 2 depends only on the residue of d. The bound of the run reached by the
+   layers <= 1, 2, 3, 4, against B and the deepest layer of the tree:
+
+   | tree | layers <= 1 | <= 2 | <= 3 | <= 4 | B | deepest layer |
+   |---|---|---|---|---|---|---|
+   | (23, 2) | 1 | 3 | 14 | 28 | 389 | 13 |
+   | (69, 2) | 1 | 6 | 12 | 58 | 1536 | 14 |
+   | (1, 3) | 1 | 7 | 21 | 21 | 542 | 12 |
+   | (2, 3) | 1 | 1 | 7 | 10 | 327 | 13 |
+   | (7, 3) | 1 | 3 | 17 | 27 | 9956 | 19 |
+
+   The residue layers reach t_k (18 at k = 2, 135 at k = 3) at none of the five trees. The run comes from the composite
+   partners deep in the walk (C43). The residue route to (b) fails its goal test (COMPUTED, manager).
+3. The object behind "prime-web bounds 3 to 4343" (section 0 and the table of 4.1, column "prime webs B"): it is the
+   bound of the union of the webs W(q) over the primes q of L, computed as the closure of the set of L's primes
+   (`session171a.py`, `closure(primes)`). The closure of a set under divisors and psi is the union of the closures of
+   its elements, so this is the union of the per-prime webs. The manager's per-prime webs give bounds 1, 1, 24 at
+   (23, 2) side + (q = 109, 1621, 102682635161851) and 4, 4, 1 at (1, 3) side - (q = 10853, 244781, 176018980229);
+   the union bounds on file, 24 and 4, agree with both readings.
+4. ZLO(6) was not run in S172. It stays pre-registered and OPEN. It is an instance at one level: it decides no general
+   step, and a run at L = 6 would be a larger table of the same statement.

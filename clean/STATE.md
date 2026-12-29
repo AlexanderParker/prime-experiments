@@ -4,13 +4,15 @@ Updated: 2026-12-29. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 171).
+**S** (worked on the owner's go; records in `work/S/`, latest session 172).
 
-- Statement, the box of `work/S/line_S_construction.md` section 13: `levelFree n` for every base
-  n >= 1. The base is fixed and the level is free: every bound K has a level k >= K with a row
-  whose mirror slot is prime. One base suffices for the twin statement. OPEN.
+- Statement, the box of `work/S/line_S_construction.md` section 13 (since S172): `deepLine` (K113), for every j a
+  twin column y (1 - 6y and 1 + 6y prime) with 3^j | y. No base, no tree, no window; it gives twinUnb (`line_twin`).
+  OPEN; its goal test passes (S172: counts to 10^7 at j = 0..6 at 0.96 to 1.00 of the pair estimate). The old box
+  `levelFree n` and the chain to deepFree n are kept: each rung has deepLine as its twin content (`deep_iff`), with
+  reachHalf n beside the box as the reach question (no twin content, C42).
 - What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK113`, audited in
-  `proofs/LineSAxioms.lean` (1464 lines, 0 sorryAx); the construction document with constraints C1 to C43.
+  `proofs/LineSAxioms.lean` (1464 lines, 0 sorryAx); the construction document with constraints C1 to C44.
 - bandOpen v (an aligned column of level v in (F_v^2, F_v^3) off the teeth): stands on kernel laws only (K110). It is
   exactly a twin column of level >= v with both members in the band (`band_open_iff`), and at unboundedly many v it
   gives twinUnb (`band_twin_unb`). bandOpen at unboundedly many v: OPEN, MEASURED at v = 1..5. TT and the band
@@ -30,7 +32,12 @@ Updated: 2026-12-29. Updated by each working session before it ends.
   half (b'); (a) alone gives twinUnb; bandOpen at unboundedly many v gives (a). The tree's twin content is (a). The side
   tree is the mirror walk of numbers (d -> d +- 2, then divisors); its bound is carried by the fresh partners L/q +- 2;
   no law reads it from the split of L (SL1, SL2 FALSE AS STATED). (b): OPEN, B_3 > t_3 at n = 1, 2, 7,
-  B_4(1) >= 89319. Next statement: ZLO(6) (session 171 section 8).
+  B_4(1) >= 89319. ZLO(6): pre-registered, OPEN, an instance at one level (S172 record).
+- deepLine on the ray (S172): deepLine at level j is the twin statement on the ray y = 3^j w; each gear p >= 5 strikes it
+  at the mirror pair +-(6 * 3^j)^-1 mod p (C44, written). Below q^2 a ray column struck by no gear 5..q is twin
+  (`twin_iff_gears`), and the parity, sign margin, teeth and tree drop out. Next statement: RFW, at unboundedly many j a
+  gear range q with the ray machine's longest struck run J_j(q) below the ray window W_j(q) (OPEN; RFW => deepLine
+  written; goal test passed at q ~ 3^j ln^2 q; test T172 pre-registered, `session172.md` 5.4).
 - The converging statement (A_v has a twin window point at unboundedly many v): OPEN, with the goal test of S166
   against it as a generic expectation. Vol(W_v)/covol(O_v) <= e^-103.5 at v = 5 and tends to 0 (WCV, PROVED
   inequality), so from v = 5 on such points need a named structure of O_v. EW (=>) for every v: OPEN, same goal test.
@@ -1892,3 +1899,14 @@ now stands, the next test.)
     twin content.
   - Next: ZLO(6), pre-registered in `session171.md` section 8.2: the 546 zone segments at L = 6, each with an
     own-level aligned column. Predicted: 0 empty, least count >= 10. Breaking instance: an empty segment.
+- Session 172 (`work/S/session172.md`; `unstick_S.md` section 47). No kernel file. Record: the manager's check of S171
+  in `session171.md` section 12 (K113 rebuild and audit agree; residue route to (b) fails its goal test, COMPUTED;
+  "prime webs" is the union of W(q) over the primes of L; ZLO(6) an instance).
+  - The box is deepLine; `line_S_construction.md` section 13 rewritten, C44 added.
+  - Goal test of deepLine (`session172a.py`): twin columns of level >= j up to 10^7: 280557, 93304, 30942, 10367, 3417,
+    1139, 370 (j = 0..6), share 3^-j within 4%; t_1 .. t_6 recomputed, 0 differences; E_j(t_j) = 0.21 to 3.10.
+  - Unstick across R, Y, S: every line's stop is absent below the square of a free gear range on the ray; what is left
+    is the covering (line R's FW exception).
+  - Next: T172, pre-registered in `session172.md` section 5.4: the ray machine's longest struck run J_j(q) for j = 0, 1, 2
+    and q = 5..29 over full periods. Gate: J_0 = 1, 4, 6, 10, 17, 24, 33, 42. Predicted: |J_j - J| <= 0.25 J at
+    q = 11..29 (P1) and J_1(29) < 45 (P2). Breaking instance: a (j, q) outside the band, or J_1(29) >= 45.

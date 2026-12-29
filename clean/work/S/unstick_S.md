@@ -2339,6 +2339,11 @@ columns in the class 0 mod 3^j, the open statement restated.
   - (i) The web exponent at fixed size classes of d, against a model of random splits.
   - (ii) The thin webs: whether every web with log B / log d < 0.1 has a prime fresh partner at its top.
 - Next statement: ZLO(6), pre-registered in `session171.md` 8.2, not run. Breaking instance: an empty segment.
+  (S172 record: ZLO(6) not run, OPEN; it is an instance at one level and decides no general step. The manager checked
+  K113, the audit, the two carrier sides, the endpoint factorizations and the ZLO(6) sizes independently, and ran the
+  goal test of the residue part of (b): the layers <= 4 reach 28, 58, 21, 10, 27 at the five trees, below t_k at all
+  five, so the residue route to (b) fails (COMPUTED). "Prime webs" above is the union of W(q) over the primes of L.
+  `session171.md` section 12.)
 - Constraints:
   - C42 (new, K113): deepFree n iff (a) and (b'); (a) gives twinUnb. No law may count a tree's reach as twin content.
   - C43 (new, PW, SL1, SL2): the side tree is the mirror walk of numbers, and its bound is set by the splits of the fresh
@@ -2350,3 +2355,135 @@ columns in the class 0 mod 3^j, the open statement restated.
 - Still never run: 21a; 23-ii(ii); 24-i(ii), 24-ii(ii); 25-ii; 26-ii(ii); 27-i(ii), 27-ii; 28-ii; 29-i, 29-ii; 30-i(i);
   31-ii; 32-i(ii), 32-ii; 33-i, 33-ii; 34-i(i), 34-ii; 37-i(ii), 37-ii; 38-ii, 38-iii; 39-ii; 40-ii; 43-i(i); 44-i(ii);
   44-iii(ii); 45-i(ii), 45-ii, 45-iii(i); 46-i, 46-ii, 46-iii.
+
+## 47. Session 172: the unstick protocol on deepLine, across lines R, Y and S (`session172.md`)
+
+The box is deepLine (K113): for every j a twin column y with 3^j | y. Each line's stop is read on it. The common
+coordinate is the ray y = 3^j w: a gear p >= 5 strikes it at the mirror pair w = +-(6 * 3^j)^-1 mod p, the line's
+two-tooth machine with separation 3^-(j+1) in place of 3^-1 (C44, written).
+
+### 47.R Line R (`work/R1/skeleton.md` sections 4, 5; `session47.md`)
+
+**The object.** W: the rows 5..rung, each striking two classes, do not cover a segment of columns. On deepLine: the
+segment is the ray window {w : 6 * 3^j w -+ 1 in (q, q^2]} at a gear range q.
+
+**The vectors used.** The CRT brick (a squared vector is the phase vector of some origin, so a residue statement is a
+whole-family statement); the quotient profile and the separation depth SE; FW (the longest struck run J(q) against the
+window W(q), measured to q = 67) with JL, LC, the merge law and E4 (line F's one lemma outside its kernel).
+
+**The reason it stops, read on deepLine.** At a named origin (the stretch after g^2) the family statement is lost and
+a proof must separate the real vector by size, which no residue does. deepLine names no origin: 3^j is a unit mod every
+gear, so the ray of level j is the line's machine with the separations rescaled, and its window is position-free. The
+brick's stop does not apply (the owner's S47 correction, carried to the ray). What stops is the run bound itself:
+J_j(q) < W_j(q) is not proved at any growing range.
+
+**The shadow.** The longest struck run of the two-tooth machine with separation vector (3^-(j+1) mod p)_p, at a gear
+range q free of the level.
+
+- Idea 47-R-i. RFW, the ray form of FW, with q free (selected as the next statement).
+  - (i) J_1(q), J_2(q) over full periods at q = 5..29 against J(q) and W_j(q) (T172, `session172.md` 5.4); counts if
+    |J_j - J| <= 0.25 J and J_1(29) < 45.
+  - (ii) The run as a function of the separation vector: J_j(q) depends on j mod lcm of the orders of 9 mod p; tabulate
+    J_j(q) over one period of j at q <= 19 and read whether the line's separation (j = 0) is extremal; counts if one
+    separation class is always the longest.
+  - (iii) JL and the merge law (line F's `TwoTeeth.kill_spacing`, `MergeLaw.interior_gap_mod`) restated with the
+    separation 3^-(j+1); counts if the kill spacing law holds with 2u' replaced by the ray's offsets.
+- Idea 47-R-ii. One range per level (liminf, not every q).
+  - (i) deepLine needs J_j(q) < W_j(q) at one q per j: the statement liminf over q of J_j(q) / q^2 < 1/(6 * 3^j). Read
+    the cards' J(q) / q^2 (0.040 to 0.082 at q = 5..29, 0.048 and 0.047 at q = 61, 67) for its trend at j = 0; counts if it falls below 1/18 at a q on
+    the cards.
+  - (ii) The attainment identity F(M + q') = max(F_2(M), ...) read on the ray: a bound of J_j(q') by J_j(q) at the next
+    gear; counts if the increment law of the line holds on the ray at the six steps 11 -> 13 .. 29 -> 31.
+
+### 47.Y Line Y (`work/Y/session45.md`, "Where line Y stands")
+
+**The object.** The two-sided requirement: (S) both members free of the rows up to the cube root, and (P) lambda = -1
+at both. On deepLine: the members 6 * 3^j w -+ 1.
+
+**The vectors used.** VF and the digit polynomial (the parity B, right at primes, wrong where h is odd); P3 (a member
+free of the rows to its cube root is prime iff lambda = -1); CK, the certificate through the index 6k (N - 1 and N + 1
+tests); the Capelli tower (T1 polynomial level, T2 h = 0 at every level, FALSE at 2^32 + 1 and 6^8 + 1).
+
+**The reason it stops, read on deepLine.** Over the integers (P) has no formula, and CK decides a given column and
+produces none. On deepLine the index 6y = 6 * 3^j w carries 2 * 3^(j+1) factored for free: CK's factored part is the
+level, and below F_j^2 it alone certifies (K85, the window certificate). Above F_j^2 CK needs the factors of w. And (P)
+is needed only for members above the square of the sieve range: with the range q free and members below q^2, (S) alone
+decides (Omega = 1). So on deepLine line Y's stop is avoidable by the choice of q, and what is left is (S) on the ray:
+the covering.
+
+**The shadow.** (S) on the ray window at range q: the same object as 47.R's shadow.
+
+- Idea 47-Y-i. (S) only: the sieve to q on members below q^2.
+  - (i) RFW (as 47-R-i); counts as there.
+  - (ii) The certificate range grown by the smooth part of w: with F = 6 * 3^j * s, s the q-smooth part of w, every prime
+    factor of a member is +-1 mod F (CK with partial factorization), so members below F^2 are certified; count the
+    columns of level j whose smooth part makes F^2 exceed the member, at j <= 6; counts if they are a positive share.
+- Idea 47-Y-ii. The tower's depth as the class 0 mod 3^j (not selected).
+  - (i) The tower columns T^k(6n)/6 have own level v_3 + k - 1 (S168 OWN): they supply the class at every level, and
+    (T2) asks both members prime; read as a fixed-w ray across j its expected count converges (`session172.md` 7).
+  - (ii) Polynomial families of degree 3^j (DGB, C37) supply depth at j with size t^(3^j); read their members against
+    the ray window; counts if one family's members stay below q^2 at q ~ 3^j ln^2 q (it cannot at degree >= 3, C36).
+
+### 47.S Line S (S85 2.5, 2.6; S86 4.3; S169; S170; S171)
+
+**The object.** The twin pair on the ray, read through the line's devices: the sign margin (S85, S86), the coupling of
+the two members (S169), prime against tooth (S170), the splits of d and d +- 2 (S171).
+
+**The vectors used.** The identity 2T = |U| + sum sigma - 2 S2 on members in (c, c^3) and the sign statement mean_U
+sigma > 2 S2/|U| - 1 (S85); the carry, the comb law and the four steps of the log-Chowla argument, with the Elliott
+hypothesis not read (S86); the eight coupling devices, FBD, DGB, MIR (S169); twenty separating objects, GMS, CLS, TSC
+(S170); PW, WU, SL1-SL3, WB, K113 (S171).
+
+**The reason it stops, read on deepLine.**
+- S85/S86: the margin is 2T/|U|, so its positivity is the target. On members in (q, q^2) under the sieve to q,
+  S1 = S2 = 0 and T = |U|: the sign identity reduces to the covering, and the sign sum carries nothing there.
+- S169: every coupling whose count diverges is the primality of the second member. On the ray the coupling count is the
+  ray's twin count, which diverges at every j (`session172.md` 3.2); at a fixed w across j it converges.
+- S170: the sighted objects read the strikes of G_L and produce none. The teeth are the two-prime members of the band
+  (F^2, F^3) at the fixed range F_L; at a free range q with members below q^2 there are none.
+- S171: no law reads B from the split; (b) has no twin content (C42). deepLine has no tree; the coupling of d and
+  d + 2 (C43) is, at one gear, the ray's mirror pair: a gear strikes at most one member of a column.
+
+**The shadow.** The covering of the ray window, at a range q free of the level, by mirror pairs of teeth through the
+origin.
+
+- Idea 47-S-i. The mirror pairs through the origin (the owner's mirror walks, read on the ray).
+  - (i) Each gear's left walk w = c_p + p i and right walk w = -c_p + p i (c_p = (6 * 3^j)^-1 mod p) are reflections
+    through w = 0, so the struck set of the ray is symmetric about the origin column y = 0. The first open ray column is
+    t_j / 3^j (1, 2, 5, 20, 29, 32, 14, 12, 4, 105 at j = 1..10), and t_j / 3^j - 1 is the struck run from the origin;
+    tabulate, at j <= 6, which gear is the sole striker of each column of that run; counts if the run's strikers are the
+    gears with the smallest offsets c_p.
+  - (ii) The offset c_p as the least w with p | 6 * 3^j w -+ 1 (Bezout: c_p * 6 * 3^j = 1 + k p): the gears with small
+    offset are the factors of the first ray members; read the run from the origin as a least-excluded value over the
+    walks; counts if a closed form for the first open w follows from the offsets of the gears below sqrt(6 t_j).
+- Idea 47-S-ii. The sign margin on the ray at the cube-root range (not selected: the margin is T).
+  - (i) S85's table at q = 1009 restricted to the ray of j = 1, 2: |U_j|, T_j, S1_j, S2_j, mean sigma; counts if the
+    shares are 3^-j of the line's (no ray effect).
+  - (ii) The Elliott and log-Chowla statements for a progression of modulus 3^j at the column level: a reading of the
+    published hypotheses only; counts if they apply to members in a progression mod 6 * 3^j (they say nothing on T).
+- Idea 47-S-iii. The band route, ZLO at unboundedly many L (kept OPEN, not selected).
+  - (i) ZLO(6) (pre-registered, `session171.md` 8.2): an instance.
+  - (ii) The segments read against the strike classes +-N^-1 of the non-deep gears, if one is empty.
+
+### 47.W Read as a whole
+
+- The idea most lines point at: the covering of the ray window by the gears 5..q with q free of the level (47-R-i,
+  47-Y-i, 47-S-i's coordinate). Line R supplies its form (FW is residue-only and position-free), line Y says it needs
+  no parity (members below q^2), line S says the sign, tooth and tree objects drop out there. Selected: RFW.
+- The second: the mirror pairs through the origin (47-S-i), the same machine read from w = 0.
+- What deepLine adds over the boxes before it: windowFree fixes q = F_j and the band fixes F_j with members to F_j^3;
+  deepLine leaves q free. The goal test of RFW at q = F_j fails (worst-case run 1.5 to 28 times the window at
+  j = 1..10); at q ~ 3^j ln^2 q it passes.
+- Next statement: RFW, pre-registered in `session172.md` 5, with T172 (5.4). Breaking instances: |J_j(q) - J(q)| >
+  0.25 J(q) at some q = 11..29, j = 1, 2; or J_1(29) >= 45.
+- Constraints:
+  - C44 (new, written): deepLine at level j is the twin statement on the ray y = 3^j w; each gear p >= 5 strikes it at
+    the mirror pair +-(6 * 3^j)^-1 mod p; the ray depends on j only through 9^j mod p;
+  - C42, C43; C35 to C41 (band only); C17, C18, C20, C21, C23, C24, C26; the section 12 filter (RFW passes by P1).
+
+**Never run, updated:**
+- Struck: none run this session (goal tests only).
+- Still never run: 21a; 23-ii(ii); 24-i(ii), 24-ii(ii); 25-ii; 26-ii(ii); 27-i(ii), 27-ii; 28-ii; 29-i, 29-ii; 30-i(i);
+  31-ii; 32-i(ii), 32-ii; 33-i, 33-ii; 34-i(i), 34-ii; 37-i(ii), 37-ii; 38-ii, 38-iii; 39-ii; 40-ii; 43-i(i); 44-i(ii);
+  44-iii(ii); 45-i(ii), 45-ii, 45-iii(i); 46-i, 46-ii, 46-iii; 47-R-i, 47-R-ii, 47-Y-i(ii), 47-Y-ii, 47-S-i, 47-S-ii,
+  47-S-iii(ii).

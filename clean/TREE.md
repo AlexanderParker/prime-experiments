@@ -2254,7 +2254,13 @@
                                                                                                   maximal divisor. SL1 (top web) and SL2 (prime webs) FALSE AS STATED: the bound is carried by the fresh partners
                                                                                                   L/q +- 2, not read from the split of L. Measured: B ln B / |R| 0.355 to 0.483; web bound about d^0.14. B_3 > t_3 at
                                                                                                   n = 1, 2, 7; B_4(1) >= 89319. K113 `LineSK113DeepLine` PROVED: deepFree n iff (a) and the reach half; (a) gives
-                                                                                                  twinUnb; bandOpen unbounded gives (a). (b) carries no twin content. Next: ZLO(6), test pre-registered.
+                                                                                                  twinUnb; bandOpen unbounded gives (a). (b) carries no twin content. Next: ZLO(6), test pre-registered (an instance at
+                                                                                                  one level, S172 record).
+                                                                                                - S172, deepLine as the box (child of S171; `work/S/session172.md`). OPEN (deepLine); CANDIDATE (RFW, not yet shown).
+                                                                                                  deepLine (K113): for every j a twin column with 3^j | y; goal test passes (counts to 10^7 at j = 0..6, 0.96 to 1.00
+                                                                                                  of the pair estimate, share 3^-j). On the ray y = 3^j w each gear p >= 5 strikes the mirror pair +-(6 * 3^j)^-1
+                                                                                                  (C44). Unstick across R, Y, S: below the square of a free gear range the parity, sign margin, teeth and tree drop out;
+                                                                                                  the covering is left. Next: RFW (the ray form of FW: J_j(q) < W_j(q) at unboundedly many j), test T172 pre-registered.
                                                                                               - S146, the detour (child of S144, sibling of S145; `work/S/session146.md`). OPEN.
                                                                                                 Stops: minimal zero-sum class sequences in G_k = Z/3^k (Law ZS). RZ: return through a class-0 divisor, forced at
                                                                                                 >= 3^k factors. Partner law of shortest walks (cwalk step). RT (direct return) FALSE AS STATED: n = 368 and 7 more
@@ -3742,7 +3748,19 @@
     band_line, band_deep, cover_half.
   - Verdict: S171 FACT (the side tree; the split of deepFree); (b) OPEN with no twin content. Next: ZLO(6),
     pre-registered in section 8.2.
-
+- 2026-12-29, session 172 (`work/S/session172.md`). deepLine as the box, the unstick protocol on it, the next statement.
+  - Record: the manager's check of S171 in `session171.md` section 12 (K113 rebuild and audit agree, 0 differences; the
+    residue route to (b) fails its goal test, COMPUTED; "prime webs" is the union of W(q); ZLO(6) is an instance).
+  - The box: deepLine; `line_S_construction.md` section 13 rewritten with levelFree n and the chain kept, each with its
+    K113 relation, and reachHalf n beside the box. C44 added (the ray y = 3^j w and its mirror pairs, written).
+  - Goal test of deepLine: twin columns of level >= j up to 10^7 are 280557, 93304, 30942, 10367, 3417, 1139, 370 at
+    j = 0..6 (COMPUTED), 0.96 to 1.00 of the pair estimate with S = 7.920 (HEURISTIC); t_1 .. t_6 recomputed, 0
+    differences; E_j(t_j) = 0.21 to 3.10.
+  - Unstick (`unstick_S.md` section 47): line R's FW exception, line Y's (S) without (P) below q^2, and line S's
+    S1 = S2 = 0 point at one idea: the covering of the ray window with the gear range free of the level. At q = F_j the
+    worst-case run outgrows the window (1.5 to 28 times, fit), at q ~ 3^j ln^2 q it does not.
+  - Verdict: S172 OPEN (deepLine); RFW CANDIDATE, pre-registered with T172 (J_j(q), j = 0, 1, 2, q = 5..29; breaking
+    instances |J_j - J| > 0.25 J or J_1(29) >= 45). No kernel file.
 ## Law register
 
 - C1 (R.1.1, PROVED, kernel `GearColumnMutual.mutual_strike_list`). For primes 5 <= h < g:

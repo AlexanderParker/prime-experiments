@@ -163,6 +163,37 @@ An edge n -> n' is a larger twin base n' one of whose members q = 6n' -+ 1 is a 
 ## 13. The open statement
 
 +----------------------------------------------------------------------------------------------------------------+
+| OPEN (S172). deepLine: for every j >= 0 there is a column y such that                                           |
+|   1 - 6y and 1 + 6y are both prime, and 3^j divides y.                                                          |
+| (`deepLine`, [KERNEL `deepLine`, LineSK113DeepLine; `sinkCol`, LineSK96Sink]: twin columns in the class 0 mod   |
+| 3^j at every level j. No base, no tree, no window. deepLine => twinUnb [KERNEL `line_twin`].)                    |
++----------------------------------------------------------------------------------------------------------------+
+
+Beside the box, the reach question: reachHalf n, at unboundedly many k, if a twin column of level >= k exists then one
+lies in the tree of m_k [KERNEL `reachHalf`]. deepFree n iff deepLine and reachHalf n [KERNEL `deep_iff`]; given
+deepFree at one base, deepFree at any base is reachHalf there [KERNEL `deep_transfer`]. reachHalf has no twin content
+(C42).
+
+What the box asks that twinUnb does not: the class 0 mod 3^j at every j. twinUnb asks a twin column above every size;
+deepLine asks one with 3^j | y for every j, so the levels v_3(y) of the twin columns are unbounded (3-adically, the twin
+columns accumulate at the origin 0, from both sides by the mirror y -> -y). deepLine => twinUnb, since 3^j | y and y != 0
+give |y| >= 3^j [KERNEL `deep_size`, `nat_lt_three_pow`, `line_twin`]; the converse is not on the record. Kernel names
+the box uses: `deepLine`, `sinkCol`, `line_twin`, `deep_size`, `nat_lt_three_pow`; producer on the record: bandOpen at
+unboundedly many v [KERNEL `band_line`, `band_open_iff`]. Goal test (S172): twin columns of level >= j up to 10^7 are
+280557, 93304, 30942, 10367, 3417, 1139, 370 at j = 0..6, count / estimate 0.96 to 1.00, share 3^-j within 4%
+[COMPUTED count, HEURISTIC estimate]; deepLine is the generic expectation at every level.
+
+The ray (S172, C44). deepLine at level j is the line's twin statement on the ray y = 3^j w: each gear p >= 5 strikes it
+at the mirror pair w = +-(6 * 3^j)^-1 mod p, the line's two-tooth machine with separation 3^-(j+1) in place of 3^-1,
+depending on j only through 9^j mod p [WRITTEN]. Below the square of a gear range q, a ray column struck by no gear 5..q
+is a twin column [KERNEL `twin_iff_gears`, LineSK93Gears]; there the parity, the sign margin, the teeth and the tree drop
+out (S172 section 6). Next statement: RFW, at unboundedly many j some q with the longest struck run of the ray machine
+J_j(q) below the ray window W_j(q) [OPEN; RFW => deepLine WRITTEN; goal test passed at q ~ 3^j ln^2 q, HEURISTIC; test
+T172 pre-registered, `session172.md` 5.4].
+
+The old box (S122), kept with its relation to deepLine:
+
++----------------------------------------------------------------------------------------------------------------+
 | OPEN (S122). For every base n >= 1 and every bound K there are a level k >= K and a column y such that           |
 |   1 - 6y and 1 + 6y are both prime, and                                                                         |
 |   1 - 6y divides a leg Y_k - 1 or Y_k + 1 of the tower of n.                                                     |
@@ -170,6 +201,13 @@ An edge n -> n' is a larger twin base n' one of whose members q = 6n' -+ 1 is a 
 | twin statement.)                                                                                                 |
 +----------------------------------------------------------------------------------------------------------------+
 
+The chain below it, each rung with its K113 relation:
+- levelFree n => keepFree n [WRITTEN, S141] => deepFree n [WRITTEN, S144]; levelFree n => deepFree n [KERNEL
+  `level_deep`].
+- deepFree n <=> deepLine and reachHalf n [KERNEL `deep_iff`]; so deepFree n => deepLine [KERNEL `deep_line`], and each
+  rung from levelFree n to deepFree n has deepLine as its twin content.
+- deepFree n => highSink n [KERNEL `deep_high`] => twinUnb [KERNEL `high_twin`]; deepLine => twinUnb [KERNEL
+  `line_twin`]. highSink n and deepLine have no relation in the kernel beyond both giving twinUnb.
 The forms of the statement and how they relate (S122):
 - F1, `mirrorPrime n` for every n >= 1, is the box at every base [KERNEL `mirror_iff_level`, LineSK83Free]. It gives
   unbounded twin bases with no seed [KERNEL `mirror_unbounded`, LineSK83Free].
@@ -228,7 +266,9 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   bound is carried by the fresh partners L/q +- 2, not by the leg's primes (SL2 FALSE AS STATED at every side with
   Omega >= 3) and not by the split of L (SL1 FALSE AS STATED, (23, 2) side + first). Measured: B ln B / |R| in 0.355 to
   0.483 at 17 trees; the web bound of a number d is about d^0.14 [MEASURED, S171]. (b) is OPEN; B_3 > t_3 at
-  n = 1, 2, 7 and B_4(1) >= 89319 > t_4 = 1620 [COMPUTED].
+  n = 1, 2, 7 and B_4(1) >= 89319 > t_4 = 1620 [COMPUTED]. The residue route to (b) fails its goal test: the walk's
+  layers <= 4, where divisibility depends only on residues, reach 28, 58, 21, 10, 27 at five trees, below t_k at all five
+  [COMPUTED, manager, S172 record].
 - The detour (S146): deepSink n k holds iff the deep tree D_k(n) holds a twin column of level >= k, or a column of
   R_k(n) of level < k has a member with a divisor of class 0 in G_k = Z/3^k whose partner chain at level >= k reaches
   a twin column [WRITTEN, S146]. The return is forced at >= 3^k prime factors (Davenport) [WRITTEN]; the twin landing
@@ -494,6 +534,7 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
 | C41 | The strike mass of the tooth gears is at most 4(1 + ln A_L)/(N_L - 1), summable over L; the tooth share of own-level aligned band columns is about 1.3 * 3^-L (TSC PROVED, TSH MEASURED at L = 1..5, S170) | written (sum over a <= A_L of 4/(a N - 1)) | not treat the teeth as a growing share of the aligned band set; the open part is the aligned column, not the teeth |
 | C42 | deepFree n iff (a) and (b'); (a) alone gives twinUnb; bandOpen at unboundedly many v gives (a) (S171) | `deep_iff`, `line_twin`, `deep_transfer`, `band_line`, `band_deep`, `cover_half`, LineSK113DeepLine | not count the reach of a tree, (b) or (b'), as twin content; a law aimed at the twin statement through the tree must supply (a) |
 | C43 | The side tree of a leg member is the closure of its proper divisors under divisors and psi(d) = d +- 2; its bound is carried by the fresh partners L/q +- 2 (S171, PW, WU; SL1 and SL2 FALSE AS STATED) | written from `step_iff_dvd`, `creach_div`, `creach_trans` (K66) | not read B(L) from the split of L alone; the bound is the splits of the partners d +- 2 at every node of the web, which is the coupling of the two members of one column |
+| C44 | deepLine at level j is the twin statement on the ray y = 3^j w; each gear p >= 5 strikes the ray at the mirror pair w = +-(6 * 3^j)^-1 mod p (separation 3^-(j+1)), depending on j only through 9^j mod p; below q^2 a ray column struck by no gear 5..q is twin (S172) | written from `twin_iff_gears` (K93), `gear_strike` (K112), `deepLine` (K113) | read the separation 3^-(j+1) at each gear; the class 0 mod 3^j gives nothing to a gear >= 5; a worst-case covering bound at the level's own floor q = F_j fails its goal test (S172 5.3), so a covering route must leave q free |
 
 ## 15. The shape of a law, and the missing object
 
@@ -810,4 +851,8 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   gives (a)). The side bound: the side tree is the mirror walk of numbers (PW); its bound is carried by the fresh
   partners of the leg's maximal divisors; SL1 and SL2 FALSE AS STATED; SL3 and WB measured. (b): B_3 > t_3 at
   n = 1, 2, 7, B_4(1) >= 89319. No law reads B from the split of L; the missing law is the split of d +- 2 given d.
-  Next: ZLO(6).
+  Next: ZLO(6) (an instance at one level; it decides no general step, S172 record).
+- Session 172: deepLine (K113) is the box; levelFree n and the chain are kept with their K113 relations, reachHalf n
+  beside the box. Goal test of deepLine passes (counts to 10^7 at j = 0..6 against the pair estimate, 0.96 to 1.00; t_1 .. t_10
+  at 0.21 to 3.10 expected hits). The unstick protocol across R, Y and S points at the ray y = 3^j w with a free gear
+  range (C44). Next: RFW (the ray form of FW), pre-registered with test T172; ZLO(6) stays OPEN, an instance.
