@@ -2267,6 +2267,12 @@
                                                                                                     (K95). Offsets (1 + m p)/N_j, m = -p^-1 mod N_j; division map; fold = S75's law on the ray (C45). FOLD, ORUN
                                                                                                     restated; LIFT, HOME, COL fail their goal tests; ORB, ORL pass but excluded. Shadow: the carry (S75), seen at the
                                                                                                     origin as single two-prime teeth (8 at range 29, j <= 6). Next object: the teeth of the carry at the origin.
+                                                                                                    - S174, the cap (child of S173; `work/S/session174.md`). FACT (CAP, PROVED, K114 `cap`); goal tests of 48-i, 48-ii fail.
+                                                                                                      Record: the manager checked S173; the leg-prime law written strict. CAP: for M >= 361 and 0 < K < M^2 some gear p with
+                                                                                                      p^2 <= M does not divide K (`cap_four`: K >= (n + 1)^4, Bertrand halving). Lifts, home images and their compositions
+                                                                                                      certify nothing (`cap_lift`, `cap_le`, `cap_union`; C46). 48-i(i) restates the Bezout form; 48-i(ii) diverges at a
+                                                                                                      free range (Mertens); 48-ii(i) decided by K95 `meets_pm` (blocking); 48-ii(ii) by `cap_union`. Left: the residue run
+                                                                                                      (window), the class-controlled member, primality. Next object: the class-controlled member read against C46.
                                                                                               - S146, the detour (child of S144, sibling of S145; `work/S/session146.md`). OPEN.
                                                                                                 Stops: minimal zero-sum class sequences in G_k = Z/3^k (Law ZS). RZ: return through a class-0 divisor, forced at
                                                                                                 >= 3^k factors. Partner law of shortest walks (cwalk step). RT (direct return) FALSE AS STATED: n = 368 and 7 more
@@ -3779,6 +3785,17 @@
     excluded. C45 added.
   - Verdict: S173 FACT (the origin object); no candidate selected; shadow: the carry (S75). No kernel file. Next object:
     the teeth of the carry at the origin (`unstick_S.md` 48).
+- 2026-12-30, session 174 (`work/S/session174.md`). The goal tests of 48-i and 48-ii; the cap law CAP in the kernel.
+  - Record: the manager checked S173 independently (`session173.md` section 9); the leg-prime law is written with the
+    strict distance (C45).
+  - CAP (PROVED, K114 `LineSK114Cap`, 7 theorems, audit 1471 lines, 0 sorryAx): for M >= 361 and 0 < K < M^2 some gear
+    p with p^2 <= M does not divide K; the proof gives K >= (floor(sqrt M) + 1)^4 by Bertrand halving. Instances for
+    LIFT, HOME and their composition. Threshold exact (333 failing M in 25..360).
+  - Goal tests (`session174a.py`, levels 1..6): 48-i(i) the Bezout form restated; 48-i(ii) the carry mass diverges at
+    a free range (0.664 to 1.531 at q = 29); 48-ii(i) decided by K95 `meets_pm` (the forced gears block); 48-ii(ii)
+    decided by `cap_union`. All four fail. C46 added.
+  - Verdict: S174 FACT (CAP, a cap on the constructions through the origin; no rung). Kernel moved (K114). Next object:
+    the class-controlled member read against C46 (`unstick_S.md` 49).
 ## Law register
 
 - C1 (R.1.1, PROVED, kernel `GearColumnMutual.mutual_strike_list`). For primes 5 <= h < g:

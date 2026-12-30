@@ -201,6 +201,12 @@ HOME, COL), or are excluded by standing rules (ORB, the run-bound route; ORL, a 
 shadow they share is the carry, S75's stop: the gears between a construction's controlled set and the square root of
 the member. On the runs from the origin it is seen as single two-prime teeth.
 
+The cap (S174, C46). For M >= 361 and 0 < K < M^2 some gear p with p^2 <= M does not divide K [KERNEL `cap`,
+LineSK114Cap]. If every prime 5 <= p <= n divides K > 0 and n >= 19, then K >= (n + 1)^4 [KERNEL `cap_four`]. So the
+lift, the images of home and their composition certify no column with a member >= 361 [KERNEL `cap_lift`, `cap_le`,
+`cap_union`]. A statement through the origin controls the carry by a residue-avoiding run (the window, the run-bound
+route), by a class-controlled member, or by primality (restated). The goal tests of 48-i and 48-ii all fail.
+
 The old box (S122), kept with its relation to deepLine:
 
 +----------------------------------------------------------------------------------------------------------------+
@@ -545,7 +551,8 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
 | C42 | deepFree n iff (a) and (b'); (a) alone gives twinUnb; bandOpen at unboundedly many v gives (a) (S171) | `deep_iff`, `line_twin`, `deep_transfer`, `band_line`, `band_deep`, `cover_half`, LineSK113DeepLine | not count the reach of a tree, (b) or (b'), as twin content; a law aimed at the twin statement through the tree must supply (a) |
 | C43 | The side tree of a leg member is the closure of its proper divisors under divisors and psi(d) = d +- 2; its bound is carried by the fresh partners L/q +- 2 (S171, PW, WU; SL1 and SL2 FALSE AS STATED) | written from `step_iff_dvd`, `creach_div`, `creach_trans` (K66) | not read B(L) from the split of L alone; the bound is the splits of the partners d +- 2 at every node of the web, which is the coupling of the two members of one column |
 | C44 | deepLine at level j is the twin statement on the ray y = 3^j w; each gear p >= 5 strikes the ray at the mirror pair w = +-(6 * 3^j)^-1 mod p (separation 3^-(j+1)), depending on j only through 9^j mod p; below q^2 a ray column struck by no gear 5..q is twin (S172) | written from `twin_iff_gears` (K93), `gear_strike` (K112), `deepLine` (K113) | read the separation 3^-(j+1) at each gear; the class 0 mod 3^j gives nothing to a gear >= 5; a worst-case covering bound at the level's own floor q = F_j fails its goal test (S172 5.3), so a covering route must leave q free |
-| C45 | The origin object: on the u-line u = 6y every gear strikes u = +-1 mod p at every level; level j is the sublattice 6 * 3^j Z through the open origin; at a range q the level-j ray is the level-0 ray dilated by 3^-j mod P_q, periodic in j with period L_q = lcm ord_p(9); u -> 3^k u is a symmetry of gear p's strikes exactly when p | 9^k - 1; gear p's left offset is (1 + m p)/N_j, m = -p^-1 mod N_j; w is open on both legs iff the left leg is open at w and -w (S173) | written from `strike_class` (K95), `twin_iff_gears` (K93), S75's law | a statement through the origin controls only the gears its construction fixes and must say how the carry (the gears from that set to the member's square root) is controlled; a lift or a home image has its least member above the square of the controlled range (LIFT, HOME); a run bound in the window zone is the run-bound route |
+| C45 | The origin object: on the u-line u = 6y every gear strikes u = +-1 mod p at every level; level j is the sublattice 6 * 3^j Z through the open origin; at a range q the level-j ray is the level-0 ray dilated by 3^-j mod P_q, periodic in j with period L_q = lcm ord_p(9); u -> 3^k u is a symmetry of gear p's strikes exactly when p | 9^k - 1; gear p's left offset is (1 + m p)/N_j, m = -p^-1 mod N_j; w is open on both legs iff the left leg is open at w and -w (S173); a level-j leg prime p = +-1 mod N_j divides no member at a column w with 0 < w < p - (p +- 1)/N_j other than its own column, where it is the member, and at w = p - (p +- 1)/N_j it divides the other member (strict reading, S174 record; manager's check 206 leg primes, 0 exceptions) | written from `strike_class` (K95), `twin_iff_gears` (K93), S75's law | a statement through the origin controls only the gears its construction fixes and must say how the carry (the gears from that set to the member's square root) is controlled; a lift or a home image has its least member above the square of the controlled range (LIFT, HOME); a run bound in the window zone is the run-bound route |
+| C46 | The cap: for M >= 361 and 0 < K < M^2 some gear p with 5 <= p, p^2 <= M does not divide K; if every prime 5 <= p <= n divides K > 0 and n >= 19, then K >= (n + 1)^4 (S174) | `cap`, `cap_four`, `cap_dvd`, `cap_le`, `cap_lift`, `cap_union`, LineSK114Cap | a statement through the origin whose controlled set is the prime divisors of one integer K certifies no column with a member M >= 361 unless K >= (floor(sqrt M) + 1)^4; lifts, home images and their compositions certify nothing; it must say how it controls the carry otherwise: a residue-avoiding run (the window; the run-bound route), a class-controlled member, or primality (restated) |
 
 ## 15. The shape of a law, and the missing object
 
@@ -879,3 +886,10 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   - Seven candidates: FOLD and ORUN are restated; LIFT, HOME and COL fail their goal tests; ORB and ORL pass them but
     are excluded (the run-bound route; a required range). None is selected.
   - Shadow: the carry (S75), seen at the origin as single two-prime teeth. No kernel file.
+  - Record (S174): the manager checked S173 independently; the leg-prime law is written with the strict distance
+    (C45).
+- Session 174: K114 `LineSK114Cap` (7 theorems: `cap_four`, `cap`, `cap_dvd`, `cap_le`, `nine_split`, `cap_lift`,
+  `cap_union`; audit 1471 lines, 0 sorryAx). CAP: for M >= 361 and 0 < K < M^2 some gear p with p^2 <= M does not
+  divide K; the proof is Bertrand halving to (floor(sqrt M) + 1)^4 <= K. The goal tests of 48-i(i), 48-i(ii),
+  48-ii(i) and 48-ii(ii) all fail; 48-ii(i) is decided by K95 `meets_pm` and `cap_lift`, 48-ii(ii) by `cap_union`.
+  C46 added. What CAP leaves: the residue-avoiding run (the window), the class-controlled member, primality.

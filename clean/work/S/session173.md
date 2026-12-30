@@ -23,8 +23,9 @@ COMPUTED, MEASURED, HEURISTIC. No kernel file: no new general step was proved (s
   - At level j, gear p's left offset is c = (1 + m p)/N_j, where N_j = 6 * 3^j and m = -p^-1 mod N_j. Its right offset
     is p - c.
   - So the first column at which p divides a left member is the column whose left member is m p.
-  - Consequence for the level's own leg primes (p = +-1 mod N_j): the only column within distance p - (p +- 1)/N_j of
-    the origin that such a p divides is its own column, where it is the member itself, not a strike.
+  - Consequence for the level's own leg primes (p = +-1 mod N_j): among the columns w with 0 < w < p - (p +- 1)/N_j,
+    the only one such a p divides is its own column, where it is the member itself, not a strike. At
+    w = p - (p +- 1)/N_j exactly it divides the other member (strict reading; record point of S174).
 - **The fold (WRITTEN; the law of S75 read on the ray).** Column w is open on both legs at level j exactly when the
   left leg is open at w and at -w. The right member at w is minus the left member at -w.
 - **The run from the origin (COMPUTED, j = 1..6, both members of all 89 columns factored completely).**
@@ -119,8 +120,11 @@ u - 1 and u + 1 prime. In the 3-adic coordinate these points accumulate at 0.
   - Take a leg prime of level j, that is p = +-1 mod N_j:
     - for p = -1 mod N_j, m = 1, and the first left column is (p + 1)/N_j, where the left member is p itself;
     - for p = +1 mod N_j, the first right column is (p - 1)/N_j, where the right member is p.
-  - Its next visits are at distance p - (p +- 1)/N_j and beyond. So a level-j leg prime strikes no column within
-    distance p - (p +- 1)/N_j of the origin; its one nearer visit is its own column, where it is the member.
+  - Its next visits are at distance p - (p +- 1)/N_j and beyond. So a level-j leg prime strikes no column w with
+    0 < w < p - (p +- 1)/N_j other than its own column, where it is the member. At w = p - (p +- 1)/N_j exactly it
+    divides the other member: for p = -1 mod N_j the right member there is (N_j - 1) p, for p = +1 mod N_j the left
+    member is (N_j - 1) p. (Strict reading, record point of S174; the manager's check: 206 leg primes, j = 1..3,
+    p < 3000, 0 exceptions.)
 - **Division map.** c_p(j + 1) = 3^-1 c_p(j) mod p. In integers this is (c + k p)/3 with k = -c p^-1 mod 3, which lies
   in [0, p) because c + k p < 3p. COMPUTED: 0 exceptions of 78.
 
@@ -603,3 +607,24 @@ The next statement must respect C1 to C45, with C17, C18, C19, C26, C39 to C41 a
   48; `line_S_construction.md` (session lines, the note under section 13's ray paragraph, C45 in section 14);
   `STATE.md`; `TREE.md`.
 - No kernel file. proofs/ is unchanged.
+
+## 9. Record (S174)
+
+- The manager checked session 173 independently (`session174.md` section 1). Checked:
+  - the commit (f9ef007) and that proofs/ is unchanged;
+  - w_1 .. w_11 = 1, 2, 5, 20, 29, 32, 14, 12, 4, 105, 35, and the level step at j = 1..10;
+  - the run from the origin (89 columns, 83 struck, 33 sole-striker, largest member 139969) and its 8 teeth, factored;
+  - R_j(q) (first certified at q = 5, 11, 29 for j = 1, 2, 3; none at j = 4..6 for q <= 97; 60 entries, all twin);
+  - the Bezout form (0 of 220, j = 0..4, p < 200);
+  - L_q at q = 5..31 with 3^(L_q) > q^2 from q = 7;
+  - ORL at j = 1..11;
+  - the leg-prime law, strictly (206 leg primes, j = 1..3, p < 3000, 0 exceptions).
+- Not checked: the COL sums (2.9964 and the tail); the ORL sum 0.5015; the ORB values ln(L_q)/delta_q; HOME beyond
+  z = 5; the division-map count (78) and the mirror count (4207); the text of section 13 of `line_S_construction.md`
+  and the STATE.md edits.
+- The leg-prime law is now written with the strict distance (2.2, and its line in section 0): no strike at
+  0 < w < p - (p +- 1)/N_j other than the prime's own column; at w = p - (p +- 1)/N_j exactly it divides the other
+  member, (N_j - 1) p.
+- Sessions since the kernel last moved: two (172 and 173). Session 174 moves it (K114, CAP).
+- LIFT's and HOME's goal tests (3.3, 3.4) are now kernel instances of CAP at every member >= 361 (`cap_lift`, `cap_le`,
+  K114).

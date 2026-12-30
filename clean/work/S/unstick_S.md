@@ -2553,3 +2553,37 @@ Constraints: C45 (new, written); C17, C18, C19, C26, C39 to C41, C44.
 - Struck: 47-S-i ((i) the sole strikers of the run from the origin, `session173a.py` part 2; (ii) the offsets as a
   least-excluded value: the Bezout form and class law, part 3).
 - Still never run: as after 47, without 47-S-i; and 48-i, 48-ii.
+
+**Record (S174).** The manager checked session 173 independently (`session174.md` section 1, `session173.md`
+section 9); not checked: the COL and ORL sums, the ORB values, HOME beyond z = 5, the division-map and mirror counts.
+The leg-prime law of the origin object is written with the strict distance: a level-j leg prime divides no member at
+0 < w < p - (p +- 1)/N_j other than at its own column, and at w = p - (p +- 1)/N_j it divides the other member.
+Sessions since the kernel last moved: two (172, 173); session 174 moves it (K114).
+
+## 49. Session 174: the goal tests of 48-i and 48-ii, and the cap (`session174.md`)
+
+The goal tests of the four realisations, written before any build. All four fail.
+
+| idea | what the goal test decides | test and label | verdict | decided by |
+|---|---|---|---|---|
+| 48-i(i) | whether the carry's closing gears occupy a set of classes mod N_j fixed by the offsets | WRITTEN: on the runs from the origin (w < N_j) a real striker is below N_j, so its class is the gear itself; COMPUTED: the 8 teeth's classes are the primes (31, 47), ..., (73, 719); MEASURED: the classes at w <= 1000 fall below a uniform spread (49 of 162 at j = 4), by size | fails: the class reading is the Bezout form and the tooth equation restated | S173 class law, K112 `gear_strike` |
+| 48-i(ii) | whether the tooth side's mass converges at a free range | WRITTEN (Mertens): the mass is 2 ln(ln sqrt M / ln q) + O(1/ln q), unbounded at fixed q; COMPUTED at q = 29: 0.664 to 1.531 on levels 1..6, 2.708 at M = 10^12; band range q < p <= q^1.5 tends to 0.811 | fails: it converges only with the band's fixed range (C41) or at the window | no kernel law (a check) |
+| 48-ii(i) | whether a gear above the lift's set must strike the lift orbit, by its order | WRITTEN from K95: yes when <3> and -<3> cover (Z/p)* (16 of 23 gears 5..97; 0 exceptions of the law at y = 3, 18, 135); COMPUTED: 3 * 3^4 is the tooth 1457 = 31 * 47, with 31 outside 9^4 - 1 = 2^5 * 5 * 41 | fails: the law blocks the orbit; the open side converges (COL, C26) | K95 `meets_pm`; K114 `cap_lift` |
+| 48-ii(ii) | whether the gears of M and of 9^k - 1 together reach sqrt(member) | PROVED: K = M (9^k - 1) < member^2; COMPUTED: 30 instances at levels <= 6, z = 5, 7, all K < member^2, least uncontrolled gear 7, 11 or 13 | fails at every member >= 361 | K114 `cap_union` |
+
+**The cap (K114, PROVED).** For M >= 361 and 0 < K < M^2, some gear p (p^2 <= M) does not divide K (`cap`). The proof
+gives (floor(sqrt M) + 1)^4 <= K whenever every gear up to sqrt M divides K (`cap_four`, Bertrand halving). It needs
+only that the gears divide one positive integer. C46 records it.
+
+**Read as a whole.** Section 48's ideas all ran into the carry. The cap now closes, by one law, every way of
+controlling the carry by the divisors of one integer below the square of the member. Three kinds of control are left:
+- the residue-avoiding run: the window, the run-bound route, not aimed at;
+- the class-controlled member: every prime divisor forced into a class (K58, K85); CAP does not reach it;
+- primality: restated.
+
+The class-controlled member is the one not yet read against the cap. Constraints: C46 (new, PROVED); C19, C26, C39 to
+C41, C44, C45.
+
+**Never run, updated:**
+- Struck: 48-i(i), 48-i(ii), 48-ii(i), 48-ii(ii) (their goal tests, `session174a.py` Part B).
+- Still never run: as after 48, without 48-i and 48-ii.

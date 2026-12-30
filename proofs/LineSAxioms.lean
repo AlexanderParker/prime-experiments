@@ -114,6 +114,7 @@ import LineSK110Tooth
 import LineSK111TowerBand
 import LineSK112GearMirror
 import LineSK113DeepLine
+import LineSK114Cap
 
 -- LineSK1Machine: 30 theorems
 #print axioms LineS.Ex_congr
@@ -1687,3 +1688,10 @@ import LineSK113DeepLine
 #print axioms LineS.line_twin
 #print axioms LineS.band_line
 #print axioms LineS.band_deep
+#print axioms LineS.cap_four
+#print axioms LineS.cap
+#print axioms LineS.cap_dvd
+#print axioms LineS.cap_le
+#print axioms LineS.nine_split
+#print axioms LineS.cap_lift
+#print axioms LineS.cap_union

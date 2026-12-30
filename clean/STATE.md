@@ -4,16 +4,16 @@ Updated: 2026-12-30. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 173).
+**S** (worked on the owner's go; records in `work/S/`, latest session 174).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13 (since S172): `deepLine` (K113), for every j a
   twin column y (1 - 6y and 1 + 6y prime) with 3^j | y. No base, no tree, no window; it gives twinUnb (`line_twin`).
   OPEN; its goal test passes (S172: counts to 10^7 at j = 0..6 at 0.96 to 1.00 of the pair estimate). The old box
   `levelFree n` and the chain to deepFree n are kept: each rung has deepLine as its twin content (`deep_iff`), with
   reachHalf n beside the box as the reach question (no twin content, C42).
-- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK113`, audited in
-  `proofs/LineSAxioms.lean` (1464 lines, 0 sorryAx); the construction document with constraints C1 to C45. The
-  kernel last moved in session 171; two sessions since (172, 173).
+- What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK114`, audited in
+  `proofs/LineSAxioms.lean` (audit output 1471 lines, 0 sorryAx); the construction document with constraints C1 to
+  C46. The kernel last moved in session 174 (K114, the cap law CAP).
 - bandOpen v (an aligned column of level v in (F_v^2, F_v^3) off the teeth): stands on kernel laws only (K110). It is
   exactly a twin column of level >= v with both members in the band (`band_open_iff`), and at unboundedly many v it
   gives twinUnb (`band_twin_unb`). bandOpen at unboundedly many v: OPEN, MEASURED at v = 1..5. TT and the band
@@ -49,6 +49,10 @@ Updated: 2026-12-30. Updated by each working session before it ends.
     ORL pass but are excluded (the run-bound route; a required range). None is selected.
   - The shadow is the carry (S75): the gears between a construction's controlled set and the member's square root. On
     the runs from the origin it is seen as single two-prime teeth (8 at range 29, j <= 6).
+- The cap (S174, C46, PROVED, K114 `cap`): for M >= 361 and 0 < K < M^2 some gear p with p^2 <= M does not divide K.
+  A construction controlling gears as the divisors of one integer below M^2 (lifts, home images, their compositions)
+  certifies no column. Left: the residue-avoiding run (the window), the class-controlled member, primality. The goal
+  tests of 48-i and 48-ii all fail (`unstick_S.md` 49).
 - The converging statement (A_v has a twin window point at unboundedly many v): OPEN, with the goal test of S166
   against it as a generic expectation. Vol(W_v)/covol(O_v) <= e^-103.5 at v = 5 and tends to 0 (WCV, PROVED
   inequality), so from v = 5 on such points need a named structure of O_v. EW (=>) for every v: OPEN, same goal test.
@@ -1938,3 +1942,19 @@ now stands, the next test.)
   - Shadow: the carry, S75's stop read on the ray. C45 added.
   - Next: no statement is pre-registered. The open object is the teeth of the carry at the origin (`session173.md`
     6.2; `unstick_S.md` 48-i, 48-ii).
+  - Record (S174): the manager checked session 173 independently (`session173.md` section 9); the leg-prime law is
+    written with the strict distance (C45).
+- Session 174 (`work/S/session174.md`; `unstick_S.md` section 49). Kernel K114 `LineSK114Cap` (7 theorems; audit 1471
+  lines, 0 sorryAx; `session174_axioms.txt`).
+  - CAP, PROVED: for M >= 361 and 0 < K < M^2 some gear p with p^2 <= M does not divide K (`cap`); every prime
+    5 <= p <= n dividing K > 0 with n >= 19 gives K >= (n + 1)^4 (`cap_four`, Bertrand halving). Instances
+    `cap_le` (HOME), `cap_lift` (LIFT), `cap_union` (the lift composed with a home image). Threshold exact: 333
+    failing M in 25..360; 0 exceptions at the largest M per floor(sqrt M) = 19..1000.
+  - Goal tests (`session174a.py`): 48-i(i) fails (the class of a closing gear on the run is the gear itself; the
+    Bezout form restated); 48-i(ii) fails (the carry mass at a free range grows like 2 ln(ln sqrt M / ln q): 0.664 to
+    1.531 at q = 29, levels 1..6); 48-ii(i) fails (decided by K95 `meets_pm`: forced gears block the orbit, 16 of 23
+    gears 5..97; the open side is COL); 48-ii(ii) fails (`cap_union`).
+  - C46 added. Left by the cap: the residue-avoiding run (the window, the run-bound route, not aimed at), the
+    class-controlled member, primality (restated).
+  - Next: no statement is pre-registered. The open object is the class-controlled member read against C46
+    (`session174.md` 6.2).
