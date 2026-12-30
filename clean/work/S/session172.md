@@ -192,7 +192,10 @@ columns over the full period prod p; W_j(q) is the number of w >= 1 with q < 6 *
 - RFW(0) is FW (S47, line F's lemma E4, `MaxGapHyp`); RFW does not contain it and is not contained in it (different
   separations, and one q per level instead of every q).
 - Prior art, one line: the Jacobsthal function and its two-class form (Iwaniec 1978 for one class, << q^2; the paired
-  function h_2 of Ziller and Morack 2017, which bounds every separation vector at once).
+  function h_2 of Ziller and Morack 2017, which bounds every separation vector at once). A worst-case run bound below
+  the window is the known run-bound route to the twin statement: RFW(0) at every q is FW, which gives it (line F,
+  `proofs/LadderMaxGap.lean`, `windowStatement_of_maxGapHyp`, `twins_unbounded_of_maxGapHyp`). Session 173 does not
+  aim at it (record, section 10).
 
 ### 5.2 Do K50-K113 decide it?
 
@@ -330,3 +333,30 @@ BM_N an unstruck ray column in the window may still be removed, so BM_N does not
 - `unstick_S.md` section 47; `line_S_construction.md` section 13 (the new box) and C44 in section 14; `session171.md`
   section 12 (record); `STATE.md`; `TREE.md`.
 - No kernel file.
+
+## 10. Record (S173): the manager's check of this session
+
+1. The manager checked independently:
+   - this session committed and pushed (be55f45), with no kernel file and proofs/ unchanged;
+   - with the manager's own numpy sieve to 6 * 10^7: the 280557 twin columns y <= 10^7, the level counts 280557, 93304,
+     30942, 10367, 3417, 1139, 370 (j = 0..6), the shares 0.33257, 0.11029, 0.03695, 0.01218, 0.00406, 0.00132 against
+     3^-j, t_1 .. t_6 = 3, 18, 135, 1620, 7047, 23328, and W_1(29) = 45;
+   - with a second script: t_1 .. t_8 by direct scan, and w_j = t_j / 3^j = 1, 2, 5, 20, 29, 32, 14, 12, 4, 105 at
+     j = 1..10 (t_8 = t_9 = 78732 has level 9; t_10 = 6200145 has level 11);
+   - C44 at every prime p = 5..59, j = 0..6 and w from -p to p, with 0 exceptions: p | 6 * 3^j w -+ 1 exactly when
+     w = +-(6 * 3^j)^-1 mod p; the struck set is unchanged by w -> -w; no gear strikes w = 0; 3^j -> -3^j swaps the
+     pair;
+   - W_2(29) = 15, W_0(29) = 135 and W_1(47) = 120, against q^2/(6 * 3^j) = 15.6, 140.2 and 122.7.
+
+   Not checked: the singular series 7.920; the E_j values of 3.3; the q_j table of 5.3; the J(q) gate values of 5.4;
+   `line_S_construction.md` section 13 and `unstick_S.md` section 47 read in full.
+2. RFW stays pre-registered and OPEN, and T172 is not run. The reasons:
+   - T172 is a scan over the full period (1078282205 columns at q = 29) at j <= 2. It decides no general step, and a
+     run at larger q would only be a bigger table.
+   - RFW's open part is a bound on the longest struck run over every phasing of the gears 5..q. The known bound for
+     that run is of order q^2 (5.1). W_j(q) is about q^2/(6 * 3^j), the same order. So RFW asks for that run bound
+     below the order of the known bound.
+   - RFW(0) at every q is FW, which already gives the twin statement (line F, `proofs/LadderMaxGap.lean`:
+     `windowStatement_of_maxGapHyp`, `twins_unbounded_of_maxGapHyp`). The prior-art line of 5.1 now records that a
+     worst-case run bound below the window is the known run-bound route, and that session 173 does not aim at it.
+3. Sessions since the kernel last moved (K113, session 171): 1 at the end of this session; session 173 makes it 2.

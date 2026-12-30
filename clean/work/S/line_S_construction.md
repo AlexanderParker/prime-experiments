@@ -189,7 +189,17 @@ depending on j only through 9^j mod p [WRITTEN]. Below the square of a gear rang
 is a twin column [KERNEL `twin_iff_gears`, LineSK93Gears]; there the parity, the sign margin, the teeth and the tree drop
 out (S172 section 6). Next statement: RFW, at unboundedly many j some q with the longest struck run of the ray machine
 J_j(q) below the ray window W_j(q) [OPEN; RFW => deepLine WRITTEN; goal test passed at q ~ 3^j ln^2 q, HEURISTIC; test
-T172 pre-registered, `session172.md` 5.4].
+T172 pre-registered, `session172.md` 5.4]. Record (S173): RFW stays pre-registered and OPEN, and T172 is not run. RFW
+asks for a worst-case run bound below the order of the known bound (q^2), and RFW(0) at every q is FW, which gives the
+twin statement (line F, `LadderMaxGap.lean`). That is the known run-bound route, and it is not aimed at.
+
+The origin (S173, C45). On the u-line u = 6y every gear strikes u = +-1 mod p at every level. Level j is the sublattice
+6 * 3^j Z through the open origin. At a range q the level-j ray is the level-0 ray dilated by 3^-j, periodic in j with
+period L_q = lcm ord_p(9) [WRITTEN from K95 `strike_class`]. Gear p's offset is (1 + m p)/N_j with m = -p^-1 mod N_j
+[WRITTEN]. The seven statements built on the origin are deepLine restated (FOLD, ORUN), fail their goal tests (LIFT,
+HOME, COL), or are excluded by standing rules (ORB, the run-bound route; ORL, a required range). None is selected. The
+shadow they share is the carry, S75's stop: the gears between a construction's controlled set and the square root of
+the member. On the runs from the origin it is seen as single two-prime teeth.
 
 The old box (S122), kept with its relation to deepLine:
 
@@ -535,6 +545,7 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
 | C42 | deepFree n iff (a) and (b'); (a) alone gives twinUnb; bandOpen at unboundedly many v gives (a) (S171) | `deep_iff`, `line_twin`, `deep_transfer`, `band_line`, `band_deep`, `cover_half`, LineSK113DeepLine | not count the reach of a tree, (b) or (b'), as twin content; a law aimed at the twin statement through the tree must supply (a) |
 | C43 | The side tree of a leg member is the closure of its proper divisors under divisors and psi(d) = d +- 2; its bound is carried by the fresh partners L/q +- 2 (S171, PW, WU; SL1 and SL2 FALSE AS STATED) | written from `step_iff_dvd`, `creach_div`, `creach_trans` (K66) | not read B(L) from the split of L alone; the bound is the splits of the partners d +- 2 at every node of the web, which is the coupling of the two members of one column |
 | C44 | deepLine at level j is the twin statement on the ray y = 3^j w; each gear p >= 5 strikes the ray at the mirror pair w = +-(6 * 3^j)^-1 mod p (separation 3^-(j+1)), depending on j only through 9^j mod p; below q^2 a ray column struck by no gear 5..q is twin (S172) | written from `twin_iff_gears` (K93), `gear_strike` (K112), `deepLine` (K113) | read the separation 3^-(j+1) at each gear; the class 0 mod 3^j gives nothing to a gear >= 5; a worst-case covering bound at the level's own floor q = F_j fails its goal test (S172 5.3), so a covering route must leave q free |
+| C45 | The origin object: on the u-line u = 6y every gear strikes u = +-1 mod p at every level; level j is the sublattice 6 * 3^j Z through the open origin; at a range q the level-j ray is the level-0 ray dilated by 3^-j mod P_q, periodic in j with period L_q = lcm ord_p(9); u -> 3^k u is a symmetry of gear p's strikes exactly when p | 9^k - 1; gear p's left offset is (1 + m p)/N_j, m = -p^-1 mod N_j; w is open on both legs iff the left leg is open at w and -w (S173) | written from `strike_class` (K95), `twin_iff_gears` (K93), S75's law | a statement through the origin controls only the gears its construction fixes and must say how the carry (the gears from that set to the member's square root) is controlled; a lift or a home image has its least member above the square of the controlled range (LIFT, HOME); a run bound in the window zone is the run-bound route |
 
 ## 15. The shape of a law, and the missing object
 
@@ -855,4 +866,16 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
 - Session 172: deepLine (K113) is the box; levelFree n and the chain are kept with their K113 relations, reachHalf n
   beside the box. Goal test of deepLine passes (counts to 10^7 at j = 0..6 against the pair estimate, 0.96 to 1.00; t_1 .. t_10
   at 0.21 to 3.10 expected hits). The unstick protocol across R, Y and S points at the ray y = 3^j w with a free gear
-  range (C44). Next: RFW (the ray form of FW), pre-registered with test T172; ZLO(6) stays OPEN, an instance.
+  range (C44). Next: RFW (the ray form of FW), pre-registered with test T172; ZLO(6) stays OPEN, an instance. Record
+  (S173): RFW stays OPEN and T172 is not run. It is the known run-bound route (a run bound below the order of the
+  known bound; RFW(0) is FW), and it is not aimed at.
+- Session 173: the origin object on the ray, at every gear at once.
+  - The levels are the sublattices 6 * 3^j Z of the u-line through the open origin, and each level is the level-0
+    ray dilated by 3^-j.
+  - The offsets follow the Bezout form and the class law, and move by the division map. The object is periodic in
+    the level with period L_q. The fold is S75's law on the ray (C45).
+  - The run from the origin at j = 1..6 has 33 of 83 struck columns with one real striker, 8 of them teeth above
+    range 29.
+  - Seven candidates: FOLD and ORUN are restated; LIFT, HOME and COL fail their goal tests; ORB and ORL pass them but
+    are excluded (the run-bound route; a required range). None is selected.
+  - Shadow: the carry (S75), seen at the origin as single two-prime teeth. No kernel file.

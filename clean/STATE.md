@@ -1,10 +1,10 @@
 # State
 
-Updated: 2026-12-29. Updated by each working session before it ends.
+Updated: 2026-12-30. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 172).
+**S** (worked on the owner's go; records in `work/S/`, latest session 173).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13 (since S172): `deepLine` (K113), for every j a
   twin column y (1 - 6y and 1 + 6y prime) with 3^j | y. No base, no tree, no window; it gives twinUnb (`line_twin`).
@@ -12,7 +12,8 @@ Updated: 2026-12-29. Updated by each working session before it ends.
   `levelFree n` and the chain to deepFree n are kept: each rung has deepLine as its twin content (`deep_iff`), with
   reachHalf n beside the box as the reach question (no twin content, C42).
 - What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK113`, audited in
-  `proofs/LineSAxioms.lean` (1464 lines, 0 sorryAx); the construction document with constraints C1 to C44.
+  `proofs/LineSAxioms.lean` (1464 lines, 0 sorryAx); the construction document with constraints C1 to C45. The
+  kernel last moved in session 171; two sessions since (172, 173).
 - bandOpen v (an aligned column of level v in (F_v^2, F_v^3) off the teeth): stands on kernel laws only (K110). It is
   exactly a twin column of level >= v with both members in the band (`band_open_iff`), and at unboundedly many v it
   gives twinUnb (`band_twin_unb`). bandOpen at unboundedly many v: OPEN, MEASURED at v = 1..5. TT and the band
@@ -35,9 +36,19 @@ Updated: 2026-12-29. Updated by each working session before it ends.
   B_4(1) >= 89319. ZLO(6): pre-registered, OPEN, an instance at one level (S172 record).
 - deepLine on the ray (S172): deepLine at level j is the twin statement on the ray y = 3^j w; each gear p >= 5 strikes it
   at the mirror pair +-(6 * 3^j)^-1 mod p (C44, written). Below q^2 a ray column struck by no gear 5..q is twin
-  (`twin_iff_gears`), and the parity, sign margin, teeth and tree drop out. Next statement: RFW, at unboundedly many j a
-  gear range q with the ray machine's longest struck run J_j(q) below the ray window W_j(q) (OPEN; RFW => deepLine
-  written; goal test passed at q ~ 3^j ln^2 q; test T172 pre-registered, `session172.md` 5.4).
+  (`twin_iff_gears`), and the parity, sign margin, teeth and tree drop out. RFW, at unboundedly many j a gear range q
+  with the ray machine's longest struck run J_j(q) below the ray window W_j(q): OPEN, pre-registered with T172
+  (`session172.md` 5.4), not run. It is the known run-bound route (a run bound below the order of the known bound q^2;
+  RFW(0) is FW, line F), not aimed at (S173 record).
+- The origin object (S173, C45). On the u-line u = 6y every gear strikes u = +-1 mod p at every level, and level j is
+  the sublattice 6 * 3^j Z through the open origin.
+  - Each level is the level-0 ray dilated by 3^-j, periodic in j with period L_q = lcm ord_p(9) at a range q
+    (K95 `strike_class`).
+  - Gear offsets are (1 + m p)/N_j with m = -p^-1 mod N_j; the fold is S75's law on the ray.
+  - Seven statements built on it: FOLD and ORUN are deepLine restated; LIFT, HOME and COL fail their goal tests; ORB and
+    ORL pass but are excluded (the run-bound route; a required range). None is selected.
+  - The shadow is the carry (S75): the gears between a construction's controlled set and the member's square root. On
+    the runs from the origin it is seen as single two-prime teeth (8 at range 29, j <= 6).
 - The converging statement (A_v has a twin window point at unboundedly many v): OPEN, with the goal test of S166
   against it as a generic expectation. Vol(W_v)/covol(O_v) <= e^-103.5 at v = 5 and tends to 0 (WCV, PROVED
   inequality), so from v = 5 on such points need a named structure of O_v. EW (=>) for every v: OPEN, same goal test.
@@ -1910,3 +1921,20 @@ now stands, the next test.)
   - Next: T172, pre-registered in `session172.md` section 5.4: the ray machine's longest struck run J_j(q) for j = 0, 1, 2
     and q = 5..29 over full periods. Gate: J_0 = 1, 4, 6, 10, 17, 24, 33, 42. Predicted: |J_j - J| <= 0.25 J at
     q = 11..29 (P1) and J_1(29) < 45 (P2). Breaking instance: a (j, q) outside the band, or J_1(29) >= 45.
+  - Record (S173): the manager checked session 172 independently (`session172.md` section 10). RFW stays OPEN and T172 is
+    not run: a full-period scan decides no general step, and RFW is the known run-bound route.
+- Session 173 (`work/S/session173.md`; `unstick_S.md` section 48). No kernel file. The origin object on the ray, at every
+  gear at once.
+  - Construction (WRITTEN, with COMPUTED checks at j <= 6, `session173a.py`):
+    - the u-line sublattices; the dilation by 3^-j; the Bezout form and the class law of the offsets;
+    - the division map (0 exceptions of 78); the level period L_q and the lift (0 exceptions; K95);
+    - the fold; the level step (0 exceptions of 3606).
+  - The run from the origin at j = 1..6: 83 struck columns, all members factored; 33 with one real striker, 8 of them
+    two-prime teeth above range 29. R_j(q) is first certified at q = 5, 11, 29 for j = 1, 2, 3 (60 of 60 certified
+    entries are twin columns).
+  - Candidates: FOLD and ORUN are restated. LIFT (3^(L_q) > q^2), HOME (18 M_z + 1 > z^2) and COL (the count converges,
+    about 3.0) fail. ORB passes, but is a run bound below the known order. ORL passes, but requires w_j <= j^3. None is
+    selected.
+  - Shadow: the carry, S75's stop read on the ray. C45 added.
+  - Next: no statement is pre-registered. The open object is the teeth of the carry at the origin (`session173.md`
+    6.2; `unstick_S.md` 48-i, 48-ii).

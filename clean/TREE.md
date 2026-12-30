@@ -2261,6 +2261,12 @@
                                                                                                   of the pair estimate, share 3^-j). On the ray y = 3^j w each gear p >= 5 strikes the mirror pair +-(6 * 3^j)^-1
                                                                                                   (C44). Unstick across R, Y, S: below the square of a free gear range the parity, sign margin, teeth and tree drop out;
                                                                                                   the covering is left. Next: RFW (the ray form of FW: J_j(q) < W_j(q) at unboundedly many j), test T172 pre-registered.
+                                                                                                  - S173, the origin object on the ray (child of S172; `work/S/session173.md`). FACT (the origin object); no candidate selected.
+                                                                                                    Record: RFW stays OPEN, T172 not run (the known run-bound route). On the u-line every gear strikes u = +-1 mod p;
+                                                                                                    level j is the sublattice 6 * 3^j Z through the open origin, the level-0 ray dilated by 3^-j, periodic with L_q
+                                                                                                    (K95). Offsets (1 + m p)/N_j, m = -p^-1 mod N_j; division map; fold = S75's law on the ray (C45). FOLD, ORUN
+                                                                                                    restated; LIFT, HOME, COL fail their goal tests; ORB, ORL pass but excluded. Shadow: the carry (S75), seen at the
+                                                                                                    origin as single two-prime teeth (8 at range 29, j <= 6). Next object: the teeth of the carry at the origin.
                                                                                               - S146, the detour (child of S144, sibling of S145; `work/S/session146.md`). OPEN.
                                                                                                 Stops: minimal zero-sum class sequences in G_k = Z/3^k (Law ZS). RZ: return through a class-0 divisor, forced at
                                                                                                 >= 3^k factors. Partner law of shortest walks (cwalk step). RT (direct return) FALSE AS STATED: n = 368 and 7 more
@@ -3761,6 +3767,18 @@
     worst-case run outgrows the window (1.5 to 28 times, fit), at q ~ 3^j ln^2 q it does not.
   - Verdict: S172 OPEN (deepLine); RFW CANDIDATE, pre-registered with T172 (J_j(q), j = 0, 1, 2, q = 5..29; breaking
     instances |J_j - J| > 0.25 J or J_1(29) >= 45). No kernel file.
+- 2026-12-30, session 173 (`work/S/session173.md`). The origin object on the ray at every gear at once; the candidates on it.
+  - Record: the manager's check of S172 in `session172.md` section 10. RFW stays OPEN and T172 is not run: T172 decides
+    no general step, and RFW asks for a run bound below the order of the known bound (RFW(0) is FW, line F).
+  - The origin object (WRITTEN; COMPUTED at j <= 6, `session173a.py`): one machine on the u-line, levels as the
+    sublattices 6 * 3^j Z through the open origin; the dilation by 3^-j and the period L_q (K95 `strike_class`); the
+    Bezout form and class law of the offsets; the division map (0 of 78); the fold (S75 on the ray); the level step
+    (0 of 3606). The run from the origin: 33 of 83 struck columns with one real striker, 8 of them teeth above range 29.
+  - Candidates: FOLD, ORUN restated; LIFT (3^(L_q) > q^2), HOME (18 M_z + 1 > z^2), COL (count converges, about 3.0)
+    fail; ORB (run bound below the known order) and ORL (w_j <= j^3, a required range) pass their goal tests and are
+    excluded. C45 added.
+  - Verdict: S173 FACT (the origin object); no candidate selected; shadow: the carry (S75). No kernel file. Next object:
+    the teeth of the carry at the origin (`unstick_S.md` 48).
 ## Law register
 
 - C1 (R.1.1, PROVED, kernel `GearColumnMutual.mutual_strike_list`). For primes 5 <= h < g:

@@ -2487,3 +2487,69 @@ origin.
   31-ii; 32-i(ii), 32-ii; 33-i, 33-ii; 34-i(i), 34-ii; 37-i(ii), 37-ii; 38-ii, 38-iii; 39-ii; 40-ii; 43-i(i); 44-i(ii);
   44-iii(ii); 45-i(ii), 45-ii, 45-iii(i); 46-i, 46-ii, 46-iii; 47-R-i, 47-R-ii, 47-Y-i(ii), 47-Y-ii, 47-S-i, 47-S-ii,
   47-S-iii(ii).
+
+**Record (S173).** The manager checked session 172 independently (`session172.md` section 10: the level counts, the
+shares, t_1 .. t_8, w_j at j = 1..10, C44 at p = 5..59 with 0 exceptions, W_j(q) at three points). RFW (47-R-i) stays
+pre-registered and OPEN, and T172 is not run. T172 is a full-period scan that decides no general step. RFW's open part
+is a run bound below the order of the known bound (q^2), and RFW(0) at every q is FW, which already gives the twin
+statement (line F, `LadderMaxGap.lean`). A worst-case run bound below the window is the known run-bound route; it is
+not aimed at.
+
+## 48. Session 173: the shadow step on the origin object (`session173.md`)
+
+The node: the object the mirror pairs through the origin make on the ray, at every gear at once (idea 47-S-i). No
+statement built on it passed (`session173.md` section 4), so the protocol's extra step for a closed interaction node
+is run: what object is the blocker the shadow of?
+
+**The object.** The origin object:
+- on the u-line (u = 6y) every gear strikes u = +-1 mod p, and level j is the sublattice 6 * 3^j Z through the open
+  origin;
+- the level-j ray is the level-0 ray dilated by 3^-j;
+- the gears' offsets are (1 + m p)/N_j with m = -p^-1 mod N_j, and they move by the division map;
+- the object is periodic in j with period L_q at a range q;
+- the struck set is symmetric about the open origin (C45).
+
+**The vectors used.** Seven statements built on it (`session173.md` section 3):
+- FOLD and ORUN: deepLine restated;
+- LIFT: the lifted member exceeds q^2;
+- HOME: 18 M_z + 1 > z^2;
+- COL: the expected count converges;
+- ORB: a run bound below the known order;
+- ORL: a required range per level.
+
+**The reason it stops.** Each construction controls a gear set that the construction itself fixes:
+- none, for the fold;
+- the gears of 9^k - 1, for the lift;
+- the gears of M, for the images of home;
+- the gears <= q, for the runs.
+
+The twin column needs every gear up to the square root of its member. What it leaves untouched is the gears between
+the two, the carry (S75's stop).
+
+**The shadow.** The carry at the origin. On the runs from the origin at j <= 6 it is seen as columns open to every gear
+<= 29 and closed by one gear just below the member's square root, a two-prime tooth. There are 8 such columns:
+1457 = 31 * 47, 4859 = 43 * 113, 6319 = 71 * 89, 1457 again at level 5, 20413 = 137 * 149, 23329 = 41 * 569,
+37909 = 167 * 227 and 52487 = 73 * 719.
+
+- Idea 48-i. The teeth of the carry at the origin, read by class.
+  - (i) For each tooth p r = N_j w -+ 1 of a run from the origin at j <= 6, the classes of p and r mod N_j. They are
+    inverse up to sign by the class law. Counts if the closing gears of the carry occupy a set of classes fixed by the
+    gears' offsets, not by size.
+  - (ii) S170's tooth objects (TSC, CLS) read at a free range q with members above q^2, on the runs from the origin.
+    Counts if the tooth side's mass, which converges at the band's fixed range (C41), still converges at a free range.
+- Idea 48-ii. The carry above a lift.
+  - (i) A twin column y lifted to 3^k y is open to the gears of 9^k - 1 except its own members. Read which gears above
+    that set strike 3^k y as k runs over one period of a gear (S127's fixed-y ray, C19, C26). Counts if a gear above the
+    set must strike at some k, by its order.
+  - (ii) The lift composed with a home image, w in M Z at level j + k. Read whether the two controlled sets, the gears
+    of M and the gears of 9^k - 1, can together reach the square root of the member. Counts if their union covers
+    every gear below sqrt(18 * 3^k M). LIFT and HOME say each alone does not.
+
+**Read as a whole.** Every idea of 48 points at one place: the carry, and on the origin's runs the single two-prime
+teeth just below the square root. This is the S170 object (prime against two-prime tooth), now met at a free range.
+Constraints: C45 (new, written); C17, C18, C19, C26, C39 to C41, C44.
+
+**Never run, updated:**
+- Struck: 47-S-i ((i) the sole strikers of the run from the origin, `session173a.py` part 2; (ii) the offsets as a
+  least-excluded value: the Bezout form and class law, part 3).
+- Still never run: as after 47, without 47-S-i; and 48-i, 48-ii.
