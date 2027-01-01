@@ -2587,3 +2587,52 @@ C41, C44, C45.
 **Never run, updated:**
 - Struck: 48-i(i), 48-i(ii), 48-ii(i), 48-ii(ii) (their goal tests, `session174a.py` Part B).
 - Still never run: as after 48, without 48-i and 48-ii.
+
+**Record (S175).** The manager checked session 174 independently (`session175.md` section 1, `session174.md`
+section 8). Not checked: the class spread 49/162, the band-range limit 0.811, the 30 instances of 48-ii(ii), the text of
+section 13 and the STATE.md edits. The tower size test is the kernel law K89 `window_tower` (only 18 and 198). The class
+lemma is PROVED (`session175.md` 2.0, C47). Sessions since the kernel last moved: 0 before session 175.
+
+## 50. Session 175: the class door, and the protocol on C46's three ways (`session175.md`)
+
+**The goal tests of the class door, written first.**
+
+| door | what the goal test decides | test and label | verdict | decided by |
+|---|---|---|---|---|
+| (a) the towers | whether a tower value, class-controlled at N_k, certifies a column by class and size at unboundedly many k | PROVED: T^j(X) + 1 < F_j^2 iff j = 1, X = 3 or 6; COMPUTED: the hits 18, 198 at X <= 3000; HEURISTIC: the class strike mass on one tower grows like k ln 3 (exact root count 3^k per class prime), so one tower's twin count converges (tail after k = 4 below 0.005) | fails; at a fixed k over X it is a polynomial-values twin statement, stronger than deepLine | K89 `window_tower`, K111 `band_tower`, K58 |
+| (b) the A_v window points | the volume: the converging statement; the column count: windowFree | PROVED inequality (WCV) with the generic count E_v = 21.9, 1870, 4.65 * 10^5, 1.22, 4 * 10^-56; COMPUTED: window twins 6, 8, 14, 26, 61, 127 at v = 1..6 | fails as a route: they meet through EW (=>), with tension from v = 4 (26 against 1.22); if EW (=>) holds the door is windowFree restated, if it fails the door's expectation converges | no kernel law; EW (<=) is K109 |
+| (c) a class modulus Q > N_j at level j | whether a class finer than the level's certifies above F_j^2 | PROVED (CL): class control at Q forces Q \| u, so v_3(Q) <= j + 1 and the certificate is u + 1 < (Q - 1)^2, the window at Q; COMPUTED: 515 cases, Q <= 120, 0 exceptions | none on record; a larger Q buys the window at Q | K94 `aligned_three` at the 3-power part; CL (written) |
+
+**The protocol on the three ways.**
+- The residue-avoiding run.
+  - Shadow: the carry.
+  - Ideas:
+    - 1-i, the carry in the class coordinate: deepLine restated;
+    - 1-ii, the mirror-symmetric covering: the run bound restated;
+    - 1-iii, the run transported by CL to other moduli: windowFree restated.
+- The class-controlled member.
+  - Shadow: the class gears above F_j.
+  - Ideas:
+    - 2-i, the tooth complex at every order: deepLine restated as bandOpen at order r; the order-3 tooth law is kept
+      as open on the part;
+    - 2-ii, a modulus with r >= 5 (the Dickson-r tower): fails by size;
+    - 2-iii, the class-index zero-sum law: a tautology of the level;
+    - 2-iv, the ladder of moduli Q | u: windowFree restated to primality.
+- The primality of both members.
+  - Shadow: the certificate below sqrt M.
+  - Ideas:
+    - 3-i, the owner's alignment of the two legs' walks (K108, DTA): it certifies the class, and reaches primality
+      only through the window;
+    - 3-ii, the composites at their factors' walks: the sieve restated.
+
+**Read as a whole.** The idea that recurs is to move the carry into the class coordinate (1-i, 2-i, 3-i, 3-ii). After
+C46 and C47 the gears none of the three ways controls without restating deepLine are the level's own class gears in
+(F_j, sqrt M], p = N_j a + e. Each is the prime member of its own column a and strikes the level at +-a mod p, first at
+a and then at the mirror p - a (C39, C45). The shared shadow is the self-strike field of the level: the level striking
+itself. On an aligned column it is the whole striking set. No statement is selected. Constraints: C47 (new, PROVED,
+written); C19, C20, C25, C35 to C41, C44, C45, C46.
+
+**Never run, updated:**
+- Struck: 49's open object (the class-controlled member against C46).
+- Still never run: as after 49; 2-i(a) and (b), the tooth complex of order 3; 2-ii(a); the self-strike field built in
+  its own coordinate.

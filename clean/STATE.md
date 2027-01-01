@@ -1,10 +1,10 @@
 # State
 
-Updated: 2026-12-30. Updated by each working session before it ends.
+Updated: 2027-01-01. Updated by each working session before it ends.
 
 ## Current line
 
-**S** (worked on the owner's go; records in `work/S/`, latest session 174).
+**S** (worked on the owner's go; records in `work/S/`, latest session 175).
 
 - Statement, the box of `work/S/line_S_construction.md` section 13 (since S172): `deepLine` (K113), for every j a
   twin column y (1 - 6y and 1 + 6y prime) with 3^j | y. No base, no tree, no window; it gives twinUnb (`line_twin`).
@@ -13,7 +13,7 @@ Updated: 2026-12-30. Updated by each working session before it ends.
   reachHalf n beside the box as the reach question (no twin content, C42).
 - What is in hand: the kernel chain `proofs/LineSK1` to `proofs/LineSK114`, audited in
   `proofs/LineSAxioms.lean` (audit output 1471 lines, 0 sorryAx); the construction document with constraints C1 to
-  C46. The kernel last moved in session 174 (K114, the cap law CAP).
+  C47. The kernel last moved in session 174 (K114, the cap law CAP); session 175 wrote no kernel file.
 - bandOpen v (an aligned column of level v in (F_v^2, F_v^3) off the teeth): stands on kernel laws only (K110). It is
   exactly a twin column of level >= v with both members in the band (`band_open_iff`), and at unboundedly many v it
   gives twinUnb (`band_twin_unb`). bandOpen at unboundedly many v: OPEN, MEASURED at v = 1..5. TT and the band
@@ -53,9 +53,17 @@ Updated: 2026-12-30. Updated by each working session before it ends.
   A construction controlling gears as the divisors of one integer below M^2 (lifts, home images, their compositions)
   certifies no column. Left: the residue-avoiding run (the window), the class-controlled member, primality. The goal
   tests of 48-i and 48-ii all fail (`unstick_S.md` 49).
+- The class door (S175, C47, PROVED, written; K94 `aligned_three` at the level moduli): if every prime divisor of
+  both members is +-1 mod Q (Q >= 5), then Q | u; class control certifies by size only u + 1 < (Q - 1)^2, the window
+  at Q. The towers fail (K89 `window_tower`: only 18 and 198); the A_v door gives no route (window twins 6, 8, 14, 26,
+  61, 127 at v = 1..6, tension with the generic count from v = 4); no class modulus above N_j is on record. The
+  protocol on the three ways selects nothing. The shared shadow is the self-strike field of the level: rows the
+  level's own prime members p = N_j a + e, strikes at +-a mod p (C39, C45).
 - The converging statement (A_v has a twin window point at unboundedly many v): OPEN, with the goal test of S166
   against it as a generic expectation. Vol(W_v)/covol(O_v) <= e^-103.5 at v = 5 and tends to 0 (WCV, PROVED
-  inequality), so from v = 5 on such points need a named structure of O_v. EW (=>) for every v: OPEN, same goal test.
+  inequality), so from v = 5 on such points need a named structure of O_v. EW (=>) for every v: OPEN, same goal test;
+  the tension with the window twin count begins at v = 4 (26 against E_4 = 1.22, S175), and EW (=>) at v = 4 is the
+  level that separates "windowFree restated" from "a door with convergent expectation".
   windowFree (K87): OPEN, untouched.
 - Next test: the last session note below.
 
@@ -1958,3 +1966,15 @@ now stands, the next test.)
     class-controlled member, primality (restated).
   - Next: no statement is pre-registered. The open object is the class-controlled member read against C46
     (`session174.md` 6.2).
+- Session 175 (`work/S/session175.md`; `unstick_S.md` section 50). No kernel file (audit unchanged, 1471 lines).
+  - The class lemma CL, PROVED (written; C47): for Q >= 5, if every prime divisor of u - 1 and u + 1 is +-1 mod Q, then
+    Q | u; at Q = N_k it is K94 `aligned_three`, `twin_level`. 515 cases at Q <= 120, 0 exceptions.
+  - Goal tests of the class door (`session175a.py`): (a) the towers fail (K89 `window_tower`: class plus size only at
+    18 and 198; HEURISTIC, one tower's twin count converges, tail after k = 4 below 0.005); (b) the A_v door gives no
+    route (window twins 6, 8, 14, 26, 61, 127; tension with the generic count from v = 4); (c) no class modulus above
+    N_j on record, and CL makes a larger modulus the window at that modulus.
+  - Protocol on the three ways (run, class, primality): every idea restated or failing; none selected. Shared shadow:
+    the self-strike field of the level (rows p = N_j a + e, strikes +-a mod p, own column then mirror).
+  - Next: no statement is pre-registered. Open on the part alone: EW (=>) at v = 4; the tooth complex of order 3 (an
+    all-deep number below F_v^4 is a prime, a two-prime or a three-prime tooth, the analogue of `deep_two`); the
+    self-strike field built in its own coordinate at level 1.

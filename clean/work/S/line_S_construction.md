@@ -207,6 +207,11 @@ lift, the images of home and their composition certify no column with a member >
 `cap_union`]. A statement through the origin controls the carry by a residue-avoiding run (the window, the run-bound
 route), by a class-controlled member, or by primality (restated). The goal tests of 48-i and 48-ii all fail.
 
+The class door (S175, C47). If every prime divisor of both members is +-1 mod Q (Q >= 5), then Q | u (written; at the
+level moduli K94 `aligned_three`). Class control therefore certifies by size only the window at its modulus, from
+windowFree (Q = N_j) to primality (Q = u). After C46 and C47 the gears no way controls without restating deepLine are
+the level's own class gears p = N_j a + e above F_j, striking at +-a mod p (C39): the self-strike field of the level.
+
 The old box (S122), kept with its relation to deepLine:
 
 +----------------------------------------------------------------------------------------------------------------+
@@ -553,6 +558,7 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
 | C44 | deepLine at level j is the twin statement on the ray y = 3^j w; each gear p >= 5 strikes the ray at the mirror pair w = +-(6 * 3^j)^-1 mod p (separation 3^-(j+1)), depending on j only through 9^j mod p; below q^2 a ray column struck by no gear 5..q is twin (S172) | written from `twin_iff_gears` (K93), `gear_strike` (K112), `deepLine` (K113) | read the separation 3^-(j+1) at each gear; the class 0 mod 3^j gives nothing to a gear >= 5; a worst-case covering bound at the level's own floor q = F_j fails its goal test (S172 5.3), so a covering route must leave q free |
 | C45 | The origin object: on the u-line u = 6y every gear strikes u = +-1 mod p at every level; level j is the sublattice 6 * 3^j Z through the open origin; at a range q the level-j ray is the level-0 ray dilated by 3^-j mod P_q, periodic in j with period L_q = lcm ord_p(9); u -> 3^k u is a symmetry of gear p's strikes exactly when p | 9^k - 1; gear p's left offset is (1 + m p)/N_j, m = -p^-1 mod N_j; w is open on both legs iff the left leg is open at w and -w (S173); a level-j leg prime p = +-1 mod N_j divides no member at a column w with 0 < w < p - (p +- 1)/N_j other than its own column, where it is the member, and at w = p - (p +- 1)/N_j it divides the other member (strict reading, S174 record; manager's check 206 leg primes, 0 exceptions) | written from `strike_class` (K95), `twin_iff_gears` (K93), S75's law | a statement through the origin controls only the gears its construction fixes and must say how the carry (the gears from that set to the member's square root) is controlled; a lift or a home image has its least member above the square of the controlled range (LIFT, HOME); a run bound in the window zone is the run-bound route |
 | C46 | The cap: for M >= 361 and 0 < K < M^2 some gear p with 5 <= p, p^2 <= M does not divide K; if every prime 5 <= p <= n divides K > 0 and n >= 19, then K >= (n + 1)^4 (S174) | `cap`, `cap_four`, `cap_dvd`, `cap_le`, `cap_lift`, `cap_union`, LineSK114Cap | a statement through the origin whose controlled set is the prime divisors of one integer K certifies no column with a member M >= 361 unless K >= (floor(sqrt M) + 1)^4; lifts, home images and their compositions certify nothing; it must say how it controls the carry otherwise: a residue-avoiding run (the window; the run-bound route), a class-controlled member, or primality (restated) |
+| C47 | The class lemma: for Q >= 5, if every prime divisor of u - 1 and of u + 1 is +-1 mod Q, then Q \| u; class control certifies by size exactly the columns with Q \| u and u + 1 < (Q - 1)^2, the window at modulus Q; at Q = u it is primality (S175; 515 cases at Q <= 120, 0 exceptions) | written; at Q = N_k `aligned_three`, `twin_level`, LineSK94Carry | a statement through the class door must name its modulus and say how it excludes the class gears above Q - 1; no construction forces a 3-power class finer than its column's level, and a modulus prime to 3 must divide the column; below (Q - 1)^2 it is the window, in (F^2, F^3) the band (K110); after C46 and C47 the gears left are the level's own class gears, the self-strike field |
 
 ## 15. The shape of a law, and the missing object
 
@@ -893,3 +899,17 @@ The chain of one-base statements (S143, S144): levelFree n => keepFree n => deep
   divide K; the proof is Bertrand halving to (floor(sqrt M) + 1)^4 <= K. The goal tests of 48-i(i), 48-i(ii),
   48-ii(i) and 48-ii(ii) all fail; 48-ii(i) is decided by K95 `meets_pm` and `cap_lift`, 48-ii(ii) by `cap_union`.
   C46 added. What CAP leaves: the residue-avoiding run (the window), the class-controlled member, primality.
+  - Record (S175): the manager checked S174 independently (the kernel rebuild and audit, the CAP threshold counts,
+    LIFT, HOME, the forced gears, the carry mass); not checked: the class spread, the band-range limit, the 30
+    instances of 48-ii(ii), the text of section 13.
+- Session 175: the goal tests of the class door, and the unstick protocol on C46's three ways. No kernel file.
+  - The class lemma CL is PROVED (written): class control at Q forces Q | u. At the level moduli it is K94
+    `aligned_three` and `twin_level`. Class control certifies by size only u + 1 < (Q - 1)^2, the window at Q (C47).
+  - (a) The towers fail: class plus size certifies only at 18 and 198 (K89 `window_tower`). One tower's twin count
+    converges (HEURISTIC, the class strike mass grows like k ln 3).
+  - (b) The A_v door gives no route. The window twins number 6, 8, 14, 26, 61, 127 at v = 1..6, against the generic
+    E_v, with tension from v = 4 (26 against 1.22). EW (=>) at v = 4 separates the two cases and stays OPEN.
+  - (c) No class modulus above N_j is on record at a level-j column.
+  - Protocol: every idea is restated or fails its goal test. No statement is selected. The shared shadow is the
+    self-strike field of the level: rows the level's own prime members p = N_j a + e, strikes +-a mod p, first at the
+    gear's own column and then at the mirror p - a (C39, C45).

@@ -2273,6 +2273,13 @@
                                                                                                       certify nothing (`cap_lift`, `cap_le`, `cap_union`; C46). 48-i(i) restates the Bezout form; 48-i(ii) diverges at a
                                                                                                       free range (Mertens); 48-ii(i) decided by K95 `meets_pm` (blocking); 48-ii(ii) by `cap_union`. Left: the residue run
                                                                                                       (window), the class-controlled member, primality. Next object: the class-controlled member read against C46.
+                                                                                                      - S175, the class door (child of S174; `work/S/session175.md`). FACT (CL, PROVED, written; C47); no candidate selected.
+                                                                                                        Record: the manager checked S174. CL: class control at Q (every prime divisor of both members +-1 mod Q) forces
+                                                                                                        Q | u (K94 `aligned_three` at Q = N_k); it certifies by size only the window at Q. Towers fail (K89 `window_tower`:
+                                                                                                        18, 198 only; one tower's twin count converges, HEURISTIC). A_v door gives no route (window twins 6, 8, 14, 26, 61, 127;
+                                                                                                        tension with the generic count from v = 4). No class modulus above N_j on record. Protocol on run, class, primality:
+                                                                                                        every idea restated or failing. Shadow: the self-strike field of the level (rows p = N_j a + e, strikes +-a mod p).
+                                                                                                        Open on the part: EW (=>) at v = 4; the tooth complex of order 3; the self-strike field in its own coordinate.
                                                                                               - S146, the detour (child of S144, sibling of S145; `work/S/session146.md`). OPEN.
                                                                                                 Stops: minimal zero-sum class sequences in G_k = Z/3^k (Law ZS). RZ: return through a class-0 divisor, forced at
                                                                                                 >= 3^k factors. Partner law of shortest walks (cwalk step). RT (direct return) FALSE AS STATED: n = 368 and 7 more
@@ -3796,6 +3803,17 @@
     decided by `cap_union`. All four fail. C46 added.
   - Verdict: S174 FACT (CAP, a cap on the constructions through the origin; no rung). Kernel moved (K114). Next object:
     the class-controlled member read against C46 (`unstick_S.md` 49).
+- 2027-01-01, session 175 (`work/S/session175.md`). The goal tests of the class door; the unstick protocol on C46's three ways.
+  - Record: the manager checked S174 independently (`session174.md` section 8).
+  - CL (PROVED, written; C47): for Q >= 5, every prime divisor of u - 1 and u + 1 being +-1 mod Q forces Q | u; at the
+    level moduli this is K94 `aligned_three`, `twin_level`. 515 cases at Q <= 120, 0 exceptions.
+  - Goal tests (`session175a.py`): (a) the towers fail (K89 `window_tower`; one tower's twin count converges,
+    HEURISTIC); (b) the A_v door gives no route (window twins 6, 8, 14, 26, 61, 127 at v = 1..6; tension with the
+    generic count from v = 4, 26 against 1.22); (c) no class modulus above N_j on record.
+  - Protocol: every idea on the run, the class member and primality is restated or fails its goal test. Shadow: the
+    self-strike field of the level, the level's own prime members striking it at +-a mod p.
+  - Verdict: S175 FACT (CL, a cap on the class door; no rung). No kernel file. Next: no statement pre-registered;
+    open on the part alone: EW (=>) at v = 4, the tooth complex of order 3, the self-strike field (`unstick_S.md` 50).
 ## Law register
 
 - C1 (R.1.1, PROVED, kernel `GearColumnMutual.mutual_strike_list`). For primes 5 <= h < g:

@@ -398,3 +398,18 @@ The next statement must respect C1 to C46, with C19, C26, C39 to C41, C44, C45 a
   section 49); `line_S_construction.md` (C45 strict leg-prime law; section 13 note; session line; C46); `STATE.md`;
   `TREE.md`.
 - No build log in work/S.
+
+## 8. Record (S175)
+
+- The manager checked session 174 independently (`session175.md` section 1).
+  - Checked: the commit (640a6e0); the rebuild of `LineSK114Cap.lean` alone (exit 0, empty log); the manager's own
+    audit of the seven theorems; the rebuild of `LineSAxioms.lean` (1471 lines, 0 sorryAx, no difference from
+    `session174_axioms.txt`); the 333 failing M and the worst M per floor(sqrt M) = 19..1000; P(17), P(19) and the
+    consecutive-prime ratio 1.2609 up to 10^5; the LIFT and HOME least uncontrolled gears; the 16 forced gears; the
+    carry mass 2.708 against 2.823; y = 243.
+  - Not checked: the class spread 49/162 (2.1); the band-range limit 0.811; the 30 instances of 48-ii(ii); the text of
+    section 13 of `line_S_construction.md` and the STATE.md edits.
+- The tower size test (record point 2 of S175): class plus size certifies a tower column only at T(3) = 18 and
+  T(6) = 198. This is the kernel law K89 `window_tower` (`session175.md` 2.1).
+- The class lemma (record point 3 of S175), PROVED in `session175.md` 2.0: class control at Q forces Q | u (C47).
+- Sessions since the kernel last moved: 0 after this session (K114); session 175 writes no kernel file.
